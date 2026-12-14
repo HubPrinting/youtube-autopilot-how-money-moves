@@ -1,0 +1,6 @@
+{
+  "name": "how-money-moves-robot",
+  "private": true,
+  "description": "Renders How Money Moves videos with headless Chromium",
+  "dependencies": { "playwright": "1.63.0" }
+}

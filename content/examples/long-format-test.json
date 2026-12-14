@@ -1,0 +1,37 @@
+{
+  "id": "example-long-costco",
+  "format": "long",
+  "label": "Test",
+  "youtube": {"title": "Test", "description": "Test", "tags": []},
+  "images": {
+    "hotdog": {"prompt": "hot dog in a bun with mustard, professional food product photo", "seed": 31},
+    "card": {"prompt": "plain blank membership card with red stripe, product photo, angled", "seed": 12},
+    "cart": {"prompt": "empty metal shopping cart, product photo, three quarter view", "seed": 7},
+    "warehouse": {"prompt": "huge warehouse store interior with tall shelves of products, wide angle", "seed": 44, "cutout": false, "wide": true}
+  },
+  "scenes": [
+    {"say": "This hot dog has cost $1.50 since 1985.", "bg": "paper", "pos": "left",
+     "lines": [["This|s", "hot|s", "dog|s"], ["has|s", "cost|s"], ["$1.50|x"], ["since|s", "1985.|i"]],
+     "els": [{"type": "img", "img": "hotdog", "x": 1420, "y": 560, "w": 720, "rot": -5, "atw": "start"}]},
+    {"say": "With inflation, it should cost more than four dollars today.", "bg": "white", "pos": "left",
+     "lines": [["With|s", "inflation,|i"], ["it|s", "should|s", "cost|s"], ["$4+|c"], ["today.|b"]],
+     "els": [{"type": "bars", "x": 1400, "y": 560, "h": 480, "atw": 2,
+              "items": [{"label": "Costco today", "value": 1.5, "label_value": "$1.50"}, {"label": "With inflation", "value": 4.46, "label_value": "$4.46", "hi": true}]}]},
+    {"say": "So how does Costco still make money?", "bg": "black", "pos": "center",
+     "lines": [["So|s", "how|s", "does|s", "Costco|s"], ["still|i", "make|i"], ["money?|r"]], "els": []},
+    {"say": "Membership fees.", "bg": "red", "pos": "left",
+     "lines": [["Membership|b"], ["fees.|i"]],
+     "els": [{"type": "img", "img": "card", "x": 1420, "y": 540, "w": 640, "rot": 6, "atw": 0},
+             {"type": "arrow", "x": 1000, "y": 820, "w": 300, "h": 140, "dir": "right", "atw": 1}]},
+    {"say": "You pay to get in, and then you shop more.", "bg": "paper", "pos": "left",
+     "lines": [["You|s", "pay|s"], ["to|s", "get|s", "in,|b"], ["and|s", "then|s", "you"], ["shop|x"], ["more.|i"]],
+     "els": [{"type": "photo", "img": "warehouse", "x": 1420, "y": 520, "w": 700, "rot": -3, "atw": 3}]},
+    {"say": "Subscribe for a new money story every day.", "bg": "paper", "pos": "left",
+     "lines": [["Subscribe|b"], ["for|s", "a|s", "new|s"], ["money|i", "story|i"], ["every|s", "day.|s"]],
+     "els": [{"type": "follow", "x": 1400, "y": 560, "atw": 0, "lag": 0.4}]}
+  ],
+  "thumbnail": {"bg": "black", "pos": "left",
+    "lines": [["Why|b", "is|b", "this"], ["still|i"], ["$1.50?|r"]],
+    "els": [{"type": "img", "img": "hotdog", "x": 1400, "y": 560, "w": 820, "rot": -6},
+            {"type": "circle", "x": 1400, "y": 560, "w": 900, "h": 620}]}
+}

@@ -1,0 +1,72 @@
+"""Upload a finished video (and thumbnail) to YouTube with the Data API v3.
+
+Needs env: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
+"""
+import json, os, sys
+from pathlib import Path
+import requests
+
+TOKEN_URL = "https://oauth2.googleapis.com/token"
+UPLOAD_URL = "https://www.googleapis.com/upload/youtube/v3/videos"
+THUMB_URL = "https://www.googleapis.com/upload/youtube/v3/thumbnails/set"
+
+
+def access_token():
+    missing = [k for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN") if not os.environ.get(k)]
+    if missing:
+        sys.exit("Missing GitHub secrets: " + ", ".join(missing))
+    r = requests.post(TOKEN_URL, data=dict(client_id=os.environ["YT_CLIENT_ID"], client_secret=os.environ["YT_CLIENT_SECRET"],
+                                           refresh_token=os.environ["YT_REFRESH_TOKEN"], grant_type="refresh_token"), timeout=30)
+    if r.status_code != 200:
+        sys.exit(f"Could not get a YouTube access token ({r.status_code}): {r.text[:300]}\n"
+                 "Check YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN, and that the OAuth app is 'In production'.")
+    return r.json()["access_token"]
+
+
+def description(spec, chan):
+    d = spec["youtube"]["description"].rstrip()
+    if spec.get("sources"):
+        d += "\n\nSources:\n" + "\n".join("• " + s for s in spec["sources"])
+    return (d + chan.get("footer", ""))[:4900]
+
+
+def upload(video: Path, spec: dict, chan: dict, thumb: Path = None):
+    tok = access_token()
+    yt = spec["youtube"]
+    body = {
+        "snippet": {"title": yt["title"][:100], "description": description(spec, chan), "tags": yt.get("tags", [])[:30],
+                    "categoryId": chan.get("category_id", "27"), "defaultLanguage": chan.get("default_language", "en"),
+                    "defaultAudioLanguage": chan.get("default_language", "en")},
+        "status": {"privacyStatus": chan.get("privacy", "public"), "selfDeclaredMadeForKids": chan.get("made_for_kids", False),
+                   "embeddable": True, "containsSyntheticMedia": chan.get("ai_disclosure", True)},
+    }
+    size = video.stat().st_size
+    r = requests.post(UPLOAD_URL, params={"uploadType": "resumable", "part": "snippet,status"},
+                      headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json; charset=UTF-8",
+                               "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)},
+                      data=json.dumps(body), timeout=60)
+    if r.status_code not in (200, 201):
+        sys.exit(f"YouTube refused the upload ({r.status_code}): {r.text[:500]}")
+    loc = r.headers["Location"]
+    with open(video, "rb") as f:
+        r = requests.put(loc, headers={"Authorization": f"Bearer {tok}", "Content-Type": "video/mp4"}, data=f, timeout=1800)
+    if r.status_code not in (200, 201):
+        sys.exit(f"Video upload failed ({r.status_code}): {r.text[:500]}")
+    vid = r.json()["id"]
+    status = r.json().get("status", {})
+    print(f"[upload] video id {vid}  privacy={status.get('privacyStatus')}  https://youtu.be/{vid}", flush=True)
+    if thumb and thumb.exists():
+        t = requests.post(THUMB_URL, params={"videoId": vid}, headers={"Authorization": f"Bearer {tok}", "Content-Type": "image/jpeg"},
+                          data=thumb.read_bytes(), timeout=120)
+        if t.status_code != 200:
+            print(f"[upload] thumbnail not set ({t.status_code}). Custom thumbnails need a phone-verified channel: "
+                  f"youtube.com/verify. {t.text[:200]}", flush=True)
+        else:
+            print("[upload] thumbnail set", flush=True)
+    return vid, status.get("privacyStatus")
+
+
+if __name__ == "__main__":
+    spec = json.loads(Path(sys.argv[1]).read_text())
+    chan = json.loads((Path(__file__).resolve().parent.parent / "channel.json").read_text())
+    upload(Path(sys.argv[2]), spec, chan, Path(sys.argv[3]) if len(sys.argv) > 3 else None)

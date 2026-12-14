@@ -1,0 +1,100 @@
+name: Publish video
+
+on:
+  schedule:
+    - cron: "5 15 * * *"   # Short: ready around 15:20 UTC (10 AM New York, 3 PM London)
+    - cron: "10 20 * * *"  # Long video: ready around 21:30 UTC (4:30 PM New York, 9:30 PM London)
+  workflow_dispatch:
+    inputs:
+      format:
+        description: "Which video to make"
+        type: choice
+        options: [short, long]
+        default: short
+      upload:
+        description: "Upload to YouTube"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      HMM_CACHE: ${{ github.workspace }}/.cache/hmm
+      HF_HOME: ${{ github.workspace }}/.cache/hf
+      U2NET_HOME: ${{ github.workspace }}/.cache/u2net
+    steps:
+      - name: Pick format
+        id: fmt
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then F="${{ inputs.format }}";
+          elif [ "${{ github.event.schedule }}" = "5 15 * * *" ]; then F=short; else F=long; fi
+          echo "format=$F" >> "$GITHUB_OUTPUT"
+          echo "Making a $F video"
+
+      - name: Free disk space
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Model cache
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: models-v1
+
+      - name: Install
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+          pip install -r requirements.txt
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+
+      - name: Make and upload video
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.upload }}" = "false" ]; then
+            python robot/run_next.py ${{ steps.fmt.outputs.format }} --no-upload
+          else
+            python robot/run_next.py ${{ steps.fmt.outputs.format }}
+          fi
+
+      - name: Keep the video for 7 days (download from this run's page)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ steps.fmt.outputs.format }}-${{ github.run_number }}
+          path: |
+            output/*/video.mp4
+            output/*/thumbnail.jpg
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: Save published log
+        run: |
+          git config user.name "how-money-moves-robot"
+          git config user.email "robot@users.noreply.github.com"
+          git add -A content
+          if git diff --cached --quiet; then echo "Nothing to commit"; exit 0; fi
+          git commit -m "Published ${{ steps.fmt.outputs.format }} video"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

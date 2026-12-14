@@ -1,0 +1,14 @@
+{
+  "name": "How Money Moves",
+  "handle": "@HowMoneyMoves",
+  "tagline": "Money, explained",
+  "voice": "am_puck",
+  "voice_speed": 1.15,
+  "accent": "#E3242B",
+  "category_id": "27",
+  "default_language": "en",
+  "made_for_kids": false,
+  "ai_disclosure": true,
+  "privacy": "public",
+  "footer": "\n\n—\nHow Money Moves explains how companies, markets and everyday money really work, in simple English.\nNew videos every day. Subscribe so you don't miss one.\n\nThis video is for education and entertainment only. It is not financial advice.\nVisuals and narration are AI-assisted. Facts are checked against public sources."
+}
