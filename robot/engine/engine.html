@@ -21,7 +21,7 @@ html,body{margin:0;background:#000}
 .block{position:absolute;display:flex;flex-direction:column;align-items:center}
 .block.al-left{align-items:flex-start}.block.al-left .line{justify-content:flex-start}
 .line{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;line-height:1.0;margin:calc(4px*var(--k)) 0}
-.w{display:inline-block;margin:0 .11em;will-change:transform,filter,opacity;position:relative;white-space:nowrap}
+.w{display:inline-block;flex-shrink:0;margin:0 .11em;will-change:transform,filter,opacity;position:relative;white-space:nowrap}
 .al-left .line .w:first-child{margin-left:0}
 .dark{color:#141414}.light{color:#f4f2ee}
 .s{font:calc(58px*var(--k)) IDM;letter-spacing:-.02em}
@@ -53,7 +53,7 @@ html,body{margin:0;background:#000}
 .bar .rect{width:calc(150px*var(--k));background:#141414;border-radius:10px 10px 0 0;transform-origin:50% 100%}
 .bar .rect.hi{background:var(--red)}
 .bar .lab{font:calc(34px*var(--k)) IDBo;text-align:center;max-width:calc(220px*var(--k))}
-.light .bar .rect{background:#f4f2ee}
+.bar.light .rect{background:#f4f2ee}
 .arrow path{fill:none;stroke:var(--red);stroke-linecap:round;stroke-linejoin:round}
 #frame{position:absolute;inset:0;pointer-events:none;font:22px IDBo;letter-spacing:.14em;text-transform:uppercase}
 #frame div{position:absolute}
@@ -139,8 +139,9 @@ function build(){
     S.push({sg,sc,cam,words,els,blocks,tone});
   });
   const imgs=[...document.images].filter(i=>i.id!=='grain');
-  return Promise.all([document.fonts.ready,...imgs.map(i=>i.complete?1:new Promise(r=>{i.onload=r;i.onerror=r}))]).then(()=>{
+  return Promise.all([...['IDB','IDBo','IDM','SerifI'].map(f=>document.fonts.load('100px '+f)),document.fonts.ready,...imgs.map(i=>i.complete?1:new Promise(r=>{i.onload=r;i.onerror=r}))]).then(()=>{
     S.forEach(s=>{s.sc.style.display='block';
+      s.words.forEach(w=>{const bw=w.el.closest('.block').clientWidth;if(w.el.scrollWidth>bw){const f=parseFloat(getComputedStyle(w.el).fontSize);w.el.style.fontSize=(f*bw/w.el.scrollWidth*0.95)+'px'}});
       s.blocks.forEach(b=>{if(b._lay.y==='center')b.style.top=(b._lay.cy-b.offsetHeight/2)+'px'});
       s.els.forEach(({e,el})=>{const r=el.getBoundingClientRect();e._w=r.width||e.w;e._h=r.height||e.h||e.w;
         if(el._paths)el._paths.forEach(p=>{p._len=p.getTotalLength();p.style.strokeDasharray=p._len})});

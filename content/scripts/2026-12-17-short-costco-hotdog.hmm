@@ -1,0 +1,61 @@
+id: 2026-12-17-short-costco-hotdog
+format: short
+publish_date: 2026-12-17
+label: Ep. 002
+title: Why Costco's Hot Dog Is Still $1.50 🌭
+tags: costco, costco hot dog, costco business model, how costco makes money, costco membership, loss leader, business explained, money explained, business facts, retail strategy, inflation, shorts
+description:
+  Costco's hot dog and soda combo has cost $1.50 since 1985, even though inflation says it should cost over $4 today.
+  
+  The reason: the hot dog isn't how Costco makes money. A huge part of Costco's profit comes from membership fees, and about 9 out of 10 members renew every year. The cheap hot dog makes the whole store feel like a great deal, so people keep coming back and keep paying.
+  
+  #shorts #costco #business #money #businessexplained
+source: Costco Wholesale Corporation Annual Report (Form 10-K): membership fee revenue and renewal rates
+source: U.S. Bureau of Labor Statistics CPI Inflation Calculator
+image hotdog: hot dog in a bun with mustard, professional food product photo | seed=31
+image cart: empty metal shopping cart, product photo, three quarter view | seed=7
+image cash: thick stack of US hundred dollar bills with paper band, product photo | seed=4
+
+== paper top
+say: This hot dog has cost $1.50 since 1985.
+show: This hot dog / has cost / !!$1.50!! / since *1985.*
+@img hotdog atw=start y=1350 w=700
+
+== black top
+say: With inflation, it should cost over four dollars today.
+show: With *inflation,* / it should cost / {$4+} / **today.**
+@bars Costco=1.5=$1.50 Inflation=4.46=$4.46=hi atw=4 y=1300
+
+== white center pause=0.08
+say: So why won't Costco raise the price?
+show: So why won't / ^Costco^ / [raise it?]
+
+== paper top
+say: Because the hot dog isn't the product. You are.
+show: Because the hot dog / *isn't* / the product. / !!You!! / **are.**
+@img hotdog atw=0 y=1380 w=560
+@xmark atw=4
+
+== red center
+say: Costco makes a huge part of its profit from membership fees.
+show: Costco makes / a **huge** part / of its profit from / [membership fees.]
+
+== paper top
+say: Sixty five dollars a year. And about nine out of ten members renew.
+show: !!$65!! / a year. / And about / {9 in 10} / members *renew.*
+@img cart atw=5 y=1400 w=480
+
+== black top
+say: The cheap hot dog makes you feel like everything is a deal.
+show: The cheap hot dog / makes you *feel* / like everything / is a [deal.]
+@img hotdog atw=8 y=1380 w=520
+
+== white top
+say: So you come back, and you keep paying.
+show: So you / **come back,** / and you keep / !!paying.!!
+@img cash atw=7 y=1400 w=520
+
+== paper center
+say: Follow for more money secrets.
+show: Follow for more / *money* / !!secrets.!!
+@follow

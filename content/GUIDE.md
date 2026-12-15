@@ -31,6 +31,17 @@ Write the files as `YYYY-MM-DD-short-topic.json` and `YYYY-MM-DD-long-topic.json
 - Every number must come from a public source (annual reports / 10-K, company press releases, government statistics such as the BLS CPI, or major news outlets). List the sources in `"sources"`; they are added to the description.
 - Round numbers and say "about" when you round. If you aren't sure, leave it out.
 
+## Writing scripts (the easy way)
+Write a `.hmm` script in `content/scripts/`, then run `python robot/dsl.py content/scripts/<file>.hmm`. It writes the JSON spec into `content/queue/`. The format is documented at the top of `robot/dsl.py`. Quick example:
+```
+== paper top
+say: McDonald's isn't a burger company.
+show: ^McDonald's^ / *isn't* / a !!burger!! / **company.**
+@img burger atw=start
+@xmark atw=1
+```
+Marks: `^medium^` `**big**` `!!huge!!` `*serif italic*` `[red box]` `{red}` `#95%#` (counting number); plain words are small. Elements get sensible positions automatically; override them with `x= y= w= rot= atw= lag=`.
+
 ## Spec format
 ```jsonc
 {
