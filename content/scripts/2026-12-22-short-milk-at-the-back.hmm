@@ -1,0 +1,60 @@
+id: 2026-12-22-short-milk-at-the-back
+format: short
+publish_date: 2026-12-22
+label: Ep. 007
+title: Why Supermarkets Put Milk at the Back
+tags: supermarket psychology, why is milk at the back of the store, grocery store tricks, store layout, shopping tips, save money, consumer psychology, retail strategy, business explained, money explained, shorts
+description:
+  Ever notice the milk is almost always at the back of the store?
+  
+  Part of the reason is practical: milk arrives by truck at the back, and the big fridges sit close to storage. But stores like it for another reason too. To reach the milk, you walk past hundreds of other products, and every extra step is another chance to buy something you didn't plan to. Stores also tend to put pricier brands at eye level and cheaper ones lower down.
+  
+  #shorts #shopping #savemoney #psychology #money
+source: Retail store layout and shelf placement practices, widely documented in retail marketing research and industry reporting
+image milk: glass bottle of milk, product photo | seed=4
+image cart: empty metal shopping cart, product photo, three quarter view | seed=7
+image snacks: bag of potato chips with no text, product photo | seed=10
+image list: handwritten paper shopping list with a pencil, product photo | seed=6
+image aisle: empty supermarket aisle with colorful shelves, wide angle photo | seed=27 | photo
+
+== paper top
+say: Ever notice the milk is always at the back of the store?
+show: Ever notice / the **milk** is always / at the / [back of the store?]
+@img milk atw=start y=1350 w=420
+
+== white top
+say: Part of it is practical. Milk arrives by truck at the back, where the big fridges are.
+show: Part of it is / *practical.* / Milk arrives / at the back, / near the **big fridges.**
+@img milk atw=4 y=1420 w=340
+
+== black center
+say: But stores like it for another reason.
+show: But stores like it / for / [another reason.]
+
+== paper top
+say: To reach the milk, you walk past hundreds of other products.
+show: To reach the milk, / you walk past / !!hundreds!! / of other *products.*
+@photo aisle atw=6 y=1340 w=680
+
+== white top
+say: Snacks. Deals. Things you never planned to buy.
+show: **Snacks.** / **Deals.** / Things you / *never planned to buy.*
+@img snacks atw=0 y=1400 w=420
+
+== black top
+say: Every extra step is another chance for you to grab something.
+show: Every extra step / is another / {chance} / to *grab something.*
+@img cart atw=5 y=1400 w=480
+
+== paper center
+say: And the pricier brands often sit at eye level. The cheaper ones are lower down.
+show: Pricier brands sit / at **eye level.** / The cheaper ones / are [lower down.]
+
+== red center
+say: So make a list, walk straight to the milk, and look down.
+show: Make a list. / Walk straight / to the milk. / !!Look down.!!
+
+== paper center
+say: Follow for more money secrets.
+show: Follow for more / *money* / !!secrets.!!
+@follow

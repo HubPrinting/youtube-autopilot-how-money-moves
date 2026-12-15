@@ -1,0 +1,334 @@
+{
+ "youtube": {
+  "title": "Why Supermarkets Put Milk at the Back",
+  "tags": [
+   "supermarket psychology",
+   "why is milk at the back of the store",
+   "grocery store tricks",
+   "store layout",
+   "shopping tips",
+   "save money",
+   "consumer psychology",
+   "retail strategy",
+   "business explained",
+   "money explained",
+   "shorts"
+  ],
+  "description": "Ever notice the milk is almost always at the back of the store?\n\nPart of the reason is practical: milk arrives by truck at the back, and the big fridges sit close to storage. But stores like it for another reason too. To reach the milk, you walk past hundreds of other products, and every extra step is another chance to buy something you didn't plan to. Stores also tend to put pricier brands at eye level and cheaper ones lower down.\n\n#shorts #shopping #savemoney #psychology #money"
+ },
+ "images": {
+  "milk": {
+   "prompt": "glass bottle of milk, product photo",
+   "seed": 4
+  },
+  "cart": {
+   "prompt": "empty metal shopping cart, product photo, three quarter view",
+   "seed": 7
+  },
+  "snacks": {
+   "prompt": "bag of potato chips with no text, product photo",
+   "seed": 10
+  },
+  "list": {
+   "prompt": "handwritten paper shopping list with a pencil, product photo",
+   "seed": 6
+  },
+  "aisle": {
+   "prompt": "empty supermarket aisle with colorful shelves, wide angle photo",
+   "seed": 27,
+   "cutout": false
+  }
+ },
+ "scenes": [
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "milk",
+     "x": 540,
+     "y": 1350,
+     "w": 420,
+     "rot": 4,
+     "atw": "start"
+    }
+   ],
+   "say": "Ever notice the milk is always at the back of the store?",
+   "lines": [
+    [
+     "Ever|s",
+     "notice|s"
+    ],
+    [
+     "the|s",
+     "milk|b",
+     "is|s",
+     "always|s"
+    ],
+    [
+     "at|s",
+     "the|s"
+    ],
+    [
+     "back of the store?|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "milk",
+     "x": 540,
+     "y": 1420,
+     "w": 340,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "Part of it is practical. Milk arrives by truck at the back, where the big fridges are.",
+   "lines": [
+    [
+     "Part|s",
+     "of|s",
+     "it|s",
+     "is|s"
+    ],
+    [
+     "practical.|i"
+    ],
+    [
+     "Milk|s",
+     "arrives|s"
+    ],
+    [
+     "at|s",
+     "the|s",
+     "back,|s"
+    ],
+    [
+     "near|s",
+     "the|s",
+     "big|b",
+     "fridges.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "But stores like it for another reason.",
+   "lines": [
+    [
+     "But|s",
+     "stores|s",
+     "like|s",
+     "it|s"
+    ],
+    [
+     "for|s"
+    ],
+    [
+     "another reason.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "photo",
+     "img": "aisle",
+     "x": 540,
+     "y": 1340,
+     "w": 680,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "To reach the milk, you walk past hundreds of other products.",
+   "lines": [
+    [
+     "To|s",
+     "reach|s",
+     "the|s",
+     "milk,|s"
+    ],
+    [
+     "you|s",
+     "walk|s",
+     "past|s"
+    ],
+    [
+     "hundreds|x"
+    ],
+    [
+     "of|s",
+     "other|s",
+     "products.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "snacks",
+     "x": 540,
+     "y": 1400,
+     "w": 420,
+     "rot": 4,
+     "atw": 0
+    }
+   ],
+   "say": "Snacks. Deals. Things you never planned to buy.",
+   "lines": [
+    [
+     "Snacks.|b"
+    ],
+    [
+     "Deals.|b"
+    ],
+    [
+     "Things|s",
+     "you|s"
+    ],
+    [
+     "never|i",
+     "planned|i",
+     "to|i",
+     "buy.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "cart",
+     "x": 540,
+     "y": 1400,
+     "w": 480,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "Every extra step is another chance for you to grab something.",
+   "lines": [
+    [
+     "Every|s",
+     "extra|s",
+     "step|s"
+    ],
+    [
+     "is|s",
+     "another|s"
+    ],
+    [
+     "chance|c"
+    ],
+    [
+     "to|s",
+     "grab|i",
+     "something.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "And the pricier brands often sit at eye level. The cheaper ones are lower down.",
+   "lines": [
+    [
+     "Pricier|s",
+     "brands|s",
+     "sit|s"
+    ],
+    [
+     "at|s",
+     "eye|b",
+     "level.|b"
+    ],
+    [
+     "The|s",
+     "cheaper|s",
+     "ones|s"
+    ],
+    [
+     "are|s",
+     "lower down.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "So make a list, walk straight to the milk, and look down.",
+   "lines": [
+    [
+     "Make|s",
+     "a|s",
+     "list.|s"
+    ],
+    [
+     "Walk|s",
+     "straight|s"
+    ],
+    [
+     "to|s",
+     "the|s",
+     "milk.|s"
+    ],
+    [
+     "Look|x",
+     "down.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [
+    {
+     "type": "follow",
+     "x": 540,
+     "y": 1350,
+     "lag": 0.4,
+     "atw": 0
+    }
+   ],
+   "say": "Follow for more money secrets.",
+   "lines": [
+    [
+     "Follow|s",
+     "for|s",
+     "more|s"
+    ],
+    [
+     "money|i"
+    ],
+    [
+     "secrets.|x"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "Retail store layout and shelf placement practices, widely documented in retail marketing research and industry reporting"
+ ],
+ "id": "2026-12-22-short-milk-at-the-back",
+ "format": "short",
+ "publish_date": "2026-12-22",
+ "label": "Ep. 007"
+}

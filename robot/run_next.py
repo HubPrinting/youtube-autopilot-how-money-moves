@@ -33,6 +33,8 @@ def main():
     subprocess.run([sys.executable, str(ROOT / "robot" / "make_video.py"), str(spec_path), str(out)], check=True)
     video, thumb = out / "video.mp4", out / "thumbnail.jpg"
     spec = json.loads(spec_path.read_text())
+    if (out / "chapters.json").exists():
+        spec["_chapters"] = json.loads((out / "chapters.json").read_text())
     if "--no-upload" in sys.argv:
         print("[robot] --no-upload: video kept at", video)
         return

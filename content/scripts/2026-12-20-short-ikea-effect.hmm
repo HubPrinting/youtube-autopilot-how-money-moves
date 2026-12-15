@@ -1,0 +1,61 @@
+id: 2026-12-20-short-ikea-effect
+format: short
+publish_date: 2026-12-20
+label: Ep. 005
+title: Why IKEA Makes You Build Your Own Furniture
+tags: ikea, ikea effect, ikea business model, flat pack furniture, how ikea makes money, psychology, business explained, money explained, business facts, retail strategy, consumer psychology, shorts
+description:
+  IKEA makes you build your own furniture, and it's one of the smartest moves in retail.
+  
+  The flat-pack idea started in 1956, when an IKEA designer took the legs off a table so it would fit in a car. Flat boxes take up far less space, so more furniture fits in every truck and warehouse, and prices drop. And there's a psychology bonus: researchers found people value things more when they build them. They called it the IKEA effect.
+  
+  #shorts #ikea #business #psychology #money
+source: IKEA history: Gillis Lundgren and the first flat-pack table (1956)
+source: Norton, Mochon & Ariely (2012), "The IKEA effect: When labor leads to love", Journal of Consumer Psychology
+image box: flat brown cardboard furniture box, product photo | seed=11
+image hexkey: silver allen hex key tool, macro product photo | seed=2
+image chair: simple wooden chair, scandinavian design, product photo | seed=6
+image truck: toy delivery truck, product photo | seed=13
+image table: small wooden coffee table, scandinavian design, product photo | seed=21
+
+== paper top
+say: IKEA makes you build your own furniture. And you love it more because of that.
+show: IKEA makes you / **build it yourself.** / And you *love it more* / because of that.
+@img hexkey atw=start y=1350 w=520
+
+== black top
+say: It started in 1956, when an IKEA designer took the legs off a table so it would fit in a car.
+show: In / !!1956,!! / a designer took the legs / off a table / to fit it *in a car.*
+@img table atw=6 y=1400 w=520
+
+== paper top
+say: Flat boxes take up much less space.
+show: Flat boxes / take up / much / [less space.]
+@img box atw=0 y=1350 w=560
+
+== white top
+say: So more furniture fits in every truck and every warehouse. Shipping costs drop, and prices drop.
+show: More fits in every / **truck and warehouse.** / Shipping costs drop, / and {prices drop.}
+@img truck atw=3 y=1420 w=480
+
+== black center
+say: And you do the building for free.
+show: And you do / the building / for !!free.!!
+
+== paper top
+say: But here's the twist. Researchers found that people value things more when they build them.
+show: The twist: / people value things / **more** / when they *build them.*
+@img chair atw=6 y=1400 w=420
+
+== red center
+say: They called it the IKEA effect.
+show: They called it / the / [IKEA effect.]
+
+== white center
+say: So the furniture is cheaper, and you feel prouder of it.
+show: Cheaper / furniture. / And you feel / !!prouder.!!
+
+== paper center
+say: Follow for more money secrets.
+show: Follow for more / *money* / !!secrets.!!
+@follow

@@ -1,0 +1,60 @@
+id: 2026-12-21-short-airline-overbooking
+format: short
+publish_date: 2026-12-21
+label: Ep. 006
+title: Why Airlines Sell More Tickets Than Seats
+tags: airline overbooking, why airlines overbook, airline business model, how airlines make money, flights, travel tips, business explained, money explained, business facts, data, shorts
+description:
+  Airlines sell more tickets than they have seats, on purpose.
+  
+  On almost every flight, some passengers don't show up, and an empty seat at takeoff earns nothing. So airlines use data to predict no-shows and sell a few extra tickets. When too many people do show up, they offer volunteers vouchers or cash to take a later flight, which still costs less than flying empty seats every day.
+  
+  #shorts #travel #airlines #business #money
+source: U.S. Department of Transportation, "Bumping & Oversales" consumer guide
+image plane: white toy passenger airplane model, product photo | seed=9
+image seat: single blue airplane passenger seat, product photo | seed=14
+image suitcase: red hard shell suitcase, product photo | seed=5
+image cash: thick stack of US hundred dollar bills with paper band, product photo | seed=4
+image cabin: empty airplane cabin interior with rows of seats, wide angle photo | seed=18 | photo
+
+== paper top
+say: Airlines sell more tickets than they have seats. On purpose.
+show: Airlines sell / **more tickets** / than seats. / [On purpose.]
+@img plane atw=start y=1350 w=620
+
+== black top
+say: Because on almost every flight, some people don't show up.
+show: On almost / every flight, / some people / *don't show up.*
+@img suitcase atw=5 y=1400 w=420
+
+== white top
+say: And an empty seat at takeoff earns zero dollars. Forever.
+show: An empty seat / at takeoff earns / !!$0.!! / *Forever.*
+@img seat atw=4 y=1400 w=420
+
+== paper top
+say: So airlines use data to guess how many people will miss the flight.
+show: So airlines use / **data** / to guess who will / *miss the flight.*
+@photo cabin atw=3 y=1340 w=680
+
+== black center
+say: Then they sell a few extra tickets to fill those seats.
+show: Then they sell / a few / [extra tickets] / to *fill those seats.*
+
+== white center
+say: Most of the time, it works perfectly.
+show: Most of the time, / it works / !!perfectly.!!
+
+== paper top
+say: When too many people show up, they pay volunteers with vouchers or cash to take a later flight.
+show: Too many people? / They pay *volunteers* / with vouchers or cash / to take a **later flight.**
+@img cash atw=8 y=1420 w=480
+
+== red center
+say: Paying a few volunteers is cheaper than flying empty seats every day.
+show: Paying a few / volunteers is / [cheaper] / than *empty seats.*
+
+== paper center
+say: Follow for more money secrets.
+show: Follow for more / *money* / !!secrets.!!
+@follow

@@ -66,6 +66,10 @@ def build(spec_path: Path, out: Path):
         ticks += wt
         voice += [a, np.zeros(int(gap * SR), np.float32)]
         t += dur + gap
+    chapters = [dict(t=segs[i]["start"], title=sc["chapter"]) for i, sc in enumerate(spec["scenes"]) if sc.get("chapter")]
+    if chapters:
+        chapters[0]["t"] = 0.0
+        (out / "chapters.json").write_text(json.dumps(chapters))
     total = t + (0.9 if fmt == "short" else 1.5)
     segs[-1]["end"] = total
     log(f"voice done: {total:.1f}s of video, {time.time() - t0:.0f}s elapsed")

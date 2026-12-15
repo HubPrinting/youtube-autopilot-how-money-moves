@@ -1,0 +1,60 @@
+id: 2026-12-19-short-rule-of-72
+format: short
+publish_date: 2026-12-19
+label: Ep. 004
+title: The Rule of 72: When Will Your Money Double?
+tags: rule of 72, compound interest, how to double your money, money tips, personal finance, financial literacy, saving money, interest rates, credit card debt, money explained, finance basics, shorts
+description:
+  Want to know how long it takes for money to double? Use the Rule of 72: divide 72 by the yearly rate.
+  
+  At 6% a year, money doubles in about 12 years. At 8%, about 9 years. At 12%, about 6 years. That's the power of compound interest. But it works against you too: debt at 24% interest can double in about 3 years.
+  
+  This is education, not financial advice.
+  
+  #shorts #personalfinance #money #compoundinterest #finance
+source: The Rule of 72 is a standard approximation for doubling time under compound growth (72 ÷ annual rate)
+image piggy: pink ceramic piggy bank, product photo | seed=8
+image coins: small pile of shiny gold coins, product photo | seed=22
+image card: plain dark blue credit card with gold chip and no text, product photo, angled | seed=5
+image plant: small green plant sprouting from a pile of coins, product photo | seed=4
+
+== paper top
+say: Want to know when your money will double? Use the rule of 72.
+show: When will your money / !!double?!! / Use the / [rule of 72.]
+@img piggy atw=start y=1350 w=560
+
+== white center
+say: Take 72, and divide it by your yearly return.
+show: Take / !!72!! / and divide it by / your *yearly return.*
+
+== paper top
+say: At 6% a year, your money doubles in about 12 years.
+show: At {6%} a year, / your money doubles / in about / !!12 years.!!
+@img plant atw=6 y=1380 w=480
+
+== black center
+say: At 8%, about 9 years.
+show: At {8%}, / about / !!9 years.!!
+
+== red center
+say: At 12%, about 6 years.
+show: At 12%, / about / #6# / *years.*
+
+== paper top
+say: That's compound interest. You earn money on your money, and on the money that money made.
+show: That's / **compound interest.** / You earn money / on your money, / *and on what it made.*
+@img coins atw=5 y=1420 w=480
+
+== black top
+say: But it works against you too. Debt at 24% can double in about 3 years.
+show: But it works *against you* too. / Debt at 24% / can double in / [3 years.]
+@img card atw=6 y=1400 w=520
+
+== white center
+say: So the rate matters more than you think.
+show: So the rate matters / !!more!! / than you *think.*
+
+== paper center
+say: Follow for more money secrets.
+show: Follow for more / *money* / !!secrets.!!
+@follow

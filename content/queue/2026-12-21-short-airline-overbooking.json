@@ -1,0 +1,330 @@
+{
+ "youtube": {
+  "title": "Why Airlines Sell More Tickets Than Seats",
+  "tags": [
+   "airline overbooking",
+   "why airlines overbook",
+   "airline business model",
+   "how airlines make money",
+   "flights",
+   "travel tips",
+   "business explained",
+   "money explained",
+   "business facts",
+   "data",
+   "shorts"
+  ],
+  "description": "Airlines sell more tickets than they have seats, on purpose.\n\nOn almost every flight, some passengers don't show up, and an empty seat at takeoff earns nothing. So airlines use data to predict no-shows and sell a few extra tickets. When too many people do show up, they offer volunteers vouchers or cash to take a later flight, which still costs less than flying empty seats every day.\n\n#shorts #travel #airlines #business #money"
+ },
+ "images": {
+  "plane": {
+   "prompt": "white toy passenger airplane model, product photo",
+   "seed": 9
+  },
+  "seat": {
+   "prompt": "single blue airplane passenger seat, product photo",
+   "seed": 14
+  },
+  "suitcase": {
+   "prompt": "red hard shell suitcase, product photo",
+   "seed": 5
+  },
+  "cash": {
+   "prompt": "thick stack of US hundred dollar bills with paper band, product photo",
+   "seed": 4
+  },
+  "cabin": {
+   "prompt": "empty airplane cabin interior with rows of seats, wide angle photo",
+   "seed": 18,
+   "cutout": false
+  }
+ },
+ "scenes": [
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "plane",
+     "x": 540,
+     "y": 1350,
+     "w": 620,
+     "rot": -4,
+     "atw": "start"
+    }
+   ],
+   "say": "Airlines sell more tickets than they have seats. On purpose.",
+   "lines": [
+    [
+     "Airlines|s",
+     "sell|s"
+    ],
+    [
+     "more|b",
+     "tickets|b"
+    ],
+    [
+     "than|s",
+     "seats.|s"
+    ],
+    [
+     "On purpose.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "suitcase",
+     "x": 540,
+     "y": 1400,
+     "w": 420,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "Because on almost every flight, some people don't show up.",
+   "lines": [
+    [
+     "On|s",
+     "almost|s"
+    ],
+    [
+     "every|s",
+     "flight,|s"
+    ],
+    [
+     "some|s",
+     "people|s"
+    ],
+    [
+     "don't|i",
+     "show|i",
+     "up.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "seat",
+     "x": 540,
+     "y": 1400,
+     "w": 420,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "And an empty seat at takeoff earns zero dollars. Forever.",
+   "lines": [
+    [
+     "An|s",
+     "empty|s",
+     "seat|s"
+    ],
+    [
+     "at|s",
+     "takeoff|s",
+     "earns|s"
+    ],
+    [
+     "$0.|x"
+    ],
+    [
+     "Forever.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "photo",
+     "img": "cabin",
+     "x": 540,
+     "y": 1340,
+     "w": 680,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "So airlines use data to guess how many people will miss the flight.",
+   "lines": [
+    [
+     "So|s",
+     "airlines|s",
+     "use|s"
+    ],
+    [
+     "data|b"
+    ],
+    [
+     "to|s",
+     "guess|s",
+     "who|s",
+     "will|s"
+    ],
+    [
+     "miss|i",
+     "the|i",
+     "flight.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Then they sell a few extra tickets to fill those seats.",
+   "lines": [
+    [
+     "Then|s",
+     "they|s",
+     "sell|s"
+    ],
+    [
+     "a|s",
+     "few|s"
+    ],
+    [
+     "extra tickets|r"
+    ],
+    [
+     "to|s",
+     "fill|i",
+     "those|i",
+     "seats.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Most of the time, it works perfectly.",
+   "lines": [
+    [
+     "Most|s",
+     "of|s",
+     "the|s",
+     "time,|s"
+    ],
+    [
+     "it|s",
+     "works|s"
+    ],
+    [
+     "perfectly.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 540,
+     "y": 1420,
+     "w": 480,
+     "rot": 4,
+     "atw": 8
+    }
+   ],
+   "say": "When too many people show up, they pay volunteers with vouchers or cash to take a later flight.",
+   "lines": [
+    [
+     "Too|s",
+     "many|s",
+     "people?|s"
+    ],
+    [
+     "They|s",
+     "pay|s",
+     "volunteers|i"
+    ],
+    [
+     "with|s",
+     "vouchers|s",
+     "or|s",
+     "cash|s"
+    ],
+    [
+     "to|s",
+     "take|s",
+     "a|s",
+     "later|b",
+     "flight.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "Paying a few volunteers is cheaper than flying empty seats every day.",
+   "lines": [
+    [
+     "Paying|s",
+     "a|s",
+     "few|s"
+    ],
+    [
+     "volunteers|s",
+     "is|s"
+    ],
+    [
+     "cheaper|r"
+    ],
+    [
+     "than|s",
+     "empty|i",
+     "seats.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [
+    {
+     "type": "follow",
+     "x": 540,
+     "y": 1350,
+     "lag": 0.4,
+     "atw": 0
+    }
+   ],
+   "say": "Follow for more money secrets.",
+   "lines": [
+    [
+     "Follow|s",
+     "for|s",
+     "more|s"
+    ],
+    [
+     "money|i"
+    ],
+    [
+     "secrets.|x"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "U.S. Department of Transportation, \"Bumping & Oversales\" consumer guide"
+ ],
+ "id": "2026-12-21-short-airline-overbooking",
+ "format": "short",
+ "publish_date": "2026-12-21",
+ "label": "Ep. 006"
+}

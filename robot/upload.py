@@ -23,8 +23,16 @@ def access_token():
     return r.json()["access_token"]
 
 
+def chapters_text(chapters):
+    def ts(t):
+        t = int(t); return f"{t // 60}:{t % 60:02d}"
+    ok = [c for i, c in enumerate(chapters) if i == 0 or c["t"] - chapters[i - 1]["t"] >= 10]
+    return "\n\nChapters:\n" + "\n".join(f"{ts(c['t'])} {c['title']}" for c in ok) if len(ok) >= 3 else ""
+
+
 def description(spec, chan):
     d = spec["youtube"]["description"].rstrip()
+    d += chapters_text(spec.get("_chapters", []))
     if spec.get("sources"):
         d += "\n\nSources:\n" + "\n".join("• " + s for s in spec["sources"])
     return (d + chan.get("footer", ""))[:4900]

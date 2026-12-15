@@ -1,0 +1,465 @@
+id: 2026-12-16-long-mcdonalds
+format: long
+publish_date: 2026-12-16
+label: Ep. 001
+title: How McDonald's Really Makes Money (It's Not Burgers)
+tags: how mcdonalds makes money, mcdonalds business model, mcdonalds real estate, mcdonalds franchise, ray kroc, harry sonneborn, franchise business, real estate business, business explained, how companies make money, business case study, money explained, passive income, the founder
+description:
+  McDonald's sells billions of burgers, but burgers are not the secret behind its fortune. In this video we break down how McDonald's really makes money: real estate.
+
+  You'll learn how a milkshake-machine salesman named Ray Kroc built McDonald's, why his first franchise deals barely made any money, and how his finance chief Harry Sonneborn turned the company into one of the biggest landlords in the world. We explain how franchise owners pay rent and royalties today, why about 95% of McDonald's restaurants are run by franchisees, and the simple money lesson you can take from it.
+
+  #mcdonalds #business #realestate #money #businessexplained
+source: McDonald's Corporation Annual Report (Form 10-K): number of restaurants, share of franchised restaurants, franchised revenues (rents and royalties)
+source: John F. Love, "McDonald's: Behind the Arches" (Harry Sonneborn and Franchise Realty Corporation)
+source: Ray Kroc, "Grinding It Out" (1977)
+image burger: classic cheeseburger with sesame bun, professional studio product photo, centered | seed=105
+image fries: french fries in a plain red paper carton, food product photo | seed=14
+image building: small retro american fast food restaurant building with red roof and big glass windows, 3d render, blank sign | seed=111
+image land: small wooden sign that says SOLD on a stake, miniature diorama | seed=108
+image keys: vintage brass house key with small house shaped keychain, macro product photo | seed=102
+image cash: thick stack of US hundred dollar bills with paper band, product photo | seed=4
+image coins: small pile of shiny gold coins, product photo | seed=22
+image mixer: vintage chrome 1950s milkshake mixer machine with metal cups, product photo | seed=17
+image contract: rolled paper contract tied with red ribbon, product photo | seed=9
+image pin: red map pin push pin, macro product photo | seed=6
+image globe: vintage desk globe, product photo | seed=12
+image briefcase: brown leather briefcase, product photo | seed=3
+image piggy: pink ceramic piggy bank, product photo | seed=8
+image house: small white model house, architectural model, product photo | seed=5
+image diner: vintage black and white 1950s photograph of an empty american drive-in hamburger restaurant at dusk, neon lights, film grain | seed=21 | photo | wide
+image road: vintage 1950s photograph of an empty american highway with roadside signs, black and white, film grain | seed=33 | photo | wide
+image intersection: aerial photograph of a busy american city intersection with a fast food restaurant on the corner, golden hour | seed=9 | photo | wide
+image office: vintage 1950s photograph of an empty office with wooden desk and typewriter, black and white | seed=41 | photo | wide
+thumbnail: black left | McDonald's / is a / [LANDLORD] | @img building | @circle
+
+== paper left
+chapter: Intro
+say: McDonald's sells billions of burgers every year.
+show: ^McDonald's^ sells / !!billions!! / of *burgers* / every year.
+@img burger atw=start
+
+== black center
+say: But burgers are not how McDonald's got rich.
+show: But burgers are *not* / how McDonald's / [got rich.]
+
+== paper left
+say: The real money comes from something much more boring.
+show: The real money / comes from / something / much more *boring.*
+@img coins atw=5
+
+== white right
+say: Land. Buildings. And rent.
+show: !!Land.!! / **Buildings.** / And *rent.*
+@img house atw=0
+@img keys atw=3 x=640 y=760 w=360 rot=8
+
+== black center
+say: McDonald's is secretly one of the biggest landlords in the world.
+show: McDonald's is *secretly* / one of the biggest / [landlords] / in the world.
+
+== paper left
+say: In this video, you'll see exactly how that works.
+show: In this video, / you'll see / **exactly** / how that *works.*
+@img building atw=3
+
+== white center
+say: And the simple money lesson hiding inside it.
+show: And the simple / {money lesson} / hiding *inside it.*
+
+== paper left
+chapter: The milkshake salesman
+say: Our story starts in 1954, in San Bernardino, California.
+show: Our story starts in / !!1954,!! / in *San Bernardino,* / California.
+@photo diner atw=3 caption=1954
+
+== paper left
+say: A man named Ray Kroc sold milkshake machines for a living.
+show: A man named / **Ray Kroc** / sold *milkshake machines* / for a living.
+@img mixer atw=4
+
+== black left
+say: One small burger stand kept ordering more and more of his machines.
+show: One small burger stand / kept ordering / *more and more* / of his machines.
+@img mixer atw=1 w=560
+
+== white center
+say: So he drove out to see it for himself.
+show: So he drove out / to see it / *for himself.*
+
+== paper left
+say: The stand belonged to two brothers, Dick and Mac McDonald.
+show: The stand belonged to / two brothers, / **Dick & Mac** / *McDonald.*
+@img burger atw=4
+
+== paper right
+say: Their menu was tiny. Burgers, fries, and shakes.
+show: Their menu was / !!tiny.!! / Burgers, fries, / and *shakes.*
+@img fries atw=3
+@img burger atw=4 x=650 y=780 w=360 rot=-8
+
+== white left
+say: Back in 1948, they had closed for three months to rebuild their kitchen.
+show: Back in 1948, / they closed for / !!3 months!! / to *rebuild their kitchen.*
+@photo diner atw=5 caption=1948
+
+== paper left
+say: They cut their menu down to just nine items.
+show: They cut their menu / down to just / #9# / *items.*
+@img fries atw=4
+
+== black left
+say: And they set up the kitchen like a factory line. One person on burgers. One on fries. One on shakes.
+show: They set up the kitchen / like a [factory line.] / One on burgers. / One on fries. / One on *shakes.*
+@img burger atw=6 w=420 y=420
+@img fries atw=9 x=1250 y=760 w=320 rot=-8
+@img mixer atw=12 x=1620 y=760 w=320 rot=8
+
+== paper left
+say: They called it the Speedee Service System. And a hamburger cost just fifteen cents.
+show: They called it the / **Speedee** / *Service System.* / A hamburger cost / {15 cents.}
+@img burger atw=6
+
+== black center
+say: But they could serve food faster than anyone in America.
+show: But they could serve food / [faster] / than anyone / in *America.*
+
+== paper left
+say: Kroc saw something the brothers didn't.
+show: Kroc saw / something / the brothers / *didn't.*
+@img globe atw=2
+
+== black center
+say: He saw a McDonald's in every town in the country.
+show: He saw a McDonald's / in **every town** / in the *country.*
+
+== paper left
+say: So in 1955, he opened his first franchised McDonald's in Des Plaines, Illinois.
+show: So in 1955, he opened / his **first** / franchised McDonald's / in *Des Plaines, Illinois.*
+@img building atw=3
+
+== black center
+say: He was fifty two years old. Most people are slowing down at that age. Kroc was just getting started.
+show: He was / !!52.!! / Most people slow down. / Kroc was *just getting started.*
+
+== white center
+chapter: The problem
+say: There was just one problem.
+show: There was just / [one problem.]
+
+== paper left
+say: The deal Kroc signed with the brothers paid him almost nothing.
+show: The deal Kroc signed / with the brothers / paid him / *almost* !!nothing.!!
+@img contract atw=1
+
+== black left
+say: He could charge restaurant owners just 1.9% of their sales.
+show: He could charge / restaurant owners / just / #1.9%# / of their sales.
+@img coins atw=4
+
+== paper left
+say: And half a percent of that went straight to the McDonald brothers.
+show: And half a percent / of that / went straight to / the *McDonald brothers.*
+@img coins atw=2 w=420
+
+== white center
+say: Kroc was opening more and more restaurants, and still losing money.
+show: Kroc was opening / **more and more** / restaurants, / and still [losing money.]
+
+== black center
+say: He was close to going broke.
+show: He was close to / *going* !!broke.!!
+
+== paper left
+chapter: The real estate trick
+say: Then a finance expert named Harry Sonneborn joined the company.
+show: Then a finance expert / named / **Harry Sonneborn** / *joined the company.*
+@img briefcase atw=4
+
+== white center
+say: And he had an idea that changed everything.
+show: And he had an idea / that changed / [everything.]
+
+== paper left
+say: Stop thinking about burgers, he said. Think about land.
+show: Stop thinking about / *burgers,* he said. / Think about / !!land.!!
+@img burger atw=1 w=520
+@xmark atw=1 lag=0.3
+
+== paper right
+say: In 1956, they started a new company called Franchise Realty.
+show: In 1956, they started / a new company / called / **Franchise Realty.**
+@img land atw=6
+
+== black left
+say: Its job was simple. Get the land, and the building.
+show: Its job was simple. / Get the / !!land,!! / and the *building.*
+@img land atw=3 w=320
+@img building atw=5 x=1560 y=640 w=480
+
+== paper left
+say: Then rent them to the franchise owner.
+show: Then / [rent them] / to the / *franchise owner.*
+@img keys atw=1
+
+== paper left
+say: Often, Franchise Realty leased the land itself, then rented it to the owner for more than it paid.
+show: It often *leased* the land, / then rented it out / for **more** / than it paid.
+@img land atw=3 w=320
+
+== white center
+say: The difference was profit, every single month.
+show: The difference was / [profit,] / every *single* month.
+
+== black left
+say: And there was another big benefit. Banks didn't love lending money to a small burger company.
+show: Another benefit. / Banks didn't love / lending to a / *small burger company.*
+@img briefcase atw=2
+
+== paper left
+say: But they were happy to lend against land and buildings.
+show: But they were happy / to lend against / !!land!! / and *buildings.*
+@img house atw=5
+
+== white center
+say: So real estate helped McDonald's borrow money, and grow even faster.
+show: So real estate helped / McDonald's / **borrow money** / and [grow faster.]
+
+== white center
+say: Now McDonald's wasn't just taking a tiny slice of sales.
+show: Now McDonald's wasn't / just taking / a *tiny slice* / of sales.
+
+== black center
+say: It was the landlord. And the landlord always gets paid.
+show: It was the **landlord.** / And the landlord / always / [gets paid.]
+
+== paper left
+say: Sonneborn later put it like this.
+show: Sonneborn later / put it / *like this.*
+@photo office atw=1
+
+== black center pause=0.3
+say: We are not technically in the food business. We are in the real estate business.
+show: "We are not technically / in the *food* business. / We are in the / [real estate business."]
+
+== paper left
+say: The burgers were just the way tenants could pay the rent.
+show: The burgers were just / **the way** / tenants could / *pay the rent.*
+@img burger atw=3
+@img cash atw=8 x=1560 y=700 w=420 rot=8
+
+== white center
+say: In 1961, Kroc bought out the McDonald brothers for 2.7 million dollars.
+show: In 1961, Kroc bought out / the McDonald brothers / for / #$2.7M#
+
+== black center
+say: And the real estate machine took off.
+show: And the / !!real estate!! / machine *took off.*
+
+== paper left
+chapter: How it works today
+say: So how does it work today?
+show: So how / does it *work* / !!today?!!
+@img building atw=3
+
+== paper left
+say: McDonald's now has more than 40,000 restaurants in over 100 countries.
+show: McDonald's now has / more than / #40,000# / restaurants in *over 100 countries.*
+@img globe atw=3
+
+== red center
+say: And about 95% of them are run by franchise owners.
+show: And about / #95%# / of them are run by / *franchise owners.*
+
+== paper left
+say: McDonald's often owns or leases the land and the building.
+show: McDonald's often / **owns or leases** / the land / and the *building.*
+@img land atw=3 w=320
+@img building atw=6 x=1560 y=640 w=480
+
+== black left
+say: The franchise owner pays to open the restaurant, hires the staff, and buys the food.
+show: The franchise owner / pays to open it, / *hires the staff,* / and **buys the food.**
+@img briefcase atw=2
+
+== paper left
+say: Then, every month, they pay McDonald's rent.
+show: Then, every month, / they pay / McDonald's / [rent.]
+@img keys atw=2
+
+== white left
+say: Plus a royalty fee, which is a percentage of their sales.
+show: Plus a / **royalty fee,** / which is a percentage / of their *sales.*
+@img coins atw=2
+
+== black center
+say: Rent and royalties. That's the engine.
+show: !!Rent!! / and *royalties.* / That's the [engine.]
+
+== paper left
+say: And here's the clever part. A lot of the rent is tied to sales too.
+show: And here's the / *clever part.* / A lot of the rent is / tied to {sales} too.
+@img cash atw=3
+
+== white center
+say: So when a restaurant does well, McDonald's earns more.
+show: So when a restaurant / **does well,** / McDonald's / [earns more.]
+
+== paper left
+chapter: Why it's genius
+say: Why is this so smart? Three reasons.
+show: Why is this / so *smart?* / !!3!! / reasons.
+@img piggy atw=3
+
+== black left
+say: Reason one. Steady money.
+show: Reason **one.** / !!Steady!! / *money.*
+@img cash atw=3
+
+== paper left
+say: People might eat fewer burgers in a bad year. But the rent still has to be paid.
+show: People might eat / fewer burgers / in a *bad year.* / But the rent / [still gets paid.]
+@img burger atw=2 w=520
+
+== white left
+say: Reason two. Someone else does the hard work.
+show: Reason **two.** / Someone else / does the / *hard work.*
+@img briefcase atw=4
+
+== paper left
+say: Franchise owners deal with staff, food, and daily problems. McDonald's collects.
+show: Franchise owners deal with / staff, food, and / *daily problems.* / McDonald's / !!collects.!!
+@img coins atw=8
+
+== black left
+say: Reason three. Land usually gets more valuable over time.
+show: Reason **three.** / Land usually gets / {more valuable} / *over time.*
+@img land atw=4 w=320
+
+== paper right
+say: McDonald's picked busy corners and highways decades ago.
+show: McDonald's picked / **busy corners** / and highways / *decades ago.*
+@photo intersection atw=3
+
+== paper left
+say: Many of those spots are worth far more today than when it bought them.
+show: Many of those spots / are worth / !!far more!! / *today.*
+@img pin atw=2
+
+== white center
+say: So McDonald's wins three ways. Rent, royalties, and rising land values.
+show: So McDonald's / wins [3 ways.] / Rent, royalties, / and *rising land values.*
+
+== black center
+chapter: The other side
+say: But here's what most people miss.
+show: But here's / what most people / [miss.]
+
+== paper left
+say: Running a McDonald's is not easy money for the franchise owner.
+show: Running a McDonald's / is **not** / easy money / for the *owner.*
+@img building atw=4
+
+== paper left
+say: They pay a large amount to get started.
+show: They pay / a **large amount** / to get *started.*
+@img cash atw=3
+
+== white left
+say: In the US, the starting franchise fee alone is 45,000 dollars.
+show: In the US, / the franchise fee *alone* / is / #$45,000#
+@img cash atw=6
+
+== paper left
+say: The total cost to open a restaurant is often well over a million dollars.
+show: The total cost / to open one / is often / {over $1 million.}
+@img coins atw=3
+
+== black left
+say: And new owners need at least 500,000 dollars of their own money. Not borrowed.
+show: New owners need at least / !!$500,000!! / of their own money. / *Not borrowed.*
+@img piggy atw=2
+
+== paper left
+say: The royalty for new US restaurants is now 5% of sales.
+show: The royalty for / new US restaurants / is now / #5%# / of sales.
+@img coins atw=6
+
+== white left
+say: They pay rent and fees every month, in good times and bad times.
+show: They pay rent and fees / every month, / in *good times* / and **bad times.**
+@img coins atw=4
+
+== black center
+say: McDonald's built a system where it gets paid first.
+show: McDonald's built a system / where it gets / [paid first.]
+
+== paper left
+say: So why do people still sign up? Because they get one of the most famous brands on Earth, and a system that already works.
+show: So why sign up? / One of the most / **famous brands** / on Earth, / and a system that *already works.*
+@img building atw=5
+
+== black center
+chapter: Quick recap
+say: Let's recap.
+show: Let's / !!recap.!!
+
+== paper left
+say: McDonald's finds a great location. It gets control of the land. It rents it to a franchise owner.
+show: Find a / **great location.** / Control the *land.* / Rent it to an *owner.*
+@img pin atw=1
+@img land atw=5 x=1580 y=700 w=280 rot=8
+
+== white center
+say: Then it collects rent and royalties, month after month, year after year.
+show: Then collect / [rent + royalties,] / month after month, / *year after year.*
+
+== paper left
+chapter: The money lesson
+say: So what can you learn from this?
+show: So what can / you *learn* / from this?
+@img piggy atw=3
+
+== black center
+say: Selling a product makes you money once.
+show: Selling a product / makes you money / !!once.!!
+
+== paper left
+say: Owning the thing everyone needs to use makes you money again and again.
+show: Owning the thing / everyone *needs to use* / makes you money / [again and again.]
+@img keys atw=4
+
+== white center
+say: That's the difference between earning income and owning assets.
+show: That's the difference between / **earning income** / and / {owning assets.}
+
+== paper left
+say: You don't need a burger empire to use this idea.
+show: You don't need / a burger *empire* / to use / this idea.
+@img burger atw=3 w=520
+@xmark atw=3 lag=0.3
+
+== black center
+say: Just ask one question about any business. Who gets paid, no matter what?
+show: Ask one question: / **Who gets paid,** / [no matter what?]
+
+== paper left
+say: Very often, it's whoever owns the land, the platform, or the tools that everyone needs.
+show: Very often, / it's whoever **owns** / the land, the platform, / or the *tools everyone needs.*
+@img keys atw=4
+
+== paper left
+say: Burgers brought the customers.
+show: Burgers / brought the / *customers.*
+@img burger atw=0
+
+== black left
+say: Real estate brought the money.
+show: !!Real estate!! / brought the / [money.]
+@img house atw=0
+@img keys atw=2 x=1580 y=760 w=320 rot=-10
+
+== paper left
+say: Subscribe for a new money story every day.
+show: **Subscribe** / for a new / *money story* / every day.
+@follow

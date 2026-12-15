@@ -135,6 +135,7 @@ def convert(path: Path):
         if scene is not None:
             if line.startswith("say:"): scene["say"] = line[4:].strip()
             elif line.startswith("show:"): scene["lines"] = parse_show(line[5:].strip())
+            elif line.startswith("chapter:"): scene["chapter"] = line[8:].strip()
             elif line.startswith("@"): scene["els"].append(parse_el(line.strip(), fmt, scene["pos"], last_img))
             else: raise SystemExit(f"{path}:{i}: don't understand: {line}")
             continue

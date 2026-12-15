@@ -1,0 +1,64 @@
+id: 2026-12-18-short-99-cents
+format: short
+publish_date: 2026-12-18
+label: Ep. 003
+title: Why Prices End in .99 (Your Brain Gets Tricked)
+tags: why prices end in 99, charm pricing, pricing psychology, left digit effect, psychology of money, marketing tricks, shopping tips, consumer psychology, business explained, money facts, behavioral economics, shorts
+description:
+  $4.99 and $5.00 are just one cent apart, so why does $4.99 feel so much cheaper?
+  
+  It's called the left-digit effect. We read prices from left to right, and the first digit sticks in our mind, so $4.99 feels like "four dollars". In a famous experiment with a clothing catalog, the same dress sold best at $39, beating both $34 and $44. Prices ending in 9 signal "deal" to our brain.
+  
+  #shorts #psychology #money #marketing #shopping
+source: Thomas & Morwitz (2005), "Penny Wise and Pound Foolish: The Left-Digit Effect in Price Cognition", Journal of Consumer Research
+source: Anderson & Simester (2003), "Effects of $9 Price Endings on Retail Sales", Quantitative Marketing and Economics
+image bag: paper shopping bag with handles, product photo | seed=12
+image brain: anatomical brain model, product photo | seed=7
+image dress: elegant red dress on a wooden hanger, product photo | seed=15
+image penny: single shiny copper coin, macro product photo | seed=3
+
+== paper top
+say: Four ninety nine, and five dollars. Your brain thinks they're far apart.
+show: !!$4.99!! / and **$5.00.** / Your brain thinks / they're *far apart.*
+@img brain atw=start y=1350 w=560
+
+== black top
+say: But they're just one cent apart.
+show: But they're / just / {1 cent} / *apart.*
+@img penny atw=3 y=1300 w=380
+
+== white top
+say: We read prices from left to right, and the first number sticks.
+show: We read prices / from *left to right,* / and the first number / [sticks.]
+
+== paper center
+say: So four ninety nine feels like four dollars. Not five.
+show: So $4.99 / feels like / !!$4.!! / *Not five.*
+
+== black center
+say: Scientists call this the left-digit effect.
+show: Scientists call this / the / [left-digit effect.]
+
+== paper top
+say: In one famous test, a catalog sold the same dress at 34, 39, and 44 dollars.
+show: In one famous test, / the same dress / sold at / **$34, $39, $44.**
+@img dress atw=4 y=1400 w=440
+
+== red center
+say: The $39 dress sold the most. Even more than the cheaper one.
+show: The / #$39# / dress *won.* / Even beating / the cheaper one.
+
+== white top
+say: Because a nine at the end tells your brain, this is a deal.
+show: Because a 9 / at the end tells / your brain: / [this is a deal.]
+@img bag atw=8 y=1400 w=460
+
+== paper top
+say: So next time you see ninety nine, round it up in your head.
+show: Next time you see .99, / **round it up** / in your *head.*
+@img brain atw=3 y=1350 w=460
+
+== paper center
+say: Follow for more money secrets.
+show: Follow for more / *money* / !!secrets.!!
+@follow
