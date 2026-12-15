@@ -22,11 +22,13 @@ content/queue/*.json  ──►  AI images (SDXL-Turbo, local) + cutouts
    - `YT_CLIENT_SECRET`
    - `YT_REFRESH_TOKEN`
 3. Go to **Settings → Actions → General → Workflow permissions** and choose **Read and write permissions**.
-4. Test it: open **Actions → Publish video → Run workflow**, choose `short`, untick *Upload*, and run. The finished video appears under the run's **Artifacts**.
+4. Test it: open **Actions → Publish video → Run workflow**, choose `short`, untick *Upload*, and run. The finished video appears under the run's **Artifacts**. You can also edit `.github/test-run` (write `short` or `long` in it): every change to that file starts a test run that never uploads. Every run first checks the YouTube login and prints the connected channel name.
 5. Verify the channel's phone number at youtube.com/verify so custom thumbnails work.
-6. Apply for the YouTube API audit. Until Google approves it, YouTube locks API uploads as **private**.
+6. Apply for the YouTube API audit. Until Google approves it, YouTube locks API uploads as **private**. Ready-made answers are in [`docs/YOUTUBE_API_AUDIT.md`](docs/YOUTUBE_API_AUDIT.md).
 
 ## Content
+A scheduled Claude task ("How Money Moves: daily content writer") runs every day at 02:17 UTC. It researches topics, writes scripts in `content/scripts/*.hmm`, and keeps 5 days of videos queued.
+
 New video specs go into `content/queue/`. See [`content/GUIDE.md`](content/GUIDE.md) for the format, the hook rules and the layout zones. If the queue runs empty, the robot skips that day and shows a warning.
 
 Make one video locally:
