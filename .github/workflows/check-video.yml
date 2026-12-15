@@ -1,0 +1,24 @@
+name: Check video tags
+
+# Edit .github/check-video (one line: VIDEO_ID [content/published/<spec>.json]) to read back
+# what YouTube stored for a video. With a spec, missing tags/description are written again.
+on:
+  push:
+    paths: [".github/check-video"]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -q requests==2.34.2
+      - name: Check
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python robot/upload.py --check $(head -n1 .github/check-video)

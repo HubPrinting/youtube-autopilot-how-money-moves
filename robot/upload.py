@@ -63,6 +63,7 @@ def upload(video: Path, spec: dict, chan: dict, thumb: Path = None):
     vid = r.json()["id"]
     status = r.json().get("status", {})
     print(f"[upload] video id {vid}  privacy={status.get('privacyStatus')}  https://youtu.be/{vid}", flush=True)
+    check(vid, spec, chan, tok)
     if thumb and thumb.exists():
         t = requests.post(THUMB_URL, params={"videoId": vid}, headers={"Authorization": f"Bearer {tok}", "Content-Type": "image/jpeg"},
                           data=thumb.read_bytes(), timeout=120)
@@ -72,6 +73,41 @@ def upload(video: Path, spec: dict, chan: dict, thumb: Path = None):
         else:
             print("[upload] thumbnail set", flush=True)
     return vid, status.get("privacyStatus")
+
+
+VIDEOS_URL = "https://www.googleapis.com/youtube/v3/videos"
+
+
+def check(vid, spec=None, chan=None, tok=None):
+    """Read back what YouTube stored for a video. If a spec is given and the tags or
+    description did not stick, write them again (needs the .../auth/youtube scope)."""
+    tok = tok or access_token()
+    h = {"Authorization": f"Bearer {tok}"}
+    r = requests.get(VIDEOS_URL, params={"part": "snippet,status", "id": vid}, headers=h, timeout=30)
+    if r.status_code != 200 or not r.json().get("items"):
+        print(f"[check] could not read video {vid} ({r.status_code}): {r.text[:200]}", flush=True)
+        return
+    v = r.json()["items"][0]
+    sn = v["snippet"]
+    print(f"[check] {vid}  privacy={v['status'].get('privacyStatus')}  upload={v['status'].get('uploadStatus')}", flush=True)
+    print(f"[check] title: {sn.get('title')}", flush=True)
+    print(f"[check] tags stored ({len(sn.get('tags', []))}): {', '.join(sn.get('tags', [])) or 'NONE'}", flush=True)
+    print("[check] description starts: " + sn.get("description", "")[:160].replace("\n", " / "), flush=True)
+    if not spec:
+        return
+    want_tags = spec["youtube"].get("tags", [])[:30]
+    want_desc = description(spec, chan or {})
+    if sn.get("tags") and sn.get("description", "").strip():
+        return
+    body = {"id": vid, "snippet": {"title": sn["title"], "categoryId": sn["categoryId"],
+                                   "description": sn.get("description") or want_desc, "tags": sn.get("tags") or want_tags,
+                                   "defaultLanguage": sn.get("defaultLanguage", "en"),
+                                   "defaultAudioLanguage": sn.get("defaultAudioLanguage", "en")}}
+    u = requests.put(VIDEOS_URL, params={"part": "snippet"}, json=body, headers=h, timeout=60)
+    if u.status_code == 200:
+        print(f"[check] fixed: tags now {len(u.json()['snippet'].get('tags', []))}, description {len(u.json()['snippet'].get('description', ''))} chars", flush=True)
+    else:
+        print(f"[check] could not fix tags/description ({u.status_code}): {u.text[:300]}", flush=True)
 
 
 def whoami():
@@ -90,6 +126,10 @@ def whoami():
 
 if __name__ == "__main__" and sys.argv[1:] == ["--whoami"]:
     whoami()
+elif __name__ == "__main__" and sys.argv[1:2] == ["--check"]:
+    # python robot/upload.py --check VIDEO_ID [spec.json]
+    chan = json.loads((Path(__file__).resolve().parent.parent / "channel.json").read_text())
+    check(sys.argv[2], json.loads(Path(sys.argv[3]).read_text()) if len(sys.argv) > 3 else None, chan)
 elif __name__ == "__main__":
     spec = json.loads(Path(sys.argv[1]).read_text())
     chan = json.loads((Path(__file__).resolve().parent.parent / "channel.json").read_text())
