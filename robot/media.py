@@ -62,11 +62,26 @@ def _cutout(im):
     from rembg import remove, new_session
     if _rembg is None:
         _rembg = new_session("isnet-general-use")
+    from scipy import ndimage
     cut = remove(im, session=_rembg).convert("RGBA")
-    a = cut.getchannel("A").point(lambda v: 0 if v < 140 else min(255, int((v - 140) * 255 / 80)))
-    cut.putalpha(a)
-    bb = a.point(lambda v: 255 if v > 200 else 0).getbbox()
-    return cut.crop(bb) if bb else cut
+    a = np.array(cut.getchannel("A").point(lambda v: 0 if v < 140 else min(255, int((v - 140) * 255 / 80))))
+    # keep only the main object (largest connected piece) and drop stray fragments
+    lab, n = ndimage.label(a > 40)
+    score = 0.0
+    if n:
+        sizes = ndimage.sum(np.ones_like(a), lab, range(1, n + 1))
+        keep = 1 + int(np.argmax(sizes))
+        main = lab == keep
+        main = ndimage.binary_dilation(main, iterations=3)
+        a = np.where(main, a, 0).astype(np.uint8)
+        area = sizes.max() / a.size
+        solidity = sizes.max() / max(1, (a > 40).sum() + 1)
+        ys, xs = np.where(a > 200)
+        fill = sizes.max() / max(1, (np.ptp(ys) + 1) * (np.ptp(xs) + 1)) if len(ys) else 0
+        score = area * min(1.0, fill / 0.35)  # big, compact objects score high
+    cut.putalpha(Image.fromarray(a))
+    bb = Image.fromarray(a).point(lambda v: 255 if v > 200 else 0).getbbox()
+    return (cut.crop(bb) if bb else cut), score
 
 
 def make_image(name: str, spec: dict, out: Path) -> Path:
@@ -81,13 +96,23 @@ def make_image(name: str, spec: dict, out: Path) -> Path:
     cached.parent.mkdir(parents=True, exist_ok=True)
     if not cached.exists():
         w, h = (768, 512) if wide else (512, 512)
-        im = _sdxl()(prompt=prompt, num_inference_steps=2, guidance_scale=0.0, width=w, height=h,
-                     generator=torch.manual_seed(seed)).images[0]
-        im = im.convert("RGB").resize((w * 2, h * 2), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2, 80, 2))
+
+        def gen(sd):
+            im = _sdxl()(prompt=prompt, num_inference_steps=2, guidance_scale=0.0, width=w, height=h,
+                         generator=torch.manual_seed(sd)).images[0]
+            return im.convert("RGB").resize((w * 2, h * 2), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2, 80, 2))
         if cut:
-            _cutout(im).save(cached)
+            best = None
+            for k in range(4):  # retry with new seeds until the cutout is a clean, solid object
+                c, score = _cutout(gen(seed + 1000 * k))
+                if best is None or score > best[1]:
+                    best = (c, score)
+                if score >= 0.12:
+                    break
+                log(f"image {name}: weak cutout (score {score:.2f}), trying another seed")
+            best[0].save(cached)
         else:
-            im.save(cached, quality=93)
+            gen(seed).save(cached, quality=93)
     dst.write_bytes(cached.read_bytes())
     return dst
 

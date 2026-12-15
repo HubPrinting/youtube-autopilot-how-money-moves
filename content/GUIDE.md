@@ -103,6 +103,7 @@ Display words should follow the spoken words in the same order: the robot syncs 
 - Objects, buildings, money, food, tools, places. **No people, no faces, no logos, no readable text** (the model scrambles text, so avoid signs, screens, cards and calendars when you can).
 - Cutout stickers: describe one object, e.g. "…, studio product photo". The robot adds the white background and removes it.
 - Photos: `"cutout": false` (add `"wide": true` for long videos), e.g. "vintage 1960s photograph of an empty supermarket aisle".
+- Objects the model draws badly: briefcases, hands, phones with screens, logos, anything with words. Objects it draws well: food, coins, cash, piggy banks, houses, buildings, globes, keys, furniture, cars, planes, plants, tools.
 - Reuse an image in several scenes instead of making near-duplicates. Aim for 5–8 images in a Short and 25–40 in a long video.
 
 ## Title, description and tags

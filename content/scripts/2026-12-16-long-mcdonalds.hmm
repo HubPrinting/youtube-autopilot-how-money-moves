@@ -22,9 +22,10 @@ image cash: thick stack of US hundred dollar bills with paper band, product phot
 image coins: small pile of shiny gold coins, product photo | seed=22
 image mixer: vintage chrome 1950s milkshake mixer machine with metal cups, product photo | seed=17
 image contract: rolled paper contract tied with red ribbon, product photo | seed=9
-image pin: red map pin push pin, macro product photo | seed=6
+image pin: red location map marker pin icon, glossy 3d render | seed=12
 image globe: vintage desk globe, product photo | seed=12
-image briefcase: brown leather briefcase, product photo | seed=3
+image pen: black fountain pen with gold nib, product photo | seed=3
+image chefhat: white chef hat, product photo | seed=5
 image piggy: pink ceramic piggy bank, product photo | seed=8
 image house: small white model house, architectural model, product photo | seed=5
 image diner: vintage black and white 1950s photograph of an empty american drive-in hamburger restaurant at dusk, neon lights, film grain | seed=21 | photo | wide
@@ -174,7 +175,7 @@ show: He was close to / *going* !!broke.!!
 chapter: The real estate trick
 say: Then a finance expert named Harry Sonneborn joined the company.
 show: Then a finance expert / named / **Harry Sonneborn** / *joined the company.*
-@img briefcase atw=4
+@img pen atw=4
 
 == white center
 say: And he had an idea that changed everything.
@@ -214,7 +215,7 @@ show: The difference was / [profit,] / every *single* month.
 == black left
 say: And there was another big benefit. Banks didn't love lending money to a small burger company.
 show: Another benefit. / Banks didn't love / lending to a / *small burger company.*
-@img briefcase atw=2
+@img pen atw=2
 
 == paper left
 say: But they were happy to lend against land and buildings.
@@ -280,7 +281,7 @@ show: McDonald's often / **owns or leases** / the land / and the *building.*
 == black left
 say: The franchise owner pays to open the restaurant, hires the staff, and buys the food.
 show: The franchise owner / pays to open it, / *hires the staff,* / and **buys the food.**
-@img briefcase atw=2
+@img chefhat atw=2
 
 == paper left
 say: Then, every month, they pay McDonald's rent.
@@ -324,7 +325,7 @@ show: People might eat / fewer burgers / in a *bad year.* / But the rent / [stil
 == white left
 say: Reason two. Someone else does the hard work.
 show: Reason **two.** / Someone else / does the / *hard work.*
-@img briefcase atw=4
+@img chefhat atw=4
 
 == paper left
 say: Franchise owners deal with staff, food, and daily problems. McDonald's collects.

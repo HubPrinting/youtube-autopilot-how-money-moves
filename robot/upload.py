@@ -74,7 +74,23 @@ def upload(video: Path, spec: dict, chan: dict, thumb: Path = None):
     return vid, status.get("privacyStatus")
 
 
-if __name__ == "__main__":
+def whoami():
+    """Check the secrets work and show which channel they point at (uploads nothing)."""
+    tok = access_token()
+    r = requests.get("https://www.googleapis.com/youtube/v3/channels", params={"part": "snippet,status", "mine": "true"},
+                     headers={"Authorization": f"Bearer {tok}"}, timeout=30)
+    if r.status_code != 200:
+        sys.exit(f"Login worked, but reading the channel failed ({r.status_code}): {r.text[:300]}")
+    items = r.json().get("items", [])
+    if not items:
+        sys.exit("Login worked, but this Google account has no YouTube channel. Create the channel, then make a new refresh token.")
+    for c in items:
+        print(f"[upload] connected to channel: {c['snippet']['title']} (id {c['id']})", flush=True)
+
+
+if __name__ == "__main__" and sys.argv[1:] == ["--whoami"]:
+    whoami()
+elif __name__ == "__main__":
     spec = json.loads(Path(sys.argv[1]).read_text())
     chan = json.loads((Path(__file__).resolve().parent.parent / "channel.json").read_text())
     upload(Path(sys.argv[2]), spec, chan, Path(sys.argv[3]) if len(sys.argv) > 3 else None)

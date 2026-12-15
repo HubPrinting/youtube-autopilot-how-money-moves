@@ -57,16 +57,20 @@
    "seed": 9
   },
   "pin": {
-   "prompt": "red map pin push pin, macro product photo",
-   "seed": 6
+   "prompt": "red location map marker pin icon, glossy 3d render",
+   "seed": 12
   },
   "globe": {
    "prompt": "vintage desk globe, product photo",
    "seed": 12
   },
-  "briefcase": {
-   "prompt": "brown leather briefcase, product photo",
+  "pen": {
+   "prompt": "black fountain pen with gold nib, product photo",
    "seed": 3
+  },
+  "chefhat": {
+   "prompt": "white chef hat, product photo",
+   "seed": 5
   },
   "piggy": {
    "prompt": "pink ceramic piggy bank, product photo",
@@ -1031,7 +1035,7 @@
    "els": [
     {
      "type": "img",
-     "img": "briefcase",
+     "img": "pen",
      "x": 1400,
      "y": 540,
      "w": 700,
@@ -1307,7 +1311,7 @@
    "els": [
     {
      "type": "img",
-     "img": "briefcase",
+     "img": "pen",
      "x": 1400,
      "y": 540,
      "w": 700,
@@ -1748,7 +1752,7 @@
    "els": [
     {
      "type": "img",
-     "img": "briefcase",
+     "img": "chefhat",
      "x": 1400,
      "y": 540,
      "w": 700,
@@ -2046,7 +2050,7 @@
    "els": [
     {
      "type": "img",
-     "img": "briefcase",
+     "img": "chefhat",
      "x": 1400,
      "y": 540,
      "w": 700,
