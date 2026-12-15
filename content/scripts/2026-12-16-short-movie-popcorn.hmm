@@ -1,0 +1,67 @@
+id: 2026-12-16-short-movie-popcorn
+format: short
+publish_date: 2026-12-16
+label: Ep. 011
+title: Why Movie Theater Popcorn Costs So Much 🍿
+tags: movie theater popcorn, why is movie popcorn so expensive, how movie theaters make money, movie theater business model, amc theatres, concessions, popcorn price, cinema business, business explained, money facts, hidden business models, shorts
+description:
+  Why does movie theater popcorn cost so much? Because tickets are not where theaters make their money.
+  
+  At AMC's U.S. theaters, about 52% of ticket money goes to the film studios. But on food and drinks, AMC's costs are only about 17 cents for every dollar it sells, and the average U.S. guest spends about $8.30 on snacks. The ticket gets you in the door. The popcorn pays the bills.
+  
+  #shorts #movies #popcorn #business #money
+source: AMC Entertainment Holdings Form 10-K for 2024, U.S. markets: film exhibition costs 51.6% of admissions revenues, food and beverage costs 17.3% of food and beverage revenues, food and beverage revenue per patron $8.30
+image popcorn: red and white striped bucket overflowing with popcorn, product photo | seed=14
+image reel: vintage metal film reel, product photo | seed=9
+image soda: large paper soda cup with straw, no logo, product photo | seed=23
+image kernels: small pile of dried yellow corn kernels, macro product photo | seed=31
+image coins: small stack of shiny coins, product photo | seed=5
+image seats: rows of empty red velvet cinema seats, product photo | seed=18
+
+== paper top
+say: Movie theaters barely make money on movie tickets.
+show: Movie theaters / barely make money / on !!tickets.!!
+@img popcorn atw=start y=1350 w=560
+
+== black top
+say: Their real business is hiding in a bucket.
+show: Their real business / is *hiding* / in a [bucket.]
+@img popcorn atw=4 y=1300 w=480
+
+== white top
+say: At AMC in the U.S., about fifty two percent of ticket money goes to the movie studios.
+show: At AMC in the U.S., / about / #52%# / of ticket money / goes to *studios.*
+@img reel atw=8 y=1400 w=420
+
+== paper top
+say: The theater keeps less than half. And it still pays rent, staff, and electricity.
+show: The theater keeps / *less than half.* / Then pays rent, / staff, and [power.]
+@img seats atw=4 y=1400 w=500
+
+== black top
+say: But snacks are different. The theater keeps all of that money.
+show: But snacks? / The theater keeps / !!all of it.!!
+@img soda atw=4 y=1350 w=420
+
+== red center
+say: For every dollar of food and drinks, AMC's food costs are only about seventeen cents.
+show: Every {$1} of snacks / costs AMC / about / #17 cents.#
+
+== white top
+say: And the average U.S. guest spends about eight dollars thirty on snacks.
+show: The average guest / spends about / **$8.30** / on *snacks.*
+@img coins atw=6 y=1380 w=440
+
+== paper top
+say: Popcorn is mostly corn, oil, and salt. Some of the cheapest food there is.
+show: Popcorn is corn, / oil, and salt. / Some of the / [cheapest food] / there is.
+@img kernels atw=1 y=1420 w=440
+
+== black center
+say: So the ticket gets you in the door. The popcorn pays the bills.
+show: The ticket gets you / *in the door.* / The popcorn / !!pays the bills.!!
+
+== paper center
+say: Follow for more money secrets.
+show: Follow for more / *money* / !!secrets.!!
+@follow

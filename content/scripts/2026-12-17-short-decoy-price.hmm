@@ -1,0 +1,72 @@
+id: 2026-12-17-short-decoy-price
+format: short
+publish_date: 2026-12-17
+label: Ep. 012
+title: The Decoy Price Trick That Makes You Spend More 🧠
+tags: decoy effect, decoy pricing, pricing psychology, predictably irrational, dan ariely, psychology of money, marketing tricks, how stores trick you, consumer psychology, behavioral economics, shopping tips, business explained, money facts, shorts
+description:
+  The decoy effect: why adding an option nobody wants makes people spend more.
+  
+  In a famous test, 100 students saw three magazine deals: online for $59, print for $125, or print plus online for $125. Nobody chose print only, and 84 chose the combo. When the useless print-only option was removed, only 32 chose the combo. The "bad" option was there to make the expensive one look like a bargain.
+  
+  #shorts #psychology #money #marketing #pricing
+source: Dan Ariely, "Predictably Irrational" (2008), Chapter 1 "The Truth About Relativity": magazine subscription experiment with 100 MIT Sloan students (16 / 0 / 84, then 68 / 32)
+image brain: anatomical brain model, product photo | seed=7
+image cash: neat stack of US dollar bills, product photo | seed=4
+image scale: old brass balance scale, product photo | seed=36
+image giftbox: small wrapped gift box with red ribbon, product photo | seed=33
+image popcorn: three popcorn buckets in small, medium and large sizes, product photo | seed=14
+image magnifier: vintage brass magnifying glass, product photo | seed=12
+
+== paper top
+say: Nobody wanted this option. But it made people spend more.
+show: Nobody wanted / !!this option.!! / But it made people / *spend more.*
+@img brain atw=start y=1350 w=540
+
+== black top
+say: Here's the trick. It's called the decoy.
+show: Here's the *trick.* / It's called / the [decoy.]
+@img scale atw=4 y=1350 w=460
+
+== white top
+say: A professor showed one hundred students three magazine deals.
+show: A professor showed / #100# / students / three *deals.*
+
+== paper top
+say: Online only for fifty nine dollars. Print only for one twenty five. Or print plus online, also one twenty five.
+show: Online: {$59} / Print: {$125} / Print + online: / {$125}
+@img cash atw=2 y=1420 w=440
+
+== black center
+say: Nobody picked print only. But eighty four students picked the combo.
+show: Print only: / **zero.** / The combo: / #84# students.
+
+== white top
+say: Then he removed the useless print only option.
+show: Then he removed / the *useless* / [option.]
+@img scale atw=3 y=1350 w=440
+@xmark atw=4
+
+== red center
+say: Now most students picked the cheap one. Only thirty two chose the combo.
+show: Now only / #32# / picked the *combo.*
+
+== paper top
+say: The decoy made the combo look like a free gift.
+show: The decoy made / the combo look like / a !!free gift.!!
+@img giftbox atw=6 y=1380 w=460
+
+== white top
+say: You see it everywhere. Like a medium popcorn priced almost like the large.
+show: You see it / *everywhere.* / Medium priced / almost like the [large.]
+@img popcorn atw=4 y=1400 w=560
+
+== black top
+say: So when one deal looks amazing, ask: what's the option nobody buys?
+show: Ask: / what's the option / [nobody buys?]
+@img magnifier atw=2 y=1350 w=420
+
+== paper center
+say: Follow for more money secrets.
+show: Follow for more / *money* / !!secrets.!!
+@follow

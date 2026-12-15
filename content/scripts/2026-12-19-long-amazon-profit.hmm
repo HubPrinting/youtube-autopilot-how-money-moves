@@ -1,0 +1,538 @@
+id: 2026-12-19-long-amazon-profit
+format: long
+publish_date: 2026-12-19
+label: Ep. 014
+title: Amazon's Real Money Isn't From Selling Stuff
+tags: amazon, how amazon makes money, amazon business model, aws, amazon web services, amazon advertising, amazon prime, third party sellers, amazon profit, cloud computing explained, operating income, profit margin, hidden business models, business explained, how companies make money, money explained, business case study, money lesson
+description:
+  Amazon sold about $638 billion worth of stuff and services in 2024, but most of its profit didn't come from the online store. In this video we break down where Amazon's money really comes from.
+
+  You'll learn why the store keeps only a few cents of each dollar, how Amazon acts like a landlord for millions of sellers, why its ad business is bigger than most people think, and how renting out computers (AWS) made almost 6 of every 10 dollars of Amazon's operating profit. We finish with a simple money lesson about revenue, profit and your own income.
+
+  #amazon #aws #business #money #businessexplained
+source: Amazon.com, Inc. fourth quarter and full year 2024 results (press release, Feb 2025): net sales $638.0 billion; operating income $68.6 billion; AWS net sales $107.6 billion and operating income $39.8 billion; North America net sales $387.5 billion and operating income $25.0 billion; International net sales $142.9 billion and operating income $3.8 billion
+source: Amazon 2024 quarterly results, net sales by type (sum of the four 2024 quarters): advertising services about $56.2 billion; third-party seller services about $156.1 billion; subscription services about $44.4 billion; online stores about $247.0 billion; third-party seller unit mix 60% to 62% of paid units
+source: AWS "Our Origins" page: AWS launched in 2006 with Amazon S3, followed by Amazon EC2
+source: Amazon Prime launched in 2005 at $79 a year with free two-day shipping (Fortune, "Inside Amazon Prime", 2015)
+image box: closed brown cardboard shipping box with tape, product photo | seed=11
+image books: small stack of old hardcover books, product photo | seed=7
+image coins: small pile of shiny gold coins, product photo | seed=22
+image cash: thick stack of US hundred dollar bills with paper band, product photo | seed=4
+image goldbars: stack of shiny gold bars, product photo | seed=44
+image moneybag: brown canvas money bag tied with rope, product photo | seed=28
+image truck: white toy delivery truck, product photo | seed=13
+image cart: small metal shopping cart, product photo | seed=17
+image cloud: fluffy white cloud, 3d render, product photo | seed=21
+image lightning: glowing yellow lightning bolt, 3d icon, product photo | seed=19
+image key: vintage brass key, macro product photo | seed=5
+image house: small model house with red roof, product photo | seed=6
+image building: modern glass office building, architectural model, product photo | seed=31
+image megaphone: red megaphone, product photo | seed=9
+image magnet: red horseshoe magnet, product photo | seed=26
+image scale: old brass balance scale, product photo | seed=36
+image iceberg: iceberg floating in blue water, product photo | seed=40
+image globe: vintage world globe on wooden stand, product photo | seed=3
+image plant: small green plant growing out of a pile of coins, product photo | seed=16
+image piggy: pink ceramic piggy bank, product photo | seed=8
+image hourglass: wooden hourglass with sand, product photo | seed=18
+image padlock: heavy steel padlock, product photo | seed=41
+image ribbon: blue gift ribbon bow, product photo | seed=34
+image tools: wooden toolbox with hammer and wrench, product photo | seed=12
+image pizza: whole pepperoni pizza, food product photo | seed=33
+image warehouse: huge empty warehouse with tall shelves of cardboard boxes, photograph | seed=52 | photo | wide
+image datacenter: long dark aisle of tall black computer cabinets with small blue lights, photograph | seed=46 | photo | wide
+image street: quiet suburban street with houses and parked delivery van, photograph | seed=27 | photo | wide
+thumbnail: black left | Amazon's money / isn't from / [the store] | @img box | @xmark
+
+== paper left
+chapter: Intro
+say: Amazon sold about six hundred thirty eight billion dollars of stuff and services in one year.
+show: Amazon sold about / #$638 billion# / in *one year.*
+@img box atw=start
+
+== black center
+say: That's more than almost any company on Earth. But here's the strange part.
+show: More than almost / *any company.* / But here's the / [strange part.]
+
+
+== paper left
+say: You'd think a company that sells that much stuff makes most of its money from selling stuff.
+show: You'd think it makes / its money / from selling / !!stuff.!!
+@img box atw=6
+
+== white left
+say: The online store, the thing everyone knows Amazon for, makes only a tiny profit.
+show: The online store / makes only a / !!tiny!! / *profit.*
+@img cart atw=3
+
+== paper right
+say: Most of Amazon's profit comes from things you probably never think about.
+show: Most of the profit / comes from things / you *never* / [think about.]
+@img iceberg atw=3
+
+== black center
+say: Renting out computers. Selling ads. And charging rent to other sellers.
+show: Renting **computers.** / Selling *ads.* / Charging [rent.]
+
+== white left
+say: In this video, we'll follow the money and find out where Amazon really gets rich.
+show: Let's follow / the money / and find where / Amazon gets !!rich.!!
+@img moneybag atw=2
+
+== paper center
+say: First, a quick word you need to know. Profit.
+show: First, a quick / word you need: / !!Profit.!!
+
+== black left
+chapter: Sales vs profit
+say: Sales, or revenue, is all the money that comes in.
+show: **Sales** is all / the money / that comes *in.*
+@img cash atw=0
+
+== white left
+say: Operating profit is what's left after paying to run the business. Workers, warehouses, trucks, and more.
+show: Profit is / what's **left** / after paying / to [run the business.]
+@img coins atw=2
+
+== paper center
+say: A business can have huge sales and still keep very little.
+show: Huge *sales* / can still mean / !!very little!! / kept.
+
+
+== white left
+say: Picture a lemonade stand that sells one hundred dollars a day, but spends ninety nine on lemons, sugar, and cups.
+show: Sell **$100** a day. / Spend $99 / on lemons / and *cups.*
+@img cash atw=1
+
+
+== black center
+say: It looks busy. But it keeps just one dollar. Sales are loud. Profit is quiet.
+show: It keeps / just **$1.** / Sales are *loud.* / Profit is [quiet.]
+
+== black right
+say: In 2024, Amazon's operating profit was about sixty nine billion dollars.
+show: Amazon's operating profit: / about / #$68.6 billion#
+@img goldbars atw=3
+
+== white center
+say: That sounds huge. But it's only about eleven cents for every dollar it sold.
+show: That's only about / **11 cents** / for every / [dollar] sold.
+
+== paper left
+say: So where do those eleven cents come from? Let's open the store first.
+show: Where do those / cents come from? / Let's open / the !!store.!!
+@img box atw=6
+
+== black left
+chapter: The store that barely profits
+say: Amazon splits its business into three parts. North America, International, and AWS.
+show: Three parts: / North America, / International, / and [AWS.]
+@img globe atw=3
+
+== white left
+say: The first two are mostly the store. The shopping, the boxes, the deliveries.
+show: The first two / are the **store.** / Shopping, boxes, / *deliveries.*
+@img truck atw=6
+
+== paper right
+say: In North America, Amazon sold about three hundred eighty seven billion dollars in 2024.
+show: North America: / about / #$387 billion# / in *sales.*
+@img cart atw=3
+
+== black center
+say: Its profit there was about twenty five billion. That's about six cents on the dollar.
+show: Profit: about / **$25 billion.** / About / !!6 cents!! / on the dollar.
+
+== white right
+say: Outside North America, it sold about one hundred forty three billion dollars.
+show: International: / about / #$143 billion# / in *sales.*
+@img globe atw=1
+
+== paper center
+say: And the profit was under four billion. Less than three cents on the dollar.
+show: Profit: under / **$4 billion.** / Less than / [3 cents] / on the dollar.
+
+== black left
+say: Why so little? Because running a store this big is very expensive.
+show: Why so little? / A store this big / is very / !!expensive.!!
+@photo warehouse atw=5
+
+
+== paper center
+say: Every package has to be picked, packed, and driven to your door. Often in a day or two.
+show: Every package: / picked, / packed, / and [driven to your door.]
+
+== white left
+say: Huge warehouses. Millions of packages. Trucks and vans on every street.
+show: Huge *warehouses.* / Millions of **packages.** / Vans on / every [street.]
+@photo street atw=5
+
+== paper right
+say: And Amazon keeps prices low on purpose, so shoppers keep coming back.
+show: Prices stay / **low** / on purpose. / Shoppers *come back.*
+@img cart atw=2
+
+
+== white center
+say: So the store is not a money machine. It's more like a giant front door. And behind that door, things get interesting.
+show: The store is a / giant / !!front door.!! / Behind it, things get *interesting.*
+
+== black center
+say: But inside the store, there's a business that works very differently. It's a landlord.
+show: Inside the store / is a business / that works like a / [landlord.]
+
+== white left
+chapter: Amazon the landlord
+say: When you buy on Amazon, there's a good chance Amazon isn't the one selling it.
+show: Often, Amazon / is **not** / the one / *selling it.*
+@img box atw=2
+
+== paper left
+say: About six out of every ten items are sold by other businesses. Amazon calls them third party sellers.
+show: About / #60%# / of items come from / *other sellers.*
+@img house atw=3
+
+== black right
+say: These sellers pay Amazon to be in its store. Like paying rent for a shop at a mall.
+show: They pay Amazon / to be in the store. / Like paying / [rent.]
+@img key atw=6
+
+== white left
+say: They pay a fee when something sells. And many pay Amazon to store, pack, and ship their products.
+show: A fee per **sale.** / A fee to *store,* / pack, and / !!ship.!!
+@img truck atw=6
+
+
+== paper right
+say: Sellers can even pay Amazon to keep their products in its warehouses and deliver them with its trucks.
+show: Sellers pay to use / Amazon's *warehouses* / and Amazon's [trucks.]
+@photo warehouse atw=4
+
+== paper center
+say: In 2024, these seller services brought in about one hundred fifty six billion dollars.
+show: Seller services: / about / #$156 billion# / in *2024.*
+
+== black left
+say: Think about what that means. The seller buys the product. The seller takes the risk if it doesn't sell.
+show: The seller *buys* / the product. / The seller takes / the [risk.]
+@img scale atw=7
+
+
+== paper center
+say: If the product doesn't sell, the seller is stuck with it. Not Amazon.
+show: If it doesn't sell, / the seller is *stuck.* / Not !!Amazon.!!
+
+== white right
+say: Amazon still gets paid either way. Every sale is a little rent check.
+show: Amazon gets paid / **either way.** / Every sale: / a little *rent check.*
+@img coins atw=3
+
+== paper left
+say: And the more sellers join, the more products there are. More products bring more shoppers.
+show: More **sellers** / means more products. / More products bring / more [shoppers.]
+@img cart atw=7
+
+== black center
+say: More shoppers bring even more sellers. It's a loop that keeps feeding itself.
+show: More shoppers bring / more sellers. / A loop that / !!feeds itself.!!
+
+== white center
+say: But all those shoppers create something even more valuable than rent. Attention.
+show: All those shoppers / create something / even better: / [attention.]
+
+== paper right
+chapter: The hidden ad giant
+say: Search for anything on Amazon, and the first results are often ads.
+show: Search for anything. / The first results / are often / !!ads.!!
+@img megaphone atw=6
+
+== black left
+say: Sellers pay to show up at the top, right when you're ready to buy.
+show: Sellers pay / to be on **top,** / right when / you're *ready to buy.*
+@img magnet atw=4
+
+== white left
+say: That's the magic. Most ads try to catch you while you're doing something else.
+show: Most ads catch you / while you're doing / something *else.*
+@img megaphone atw=0
+
+== paper center
+say: Amazon ads catch you with your shopping cart open.
+show: Amazon ads catch you / with your / [cart open.]
+
+
+== white left
+say: A TV ad hopes you'll remember it next week. An Amazon ad can turn into a sale two seconds later.
+show: A TV ad hopes / you'll **remember.** / An Amazon ad / can sell [in seconds.]
+@img lightning atw=7
+
+== black right
+say: Add up the four quarters of 2024, and Amazon's ad business made about fifty six billion dollars.
+show: Amazon's ads: / about / #$56 billion# / in *2024.*
+@img moneybag atw=2
+
+== white center
+say: That's more than many famous companies make in total. From ads most people barely notice.
+show: From ads most people / *barely* / !!notice.!!
+
+
+== paper right
+say: And remember, sellers pay for ads on top of their other fees. So the same seller can pay Amazon two or three times.
+show: Same seller, / paying Amazon / !!two or three!! / *times.*
+@img coins atw=2
+
+== paper left
+say: Ads also cost Amazon very little to show. The page is already there. The shoppers are already there.
+show: Ads cost / very **little** / to show. / The shoppers are / [already there.]
+@img coins atw=2
+
+== black center
+say: Amazon doesn't share exactly how much profit ads make. But many experts think it's a lot.
+show: Amazon doesn't share / the ad *profit.* / But experts think / it's !!a lot.!!
+
+== white left
+say: Still, ads are not the biggest secret. The biggest one has nothing to do with shopping at all.
+show: Still, the biggest secret / has [nothing] / to do with / *shopping.*
+@img iceberg atw=3
+
+== paper right
+chapter: The cloud machine
+say: Amazon started by selling books online. To do that, it had to build huge computer systems.
+show: Amazon started / selling *books.* / It had to build / huge [computer systems.]
+@img books atw=3
+
+== black left
+say: Websites need computers that store data and handle millions of visitors, day and night.
+show: Websites need / computers that run / **day** / and *night.*
+@photo datacenter atw=2
+
+== white left
+say: So in 2006, Amazon started renting that kind of computer power to other companies. It was called Amazon Web Services. AWS.
+show: In 2006, it started / *renting* / computer power. / !!AWS.!!
+@img cloud atw=3
+
+== paper center
+say: Instead of buying their own expensive machines, companies could rent them from Amazon.
+show: Don't buy / the machines. / [Rent them.]
+
+
+== white left
+say: Think of it like renting a car for a trip instead of buying one. You don't pay for the car while it sits in a garage.
+show: Like renting a **car** / instead of buying one. / No paying for it / while it [sits.]
+@img truck atw=4
+
+== black right
+say: Pay only for what you use, like an electricity bill. People call it the cloud.
+show: Pay for what you use, / like **electricity.** / People call it / the *cloud.*
+@img lightning atw=4
+
+== white left
+say: Today, many apps and websites you use every day run on AWS.
+show: Many apps / you use / every day / run on !!AWS.!!
+@img cloud atw=4
+
+
+== black center
+say: Streaming shows, games, banks, even other online shops. Some of them compete with Amazon and still rent from it.
+show: Shows, *games,* / banks, other shops. / Some even / [compete] / with Amazon.
+
+== paper left
+say: Now look at the numbers. In 2024, AWS sold about one hundred eight billion dollars.
+show: AWS sales: / about / #$108 billion# / in *2024.*
+@img building atw=1
+
+== black center
+say: That's only about seventeen percent of Amazon's total sales.
+show: Only about / **17%** / of Amazon's / total [sales.]
+
+== white right
+say: But AWS made about forty billion dollars of operating profit.
+show: But AWS made / about / #$39.8 billion# / in *profit.*
+@img goldbars atw=1
+
+== paper center
+say: That's almost six out of every ten dollars of Amazon's total operating profit.
+show: Almost / !!6 out of 10!! / profit dollars / came from *AWS.*
+
+
+== white center
+say: Read that again. The part most shoppers have never heard of makes most of the profit.
+show: The part shoppers / *never heard of* / makes / !!most of the profit.!!
+
+== black left
+say: Remember, the store keeps about six cents on the dollar. AWS keeps about thirty seven cents.
+show: Store: / about **6 cents.** / AWS: / about [37 cents.]
+@img scale atw=0
+
+== white left
+say: Why? Because once the computers are built, renting them again and again costs much less than shipping boxes.
+show: Renting computers / costs **less** / than shipping / *boxes.*
+@img box atw=6
+
+== paper right
+say: And customers tend to stay. Moving a whole company's systems somewhere else is hard work.
+show: Customers tend / to *stay.* / Moving is / !!hard work.!!
+@img padlock atw=3
+
+
+== white left
+say: It's a bit like moving house. Even if a new place is cheaper, packing everything up is a big job.
+show: Like moving **house.** / Cheaper elsewhere? / Packing up / is a *big job.*
+@img house atw=3
+
+== black center
+say: So the shopping site you see is like the tip of an iceberg. The real money is under the water.
+show: The store is / the tip of the / **iceberg.** / The money is [under water.]
+
+== white center
+say: But there's one more piece that holds all of this together. And you might be paying for it right now.
+show: One more piece / holds it together. / You might be / !!paying for it.!!
+
+== paper left
+chapter: Prime, the glue
+say: Amazon Prime started in 2005. Seventy nine dollars a year for free two day shipping.
+show: Prime started in / *2005.* / {$79} a year / for [free shipping.]
+@img ribbon atw=3
+
+== black right
+say: Over time, Prime added video, music, and more.
+show: Over time, Prime / added *video,* / music, / and !!more.!!
+@img ribbon atw=2
+
+
+== paper center
+say: Fast free shipping is expensive. So why give it away? Because Prime members tend to shop more.
+show: Free shipping is / **expensive.** / So why? / Members [shop more.]
+
+== white left
+say: In 2024, Amazon's subscriptions, mostly Prime, brought in about forty four billion dollars.
+show: Subscriptions: / about / #$44 billion# / in *2024.*
+@img cash atw=1
+
+== paper center
+say: But the fee isn't really the point. The point is what Prime does to your brain.
+show: The fee isn't / the point. / It's what Prime / does to [your brain.]
+
+== black left
+say: Once you've paid for the year, you want to get your money's worth.
+show: Once you've *paid,* / you want / your money's / !!worth.!!
+@img hourglass atw=6
+
+
+== paper left
+say: Economists call it the sunk cost effect. Money already spent pulls you back to the same place.
+show: It's called the / **sunk cost** / effect. / Spent money *pulls you back.*
+@img magnet atw=5
+
+== white right
+say: So you shop on Amazon first, before you check anywhere else.
+show: So you shop / on Amazon / **first,** / before *anywhere else.*
+@img cart atw=4
+
+== paper left
+say: More shopping brings more sellers. More sellers buy more ads. And it all runs on Amazon's own cloud.
+show: More *shopping.* / More sellers. / More ads. / All on the [cloud.]
+@img cloud atw=7
+
+== black center
+say: Each piece feeds the next. That's why it's so hard to compete with Amazon.
+show: Each piece / *feeds* / the next. / Very !!hard to beat.!!
+
+== white center
+chapter: Quick recap
+say: Let's do a quick recap.
+show: Let's do a / quick !!recap.!!
+
+== paper left
+say: Amazon sold about six hundred thirty eight billion dollars in 2024. But it kept only about eleven cents per dollar as operating profit.
+show: About **$638 billion** / in sales. / About [11 cents] / per dollar kept.
+@img box atw=1
+
+== black left
+say: The store keeps just a few cents on the dollar.
+show: The store keeps / just a / !!few cents.!!
+@img cart atw=2
+
+== white right
+say: Other sellers pay Amazon rent. Advertisers pay to reach shoppers.
+show: Sellers pay **rent.** / Advertisers pay / to reach / *shoppers.*
+@img key atw=1
+
+== paper center
+say: And AWS, the cloud business, makes almost six of every ten profit dollars.
+show: AWS makes almost / !!6 of every 10!! / profit *dollars.*
+
+== black right
+say: Prime ties it all together, so you keep coming back.
+show: **Prime** / ties it / all *together.*
+@img ribbon atw=0
+
+== white left
+chapter: The money lesson
+say: So what's the money lesson?
+show: So what's the / !!money lesson?!!
+@img key atw=3
+
+== paper left
+say: Lesson one. Big sales don't mean big profit. What matters is what you keep.
+show: Big sales don't mean / **big profit.** / What matters / is what you [keep.]
+@img piggy atw=6
+
+== black center
+say: It's the same with your paycheck. A bigger salary doesn't help if your spending grows just as fast.
+show: Same with *your* paycheck. / A bigger salary / doesn't help / if spending [grows too.]
+
+== white left
+say: Try to keep a fixed slice of every paycheck. Even ten cents of every dollar adds up.
+show: Keep a fixed **slice.** / Even / !!10 cents!! / per *dollar.*
+@img pizza atw=3
+
+== paper right
+say: Lesson two. The best money often comes from things you already have.
+show: The best money / comes from things / you [already have.]
+@img tools atw=6
+
+
+== paper center
+say: Notice that AWS didn't start as a big new idea from nowhere. It grew out of something Amazon already needed.
+show: AWS grew from / something Amazon / [already needed.]
+
+== black left
+say: Amazon built computers for its own store, then rented that power out.
+show: Amazon built it / for *itself,* / then / !!rented it out.!!
+@photo datacenter atw=3
+
+== white left
+say: You might have a skill, a tool, or a spare room that could earn something too.
+show: A **skill,** / a *tool,* / or a / [spare room?]
+@img house atw=5
+
+== paper left
+say: Lesson three. Watch out for the Prime effect.
+show: Watch out for / the !!Prime effect.!!
+@img ribbon atw=3
+
+== black center
+say: Paying up front for something makes you want to use it more. Even when you don't need anything.
+show: Paying up front / makes you want / to **use it more,** / even when you *don't need to.*
+
+== white right
+say: Before you buy, ask: would I still buy this if I didn't already have the membership?
+show: Ask: / would I still buy this / [without] / the *membership?*
+@img hourglass atw=6
+
+
+== black left
+say: If the answer is no, you just saved money. And if it's yes, great. Now you're using the membership, and it isn't using you.
+show: If it's *no,* / you just **saved money.** / Use the membership. / Don't let it [use you.]
+@img piggy atw=6
+
+== paper left
+say: Because the smartest companies make money from what you don't notice. Start noticing.
+show: Smart companies profit / from what you / don't notice. / !!Start noticing.!!
+@img plant atw=6
+
+== black center
+say: Subscribe for a new money story every day.
+show: Subscribe for a new / *money story* / !!every day.!!
+@follow

@@ -1,0 +1,547 @@
+id: 2026-12-18-long-visa-toll-road
+format: long
+publish_date: 2026-12-18
+label: Ep. 013
+title: How Visa Makes Billions Without Lending a Cent
+tags: visa, how visa makes money, visa business model, how credit cards work, card networks, interchange fees, swipe fees, payment networks, what happens when you tap your card, visa vs banks, credit card fees, network effect, hidden business models, business explained, how companies make money, money explained, business case study, money lesson
+description:
+  Visa doesn't lend you money, doesn't issue your card and doesn't charge you interest. So how does it make billions of dollars a year? In this video we follow one tap of a card and see where every cent goes.
+
+  You'll learn the difference between the card network and the bank, what swipe fees are and who pays them, why Visa keeps only a tiny slice of each purchase, and why that tiny slice adds up to about $35.9 billion in revenue in one year. We finish with a simple money lesson about what your card really costs you.
+
+  #visa #creditcards #business #money #businessexplained
+source: Visa Inc. Form 10-K for fiscal 2024: "Visa is not a financial institution. We do not issue cards, extend credit or set rates and fees for account holders"; interchange reimbursement fees are generally paid by acquirers to issuers; $16 trillion total payments and cash volume; 4.6 billion payment credentials; more than 150 million merchant locations
+source: Visa fiscal fourth quarter and full-year 2024 results press release: net revenue $35.9 billion, GAAP net income $19.7 billion, 233.8 billion processed transactions
+source: The Nilson Report (via NBC News and NACS): U.S. merchants paid about $172 billion in card processing fees in 2023; average Visa and Mastercard swipe fee about 2.26%
+source: Visa company history: BankAmericard launched by Bank of America in 1958 in Fresno, California; renamed Visa in 1976
+source: Federal Reserve G.19 Consumer Credit release: average credit card interest rate on accounts assessed interest above 20% in 2024
+image coffee: plain white paper coffee cup with lid, no logo, studio product photo | seed=61
+image coins: small pile of shiny gold coins, product photo | seed=22
+image cash: thick stack of US hundred dollar bills with paper band, product photo | seed=4
+image bank: classic stone bank building with columns, architectural model, product photo | seed=14
+image globe: vintage world globe on wooden stand, product photo | seed=3
+image lightning: glowing yellow lightning bolt, 3d icon, product photo | seed=19
+image piggy: pink ceramic piggy bank, product photo | seed=8
+image moneybag: brown canvas money bag tied with rope, product photo | seed=28
+image scale: old brass balance scale, product photo | seed=36
+image padlock: heavy steel padlock, product photo | seed=41
+image key: vintage brass key, macro product photo | seed=5
+image bag: paper shopping bag with handles, product photo | seed=12
+image groceries: paper grocery bag full of fresh vegetables and bread, product photo | seed=27
+image hourglass: wooden hourglass with sand, product photo | seed=18
+image pizza: slice of pepperoni pizza, food product photo | seed=33
+image wallet: brown leather wallet, product photo | seed=3
+image goldbars: stack of shiny gold bars, product photo | seed=44
+image bridge: small model of a steel suspension bridge, product photo | seed=21
+image plant: small green plant growing out of a pile of coins, product photo | seed=16
+image trophy: shiny gold trophy cup, product photo | seed=9
+image anchor: heavy iron ship anchor, product photo | seed=30
+image sofa: small green velvet sofa, product photo | seed=11
+image plane: white toy passenger airplane, product photo | seed=13
+image tollbooth: empty highway toll booth at dawn, photograph | seed=52 | photo | wide
+image highway: empty multi-lane highway stretching to the horizon, photograph | seed=24 | photo | wide
+image store: empty small corner shop interior with shelves, photograph | seed=37 | photo | wide
+image oldtown: quiet 1950s American main street with low buildings, vintage photograph | seed=58 | photo | wide
+thumbnail: black left | Visa lends / *nothing.* / [So how?] | @img goldbars | @circle
+
+== paper left
+chapter: Intro
+say: Every time you tap a Visa card, a tiny fee gets taken. You never see it.
+show: Every time you *tap,* / a !!tiny fee!! / gets taken. / You never see it.
+@img coffee atw=start
+
+== black center
+say: But Visa doesn't lend you money. It doesn't even give you the card.
+show: But Visa doesn't / **lend** you money. / It doesn't even / give you [the card.]
+
+== white left
+say: And it doesn't charge you interest. Not one cent.
+show: It doesn't charge / you *interest.* / Not / !!one cent.!!
+@img coins atw=5
+@xmark atw=6
+
+== paper right
+say: Yet in one year, Visa brought in about thirty six billion dollars of revenue.
+show: Yet in one year: / about / #$35.9 billion# / of *revenue.*
+@img goldbars atw=3
+
+== black left
+say: And it kept more than half of that as profit.
+show: It kept / [more than half] / as *profit.*
+@img moneybag atw=1
+
+== white center
+say: How does a company make that much from money that isn't even its own?
+show: How do you make *that much* / from money / that isn't / !!even yours?!!
+
+== paper left
+say: The answer is one of the cleverest business models in the world. It works like a toll road.
+show: One of the / **cleverest** / business models: / a [toll road.]
+@photo tollbooth atw=6
+
+== black center
+say: Let's follow one tap and see where every cent goes.
+show: Let's follow / **one tap** / and see where / every *cent* goes.
+
+== white left
+chapter: One tap, five players
+say: Imagine you buy a coffee for five dollars with your card.
+show: You buy a coffee / for / !!$5!! / with your *card.*
+@img coffee atw=3
+
+== paper right
+say: It takes about two seconds. But in those two seconds, a lot happens.
+show: It takes about / **two seconds.** / But a lot / *happens.*
+@img lightning atw=2
+
+== black center
+say: There are five players in this story. Let's meet them.
+show: There are / #5# / players. / Let's *meet them.*
+
+== white left
+say: Player one is you, the shopper.
+show: Player one: / !!you,!! / the *shopper.*
+@img wallet atw=2
+
+== paper left
+say: Player two is the coffee shop, the merchant.
+show: Player two: / the coffee shop, / the [merchant.]
+@photo store atw=2
+
+== black left
+say: Player three is your bank. The bank that gave you the card. It's called the issuer.
+show: Player three: / **your bank.** / It's called / the *issuer.*
+@img bank atw=2
+
+== white right
+say: Player four is the shop's bank, or payment company. It's called the acquirer.
+show: Player four: / the **shop's bank.** / It's called / the [acquirer.]
+@img bank atw=2
+
+== paper center
+say: And player five sits in the middle, connecting everyone. That's Visa.
+show: Player five sits / in the *middle.* / That's / !!Visa.!!
+
+== black left
+say: When you tap, the shop asks the network, is this card good for five dollars?
+show: The shop asks: / is this card / good for / {$5?}
+@img padlock atw=4
+
+== white left
+say: Visa passes the question to your bank. Your bank says yes or no.
+show: Visa asks **your bank.** / Your bank says / *yes* / or [no.]
+@img key atw=4
+
+== paper center
+say: Then the answer races all the way back. All in about two seconds.
+show: The answer races / *all the way back.* / In about / !!two seconds.!!
+
+
+== white left
+say: Your bank checks if you have enough money or credit. It also checks if the payment looks like fraud.
+show: Your bank checks / your **money,** / and whether it looks / like [fraud.]
+@img padlock atw=6
+
+== black right
+say: Visa says it processed about two hundred thirty four billion of these in one year.
+show: Visa processed / about / #234 billion# / transactions *in one year.*
+@img lightning atw=4
+
+== white center
+say: That's around six hundred forty million every single day.
+show: That's around / **640 million** / every / *single day.*
+
+== paper center
+say: So who pays for all this? Not you. At least, not directly. And that's where it gets interesting.
+show: Who pays? / Not *you.* / At least, / [not directly.]
+
+== black left
+chapter: Who pays the fee
+say: The shop pays. Every time you tap, the shop gets a little less than five dollars.
+show: The **shop** pays. / It gets a little / *less than* / {$5.}
+@img coins atw=0
+
+== white left
+say: In the U.S., the average Visa or Mastercard fee was about two point three percent in 2023.
+show: The average fee: / about / #2.3%# / in *2023.*
+@img scale atw=2
+
+== paper right
+say: On a five dollar coffee, that's about eleven cents.
+show: On a $5 coffee, / that's about / !!11 cents.!!
+@img coffee atw=1
+
+
+== white left
+say: On a one thousand dollar sofa, it's more like twenty three dollars.
+show: On a $1,000 sofa, / it's more like / !!$23.!!
+@img sofa atw=2
+
+== black center
+say: Eleven cents sounds tiny. But add up every shop in America.
+show: Tiny? / Now add up / **every shop** / in *America.*
+
+== white left
+say: In 2023, U.S. stores paid about one hundred seventy two billion dollars in card fees.
+show: In 2023, stores paid / about / #$172 billion# / in card *fees.*
+@img cash atw=3
+
+== paper left
+say: But here's the surprise. Most of that money does not go to Visa.
+show: Here's the *surprise.* / Most of it / does [not] / go to Visa.
+@img moneybag atw=2
+
+== black left
+say: The biggest part is called the interchange fee. And it goes to your bank, the one that gave you the card.
+show: The biggest part: / the **interchange fee.** / It goes to / *your bank.*
+@img bank atw=4
+
+== white center
+say: Visa sets the default rates for that fee. But in its own words, it doesn't earn revenue from it.
+show: Visa sets the *rates.* / But it doesn't / earn [revenue] / from it.
+
+== paper right
+say: Another part goes to the shop's bank, for handling the payment.
+show: Another part / goes to the / !!shop's bank.!!
+@img bank atw=3
+
+
+== white left
+say: Think of the fee like a pizza. Your bank gets the biggest slice. The shop's bank gets a smaller one.
+show: Think of it like / a !!pizza.!! / Your bank: / the *biggest slice.*
+@img pizza atw=3
+
+== black center
+say: So if Visa doesn't get the big piece, what does it get? This is the part most people never hear about.
+show: So what does / Visa get? / The part most people / [never hear.]
+
+== white left
+chapter: Visa's tiny slice
+say: Visa gets small fees from the banks for using its network.
+show: Visa gets / **small fees** / from the banks / for its *network.*
+@img coins atw=2
+
+== paper left
+say: A fee based on how much money flows through. A fee for each transaction it handles.
+show: A fee for how much / money *flows.* / A fee for / each [transaction.]
+@img lightning atw=4
+
+== black right
+say: And a bigger fee when you pay in another country, or buy from a shop abroad.
+show: A **bigger** fee / when you pay / in another *country.*
+@img plane atw=1
+
+
+== white right
+say: Changing dollars into pounds or euros takes extra work. So Visa charges more for it.
+show: Dollars into / *pounds* or *euros?* / That costs / [extra.]
+@img globe atw=4
+
+== white center
+say: Let's do the math. In one year, about sixteen trillion dollars moved through Visa.
+show: Let's do the *math.* / In one year, / about / #$16 trillion#
+
+== paper left
+say: Visa's revenue was about thirty six billion. That's about twenty two cents for every hundred dollars.
+show: About / **22 cents** / for every / !!$100.!!
+@img cash atw=3
+
+== black center
+say: Less than a quarter of one percent. A slice so thin you'd never notice.
+show: Less than / [a quarter] / of / one *percent.*
+
+== white left
+say: If you divide its revenue by the number of transactions, it's about fifteen cents each.
+show: Per transaction: / about / #15 cents# / *each.*
+@img coins atw=2
+
+== paper center
+say: Fifteen cents, two hundred thirty four billion times. That's how you get to thirty six billion dollars.
+show: 15 cents, / **234 billion** / times. / That's *$36 billion.*
+
+
+== white left
+say: Tiny amounts, repeated billions of times, become giant amounts. Remember that idea. It comes back at the end.
+show: Tiny amounts, / repeated **billions** / of times, / become *giant.*
+@img plant atw=3
+
+== black right
+say: But revenue is one thing. Profit is another. And Visa's profit is the crazy part.
+show: Revenue is one thing. / *Profit* / is the / [crazy part.]
+@img trophy atw=3
+
+== white left
+chapter: Why it's a toll road
+say: Visa's profit in that year was about twenty billion dollars.
+show: Visa's profit: / about / #$19.7 billion#
+@img goldbars atw=2
+
+== paper center
+say: That means for every dollar of revenue, about fifty five cents was left as profit.
+show: For every / {$1} / of revenue, / about !!55 cents!! / was *profit.*
+
+== black left
+say: Most big companies would be happy to keep ten or fifteen cents. Why can Visa keep so much?
+show: Most companies keep / **10 or 15 cents.** / Why can Visa / keep [so much?]
+@img scale atw=4
+
+== white right
+say: Reason one. Visa doesn't lend money. So it doesn't lose money when people don't pay back.
+show: Reason one: / it doesn't *lend.* / No losses / from [unpaid bills.]
+@img padlock atw=2
+
+== paper left
+say: If you never pay your card bill, that's your bank's problem. Not Visa's.
+show: Unpaid card bill? / That's your / **bank's** problem. / Not *Visa's.*
+@img bank atw=3
+
+== black center
+say: Reason two. It doesn't build stores, or ship boxes, or fill warehouses.
+show: It doesn't build / *stores,* / ship boxes, / or fill [warehouses.]
+
+== white left
+say: Once the network is built, one more payment costs it almost nothing.
+show: Once it's built, / one more payment / costs almost / !!nothing.!!
+@img highway atw=4
+
+
+== white center
+say: Visa still spends billions on computers, security and staff. But that cost doesn't grow nearly as fast as the payments do.
+show: It still spends / **billions.** / But costs grow / [slower] / than *payments.*
+
+== paper right
+say: Think of a toll road. Building it is expensive. But every car after that is mostly profit.
+show: Building a road / is *expensive.* / Every car after: / mostly [profit.]
+@photo tollbooth atw=3
+
+== black left
+say: Reason three is the strongest. Everybody uses it because everybody uses it.
+show: Reason three: / everybody uses it / because / !!everybody uses it.!!
+@img globe atw=4
+
+== white center
+say: Shops accept Visa because shoppers carry it. Shoppers carry it because shops accept it.
+show: Shops accept it / because **shoppers** carry it. / And the / *other way around.*
+
+== paper left
+say: Visa says there are about four point six billion Visa cards and accounts.
+show: About / #4.6 billion# / Visa cards / and *accounts.*
+@img wallet atw=3
+
+
+== white right
+say: That's more than half the number of people on Earth.
+show: That's more than / *half* / the people / on !!Earth.!!
+@img globe atw=4
+
+== black left
+say: And they work at more than one hundred fifty million shop locations around the world.
+show: Working at / more than / [150 million] / shop *locations.*
+@img globe atw=3
+
+== white center
+say: Economists call this a network effect. Each new user makes it more useful for everyone else.
+show: It's called a / **network effect.** / Each new user / helps *everyone.*
+
+== paper right
+say: For a new company, breaking into that circle is very, very hard. It's like a castle with a deep moat.
+show: For a newcomer, / it's **very hard.** / A castle / with a [deep moat.]
+@img anchor atw=4
+
+== black center
+say: But how did Visa end up in the middle in the first place? The story starts with a bank in California.
+show: How did Visa / end up *in the middle?* / It starts / with a [bank.]
+
+== white left
+chapter: How it started
+say: In 1958, Bank of America mailed out a new kind of card in Fresno, California.
+show: In / #1958,# / a new card / in *Fresno, California.*
+@photo oldtown atw=1
+
+
+== black center
+say: Back then, most people paid with cash or checks. Buying on credit meant a separate account at each store.
+show: Back then: / *cash* / or checks. / Credit meant / one account [per store.]
+
+== paper left
+say: It was called BankAmericard. You could buy now, and pay the bank back over time.
+show: It was called / **BankAmericard.** / Buy now, / [pay later.]
+@img bank atw=2
+
+== black right
+say: Other banks wanted in. But they didn't want to depend on a rival bank.
+show: Other banks / wanted in. / But not with / a *rival* bank.
+@img key atw=2
+
+== white center
+say: So the card network was split off and shared by many banks. In 1976, it got a new name. Visa.
+show: The network was / **shared** by many banks. / In 1976: / !!Visa.!!
+
+== paper right
+say: That one choice explains everything. Visa became the road. The banks became the drivers.
+show: Visa became / the *road.* / The banks became / the [drivers.]
+@img highway atw=3
+
+
+== black center
+say: Visa doesn't compete with the banks. It works for them. And every bank that joins makes the road busier.
+show: Visa doesn't *compete* / with the banks. / Every bank that joins / makes the road [busier.]
+
+== black left
+say: The banks take the risk and earn the interest. Visa collects a small toll on every trip.
+show: The banks take / the **risk.** / Visa collects / a *toll.*
+@img coins atw=5
+
+== white center
+say: So far, it sounds like shoppers get a free ride. But do they? Here's the catch.
+show: Shoppers get a / *free ride?* / Here's / !!the catch.!!
+
+== paper left
+chapter: Who really pays
+say: Remember, the shop pays the fee. But the shop doesn't just eat that cost.
+show: The shop pays / the fee. / But it doesn't / just [eat it.]
+@photo store atw=1
+
+== black center
+say: Card fees are a business cost, like rent or electricity. And costs end up in prices.
+show: Card fees are a cost, / like **rent.** / Costs end up / in *prices.*
+
+== white left
+say: In most shops, a sandwich costs the same whether you pay with cash or a card.
+show: Most shops charge / the **same price** / for cash / or *card.*
+@img pizza atw=2
+
+
+== black left
+say: Some shops do add a small surcharge for cards, or give a discount for cash. That's the fee, showing up in plain sight.
+show: A card **surcharge,** / or a cash *discount?* / That's the fee / [in plain sight.]
+@img cash atw=3
+
+== paper right
+say: So the price is a little higher for everyone. Even people who pay with cash.
+show: A little higher / for *everyone.* / Even people / who [pay cash.]
+@img cash atw=4
+
+== black left
+say: And fancy reward cards often cost shops more to accept. Those points have to be paid for by someone.
+show: Fancy **reward cards** / cost shops / more. / Someone pays for [those points.]
+@img trophy atw=1
+
+== white center
+say: To be fair, cards bring a lot of value too. They're fast, safe, and work almost anywhere.
+show: To be fair, / cards are *fast,* / safe, and work / !!almost anywhere.!!
+
+== paper left
+say: Shops also accept cards because people tend to buy more when they don't have to count cash.
+show: People tend to / **buy more** / when they don't / count *cash.*
+@img bag atw=1
+
+== black center
+say: So it's a trade. Everyone pays a little, and the system runs smoothly. And Visa sits in the middle of all of it.
+show: Everyone pays / a little. / And Visa sits / in the [middle.]
+
+== white right
+say: But there's one more player we haven't talked about. The one that can really cost you money.
+show: One more player / can really / !!cost you!! / *money.*
+@img piggy atw=2
+
+== paper left
+chapter: Quick recap
+say: Let's do a quick recap.
+show: Let's do a / quick !!recap.!!
+@img hourglass atw=2
+
+== black left
+say: Visa doesn't lend money, issue cards, or charge you interest.
+show: No *lending.* / No cards. / No [interest.]
+@img padlock atw=0
+
+== white left
+say: Shops pay a fee of a bit over two percent. Most of it goes to the banks.
+show: Shops pay a / bit over **2%.** / Most goes / to the *banks.*
+@img bank atw=3
+
+== paper center
+say: Visa keeps a tiny slice, about twenty two cents per hundred dollars. But on sixteen trillion dollars, that's huge.
+show: Visa's slice: / about **22 cents** / per $100. / On $16 trillion: / !!huge.!!
+
+== black right
+say: And because it takes almost no risk, it keeps about half its revenue as profit. Just like a toll road.
+show: Almost **no risk.** / About half / is profit. / A [toll road.]
+@photo tollbooth atw=6
+
+== white left
+chapter: The money lesson
+say: So what's the money lesson?
+show: So what's the / !!money lesson?!!
+@img key atw=3
+
+== paper left
+say: Lesson one. The card itself doesn't cost you much. The interest does.
+show: The card isn't / the **cost.** / The / [interest] / is.
+@img coins atw=3
+
+
+== white right
+say: On average, Visa makes about fifteen cents when you tap. Your bank can make far more if you don't pay your bill on time.
+show: Visa: about **15 cents.** / Your bank: / far more / if you [pay late.]
+@img bank atw=4
+
+== black center
+say: The interest comes from your bank, not Visa. And on credit cards, it's often more than twenty percent a year.
+show: Interest comes / from *your bank.* / Often more than / #20%# / a year.
+
+== white left
+say: So if you carry a balance, a fifteen cent toll turns into a huge bill.
+show: Carry a balance, / and a *tiny toll* / becomes a / !!huge bill.!!
+@img moneybag atw=5
+
+== paper right
+say: The fix is simple. Pay the full balance every month, and the card becomes almost free to use.
+show: Pay the **full balance** / every month. / Then it's / almost [free.]
+@img piggy atw=1
+
+
+== white center
+say: Set up an automatic payment for the full amount, so you never forget.
+show: Set up an / !!automatic payment!! / for the *full amount.*
+
+== black left
+say: Lesson two. Rewards aren't really free. They're partly paid for by higher prices.
+show: Rewards aren't / really *free.* / They're paid by / [higher prices.]
+@img trophy atw=1
+
+== white center
+say: So if you pay in full, using rewards is smart. If you don't, the interest wipes them out.
+show: Pay in full? / Rewards are **smart.** / If not, / interest *wipes them out.*
+
+== paper left
+say: Lesson three is the big one. Look for the toll roads in your own life.
+show: Look for the / !!toll roads!! / in your / own *life.*
+@img highway atw=1
+
+== black left
+say: Small fees that happen again and again add up. Bank fees, late fees, subscriptions you forgot.
+show: Small fees that / **repeat** / add up. / Late fees. *Forgotten* [subscriptions.]
+@img hourglass atw=2
+
+
+== paper right
+say: Five dollars a month doesn't feel like much. But that's sixty dollars a year, for something you may not even use.
+show: {$5} a month / feels small. / But that's / !!$60!! / a *year.*
+@img piggy atw=4
+
+== white left
+say: Visa got rich from tiny fees. Don't let tiny fees get rich from you.
+show: Visa got rich / from **tiny fees.** / Don't let them / get rich [from you.]
+@img plant atw=2
+
+
+== black center
+say: Find them, cancel the ones you don't need, and keep those tolls in your own pocket.
+show: Find them. / **Cancel** them. / Keep the tolls / in [your pocket.]
+
+== paper center
+say: Subscribe for a new money story every day.
+show: Subscribe for a new / *money story* / !!every day.!!
+@follow
