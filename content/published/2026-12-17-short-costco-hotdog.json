@@ -1,0 +1,353 @@
+{
+  "youtube": {
+    "title": "Why Costco's Hot Dog Is Still $1.50 🌭",
+    "tags": [
+      "costco",
+      "costco hot dog",
+      "costco business model",
+      "how costco makes money",
+      "costco membership",
+      "loss leader",
+      "business explained",
+      "money explained",
+      "business facts",
+      "retail strategy",
+      "inflation",
+      "shorts"
+    ],
+    "description": "Costco's hot dog and soda combo has cost $1.50 since 1985, even though inflation says it should cost over $4 today.\n\nThe reason: the hot dog isn't how Costco makes money. A huge part of Costco's profit comes from membership fees, and about 9 out of 10 members renew every year. The cheap hot dog makes the whole store feel like a great deal, so people keep coming back and keep paying.\n\n#shorts #costco #business #money #businessexplained"
+  },
+  "images": {
+    "hotdog": {
+      "prompt": "hot dog in a bun with mustard, professional food product photo",
+      "seed": 31
+    },
+    "cart": {
+      "prompt": "empty metal shopping cart, product photo, three quarter view",
+      "seed": 7
+    },
+    "cash": {
+      "prompt": "thick stack of US hundred dollar bills with paper band, product photo",
+      "seed": 4
+    }
+  },
+  "scenes": [
+    {
+      "bg": "paper",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "hotdog",
+          "x": 540,
+          "y": 1350,
+          "w": 700,
+          "rot": 4,
+          "atw": "start"
+        }
+      ],
+      "say": "This hot dog has cost $1.50 since 1985.",
+      "lines": [
+        [
+          "This|s",
+          "hot|s",
+          "dog|s"
+        ],
+        [
+          "has|s",
+          "cost|s"
+        ],
+        [
+          "$1.50|x"
+        ],
+        [
+          "since|s",
+          "1985.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "top",
+      "els": [
+        {
+          "type": "bars",
+          "x": 540,
+          "y": 1300,
+          "h": 520,
+          "items": [
+            {
+              "label": "Costco",
+              "value": 1.5,
+              "label_value": "$1.50"
+            },
+            {
+              "label": "Inflation",
+              "value": 4.46,
+              "label_value": "$4.46",
+              "hi": true
+            }
+          ],
+          "atw": 4
+        }
+      ],
+      "say": "With inflation, it should cost over four dollars today.",
+      "lines": [
+        [
+          "With|s",
+          "inflation,|i"
+        ],
+        [
+          "it|s",
+          "should|s",
+          "cost|s"
+        ],
+        [
+          "$4+|c"
+        ],
+        [
+          "today.|b"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "pause": 0.08,
+      "say": "So why won't Costco raise the price?",
+      "lines": [
+        [
+          "So|s",
+          "why|s",
+          "won't|s"
+        ],
+        [
+          "Costco|m"
+        ],
+        [
+          "raise it?|r"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "hotdog",
+          "x": 540,
+          "y": 1380,
+          "w": 560,
+          "rot": 4,
+          "atw": 0
+        },
+        {
+          "type": "xmark",
+          "x": 540,
+          "y": 1380,
+          "w": 448,
+          "atw": 4
+        }
+      ],
+      "say": "Because the hot dog isn't the product. You are.",
+      "lines": [
+        [
+          "Because|s",
+          "the|s",
+          "hot|s",
+          "dog|s"
+        ],
+        [
+          "isn't|i"
+        ],
+        [
+          "the|s",
+          "product.|s"
+        ],
+        [
+          "You|x"
+        ],
+        [
+          "are.|b"
+        ]
+      ]
+    },
+    {
+      "bg": "red",
+      "pos": "center",
+      "els": [],
+      "say": "Costco makes a huge part of its profit from membership fees.",
+      "lines": [
+        [
+          "Costco|s",
+          "makes|s"
+        ],
+        [
+          "a|s",
+          "huge|b",
+          "part|s"
+        ],
+        [
+          "of|s",
+          "its|s",
+          "profit|s",
+          "from|s"
+        ],
+        [
+          "membership fees.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "cart",
+          "x": 540,
+          "y": 1400,
+          "w": 480,
+          "rot": 4,
+          "atw": 5
+        }
+      ],
+      "say": "Sixty five dollars a year. And about nine out of ten members renew.",
+      "lines": [
+        [
+          "$65|x"
+        ],
+        [
+          "a|s",
+          "year.|s"
+        ],
+        [
+          "And|s",
+          "about|s"
+        ],
+        [
+          "9 in 10|c"
+        ],
+        [
+          "members|s",
+          "renew.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "hotdog",
+          "x": 540,
+          "y": 1380,
+          "w": 520,
+          "rot": 4,
+          "atw": 8
+        }
+      ],
+      "say": "The cheap hot dog makes you feel like everything is a deal.",
+      "lines": [
+        [
+          "The|s",
+          "cheap|s",
+          "hot|s",
+          "dog|s"
+        ],
+        [
+          "makes|s",
+          "you|s",
+          "feel|i"
+        ],
+        [
+          "like|s",
+          "everything|s"
+        ],
+        [
+          "is|s",
+          "a|s",
+          "deal.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "cash",
+          "x": 540,
+          "y": 1400,
+          "w": 520,
+          "rot": 4,
+          "atw": 7
+        }
+      ],
+      "say": "So you come back, and you keep paying.",
+      "lines": [
+        [
+          "So|s",
+          "you|s"
+        ],
+        [
+          "come|b",
+          "back,|b"
+        ],
+        [
+          "and|s",
+          "you|s",
+          "keep|s"
+        ],
+        [
+          "paying.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "center",
+      "els": [
+        {
+          "type": "follow",
+          "x": 540,
+          "y": 1350,
+          "lag": 0.4,
+          "atw": 0
+        }
+      ],
+      "say": "Follow for more money secrets.",
+      "lines": [
+        [
+          "Follow|s",
+          "for|s",
+          "more|s"
+        ],
+        [
+          "money|i"
+        ],
+        [
+          "secrets.|x"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    "Costco Wholesale Corporation Annual Report (Form 10-K): membership fee revenue and renewal rates",
+    "U.S. Bureau of Labor Statistics CPI Inflation Calculator"
+  ],
+  "id": "2026-12-17-short-costco-hotdog",
+  "format": "short",
+  "publish_date": "2026-12-17",
+  "label": "Ep. 002",
+  "published": {
+    "video_id": "aM4vqUhn3lk",
+    "url": "https://youtu.be/aM4vqUhn3lk",
+    "privacy": "public",
+    "at": "2026-12-15T16:12:26+00:00"
+  }
+}

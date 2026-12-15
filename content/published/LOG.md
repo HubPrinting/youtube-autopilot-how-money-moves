@@ -1,3 +1,4 @@
 # Published videos
 
 - 2026-12-15T04:27 · short · [McDonald's Isn't a Burger Company 🍔](https://youtu.be/izH0X-b_7-g) · public
+- 2026-12-15T16:12 · short · [Why Costco's Hot Dog Is Still $1.50 🌭](https://youtu.be/aM4vqUhn3lk) · public
