@@ -28,8 +28,8 @@
    "seed": 41
   },
   "cartridge": {
-   "prompt": "single black ink cartridge, studio product photo, no text",
-   "seed": 52
+   "prompt": "small glass ink bottle full of opaque jet black ink, plain unlabeled glass, black screw cap, studio product photo",
+   "seed": 64
   },
   "inkdrop": {
    "prompt": "glossy drop of black ink splash, studio product photo",
@@ -68,15 +68,15 @@
    "seed": 5
   },
   "magnet": {
-   "prompt": "red horseshoe magnet, product photo",
+   "prompt": "small classic desk globe on a wooden stand, product photo",
    "seed": 9
   },
   "paper": {
-   "prompt": "neat stack of white printer paper, product photo",
+   "prompt": "stack of colorful school notebooks with plain covers, product photo",
    "seed": 13
   },
   "calculator": {
-   "prompt": "simple desk calculator, product photo, plain buttons",
+   "prompt": "simple black pocket calculator lying flat, top view, blank display, product photo",
    "seed": 27
   },
   "chip": {
@@ -3114,8 +3114,8 @@
    "els": [
     {
      "type": "follow",
-     "x": 1500,
-     "y": 560,
+     "x": 960,
+     "y": 900,
      "lag": 0.4,
      "atw": 0
     }

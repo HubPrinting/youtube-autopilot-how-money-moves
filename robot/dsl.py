@@ -106,7 +106,10 @@ def parse_el(text, fmt, pos, last_img):
             items.append(it)
         e.update(x=base["x"], y=base["y"], h=420 if fmt == "long" else 520, items=items)
     elif typ == "follow":
-        e.update(x=base["x"] if fmt == "long" else 540, y=base["y"] if fmt == "long" else 1350, lag=0.4)
+        if fmt == "long" and pos == "center":   # centered text fills the middle: put the button under it
+            e.update(x=960, y=900, lag=0.4)
+        else:
+            e.update(x=base["x"] if fmt == "long" else 540, y=base["y"] if fmt == "long" else 1350, lag=0.4)
     if "caption" in kv: kv["caption"] = str(kv["caption"]).replace("_", " ")
     e.update(kv)
     if typ in ("img", "photo"):

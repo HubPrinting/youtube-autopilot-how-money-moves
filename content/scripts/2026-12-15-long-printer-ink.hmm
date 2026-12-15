@@ -15,7 +15,7 @@ source: HP Inc. fiscal 2024 full-year results press release (Exhibit 99.1): Prin
 source: Randal C. Picker, "The Razors-and-Blades Myth(s)", University of Chicago Law Review, vol. 78 (2011): Gillette patents 1904 to 1921, $5 razor price
 source: CBC Radio, The Current (2017): King Camp Gillette's 1904 patent for a safety razor with disposable blades
 image printer: plain white home inkjet printer, studio product photo, no text | seed=41
-image cartridge: single black ink cartridge, studio product photo, no text | seed=52
+image cartridge: small glass ink bottle full of opaque jet black ink, plain unlabeled glass, black screw cap, studio product photo | seed=64
 image inkdrop: glossy drop of black ink splash, studio product photo | seed=17
 image razor: vintage silver double edge safety razor, studio product photo | seed=29
 image blade: single thin double edge razor blade, macro product photo | seed=33
@@ -25,9 +25,9 @@ image cash: thick stack of US hundred dollar bills with paper band, product phot
 image piggy: pink ceramic piggy bank, product photo | seed=8
 image lock: heavy brass padlock, product photo | seed=7
 image key: vintage brass key, macro product photo | seed=5
-image magnet: red horseshoe magnet, product photo | seed=9
-image paper: neat stack of white printer paper, product photo | seed=13
-image calculator: simple desk calculator, product photo, plain buttons | seed=27
+image magnet: small classic desk globe on a wooden stand, product photo | seed=9
+image paper: stack of colorful school notebooks with plain covers, product photo | seed=13
+image calculator: simple black pocket calculator lying flat, top view, blank display, product photo | seed=27
 image chip: small gold microchip, macro product photo | seed=31
 image coffeepods: three small plastic coffee capsules, product photo, no text | seed=44
 image toothbrush: electric toothbrush with spare brush head, product photo | seed=21
