@@ -46,7 +46,7 @@ def upload(video: Path, spec: dict, chan: dict, thumb: Path = None):
                     "categoryId": chan.get("category_id", "27"), "defaultLanguage": chan.get("default_language", "en"),
                     "defaultAudioLanguage": chan.get("default_language", "en")},
         "status": {"privacyStatus": chan.get("privacy", "public"), "selfDeclaredMadeForKids": chan.get("made_for_kids", False),
-                   "embeddable": True, "containsSyntheticMedia": chan.get("ai_disclosure", True)},
+                   "embeddable": True, "containsSyntheticMedia": chan.get("ai_disclosure", False)},
     }
     size = video.stat().st_size
     r = requests.post(UPLOAD_URL, params={"uploadType": "resumable", "part": "snippet,status"},
@@ -93,6 +93,7 @@ def check(vid, spec=None, chan=None, tok=None):
     print(f"[check] title: {sn.get('title')}", flush=True)
     print(f"[check] tags stored ({len(sn.get('tags', []))}): {', '.join(sn.get('tags', [])) or 'NONE'}", flush=True)
     print("[check] description starts: " + sn.get("description", "")[:160].replace("\n", " / "), flush=True)
+    sync_settings(v, chan or {}, h)
     if not spec:
         return
     want_tags = spec["youtube"].get("tags", [])[:30]
@@ -100,7 +101,7 @@ def check(vid, spec=None, chan=None, tok=None):
     if sn.get("tags") and sn.get("description", "").strip():
         return
     body = {"id": vid, "snippet": {"title": sn["title"], "categoryId": sn["categoryId"],
-                                   "description": sn.get("description") or want_desc, "tags": sn.get("tags") or want_tags,
+                                   "description": (sn.get("description") or want_desc).replace(OLD_AI_LINE, ""), "tags": sn.get("tags") or want_tags,
                                    "defaultLanguage": sn.get("defaultLanguage", "en"),
                                    "defaultAudioLanguage": sn.get("defaultAudioLanguage", "en")}}
     u = requests.put(VIDEOS_URL, params={"part": "snippet"}, json=body, headers=h, timeout=60)
@@ -108,6 +109,31 @@ def check(vid, spec=None, chan=None, tok=None):
         print(f"[check] fixed: tags now {len(u.json()['snippet'].get('tags', []))}, description {len(u.json()['snippet'].get('description', ''))} chars", flush=True)
     else:
         print(f"[check] could not fix tags/description ({u.status_code}): {u.text[:300]}", flush=True)
+
+
+OLD_AI_LINE = "Visuals and narration are AI-assisted. "
+
+
+def sync_settings(v, chan, h):
+    """Make an already published video follow channel.json: the AI label setting and the footer text."""
+    sn, st = v["snippet"], v["status"]
+    want_ai = bool(chan.get("ai_disclosure", False))
+    desc = sn.get("description", "")
+    new_desc = desc.replace(OLD_AI_LINE, "")
+    if st.get("containsSyntheticMedia", False) == want_ai and new_desc == desc:
+        print(f"[check] AI label = {want_ai}, description footer up to date", flush=True)
+        return
+    keep = ("privacyStatus", "publishAt", "license", "embeddable", "publicStatsViewable", "selfDeclaredMadeForKids")
+    status = {k: st[k] for k in keep if k in st}
+    status["containsSyntheticMedia"] = want_ai
+    snippet = {k: sn[k] for k in ("title", "categoryId", "tags", "defaultLanguage", "defaultAudioLanguage") if k in sn}
+    snippet["description"] = new_desc
+    u = requests.put(VIDEOS_URL, params={"part": "snippet,status"}, json={"id": v["id"], "snippet": snippet, "status": status},
+                     headers=h, timeout=60)
+    if u.status_code == 200:
+        print(f"[check] updated: AI label = {u.json()['status'].get('containsSyntheticMedia')}, footer line removed: {new_desc != desc}", flush=True)
+    else:
+        print(f"[check] could not update AI label/description ({u.status_code}): {u.text[:300]}", flush=True)
 
 
 def whoami():

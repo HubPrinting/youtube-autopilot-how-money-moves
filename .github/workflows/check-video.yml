@@ -1,6 +1,6 @@
 name: Check video tags
 
-# Edit .github/check-video (one line: VIDEO_ID [content/published/<spec>.json]) to read back
+# Edit .github/check-video (one line per video: VIDEO_ID [content/published/<spec>.json]) to read back
 # what YouTube stored for a video. With a spec, missing tags/description are written again.
 on:
   push:
@@ -21,4 +21,5 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: python robot/upload.py --check $(head -n1 .github/check-video)
+        run: |
+          grep -v '^\s*$' .github/check-video | while read -r line; do python robot/upload.py --check $line; done

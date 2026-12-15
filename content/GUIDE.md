@@ -110,3 +110,12 @@ Display words should follow the spoken words in the same order: the robot syncs 
 - **Title:** under 60 characters. Lead with the subject + the surprise: "Why Costco's Hot Dog Is Still $1.50". Use at most one emoji, and only in Shorts.
 - **Description:** start with the most searchable sentence, then explain the idea in 2–4 plain sentences, then add hashtags. Shorts start the hashtags with `#shorts`.
 - **Tags:** the company name, the "how X makes money" phrase, the business model, and broad terms ("business explained", "money facts").
+
+## No AI label: keep the content in YouTube's "no disclosure needed" zone
+The channel does not turn on YouTube's "altered or synthetic content" label (`ai_disclosure: false`).
+That is allowed only while every video stays clearly non-realistic or plain explanation:
+- Cutout stickers, kinetic text, charts and simple objects are fine.
+- `photo` images must be generic objects or places (a burger, a warehouse shelf, a city street). Never a realistic
+  picture of a real, named person, a real event, or a specific real place, and never a fake "news photo".
+- Never imitate a real person's voice or face.
+If a script needs one of those, leave it out of the visuals.
