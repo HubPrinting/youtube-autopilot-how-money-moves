@@ -1,0 +1,2504 @@
+{
+ "youtube": {
+  "title": "How Starbucks Became a Bank (Without Being One)",
+  "tags": [
+   "starbucks",
+   "how starbucks makes money",
+   "starbucks business model",
+   "starbucks gift card",
+   "starbucks card balance",
+   "starbucks rewards",
+   "gift card breakage",
+   "prepaid cards",
+   "customer float",
+   "loyalty programs",
+   "hidden business models",
+   "business explained",
+   "how companies make money",
+   "money explained",
+   "business case study",
+   "gift cards",
+   "money lesson"
+  ],
+  "description": "Starbucks sells coffee, but it also quietly holds well over a billion dollars of its customers' money. In this video we explain how prepaid Starbucks cards and the Starbucks app turned a coffee chain into something that works a lot like a bank.\n\nYou'll learn what \"float\" means, why Starbucks counts your card balance as money it owes you, how about 200 million dollars a year in forgotten card money turns into revenue (called \"breakage\"), and why the rewards app keeps people coming back. We finish with a simple money lesson about gift cards and prepaid balances.\n\n#starbucks #business #money #businessexplained #giftcards"
+ },
+ "images": {
+  "cup": {
+   "prompt": "plain white paper coffee cup with brown sleeve and lid, no logo, studio product photo",
+   "seed": 61
+  },
+  "beans": {
+   "prompt": "pile of roasted coffee beans, product photo",
+   "seed": 15
+  },
+  "croissant": {
+   "prompt": "golden butter croissant, food product photo",
+   "seed": 26
+  },
+  "cash": {
+   "prompt": "thick stack of US hundred dollar bills with paper band, product photo",
+   "seed": 4
+  },
+  "coins": {
+   "prompt": "small pile of shiny gold coins, product photo",
+   "seed": 22
+  },
+  "piggy": {
+   "prompt": "pink ceramic piggy bank, product photo",
+   "seed": 8
+  },
+  "vault": {
+   "prompt": "heavy round steel bank vault door, product photo",
+   "seed": 37
+  },
+  "safe": {
+   "prompt": "small black metal safe with dial, product photo",
+   "seed": 42
+  },
+  "bank": {
+   "prompt": "classic stone bank building with columns, architectural model, product photo",
+   "seed": 14
+  },
+  "giftbox": {
+   "prompt": "small wrapped gift box with green ribbon, product photo",
+   "seed": 33
+  },
+  "envelope": {
+   "prompt": "plain kraft paper envelope, product photo",
+   "seed": 10
+  },
+  "hourglass": {
+   "prompt": "wooden hourglass with sand, product photo",
+   "seed": 18
+  },
+  "star": {
+   "prompt": "shiny gold star trophy, product photo",
+   "seed": 9
+  },
+  "moneybag": {
+   "prompt": "brown canvas money bag tied with rope, product photo",
+   "seed": 28
+  },
+  "leak": {
+   "prompt": "glass jar of coins with a small crack, product photo",
+   "seed": 47
+  },
+  "key": {
+   "prompt": "vintage brass key, macro product photo",
+   "seed": 5
+  },
+  "scale": {
+   "prompt": "old brass balance scale, product photo",
+   "seed": 36
+  },
+  "drawer": {
+   "prompt": "small wooden desk drawer slightly open, product photo",
+   "seed": 52
+  },
+  "wallet": {
+   "prompt": "brown leather wallet, product photo",
+   "seed": 3
+  },
+  "cafe": {
+   "prompt": "empty cozy coffee shop interior with wooden tables, morning light, photograph",
+   "seed": 12,
+   "cutout": false,
+   "wide": true
+  },
+  "street": {
+   "prompt": "empty city street corner with a small coffee shop at morning, photograph",
+   "seed": 27,
+   "cutout": false,
+   "wide": true
+  },
+  "bankhall": {
+   "prompt": "empty grand old bank hall with marble floor, photograph",
+   "seed": 31,
+   "cutout": false,
+   "wide": true
+  }
+ },
+ "scenes": [
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cup",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": "start"
+    }
+   ],
+   "chapter": "Intro",
+   "say": "Starbucks sells coffee in about forty thousand stores around the world.",
+   "lines": [
+    [
+     "Starbucks|s",
+     "sells|s",
+     "coffee|s"
+    ],
+    [
+     "in|s",
+     "about|s"
+    ],
+    [
+     "40,000|counter"
+    ],
+    [
+     "stores.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "But one of its smartest money moves has nothing to do with coffee.",
+   "lines": [
+    [
+     "But|s",
+     "its|s",
+     "smartest|s"
+    ],
+    [
+     "money|s",
+     "move|s"
+    ],
+    [
+     "has|s",
+     "nothing|r"
+    ],
+    [
+     "to|s",
+     "do|s",
+     "with|s",
+     "coffee.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "Right now, Starbucks is holding well over a billion dollars of its customers' money.",
+   "lines": [
+    [
+     "Starbucks|s",
+     "is|s",
+     "holding|s"
+    ],
+    [
+     "$1|x",
+     "billion+|x"
+    ],
+    [
+     "of|s",
+     "your|i",
+     "money.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "cup",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Money people handed over before they ordered a single drink.",
+   "lines": [
+    [
+     "Money|s",
+     "people|s"
+    ],
+    [
+     "handed|s",
+     "over|s"
+    ],
+    [
+     "before|b"
+    ],
+    [
+     "they|s",
+     "ordered.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "It pays no interest on that money. And some of it is never spent at all.",
+   "lines": [
+    [
+     "It|s",
+     "pays|s"
+    ],
+    [
+     "no interest.|r"
+    ],
+    [
+     "And|s",
+     "some|s",
+     "of|s",
+     "it|s"
+    ],
+    [
+     "is|s",
+     "never|i",
+     "spent.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "bank",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "In a way, Starbucks works a lot like a bank.",
+   "lines": [
+    [
+     "In|s",
+     "a|s",
+     "way,|s"
+    ],
+    [
+     "Starbucks|s",
+     "works|s"
+    ],
+    [
+     "like|s",
+     "a|s"
+    ],
+    [
+     "bank.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "In this video, you'll see how it works, how much money it really is, and what it means for your wallet.",
+   "lines": [
+    [
+     "How|s",
+     "it|s",
+     "works,|b"
+    ],
+    [
+     "how|s",
+     "much|s",
+     "money|s"
+    ],
+    [
+     "it|s",
+     "really|i",
+     "is,|s"
+    ],
+    [
+     "and|s",
+     "what|s",
+     "it|s",
+     "means|s",
+     "for you.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "giftbox",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "chapter": "The card in your pocket",
+   "say": "Let's start with something simple. A Starbucks card.",
+   "lines": [
+    [
+     "Let's|s",
+     "start|s"
+    ],
+    [
+     "with|s",
+     "something|s"
+    ],
+    [
+     "simple.|b"
+    ],
+    [
+     "A|s",
+     "Starbucks|s",
+     "card.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "wallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "You load money onto it, maybe twenty or fifty dollars. Or you load it into the app.",
+   "lines": [
+    [
+     "You|s",
+     "load|s",
+     "money|s"
+    ],
+    [
+     "onto|s",
+     "it.|s"
+    ],
+    [
+     "$20|c"
+    ],
+    [
+     "or|s",
+     "$50.|c"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "cup",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "Then you spend it, a coffee at a time.",
+   "lines": [
+    [
+     "Then|s",
+     "you|s",
+     "spend|s",
+     "it,|s"
+    ],
+    [
+     "a|s",
+     "coffee|i"
+    ],
+    [
+     "at|s",
+     "a|s"
+    ],
+    [
+     "time.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Feels normal, right? But think about it from the company's side.",
+   "lines": [
+    [
+     "Feels|s",
+     "normal,|i"
+    ],
+    [
+     "right?|s"
+    ],
+    [
+     "But|s",
+     "think|s",
+     "like|s"
+    ],
+    [
+     "the company.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "hourglass",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "You gave Starbucks the money today. But you get the coffee next week, or next month.",
+   "lines": [
+    [
+     "You|s",
+     "pay|s"
+    ],
+    [
+     "today.|b"
+    ],
+    [
+     "You|s",
+     "get|s",
+     "the|s",
+     "coffee|s"
+    ],
+    [
+     "next|i",
+     "month.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "safe",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "In the meantime, that money sits with Starbucks.",
+   "lines": [
+    [
+     "In|s",
+     "the|s",
+     "meantime,|s"
+    ],
+    [
+     "that|s",
+     "money|s",
+     "sits|s"
+    ],
+    [
+     "with|s",
+     "Starbucks.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "scale",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "Starbucks can't count it as a sale yet. On its books, it's money it still owes you.",
+   "lines": [
+    [
+     "It's|s",
+     "not|s",
+     "a|s",
+     "sale|i",
+     "yet.|s"
+    ],
+    [
+     "It's|s",
+     "money|s"
+    ],
+    [
+     "Starbucks|s"
+    ],
+    [
+     "still owes you.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Accountants call it deferred revenue. Deferred just means later.",
+   "lines": [
+    [
+     "Accountants|s",
+     "call|s",
+     "it|s"
+    ],
+    [
+     "deferred|b",
+     "revenue.|s"
+    ],
+    [
+     "Deferred|s",
+     "means|s"
+    ],
+    [
+     "later.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "moneybag",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "And that money isn't small. At the end of its 2024 fiscal year, Starbucks held about one point seven billion dollars on cards and rewards.",
+   "lines": [
+    [
+     "At|s",
+     "the|s",
+     "end|s",
+     "of|s",
+     "2024:|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$1.7 billion|counter"
+    ],
+    [
+     "on|s",
+     "cards|s",
+     "and|s",
+     "rewards.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    },
+    {
+     "type": "arrow",
+     "x": 1400,
+     "y": 840,
+     "w": 300,
+     "h": 140,
+     "dir": "up",
+     "atw": 4
+    }
+   ],
+   "say": "A year later, it was even higher. About one point seven five billion.",
+   "lines": [
+    [
+     "A|s",
+     "year|s",
+     "later,|s"
+    ],
+    [
+     "even|s",
+     "higher.|b"
+    ],
+    [
+     "About|s"
+    ],
+    [
+     "$1.75 billion.|c"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "And that's just what's sitting there at one moment. The amount flowing through is far bigger.",
+   "lines": [
+    [
+     "That's|s",
+     "just|s",
+     "what's|s"
+    ],
+    [
+     "sitting|i",
+     "there.|i"
+    ],
+    [
+     "The|s",
+     "flow|s",
+     "is|s"
+    ],
+    [
+     "far bigger.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "In its 2025 fiscal year, customers added about fifteen billion dollars to Starbucks cards and rewards.",
+   "lines": [
+    [
+     "In|s",
+     "one|s",
+     "year,|s"
+    ],
+    [
+     "customers|s",
+     "added|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$15|x",
+     "billion.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "But wait. Why does it matter who holds the money for a few weeks? That's where the bank part comes in.",
+   "lines": [
+    [
+     "Why|s",
+     "does|s",
+     "it|s",
+     "matter|s"
+    ],
+    [
+     "who|s",
+     "holds|i",
+     "the|s",
+     "money?|s"
+    ],
+    [
+     "Here|s",
+     "comes|s",
+     "the|s"
+    ],
+    [
+     "bank part.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "bankhall",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "chapter": "Free money",
+   "say": "Think about how a bank works.",
+   "lines": [
+    [
+     "Think|s",
+     "about|s"
+    ],
+    [
+     "how|s",
+     "a|s"
+    ],
+    [
+     "bank|x"
+    ],
+    [
+     "works.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "bank",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "You give the bank your money. The bank pays you a little interest for it.",
+   "lines": [
+    [
+     "You|s",
+     "give|s",
+     "the|s",
+     "bank|s"
+    ],
+    [
+     "your|s",
+     "money.|s"
+    ],
+    [
+     "The|s",
+     "bank|s",
+     "pays|s",
+     "you|s"
+    ],
+    [
+     "interest.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "key",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "Interest is like rent. It's what someone pays to use your money for a while.",
+   "lines": [
+    [
+     "Interest|s",
+     "is|s"
+    ],
+    [
+     "like|s",
+     "rent|x"
+    ],
+    [
+     "for|s",
+     "using|s"
+    ],
+    [
+     "your|s",
+     "money.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Now look at Starbucks. You give it your money, and it pays you zero interest.",
+   "lines": [
+    [
+     "Starbucks|s",
+     "pays|s",
+     "you|s"
+    ],
+    [
+     "zero|r"
+    ],
+    [
+     "interest.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "Money that a company holds before it has to deliver anything is sometimes called float.",
+   "lines": [
+    [
+     "Money|s",
+     "a|s",
+     "company|s",
+     "holds|s"
+    ],
+    [
+     "before|b",
+     "it|s",
+     "delivers|s"
+    ],
+    [
+     "is|s",
+     "called|s"
+    ],
+    [
+     "float.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Float is like a free loan from customers. No interest. No bank. No paperwork.",
+   "lines": [
+    [
+     "A|s",
+     "free|b",
+     "loan|b"
+    ],
+    [
+     "from|s",
+     "customers.|s"
+    ],
+    [
+     "No|s",
+     "interest.|s"
+    ],
+    [
+     "No|s",
+     "bank.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "safe",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "A company can use cash like that to run its business, while it waits for you to come back and spend it.",
+   "lines": [
+    [
+     "It|s",
+     "can|s",
+     "use|s",
+     "that|s",
+     "cash|s"
+    ],
+    [
+     "to|s",
+     "run|s",
+     "the|s",
+     "business|i"
+    ],
+    [
+     "while|s",
+     "it|s",
+     "waits|s"
+    ],
+    [
+     "for you.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "cup",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "And every customer with a balance has a reason to come back.",
+   "lines": [
+    [
+     "Every|s",
+     "balance|s"
+    ],
+    [
+     "is|s",
+     "a|s",
+     "reason|s"
+    ],
+    [
+     "to|s",
+     "come back.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "But here's the part almost nobody thinks about. What happens to the money people forget?",
+   "lines": [
+    [
+     "What|s",
+     "happens|s"
+    ],
+    [
+     "to|s",
+     "the|s",
+     "money|s"
+    ],
+    [
+     "people|s",
+     "forget?|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "drawer",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "chapter": "The forgotten dollars",
+   "say": "Picture the old gift card in the back of your drawer.",
+   "lines": [
+    [
+     "Picture|s",
+     "the|s",
+     "old|s"
+    ],
+    [
+     "gift|s",
+     "card|s",
+     "in|s",
+     "your|s"
+    ],
+    [
+     "drawer.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Maybe it has three dollars and twenty cents left on it. Not enough for a drink. So you never use it.",
+   "lines": [
+    [
+     "It|s",
+     "has|s"
+    ],
+    [
+     "$3.20|c"
+    ],
+    [
+     "left|s",
+     "on|s",
+     "it.|s"
+    ],
+    [
+     "So|s",
+     "you|s",
+     "never|i",
+     "use|i",
+     "it.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "piggy",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "Now multiply that by millions of people.",
+   "lines": [
+    [
+     "Now|s",
+     "multiply|s"
+    ],
+    [
+     "that|s",
+     "by|s"
+    ],
+    [
+     "millions|x"
+    ],
+    [
+     "of|s",
+     "people.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Starbucks says that, based on its history, some card money will simply never be spent.",
+   "lines": [
+    [
+     "Some|s",
+     "card|s",
+     "money|s"
+    ],
+    [
+     "will|s",
+     "never|i"
+    ],
+    [
+     "be|s",
+     "spent.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "leak",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 6
+    }
+   ],
+   "say": "So it slowly counts that money as revenue. The name for this is breakage.",
+   "lines": [
+    [
+     "It|s",
+     "counts|s",
+     "it|s"
+    ],
+    [
+     "as|s",
+     "revenue.|i"
+    ],
+    [
+     "The|s",
+     "name|s",
+     "is|s"
+    ],
+    [
+     "breakage.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "moneybag",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "In its 2024 fiscal year, Starbucks recorded about two hundred million dollars of breakage.",
+   "lines": [
+    [
+     "In|s",
+     "one|s",
+     "year:|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$200 million|counter"
+    ],
+    [
+     "in|s",
+     "breakage.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "That's money for coffee nobody ever drank.",
+   "lines": [
+    [
+     "Money|s",
+     "for|s",
+     "coffee|s"
+    ],
+    [
+     "nobody|x"
+    ],
+    [
+     "ever|s",
+     "drank.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "hourglass",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "To be fair, Starbucks says most card money gets used within a year. And in the U.S., its cards don't expire or charge fees.",
+   "lines": [
+    [
+     "Most|s",
+     "card|s",
+     "money|s",
+     "is|s"
+    ],
+    [
+     "used|s",
+     "within|s",
+     "a|s",
+     "year.|b"
+    ],
+    [
+     "U.S.|s",
+     "cards|s",
+     "don't|s"
+    ],
+    [
+     "expire.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "But even a small share of a huge number is still a big number.",
+   "lines": [
+    [
+     "A|s",
+     "small|s",
+     "share|s"
+    ],
+    [
+     "of|s",
+     "a|s",
+     "huge|b",
+     "number|s"
+    ],
+    [
+     "is|s",
+     "still|s",
+     "a|s"
+    ],
+    [
+     "big number.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "And the gift card is only the start. The real machine is the app.",
+   "lines": [
+    [
+     "The|s",
+     "gift|s",
+     "card|s",
+     "is|s"
+    ],
+    [
+     "only|s",
+     "the|s",
+     "start.|i"
+    ],
+    [
+     "The|s",
+     "real|s",
+     "machine:|s"
+    ],
+    [
+     "the|x",
+     "app.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "star",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "chapter": "The rewards machine",
+   "say": "Starbucks Rewards lets you earn stars every time you buy something.",
+   "lines": [
+    [
+     "Starbucks|s",
+     "Rewards:|s"
+    ],
+    [
+     "earn|s",
+     "stars|b"
+    ],
+    [
+     "every|s",
+     "time|s"
+    ],
+    [
+     "you|s",
+     "buy.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "croissant",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "Collect enough stars, and you get a free drink or a snack.",
+   "lines": [
+    [
+     "Collect|s",
+     "enough|s"
+    ],
+    [
+     "stars,|s"
+    ],
+    [
+     "get|s",
+     "a|s",
+     "free|s"
+    ],
+    [
+     "drink.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "star",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "In the U.S., about thirty four million people used Starbucks Rewards at least once in a three month period.",
+   "lines": [
+    [
+     "About|s"
+    ],
+    [
+     "34 million|counter"
+    ],
+    [
+     "active|s",
+     "members|i"
+    ],
+    [
+     "in|s",
+     "the|s",
+     "U.S.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Many of them pay through the app, using money they've already loaded.",
+   "lines": [
+    [
+     "They|s",
+     "pay|s",
+     "with|s"
+    ],
+    [
+     "money|s",
+     "they've|s"
+    ],
+    [
+     "already|x",
+     "loaded.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "wallet",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "That's important. When the money is already loaded, spending it doesn't feel like spending.",
+   "lines": [
+    [
+     "When|s",
+     "it's|s",
+     "already|s"
+    ],
+    [
+     "loaded,|s"
+    ],
+    [
+     "spending|s",
+     "doesn't|s"
+    ],
+    [
+     "feel|i",
+     "like|s",
+     "spending.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "You don't open your wallet. You don't count bills. You just tap and walk away.",
+   "lines": [
+    [
+     "No|s",
+     "wallet.|s"
+    ],
+    [
+     "No|s",
+     "bills.|s"
+    ],
+    [
+     "Just|s",
+     "tap|i"
+    ],
+    [
+     "and|s",
+     "go.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "croissant",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "That makes it easier to add a pastry, or pick a bigger size.",
+   "lines": [
+    [
+     "Easier|s",
+     "to|s",
+     "add|s"
+    ],
+    [
+     "a|s",
+     "pastry,|b"
+    ],
+    [
+     "or|s",
+     "pick|s",
+     "a|s"
+    ],
+    [
+     "bigger|x",
+     "size.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 6
+    }
+   ],
+   "say": "And when the balance runs low, a lot of people top it back up. Often with a round number like twenty five dollars.",
+   "lines": [
+    [
+     "Balance|s",
+     "low?|s"
+    ],
+    [
+     "Top|s",
+     "it|s",
+     "back|s",
+     "up.|s"
+    ],
+    [
+     "Often|s",
+     "a|s"
+    ],
+    [
+     "round|s",
+     "$25.|c"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Round numbers almost always leave a little money behind. And that keeps you coming back.",
+   "lines": [
+    [
+     "Round|s",
+     "numbers|s",
+     "leave|s"
+    ],
+    [
+     "a|s",
+     "little|s",
+     "money|s"
+    ],
+    [
+     "behind.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "star",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "Stars work the same way. Once you're halfway to a free drink, it feels silly to buy coffee anywhere else.",
+   "lines": [
+    [
+     "Halfway|s",
+     "to|s",
+     "a|s"
+    ],
+    [
+     "free|s",
+     "drink?|s"
+    ],
+    [
+     "Why|s",
+     "go|s"
+    ],
+    [
+     "anywhere|b",
+     "else?|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "And here's the thing. The app also tells Starbucks what you buy, when you buy it, and where.",
+   "lines": [
+    [
+     "The|s",
+     "app|s",
+     "tells|s",
+     "Starbucks|s"
+    ],
+    [
+     "what,|s",
+     "when,|i"
+    ],
+    [
+     "and|s",
+     "where.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "cafe",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "That helps it send you offers that get you back through the door.",
+   "lines": [
+    [
+     "It|s",
+     "sends|s",
+     "you|s"
+    ],
+    [
+     "offers|i"
+    ],
+    [
+     "to|s",
+     "get|s",
+     "you|s",
+     "back|s"
+    ],
+    [
+     "through|s",
+     "the|s",
+     "door.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "So is this all a sneaky trick? Not exactly. There's another side to this story.",
+   "lines": [
+    [
+     "Is|s",
+     "it|s",
+     "a|s"
+    ],
+    [
+     "sneaky trick?|r"
+    ],
+    [
+     "Not|s",
+     "exactly.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cup",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "chapter": "The other side",
+   "say": "First, the money is not free forever. Starbucks still owes you that coffee.",
+   "lines": [
+    [
+     "Starbucks|s",
+     "still|s"
+    ],
+    [
+     "owes|b",
+     "you|b"
+    ],
+    [
+     "that|s",
+     "coffee.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "That's why it shows up on its books as a debt to customers, not as profit.",
+   "lines": [
+    [
+     "It's|s",
+     "a|s"
+    ],
+    [
+     "debt|x"
+    ],
+    [
+     "to|s",
+     "customers,|s"
+    ],
+    [
+     "not|s",
+     "profit.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "giftbox",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "Second, customers get something too. Free drinks, birthday rewards, and a faster way to pay.",
+   "lines": [
+    [
+     "Customers|s",
+     "get|s"
+    ],
+    [
+     "free|s",
+     "drinks,|s"
+    ],
+    [
+     "rewards,|s"
+    ],
+    [
+     "and|s",
+     "a|s",
+     "faster|i",
+     "way to pay.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Third, Starbucks is not the only one doing this.",
+   "lines": [
+    [
+     "Starbucks|s",
+     "is|s"
+    ],
+    [
+     "not|b",
+     "the|s",
+     "only|s",
+     "one|s"
+    ],
+    [
+     "doing|s",
+     "this.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "envelope",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "Any store that sells gift cards, any app where you load money first, uses the same idea.",
+   "lines": [
+    [
+     "Any|s",
+     "store|s",
+     "with|s"
+    ],
+    [
+     "gift|b",
+     "cards,|b"
+    ],
+    [
+     "any|s",
+     "app|s",
+     "you|s"
+    ],
+    [
+     "load first.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "photo",
+     "img": "street",
+     "x": 520,
+     "y": 540,
+     "w": 735,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "Starbucks is just one of the biggest and best known examples.",
+   "lines": [
+    [
+     "Starbucks|s",
+     "is|s",
+     "just|s"
+    ],
+    [
+     "one|s",
+     "of|s",
+     "the|s"
+    ],
+    [
+     "biggest|x"
+    ],
+    [
+     "examples.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "But that brings up a question worth asking. Is your money working for you, or for someone else?",
+   "lines": [
+    [
+     "Is|s",
+     "your|s",
+     "money|s"
+    ],
+    [
+     "working|s",
+     "for|s",
+     "you,|i"
+    ],
+    [
+     "or|s",
+     "for|s",
+     "someone else?|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "chapter": "Quick recap",
+   "say": "Let's do a quick recap.",
+   "lines": [
+    [
+     "Let's|s",
+     "do|s",
+     "a|s"
+    ],
+    [
+     "quick|s",
+     "recap.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "wallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "When you load a Starbucks card or the app, you pay before you get anything.",
+   "lines": [
+    [
+     "You|s",
+     "pay|s"
+    ],
+    [
+     "before|b"
+    ],
+    [
+     "you|s",
+     "get|s"
+    ],
+    [
+     "anything.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "moneybag",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "That gives Starbucks about one point seven billion dollars of customer money at any moment.",
+   "lines": [
+    [
+     "About|s"
+    ],
+    [
+     "$1.7 billion|c"
+    ],
+    [
+     "of|s",
+     "customer|s",
+     "money|s"
+    ],
+    [
+     "at|s",
+     "any|i",
+     "moment.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "It's like a free loan. Starbucks pays no interest on it.",
+   "lines": [
+    [
+     "A|s",
+     "free|b",
+     "loan.|b"
+    ],
+    [
+     "No interest.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "leak",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "The money people forget turns into breakage. About two hundred million dollars in one year.",
+   "lines": [
+    [
+     "Forgotten|s",
+     "money|s"
+    ],
+    [
+     "becomes|s",
+     "breakage.|i"
+    ],
+    [
+     "About|s"
+    ],
+    [
+     "$200|x",
+     "million.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "And the rewards app makes spending feel easy, so people come back again and again.",
+   "lines": [
+    [
+     "The|s",
+     "app|s",
+     "makes|s"
+    ],
+    [
+     "spending|s",
+     "feel|s",
+     "easy.|i"
+    ],
+    [
+     "People|s",
+     "come|s",
+     "back|s"
+    ],
+    [
+     "again and again.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "key",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "chapter": "The money lesson",
+   "say": "So what's the money lesson?",
+   "lines": [
+    [
+     "So|s",
+     "what's|s",
+     "the|s"
+    ],
+    [
+     "money|x",
+     "lesson?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "wallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "Lesson one. A prepaid balance is your money, sitting in someone else's pocket.",
+   "lines": [
+    [
+     "A|s",
+     "prepaid|s",
+     "balance|s"
+    ],
+    [
+     "is|s",
+     "your|i",
+     "money|i"
+    ],
+    [
+     "in|s",
+     "someone|s",
+     "else's|s"
+    ],
+    [
+     "pocket.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "piggy",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "So don't load more than you'll spend soon. Small top ups beat big ones.",
+   "lines": [
+    [
+     "Don't|s",
+     "load|s"
+    ],
+    [
+     "more|b"
+    ],
+    [
+     "than|s",
+     "you'll|s"
+    ],
+    [
+     "spend|i",
+     "soon.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "drawer",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "Lesson two. Use up your gift cards. Go find the old ones in your drawer this week.",
+   "lines": [
+    [
+     "Use|s",
+     "up|s",
+     "your|s"
+    ],
+    [
+     "gift|x",
+     "cards.|x"
+    ],
+    [
+     "Check|s",
+     "the|s",
+     "drawer|i"
+    ],
+    [
+     "this|s",
+     "week.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "In the U.S., most gift card money can't expire for at least five years. But a card you forgot is still money you lost.",
+   "lines": [
+    [
+     "Most|s",
+     "U.S.|s",
+     "gift|s",
+     "card|s",
+     "money|s"
+    ],
+    [
+     "lasts|s",
+     "at|s",
+     "least|s"
+    ],
+    [
+     "5 years.|c"
+    ],
+    [
+     "But|s",
+     "forgotten|s",
+     "=|s",
+     "lost.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "star",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "Lesson three. Rewards are nice, but only if you were going to buy it anyway.",
+   "lines": [
+    [
+     "Rewards|s",
+     "are|s",
+     "nice|s"
+    ],
+    [
+     "only|b",
+     "if|s",
+     "you|s",
+     "were|s"
+    ],
+    [
+     "going|s",
+     "to|s",
+     "buy|s",
+     "it|s"
+    ],
+    [
+     "anyway.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cup",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    },
+    {
+     "type": "xmark",
+     "x": 1400,
+     "y": 540,
+     "w": 560,
+     "atw": 4
+    }
+   ],
+   "say": "A free drink is not free if it took ten extra coffees to earn it.",
+   "lines": [
+    [
+     "A|s",
+     "free|s",
+     "drink|s"
+    ],
+    [
+     "is|s",
+     "not free|r"
+    ],
+    [
+     "if|s",
+     "it|s",
+     "took|s"
+    ],
+    [
+     "10|x",
+     "extra|x",
+     "coffees.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "safe",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "And here's the big idea. Businesses love it when you pay first. So should you, but only for yourself.",
+   "lines": [
+    [
+     "Businesses|s",
+     "love|s",
+     "it|s"
+    ],
+    [
+     "when|s",
+     "you|s",
+     "pay|b",
+     "first.|b"
+    ],
+    [
+     "So|s",
+     "should|s",
+     "you:|s"
+    ],
+    [
+     "pay|s",
+     "yourself|r",
+     "first.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "piggy",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "Put your money in your own savings before you spend it. Then your money waits for you, not for a coffee chain.",
+   "lines": [
+    [
+     "Save|s",
+     "before|b"
+    ],
+    [
+     "you|s",
+     "spend.|s"
+    ],
+    [
+     "Let|s",
+     "your|s",
+     "money|s"
+    ],
+    [
+     "wait|s",
+     "for|s",
+     "you.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Because the smartest bank in town might be the one you build yourself.",
+   "lines": [
+    [
+     "The|s",
+     "smartest|s",
+     "bank|s"
+    ],
+    [
+     "might|s",
+     "be|s",
+     "the|s",
+     "one|s"
+    ],
+    [
+     "you|s",
+     "build|x",
+     "yourself.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [
+    {
+     "type": "follow",
+     "x": 1500,
+     "y": 560,
+     "lag": 0.4,
+     "atw": 0
+    }
+   ],
+   "say": "Subscribe for a new money story every day.",
+   "lines": [
+    [
+     "Subscribe|s",
+     "for|s",
+     "a|s",
+     "new|s"
+    ],
+    [
+     "money|i",
+     "story|i"
+    ],
+    [
+     "every|x",
+     "day.|x"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "Starbucks Corporation Annual Report (Form 10-K) for fiscal 2024: stored value card accounting, breakage of $187.6 million (company-operated stores) and $20.0 million (licensed stores), U.S. cards with no expiration date or service fees",
+  "Starbucks Form 10-K for fiscal 2025, Deferred Revenue note: stored value cards and loyalty program balance (about $1.72 billion at fiscal 2024 year end, about $1.75 billion at fiscal 2025 year end), about $15.2 billion of deferrals in fiscal 2025",
+  "Starbucks Q4 and full fiscal year 2024 results press release: $36.2 billion revenue, 40,199 stores, 33.8 million U.S. Starbucks Rewards 90-day active members",
+  "Consumer Financial Protection Bureau (CFPB): gift card money generally can't expire for at least five years in the U.S."
+ ],
+ "id": "2026-12-17-long-starbucks-bank",
+ "format": "long",
+ "publish_date": "2026-12-17",
+ "label": "Ep. 010",
+ "thumbnail": {
+  "bg": "black",
+  "pos": "left",
+  "lines": [
+   [
+    "Starbucks|s"
+   ],
+   [
+    "is|s",
+    "a|s"
+   ],
+   [
+    "BANK?|r"
+   ]
+  ],
+  "els": [
+   {
+    "type": "img",
+    "img": "cup",
+    "x": 1400,
+    "y": 540,
+    "w": 804,
+    "rot": -4
+   },
+   {
+    "type": "circle",
+    "x": 1400,
+    "y": 540,
+    "w": 1006,
+    "h": 724
+   }
+  ]
+ }
+}

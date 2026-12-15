@@ -1,0 +1,496 @@
+id: 2026-12-15-long-printer-ink
+format: long
+publish_date: 2026-12-15
+label: Ep. 009
+title: Why Printers Are Cheap but Ink Costs a Fortune
+tags: why is printer ink so expensive, printer ink, razor and blades model, razor and blade business model, how hp makes money, gillette, king gillette, business model explained, installed base, lock in, switching costs, hidden business models, business explained, how companies make money, money explained, total cost of ownership, money lesson
+description:
+  Why is a printer so cheap, while the ink costs a fortune? In this video we break down the "razor and blades" business model: sell the machine cheap, then make money on the refills for years.
+
+  You'll learn the real story of King Gillette and his razor (it's not what most business books say), why HP's printing business makes most of its sales from ink and supplies, and why a smaller business can earn more profit than a bigger one. We finish with a simple money lesson you can use before you buy any gadget that needs refills.
+
+  #business #money #businessexplained #printerink #moneylesson
+source: HP Inc. Annual Report (Form 10-K) for fiscal 2024: Printing net revenue (about $17.3 billion), Supplies net revenue (about $11.3 billion), segment earnings from operations for Printing and Personal Systems
+source: HP Inc. fiscal 2024 full-year results press release (Exhibit 99.1): Printing operating margin 19.0%, Personal Systems operating margin 6.1%
+source: Randal C. Picker, "The Razors-and-Blades Myth(s)", University of Chicago Law Review, vol. 78 (2011): Gillette patents 1904 to 1921, $5 razor price
+source: CBC Radio, The Current (2017): King Camp Gillette's 1904 patent for a safety razor with disposable blades
+image printer: plain white home inkjet printer, studio product photo, no text | seed=41
+image cartridge: single black ink cartridge, studio product photo, no text | seed=52
+image inkdrop: glossy drop of black ink splash, studio product photo | seed=17
+image razor: vintage silver double edge safety razor, studio product photo | seed=29
+image blade: single thin double edge razor blade, macro product photo | seed=33
+image bottlecap: shiny metal bottle cap, macro product photo | seed=12
+image coins: small pile of shiny gold coins, product photo | seed=22
+image cash: thick stack of US hundred dollar bills with paper band, product photo | seed=4
+image piggy: pink ceramic piggy bank, product photo | seed=8
+image lock: heavy brass padlock, product photo | seed=7
+image key: vintage brass key, macro product photo | seed=5
+image magnet: red horseshoe magnet, product photo | seed=9
+image paper: neat stack of white printer paper, product photo | seed=13
+image calculator: simple desk calculator, product photo, plain buttons | seed=27
+image chip: small gold microchip, macro product photo | seed=31
+image coffeepods: three small plastic coffee capsules, product photo, no text | seed=44
+image toothbrush: electric toothbrush with spare brush head, product photo | seed=21
+image controller: black video game controller, product photo | seed=16
+image scale: old brass balance scale, product photo | seed=36
+image tag: blank white price tag on a string, product photo | seed=19
+image factory: vintage black and white photograph of an empty early 1900s factory floor with old machines, film grain | seed=24 | photo | wide
+image barbershop: vintage black and white photograph of an empty old barbershop with leather chairs, film grain | seed=18 | photo | wide
+image street: vintage 1900s photograph of an empty american city street with horse carriages, black and white, film grain | seed=35 | photo | wide
+image office: bright modern empty office with a printer on a desk, photograph | seed=11 | photo | wide
+thumbnail: black left | The / [INK] / *trap* | @img cartridge | @circle
+
+== paper left
+chapter: Intro
+say: You can buy a brand new printer for less than a pair of jeans.
+show: A brand new / !!printer!! / for less than / a pair of *jeans.*
+@img printer atw=start
+
+== black center
+say: Then you buy new ink, and it costs almost as much as the printer.
+show: Then you buy / new **ink,** / and it costs almost / [as much.]
+
+== white right
+say: That isn't an accident. It's one of the oldest money tricks in business.
+show: That isn't an / *accident.* / It's one of the / {oldest} / money tricks.
+@img cartridge atw=1
+
+== paper left
+say: The printer is the bait. The ink is the business.
+show: The printer is / the **bait.** / The ink is / the !!business.!!
+@img printer atw=1 w=560
+@img inkdrop atw=5 x=1650 y=760 w=320 rot=8
+
+== black center
+say: Business schools call it the razor and blades model.
+show: Business schools / call it the / [razor and blades] / *model.*
+
+== white left
+say: And the story behind that name is not what most people think.
+show: And the story / behind that name / is **not** / what people *think.*
+@img razor atw=2
+
+== paper center
+say: In this video, you'll see how it really works, who invented it, and how to stop it from draining your wallet.
+show: How it **really** works, / who *invented* it, / and how to stop it / draining your [wallet.]
+
+== black left
+chapter: The bottle cap salesman
+say: Our story starts in the 1890s with a traveling salesman named King Gillette.
+show: Our story starts / in the *1890s* / with a salesman named / **King Gillette.**
+@photo street atw=3 caption=1890s
+
+== white left
+say: He sold bottle caps for a living.
+show: He sold / !!bottle caps!! / for a *living.*
+@img bottlecap atw=1
+
+== paper right
+say: And he noticed something about them. You use a bottle cap once, then you throw it away.
+show: You use a / bottle cap **once,** / then you / [throw it away.]
+@img bottlecap atw=3 w=520
+
+== black center
+say: So the customer always needs another one.
+show: So the customer / *always* / needs / !!another one.!!
+
+== white left
+say: Gillette wanted to invent a product like that. Something people buy again and again.
+show: Something people / buy **again** / and *again.*
+@img coins atw=3
+
+== paper left
+say: Back then, men shaved with a long straight razor.
+show: Back then, men / shaved with a / **long straight** / *razor.*
+@photo barbershop atw=4 caption=1900
+
+== black left
+say: The blade had to be sharpened all the time, and it was easy to cut yourself.
+show: The blade had to be / [sharpened] / all the time.
+
+== white left
+say: Gillette's idea was a thin, cheap blade you could throw away when it got dull.
+show: A thin, *cheap* blade / you could / !!throw away!! / when it got dull.
+@img blade atw=1
+
+== paper right
+say: Making steel that thin and that sharp was very hard. It took years of work with an engineer to get it right.
+show: Steel that thin / was *very hard.* / It took / {years} / to get it right.
+@photo factory atw=4 caption=1901
+
+== black center
+say: But in 1904, he got a patent for his safety razor with blades you throw away.
+show: In !!1904,!! / he got a / **patent** / for his *safety razor.*
+
+== white left
+say: A patent means nobody else can copy your invention for a set number of years.
+show: A patent means / **nobody else** / can *copy it* / for years.
+@img lock atw=2
+
+== paper left
+say: So, did Gillette give away the razor and charge a lot for blades?
+show: So did Gillette / give away the / [razor?]
+@img razor atw=4
+
+== black center
+say: That's the famous story. But it's not quite true.
+show: That's the *famous* / story. / But it's / !!not true.!!
+
+== white center
+chapter: The myth
+say: A law professor at the University of Chicago, Randal Picker, dug into the old records.
+show: A law professor / at the *University* / of Chicago / dug into the **old records.**
+
+== paper left
+say: He found that Gillette did the opposite.
+show: He found / Gillette did / the !!opposite.!!
+@img razor atw=0
+
+== black left
+say: Other razors sold for about one dollar. Gillette charged five dollars for his.
+show: Other razors: / about {$1.} / Gillette charged / [$5.]
+@bars Others=1=$1 Gillette=5=$5=hi atw=3
+
+== white left
+say: Back then, that was a lot of money. A luxury product.
+show: Back then, / that was a / **lot** of money. / A *luxury.*
+@img cash atw=3
+
+== paper center
+say: The cheap razor came later, after his patents ran out in 1921.
+show: The cheap razor / came **later,** / after the patents / ran out in [1921.]
+
+== black left
+say: Now anyone could make blades that fit a Gillette razor.
+show: Now *anyone* / could make blades / that fit / a Gillette **razor.**
+@img blade atw=2
+
+== white left
+say: So Gillette cut the price of the razor to get it into as many bathrooms as possible.
+show: So Gillette / [cut the price] / to get it into / **every bathroom.**
+@img razor atw=1
+@arrow atw=2 dir=down
+
+== paper center
+say: Once you own the razor, you keep buying blades that fit it.
+show: Once you own / the razor, / you keep buying / !!blades.!!
+
+== black center
+say: But here's the crazy part. The idea Gillette made famous became even bigger a hundred years later.
+show: But here's the / [crazy part.] / It got even *bigger* / 100 years later.
+
+== white right
+chapter: The printer version
+say: Look at the printer business today.
+show: Look at the / !!printer!! / business *today.*
+@img printer atw=1
+
+== paper left
+say: One of the biggest printer makers in the world is HP.
+show: One of the / **biggest** / printer makers / is *HP.*
+@img printer atw=1 w=560
+
+== black left
+say: In its 2024 fiscal year, HP's printing business brought in about seventeen billion dollars.
+show: In 2024, HP printing / brought in about / #$17 billion# / *in sales.*
+@img coins atw=4
+
+== white left
+say: But most of that money didn't come from printers.
+show: But most of that / did **not** come / from *printers.*
+@img printer atw=4
+@xmark atw=6
+
+== paper left
+say: About eleven billion dollars came from what HP calls supplies. Mostly ink and toner.
+show: About / {$11 billion} / came from / [supplies.] / Mostly *ink.*
+@img cartridge atw=3
+
+== black center
+say: That's about two thirds of the whole printing business.
+show: That's about / !!two thirds!! / of the whole / *printing business.*
+
+== white left
+say: And the refills don't just bring in sales. They bring in profit.
+show: The refills / bring in *sales.* / They bring in / [profit.]
+@img cash atw=4
+
+== paper left
+say: Here's a surprising comparison. HP also sells laptops and computers.
+show: Here's a / **surprising** / comparison. / HP also sells *computers.*
+@img calculator atw=1
+
+== black left
+say: That computer business had about thirty six billion dollars in sales. Twice as big as printing.
+show: Computers: / about {$36 billion} / in sales. / **Twice** as big.
+@bars Computers=36.2=$36B Printing=17.3=$17B atw=3
+
+== white left
+say: But printing made more profit. About three point three billion dollars, compared to about two point two billion.
+show: But printing made / !!more profit.!! / {$3.3B} / vs *$2.2B*
+@bars Computers=2.2=$2.2B Printing=3.3=$3.3B=hi atw=2
+
+== red center
+say: The smaller business made the bigger profit. That's the power of refills.
+show: The smaller business / made the *bigger* / profit. / [That's refills.]
+
+== paper center
+say: So why does the ink cost so much? And why do people keep paying? That's where it gets clever.
+show: So why do people / *keep* / !!paying?!!
+
+== white right
+chapter: Why it works
+say: It all comes down to three simple ideas.
+show: It comes down to / !!three!! / simple *ideas.*
+@img key atw=1
+
+== black left
+say: Idea number one. The installed base.
+show: Idea number / {one.} / The [installed base.]
+@img printer atw=3
+
+== paper left
+say: That's just a fancy name for all the machines already sitting in people's homes and offices.
+show: All the machines / *already sitting* / in homes / and **offices.**
+@photo office atw=2
+
+== white left
+say: Every printer out there is like a small pipe that sends money back to the company for years.
+show: Every printer / is like a / **small pipe** / that sends [money back.]
+@img coins atw=7
+
+== black center
+say: HP's own annual report says supplies sales fell partly because the installed base got smaller.
+show: HP's own report: / supplies fell when / the installed base / got *smaller.*
+
+== paper center
+say: So the company wants as many printers in homes as possible, even if each printer earns very little.
+show: More printers / in homes, / even if each one / earns *very little.*
+
+== white left
+say: Idea number two. Lock in.
+show: Idea number / {two.} / !!Lock in.!!
+@img lock atw=3
+
+== black left
+say: An ink cartridge only fits certain printers. You can't just grab any one off the shelf.
+show: A cartridge only fits / **certain** printers. / You can't grab / [any one.]
+@img cartridge atw=4
+
+== paper left
+say: Some cartridges even carry a tiny chip that talks to the printer.
+show: Some cartridges / carry a tiny / !!chip!! / that talks to the *printer.*
+@img chip atw=4
+
+== white left
+say: Third party cartridges from other companies are often cheaper, but some printers can refuse to work with them.
+show: Cheaper cartridges / from *other companies?* / Some printers / [refuse them.]
+@img cartridge atw=4
+@xmark atw=8
+
+== black center
+say: Idea number three. The pain of switching.
+show: Idea number / {three.} / The **pain** / of *switching.*
+
+== paper left
+say: When your ink runs out, you have two choices.
+show: When your ink / runs out, / you have / !!two choices.!!
+@img inkdrop atw=1
+
+== white left
+say: Pay for the ink. Or buy a whole new printer and learn how to set it up.
+show: Pay for the *ink.* / Or buy a / [whole new printer.]
+@img printer atw=4
+
+== paper center
+say: Most people just pay for the ink. And the company knows it.
+show: Most people / just pay. / And the company / !!knows it.!!
+
+== black left
+say: Then there's timing. You see the cheap printer price in the store, but you only see the ink price later.
+show: You see the *cheap* / printer price **now.** / The ink price / [later.]
+@img tag atw=2
+
+== white center
+say: Our brains are bad at adding up small costs that come again and again.
+show: Our brains are / **bad** at adding up / costs that come / *again and again.*
+
+== paper left
+say: But wait. Printers are not the only place you'll find this trick. It's everywhere.
+show: Printers are / **not** the only place. / It's / !!everywhere.!!
+@img magnet atw=5
+
+== black right
+chapter: It's everywhere
+say: Look at coffee machines that use little pods.
+show: Coffee machines / that use / little !!pods.!!
+@img coffeepods atw=4
+
+== white left
+say: The machine is often a good deal. Each pod costs much more than the same coffee from a bag.
+show: The machine: / a *good deal.* / Each pod: / [much more.]
+@img coffeepods atw=3 w=560
+
+== paper right
+say: Look at electric toothbrushes and their replacement heads.
+show: Electric toothbrushes / and their / **replacement** / *heads.*
+@img toothbrush atw=2
+
+== black left
+say: Or water filter jugs, with their special filters that only fit one brand.
+show: Water filter jugs / with special filters / that fit / [one brand.]
+@img magnet atw=4
+
+== white right
+say: Video game consoles play a version of it too.
+show: Video game / !!consoles!! / play it *too.*
+@img controller atw=2
+
+== paper right
+say: Microsoft has said it doesn't make a profit on the Xbox console itself.
+show: Microsoft has said / it does **not** profit / on the console / *itself.*
+@img controller atw=3 w=560
+
+== black center
+say: The money comes later, from games, subscriptions and add ons.
+show: The money comes / [later,] / from games / and *subscriptions.*
+
+== white left
+say: And now there's a new version. Ink by subscription.
+show: And now there's / a *new version.* / Ink by / !!subscription.!!
+@img cartridge atw=6
+
+== paper left
+say: You pay every month, and the printer orders its own ink when it runs low.
+show: You pay / **every month,** / and the printer / orders its *own ink.*
+@img printer atw=4
+
+== black center
+say: It can be a good deal if you print a lot. But now the refill is a bill that never ends.
+show: It can be a / *good deal.* / But now it's a / [bill that never ends.]
+
+== white center
+chapter: The other side
+say: So is the razor and blades model a scam? Not exactly.
+show: So is it a / !!scam?!! / Not *exactly.*
+
+== paper left
+say: Because the machine is cheap, more people can afford one.
+show: The machine is *cheap,* / so more people / can **afford** one.
+@img piggy atw=6
+
+== black left
+say: If printers had to make all their profit up front, they might cost a lot more.
+show: Without ink profits, / printers might / cost a / [lot more.]
+@img tag atw=3
+
+== white center
+say: And people who print only a few pages a year pay very little.
+show: People who print / a **few pages** / pay very *little.*
+
+== paper left
+say: The ones who pay the most are the heavy users. The families printing homework every night.
+show: The ones who pay most: / the !!heavy users.!!
+@img paper atw=4
+
+== black center
+say: The real problem is when you don't see the full price before you buy.
+show: The real problem: / not seeing / the [full price] / *before you buy.*
+
+== white center
+say: Lots of shoppers now look up the price of refills before they pick a printer.
+show: Smart shoppers / check the **refill** price / *first.*
+
+== paper left
+say: And that brings us to the most useful part of this story.
+show: That brings us / to the most / !!useful part.!!
+@img key atw=6
+
+== black center
+chapter: Quick recap
+say: Let's do a quick recap.
+show: Let's do a / quick [recap.]
+
+== white left
+say: King Gillette made the razor famous. But he only cut the razor price after his patents ran out.
+show: Gillette cut the / razor price / only **after** / the *patents ran out.*
+@img razor atw=4
+
+== paper left
+say: Today, HP makes about two thirds of its printing sales from supplies, mostly ink.
+show: HP: about / !!two thirds!! / of printing sales / from *supplies.*
+@img cartridge atw=1
+
+== black left
+say: The printing business is half the size of its computer business, but it makes more profit.
+show: Half the size. / [More profit.]
+@bars Computers=2.2=$2.2B Printing=3.3=$3.3B=hi atw=1
+
+== white center
+say: It works because of the installed base, lock in, and the pain of switching.
+show: Installed base. / **Lock in.** / The pain / of *switching.*
+
+== paper right
+say: And you'll find the same trick in coffee pods, toothbrushes and game consoles.
+show: Coffee pods. / Toothbrushes. / Game *consoles.*
+@img coffeepods atw=0 w=420 y=420
+@img toothbrush atw=1 x=420 y=760 w=320 rot=-6
+@img controller atw=2 x=760 y=780 w=320 rot=8
+
+== black center
+chapter: The money lesson
+say: So what's the money lesson?
+show: So what's the / !!money lesson?!!
+
+== white left
+say: Never judge a product by its price tag alone. Judge it by its total cost.
+show: Don't judge the / **price tag.** / Judge the / [total cost.]
+@img tag atw=3
+
+== paper left
+say: Here's a simple example. Imagine a sixty dollar printer.
+show: Imagine a / {$60} / *printer.*
+@img printer atw=1
+
+== black left
+say: Now imagine it needs a forty dollar cartridge four times a year.
+show: It needs a / {$40} / cartridge / !!4 times!! / a year.
+@img cartridge atw=1
+
+== white left
+say: That's one hundred sixty dollars of ink every year. Over three years, that's four hundred eighty dollars.
+show: That's {$160} / a year. / Over 3 years: / [$480.]
+@img calculator atw=2
+
+== paper left
+say: The printer was the cheap part. The ink was the real price.
+show: The printer was / the *cheap part.* / The ink was / the !!real price.!!
+@img inkdrop atw=5
+
+== black left
+say: So before you buy anything that needs refills, do a quick check.
+show: Before you buy / anything with / **refills,** / do a *quick check.*
+@img calculator atw=2
+
+== white center
+say: Find the price of one refill. Guess how many you'll need in a year. Then multiply by three years.
+show: Refill price. / × refills a year. / × *3 years.*
+
+== paper left
+say: Sometimes the more expensive machine with cheap refills is the better deal.
+show: Sometimes the / [pricier machine] / is the **better** *deal.*
+@img scale atw=3
+
+== black center
+say: Companies know you look at the price today. They make their money from the price of tomorrow.
+show: They make money / from the price / of !!tomorrow.!!
+
+== white left
+say: Now you know the trick. And once you see it, you'll see it everywhere.
+show: Now you *know* / the trick. / You'll see it / [everywhere.]
+@img piggy atw=6
+
+== paper center
+say: Subscribe for a new money story every day.
+show: Subscribe for a new / *money story* / !!every day.!!
+@follow

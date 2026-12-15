@@ -1,0 +1,3184 @@
+{
+ "youtube": {
+  "title": "Why Printers Are Cheap but Ink Costs a Fortune",
+  "tags": [
+   "why is printer ink so expensive",
+   "printer ink",
+   "razor and blades model",
+   "razor and blade business model",
+   "how hp makes money",
+   "gillette",
+   "king gillette",
+   "business model explained",
+   "installed base",
+   "lock in",
+   "switching costs",
+   "hidden business models",
+   "business explained",
+   "how companies make money",
+   "money explained",
+   "total cost of ownership",
+   "money lesson"
+  ],
+  "description": "Why is a printer so cheap, while the ink costs a fortune? In this video we break down the \"razor and blades\" business model: sell the machine cheap, then make money on the refills for years.\n\nYou'll learn the real story of King Gillette and his razor (it's not what most business books say), why HP's printing business makes most of its sales from ink and supplies, and why a smaller business can earn more profit than a bigger one. We finish with a simple money lesson you can use before you buy any gadget that needs refills.\n\n#business #money #businessexplained #printerink #moneylesson"
+ },
+ "images": {
+  "printer": {
+   "prompt": "plain white home inkjet printer, studio product photo, no text",
+   "seed": 41
+  },
+  "cartridge": {
+   "prompt": "single black ink cartridge, studio product photo, no text",
+   "seed": 52
+  },
+  "inkdrop": {
+   "prompt": "glossy drop of black ink splash, studio product photo",
+   "seed": 17
+  },
+  "razor": {
+   "prompt": "vintage silver double edge safety razor, studio product photo",
+   "seed": 29
+  },
+  "blade": {
+   "prompt": "single thin double edge razor blade, macro product photo",
+   "seed": 33
+  },
+  "bottlecap": {
+   "prompt": "shiny metal bottle cap, macro product photo",
+   "seed": 12
+  },
+  "coins": {
+   "prompt": "small pile of shiny gold coins, product photo",
+   "seed": 22
+  },
+  "cash": {
+   "prompt": "thick stack of US hundred dollar bills with paper band, product photo",
+   "seed": 4
+  },
+  "piggy": {
+   "prompt": "pink ceramic piggy bank, product photo",
+   "seed": 8
+  },
+  "lock": {
+   "prompt": "heavy brass padlock, product photo",
+   "seed": 7
+  },
+  "key": {
+   "prompt": "vintage brass key, macro product photo",
+   "seed": 5
+  },
+  "magnet": {
+   "prompt": "red horseshoe magnet, product photo",
+   "seed": 9
+  },
+  "paper": {
+   "prompt": "neat stack of white printer paper, product photo",
+   "seed": 13
+  },
+  "calculator": {
+   "prompt": "simple desk calculator, product photo, plain buttons",
+   "seed": 27
+  },
+  "chip": {
+   "prompt": "small gold microchip, macro product photo",
+   "seed": 31
+  },
+  "coffeepods": {
+   "prompt": "three small plastic coffee capsules, product photo, no text",
+   "seed": 44
+  },
+  "toothbrush": {
+   "prompt": "electric toothbrush with spare brush head, product photo",
+   "seed": 21
+  },
+  "controller": {
+   "prompt": "black video game controller, product photo",
+   "seed": 16
+  },
+  "scale": {
+   "prompt": "old brass balance scale, product photo",
+   "seed": 36
+  },
+  "tag": {
+   "prompt": "blank white price tag on a string, product photo",
+   "seed": 19
+  },
+  "factory": {
+   "prompt": "vintage black and white photograph of an empty early 1900s factory floor with old machines, film grain",
+   "seed": 24,
+   "cutout": false,
+   "wide": true
+  },
+  "barbershop": {
+   "prompt": "vintage black and white photograph of an empty old barbershop with leather chairs, film grain",
+   "seed": 18,
+   "cutout": false,
+   "wide": true
+  },
+  "street": {
+   "prompt": "vintage 1900s photograph of an empty american city street with horse carriages, black and white, film grain",
+   "seed": 35,
+   "cutout": false,
+   "wide": true
+  },
+  "office": {
+   "prompt": "bright modern empty office with a printer on a desk, photograph",
+   "seed": 11,
+   "cutout": false,
+   "wide": true
+  }
+ },
+ "scenes": [
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "printer",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": "start"
+    }
+   ],
+   "chapter": "Intro",
+   "say": "You can buy a brand new printer for less than a pair of jeans.",
+   "lines": [
+    [
+     "A|s",
+     "brand|s",
+     "new|s"
+    ],
+    [
+     "printer|x"
+    ],
+    [
+     "for|s",
+     "less|s",
+     "than|s"
+    ],
+    [
+     "a|s",
+     "pair|s",
+     "of|s",
+     "jeans.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Then you buy new ink, and it costs almost as much as the printer.",
+   "lines": [
+    [
+     "Then|s",
+     "you|s",
+     "buy|s"
+    ],
+    [
+     "new|s",
+     "ink,|b"
+    ],
+    [
+     "and|s",
+     "it|s",
+     "costs|s",
+     "almost|s"
+    ],
+    [
+     "as much.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "cartridge",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "That isn't an accident. It's one of the oldest money tricks in business.",
+   "lines": [
+    [
+     "That|s",
+     "isn't|s",
+     "an|s"
+    ],
+    [
+     "accident.|i"
+    ],
+    [
+     "It's|s",
+     "one|s",
+     "of|s",
+     "the|s"
+    ],
+    [
+     "oldest|c"
+    ],
+    [
+     "money|s",
+     "tricks.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "printer",
+     "x": 1400,
+     "y": 540,
+     "w": 560,
+     "rot": -4,
+     "atw": 1
+    },
+    {
+     "type": "img",
+     "img": "inkdrop",
+     "x": 1650,
+     "y": 760,
+     "w": 320,
+     "rot": 8,
+     "atw": 5
+    }
+   ],
+   "say": "The printer is the bait. The ink is the business.",
+   "lines": [
+    [
+     "The|s",
+     "printer|s",
+     "is|s"
+    ],
+    [
+     "the|s",
+     "bait.|b"
+    ],
+    [
+     "The|s",
+     "ink|s",
+     "is|s"
+    ],
+    [
+     "the|s",
+     "business.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Business schools call it the razor and blades model.",
+   "lines": [
+    [
+     "Business|s",
+     "schools|s"
+    ],
+    [
+     "call|s",
+     "it|s",
+     "the|s"
+    ],
+    [
+     "razor and blades|r"
+    ],
+    [
+     "model.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "razor",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "And the story behind that name is not what most people think.",
+   "lines": [
+    [
+     "And|s",
+     "the|s",
+     "story|s"
+    ],
+    [
+     "behind|s",
+     "that|s",
+     "name|s"
+    ],
+    [
+     "is|s",
+     "not|b"
+    ],
+    [
+     "what|s",
+     "people|s",
+     "think.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "In this video, you'll see how it really works, who invented it, and how to stop it from draining your wallet.",
+   "lines": [
+    [
+     "How|s",
+     "it|s",
+     "really|b",
+     "works,|s"
+    ],
+    [
+     "who|s",
+     "invented|i",
+     "it,|s"
+    ],
+    [
+     "and|s",
+     "how|s",
+     "to|s",
+     "stop|s",
+     "it|s"
+    ],
+    [
+     "draining|s",
+     "your|s",
+     "wallet.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "street",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": 4,
+     "atw": 3,
+     "caption": "1890s"
+    }
+   ],
+   "chapter": "The bottle cap salesman",
+   "say": "Our story starts in the 1890s with a traveling salesman named King Gillette.",
+   "lines": [
+    [
+     "Our|s",
+     "story|s",
+     "starts|s"
+    ],
+    [
+     "in|s",
+     "the|s",
+     "1890s|i"
+    ],
+    [
+     "with|s",
+     "a|s",
+     "salesman|s",
+     "named|s"
+    ],
+    [
+     "King|b",
+     "Gillette.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "bottlecap",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "He sold bottle caps for a living.",
+   "lines": [
+    [
+     "He|s",
+     "sold|s"
+    ],
+    [
+     "bottle|x",
+     "caps|x"
+    ],
+    [
+     "for|s",
+     "a|s",
+     "living.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "bottlecap",
+     "x": 520,
+     "y": 540,
+     "w": 520,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "And he noticed something about them. You use a bottle cap once, then you throw it away.",
+   "lines": [
+    [
+     "You|s",
+     "use|s",
+     "a|s"
+    ],
+    [
+     "bottle|s",
+     "cap|s",
+     "once,|b"
+    ],
+    [
+     "then|s",
+     "you|s"
+    ],
+    [
+     "throw it away.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "So the customer always needs another one.",
+   "lines": [
+    [
+     "So|s",
+     "the|s",
+     "customer|s"
+    ],
+    [
+     "always|i"
+    ],
+    [
+     "needs|s"
+    ],
+    [
+     "another|x",
+     "one.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Gillette wanted to invent a product like that. Something people buy again and again.",
+   "lines": [
+    [
+     "Something|s",
+     "people|s"
+    ],
+    [
+     "buy|s",
+     "again|b"
+    ],
+    [
+     "and|s",
+     "again.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "barbershop",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": 4,
+     "atw": 4,
+     "caption": "1900"
+    }
+   ],
+   "say": "Back then, men shaved with a long straight razor.",
+   "lines": [
+    [
+     "Back|s",
+     "then,|s",
+     "men|s"
+    ],
+    [
+     "shaved|s",
+     "with|s",
+     "a|s"
+    ],
+    [
+     "long|b",
+     "straight|b"
+    ],
+    [
+     "razor.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [],
+   "say": "The blade had to be sharpened all the time, and it was easy to cut yourself.",
+   "lines": [
+    [
+     "The|s",
+     "blade|s",
+     "had|s",
+     "to|s",
+     "be|s"
+    ],
+    [
+     "sharpened|r"
+    ],
+    [
+     "all|s",
+     "the|s",
+     "time.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "blade",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "Gillette's idea was a thin, cheap blade you could throw away when it got dull.",
+   "lines": [
+    [
+     "A|s",
+     "thin,|s",
+     "cheap|i",
+     "blade|s"
+    ],
+    [
+     "you|s",
+     "could|s"
+    ],
+    [
+     "throw|x",
+     "away|x"
+    ],
+    [
+     "when|s",
+     "it|s",
+     "got|s",
+     "dull.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "photo",
+     "img": "factory",
+     "x": 520,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 4,
+     "caption": "1901"
+    }
+   ],
+   "say": "Making steel that thin and that sharp was very hard. It took years of work with an engineer to get it right.",
+   "lines": [
+    [
+     "Steel|s",
+     "that|s",
+     "thin|s"
+    ],
+    [
+     "was|s",
+     "very|i",
+     "hard.|i"
+    ],
+    [
+     "It|s",
+     "took|s"
+    ],
+    [
+     "years|c"
+    ],
+    [
+     "to|s",
+     "get|s",
+     "it|s",
+     "right.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "But in 1904, he got a patent for his safety razor with blades you throw away.",
+   "lines": [
+    [
+     "In|s",
+     "1904,|x"
+    ],
+    [
+     "he|s",
+     "got|s",
+     "a|s"
+    ],
+    [
+     "patent|b"
+    ],
+    [
+     "for|s",
+     "his|s",
+     "safety|i",
+     "razor.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "lock",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "A patent means nobody else can copy your invention for a set number of years.",
+   "lines": [
+    [
+     "A|s",
+     "patent|s",
+     "means|s"
+    ],
+    [
+     "nobody|b",
+     "else|b"
+    ],
+    [
+     "can|s",
+     "copy|i",
+     "it|i"
+    ],
+    [
+     "for|s",
+     "years.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "razor",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "So, did Gillette give away the razor and charge a lot for blades?",
+   "lines": [
+    [
+     "So|s",
+     "did|s",
+     "Gillette|s"
+    ],
+    [
+     "give|s",
+     "away|s",
+     "the|s"
+    ],
+    [
+     "razor?|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "That's the famous story. But it's not quite true.",
+   "lines": [
+    [
+     "That's|s",
+     "the|s",
+     "famous|i"
+    ],
+    [
+     "story.|s"
+    ],
+    [
+     "But|s",
+     "it's|s"
+    ],
+    [
+     "not|x",
+     "true.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "chapter": "The myth",
+   "say": "A law professor at the University of Chicago, Randal Picker, dug into the old records.",
+   "lines": [
+    [
+     "A|s",
+     "law|s",
+     "professor|s"
+    ],
+    [
+     "at|s",
+     "the|s",
+     "University|i"
+    ],
+    [
+     "of|s",
+     "Chicago|s"
+    ],
+    [
+     "dug|s",
+     "into|s",
+     "the|s",
+     "old|b",
+     "records.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "razor",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "He found that Gillette did the opposite.",
+   "lines": [
+    [
+     "He|s",
+     "found|s"
+    ],
+    [
+     "Gillette|s",
+     "did|s"
+    ],
+    [
+     "the|s",
+     "opposite.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Others",
+       "value": 1.0,
+       "label_value": "$1"
+      },
+      {
+       "label": "Gillette",
+       "value": 5.0,
+       "label_value": "$5",
+       "hi": true
+      }
+     ],
+     "atw": 3
+    }
+   ],
+   "say": "Other razors sold for about one dollar. Gillette charged five dollars for his.",
+   "lines": [
+    [
+     "Other|s",
+     "razors:|s"
+    ],
+    [
+     "about|s",
+     "$1.|c"
+    ],
+    [
+     "Gillette|s",
+     "charged|s"
+    ],
+    [
+     "$5.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "Back then, that was a lot of money. A luxury product.",
+   "lines": [
+    [
+     "Back|s",
+     "then,|s"
+    ],
+    [
+     "that|s",
+     "was|s",
+     "a|s"
+    ],
+    [
+     "lot|b",
+     "of|s",
+     "money.|s"
+    ],
+    [
+     "A|s",
+     "luxury.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "The cheap razor came later, after his patents ran out in 1921.",
+   "lines": [
+    [
+     "The|s",
+     "cheap|s",
+     "razor|s"
+    ],
+    [
+     "came|s",
+     "later,|b"
+    ],
+    [
+     "after|s",
+     "the|s",
+     "patents|s"
+    ],
+    [
+     "ran|s",
+     "out|s",
+     "in|s",
+     "1921.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "blade",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "Now anyone could make blades that fit a Gillette razor.",
+   "lines": [
+    [
+     "Now|s",
+     "anyone|i"
+    ],
+    [
+     "could|s",
+     "make|s",
+     "blades|s"
+    ],
+    [
+     "that|s",
+     "fit|s"
+    ],
+    [
+     "a|s",
+     "Gillette|s",
+     "razor.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "razor",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    },
+    {
+     "type": "arrow",
+     "x": 1400,
+     "y": 840,
+     "w": 300,
+     "h": 140,
+     "dir": "down",
+     "atw": 2
+    }
+   ],
+   "say": "So Gillette cut the price of the razor to get it into as many bathrooms as possible.",
+   "lines": [
+    [
+     "So|s",
+     "Gillette|s"
+    ],
+    [
+     "cut the price|r"
+    ],
+    [
+     "to|s",
+     "get|s",
+     "it|s",
+     "into|s"
+    ],
+    [
+     "every|b",
+     "bathroom.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Once you own the razor, you keep buying blades that fit it.",
+   "lines": [
+    [
+     "Once|s",
+     "you|s",
+     "own|s"
+    ],
+    [
+     "the|s",
+     "razor,|s"
+    ],
+    [
+     "you|s",
+     "keep|s",
+     "buying|s"
+    ],
+    [
+     "blades.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "But here's the crazy part. The idea Gillette made famous became even bigger a hundred years later.",
+   "lines": [
+    [
+     "But|s",
+     "here's|s",
+     "the|s"
+    ],
+    [
+     "crazy part.|r"
+    ],
+    [
+     "It|s",
+     "got|s",
+     "even|s",
+     "bigger|i"
+    ],
+    [
+     "100|s",
+     "years|s",
+     "later.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "printer",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "chapter": "The printer version",
+   "say": "Look at the printer business today.",
+   "lines": [
+    [
+     "Look|s",
+     "at|s",
+     "the|s"
+    ],
+    [
+     "printer|x"
+    ],
+    [
+     "business|s",
+     "today.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "printer",
+     "x": 1400,
+     "y": 540,
+     "w": 560,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "One of the biggest printer makers in the world is HP.",
+   "lines": [
+    [
+     "One|s",
+     "of|s",
+     "the|s"
+    ],
+    [
+     "biggest|b"
+    ],
+    [
+     "printer|s",
+     "makers|s"
+    ],
+    [
+     "is|s",
+     "HP.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "In its 2024 fiscal year, HP's printing business brought in about seventeen billion dollars.",
+   "lines": [
+    [
+     "In|s",
+     "2024,|s",
+     "HP|s",
+     "printing|s"
+    ],
+    [
+     "brought|s",
+     "in|s",
+     "about|s"
+    ],
+    [
+     "$17 billion|counter"
+    ],
+    [
+     "in|i",
+     "sales.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "printer",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    },
+    {
+     "type": "xmark",
+     "x": 1400,
+     "y": 540,
+     "w": 560,
+     "atw": 6
+    }
+   ],
+   "say": "But most of that money didn't come from printers.",
+   "lines": [
+    [
+     "But|s",
+     "most|s",
+     "of|s",
+     "that|s"
+    ],
+    [
+     "did|s",
+     "not|b",
+     "come|s"
+    ],
+    [
+     "from|s",
+     "printers.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cartridge",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "About eleven billion dollars came from what HP calls supplies. Mostly ink and toner.",
+   "lines": [
+    [
+     "About|s"
+    ],
+    [
+     "$11 billion|c"
+    ],
+    [
+     "came|s",
+     "from|s"
+    ],
+    [
+     "supplies.|r"
+    ],
+    [
+     "Mostly|s",
+     "ink.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "That's about two thirds of the whole printing business.",
+   "lines": [
+    [
+     "That's|s",
+     "about|s"
+    ],
+    [
+     "two|x",
+     "thirds|x"
+    ],
+    [
+     "of|s",
+     "the|s",
+     "whole|s"
+    ],
+    [
+     "printing|i",
+     "business.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "And the refills don't just bring in sales. They bring in profit.",
+   "lines": [
+    [
+     "The|s",
+     "refills|s"
+    ],
+    [
+     "bring|s",
+     "in|s",
+     "sales.|i"
+    ],
+    [
+     "They|s",
+     "bring|s",
+     "in|s"
+    ],
+    [
+     "profit.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "calculator",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "Here's a surprising comparison. HP also sells laptops and computers.",
+   "lines": [
+    [
+     "Here's|s",
+     "a|s"
+    ],
+    [
+     "surprising|b"
+    ],
+    [
+     "comparison.|s"
+    ],
+    [
+     "HP|s",
+     "also|s",
+     "sells|s",
+     "computers.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Computers",
+       "value": 36.2,
+       "label_value": "$36B"
+      },
+      {
+       "label": "Printing",
+       "value": 17.3,
+       "label_value": "$17B"
+      }
+     ],
+     "atw": 3
+    }
+   ],
+   "say": "That computer business had about thirty six billion dollars in sales. Twice as big as printing.",
+   "lines": [
+    [
+     "Computers:|s"
+    ],
+    [
+     "about|s",
+     "$36 billion|c"
+    ],
+    [
+     "in|s",
+     "sales.|s"
+    ],
+    [
+     "Twice|b",
+     "as|s",
+     "big.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Computers",
+       "value": 2.2,
+       "label_value": "$2.2B"
+      },
+      {
+       "label": "Printing",
+       "value": 3.3,
+       "label_value": "$3.3B",
+       "hi": true
+      }
+     ],
+     "atw": 2
+    }
+   ],
+   "say": "But printing made more profit. About three point three billion dollars, compared to about two point two billion.",
+   "lines": [
+    [
+     "But|s",
+     "printing|s",
+     "made|s"
+    ],
+    [
+     "more|x",
+     "profit.|x"
+    ],
+    [
+     "$3.3B|c"
+    ],
+    [
+     "vs|s",
+     "$2.2B|i"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "The smaller business made the bigger profit. That's the power of refills.",
+   "lines": [
+    [
+     "The|s",
+     "smaller|s",
+     "business|s"
+    ],
+    [
+     "made|s",
+     "the|s",
+     "bigger|i"
+    ],
+    [
+     "profit.|s"
+    ],
+    [
+     "That's refills.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "So why does the ink cost so much? And why do people keep paying? That's where it gets clever.",
+   "lines": [
+    [
+     "So|s",
+     "why|s",
+     "do|s",
+     "people|s"
+    ],
+    [
+     "keep|i"
+    ],
+    [
+     "paying?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "key",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "chapter": "Why it works",
+   "say": "It all comes down to three simple ideas.",
+   "lines": [
+    [
+     "It|s",
+     "comes|s",
+     "down|s",
+     "to|s"
+    ],
+    [
+     "three|x"
+    ],
+    [
+     "simple|s",
+     "ideas.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "printer",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Idea number one. The installed base.",
+   "lines": [
+    [
+     "Idea|s",
+     "number|s"
+    ],
+    [
+     "one.|c"
+    ],
+    [
+     "The|s",
+     "installed base.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "office",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "That's just a fancy name for all the machines already sitting in people's homes and offices.",
+   "lines": [
+    [
+     "All|s",
+     "the|s",
+     "machines|s"
+    ],
+    [
+     "already|i",
+     "sitting|i"
+    ],
+    [
+     "in|s",
+     "homes|s"
+    ],
+    [
+     "and|s",
+     "offices.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 7
+    }
+   ],
+   "say": "Every printer out there is like a small pipe that sends money back to the company for years.",
+   "lines": [
+    [
+     "Every|s",
+     "printer|s"
+    ],
+    [
+     "is|s",
+     "like|s",
+     "a|s"
+    ],
+    [
+     "small|b",
+     "pipe|b"
+    ],
+    [
+     "that|s",
+     "sends|s",
+     "money back.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "HP's own annual report says supplies sales fell partly because the installed base got smaller.",
+   "lines": [
+    [
+     "HP's|s",
+     "own|s",
+     "report:|s"
+    ],
+    [
+     "supplies|s",
+     "fell|s",
+     "when|s"
+    ],
+    [
+     "the|s",
+     "installed|s",
+     "base|s"
+    ],
+    [
+     "got|s",
+     "smaller.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "So the company wants as many printers in homes as possible, even if each printer earns very little.",
+   "lines": [
+    [
+     "More|s",
+     "printers|s"
+    ],
+    [
+     "in|s",
+     "homes,|s"
+    ],
+    [
+     "even|s",
+     "if|s",
+     "each|s",
+     "one|s"
+    ],
+    [
+     "earns|s",
+     "very|i",
+     "little.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "lock",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "Idea number two. Lock in.",
+   "lines": [
+    [
+     "Idea|s",
+     "number|s"
+    ],
+    [
+     "two.|c"
+    ],
+    [
+     "Lock|x",
+     "in.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cartridge",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "An ink cartridge only fits certain printers. You can't just grab any one off the shelf.",
+   "lines": [
+    [
+     "A|s",
+     "cartridge|s",
+     "only|s",
+     "fits|s"
+    ],
+    [
+     "certain|b",
+     "printers.|s"
+    ],
+    [
+     "You|s",
+     "can't|s",
+     "grab|s"
+    ],
+    [
+     "any one.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "chip",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "Some cartridges even carry a tiny chip that talks to the printer.",
+   "lines": [
+    [
+     "Some|s",
+     "cartridges|s"
+    ],
+    [
+     "carry|s",
+     "a|s",
+     "tiny|s"
+    ],
+    [
+     "chip|x"
+    ],
+    [
+     "that|s",
+     "talks|s",
+     "to|s",
+     "the|s",
+     "printer.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cartridge",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    },
+    {
+     "type": "xmark",
+     "x": 1400,
+     "y": 540,
+     "w": 560,
+     "atw": 7
+    }
+   ],
+   "say": "Third party cartridges from other companies are often cheaper, but some printers can refuse to work with them.",
+   "lines": [
+    [
+     "Cheaper|s",
+     "cartridges|s"
+    ],
+    [
+     "from|s",
+     "other|i",
+     "companies?|i"
+    ],
+    [
+     "Some|s",
+     "printers|s"
+    ],
+    [
+     "refuse them.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Idea number three. The pain of switching.",
+   "lines": [
+    [
+     "Idea|s",
+     "number|s"
+    ],
+    [
+     "three.|c"
+    ],
+    [
+     "The|s",
+     "pain|b"
+    ],
+    [
+     "of|s",
+     "switching.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "inkdrop",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "When your ink runs out, you have two choices.",
+   "lines": [
+    [
+     "When|s",
+     "your|s",
+     "ink|s"
+    ],
+    [
+     "runs|s",
+     "out,|s"
+    ],
+    [
+     "you|s",
+     "have|s"
+    ],
+    [
+     "two|x",
+     "choices.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "printer",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "Pay for the ink. Or buy a whole new printer and learn how to set it up.",
+   "lines": [
+    [
+     "Pay|s",
+     "for|s",
+     "the|s",
+     "ink.|i"
+    ],
+    [
+     "Or|s",
+     "buy|s",
+     "a|s"
+    ],
+    [
+     "whole new printer.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Most people just pay for the ink. And the company knows it.",
+   "lines": [
+    [
+     "Most|s",
+     "people|s"
+    ],
+    [
+     "just|s",
+     "pay.|s"
+    ],
+    [
+     "And|s",
+     "the|s",
+     "company|s"
+    ],
+    [
+     "knows|x",
+     "it.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "tag",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "Then there's timing. You see the cheap printer price in the store, but you only see the ink price later.",
+   "lines": [
+    [
+     "You|s",
+     "see|s",
+     "the|s",
+     "cheap|i"
+    ],
+    [
+     "printer|s",
+     "price|s",
+     "now.|b"
+    ],
+    [
+     "The|s",
+     "ink|s",
+     "price|s"
+    ],
+    [
+     "later.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Our brains are bad at adding up small costs that come again and again.",
+   "lines": [
+    [
+     "Our|s",
+     "brains|s",
+     "are|s"
+    ],
+    [
+     "bad|b",
+     "at|s",
+     "adding|s",
+     "up|s"
+    ],
+    [
+     "costs|s",
+     "that|s",
+     "come|s"
+    ],
+    [
+     "again|i",
+     "and|i",
+     "again.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "magnet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "But wait. Printers are not the only place you'll find this trick. It's everywhere.",
+   "lines": [
+    [
+     "Printers|s",
+     "are|s"
+    ],
+    [
+     "not|b",
+     "the|s",
+     "only|s",
+     "place.|s"
+    ],
+    [
+     "It's|s"
+    ],
+    [
+     "everywhere.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "coffeepods",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "chapter": "It's everywhere",
+   "say": "Look at coffee machines that use little pods.",
+   "lines": [
+    [
+     "Coffee|s",
+     "machines|s"
+    ],
+    [
+     "that|s",
+     "use|s"
+    ],
+    [
+     "little|s",
+     "pods.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coffeepods",
+     "x": 1400,
+     "y": 540,
+     "w": 560,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "The machine is often a good deal. Each pod costs much more than the same coffee from a bag.",
+   "lines": [
+    [
+     "The|s",
+     "machine:|s"
+    ],
+    [
+     "a|s",
+     "good|i",
+     "deal.|i"
+    ],
+    [
+     "Each|s",
+     "pod:|s"
+    ],
+    [
+     "much more.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "toothbrush",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "Look at electric toothbrushes and their replacement heads.",
+   "lines": [
+    [
+     "Electric|s",
+     "toothbrushes|s"
+    ],
+    [
+     "and|s",
+     "their|s"
+    ],
+    [
+     "replacement|b"
+    ],
+    [
+     "heads.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "magnet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "Or water filter jugs, with their special filters that only fit one brand.",
+   "lines": [
+    [
+     "Water|s",
+     "filter|s",
+     "jugs|s"
+    ],
+    [
+     "with|s",
+     "special|s",
+     "filters|s"
+    ],
+    [
+     "that|s",
+     "fit|s"
+    ],
+    [
+     "one brand.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "controller",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "Video game consoles play a version of it too.",
+   "lines": [
+    [
+     "Video|s",
+     "game|s"
+    ],
+    [
+     "consoles|x"
+    ],
+    [
+     "play|s",
+     "it|s",
+     "too.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "controller",
+     "x": 520,
+     "y": 540,
+     "w": 560,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "Microsoft has said it doesn't make a profit on the Xbox console itself.",
+   "lines": [
+    [
+     "Microsoft|s",
+     "has|s",
+     "said|s"
+    ],
+    [
+     "it|s",
+     "does|s",
+     "not|b",
+     "profit|s"
+    ],
+    [
+     "on|s",
+     "the|s",
+     "console|s"
+    ],
+    [
+     "itself.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "The money comes later, from games, subscriptions and add ons.",
+   "lines": [
+    [
+     "The|s",
+     "money|s",
+     "comes|s"
+    ],
+    [
+     "later,|r"
+    ],
+    [
+     "from|s",
+     "games|s"
+    ],
+    [
+     "and|s",
+     "subscriptions.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cartridge",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "And now there's a new version. Ink by subscription.",
+   "lines": [
+    [
+     "And|s",
+     "now|s",
+     "there's|s"
+    ],
+    [
+     "a|s",
+     "new|i",
+     "version.|i"
+    ],
+    [
+     "Ink|s",
+     "by|s"
+    ],
+    [
+     "subscription.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "printer",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "You pay every month, and the printer orders its own ink when it runs low.",
+   "lines": [
+    [
+     "You|s",
+     "pay|s"
+    ],
+    [
+     "every|b",
+     "month,|b"
+    ],
+    [
+     "and|s",
+     "the|s",
+     "printer|s"
+    ],
+    [
+     "orders|s",
+     "its|s",
+     "own|i",
+     "ink.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "It can be a good deal if you print a lot. But now the refill is a bill that never ends.",
+   "lines": [
+    [
+     "It|s",
+     "can|s",
+     "be|s",
+     "a|s"
+    ],
+    [
+     "good|i",
+     "deal.|i"
+    ],
+    [
+     "But|s",
+     "now|s",
+     "it's|s",
+     "a|s"
+    ],
+    [
+     "bill that never ends.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "chapter": "The other side",
+   "say": "So is the razor and blades model a scam? Not exactly.",
+   "lines": [
+    [
+     "So|s",
+     "is|s",
+     "it|s",
+     "a|s"
+    ],
+    [
+     "scam?|x"
+    ],
+    [
+     "Not|s",
+     "exactly.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "piggy",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "Because the machine is cheap, more people can afford one.",
+   "lines": [
+    [
+     "The|s",
+     "machine|s",
+     "is|s",
+     "cheap,|i"
+    ],
+    [
+     "so|s",
+     "more|s",
+     "people|s"
+    ],
+    [
+     "can|s",
+     "afford|b",
+     "one.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "tag",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "If printers had to make all their profit up front, they might cost a lot more.",
+   "lines": [
+    [
+     "Without|s",
+     "ink|s",
+     "profits,|s"
+    ],
+    [
+     "printers|s",
+     "might|s"
+    ],
+    [
+     "cost|s",
+     "a|s"
+    ],
+    [
+     "lot more.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "And people who print only a few pages a year pay very little.",
+   "lines": [
+    [
+     "People|s",
+     "who|s",
+     "print|s"
+    ],
+    [
+     "a|s",
+     "few|b",
+     "pages|b"
+    ],
+    [
+     "pay|s",
+     "very|s",
+     "little.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "paper",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "The ones who pay the most are the heavy users. The families printing homework every night.",
+   "lines": [
+    [
+     "The|s",
+     "ones|s",
+     "who|s",
+     "pay|s",
+     "most:|s"
+    ],
+    [
+     "the|s",
+     "heavy|x",
+     "users.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "The real problem is when you don't see the full price before you buy.",
+   "lines": [
+    [
+     "The|s",
+     "real|s",
+     "problem:|s"
+    ],
+    [
+     "not|s",
+     "seeing|s"
+    ],
+    [
+     "the|s",
+     "full price|r"
+    ],
+    [
+     "before|i",
+     "you|i",
+     "buy.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Lots of shoppers now look up the price of refills before they pick a printer.",
+   "lines": [
+    [
+     "Smart|s",
+     "shoppers|s"
+    ],
+    [
+     "check|s",
+     "the|s",
+     "refill|b",
+     "price|s"
+    ],
+    [
+     "first.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "key",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "And that brings us to the most useful part of this story.",
+   "lines": [
+    [
+     "That|s",
+     "brings|s",
+     "us|s"
+    ],
+    [
+     "to|s",
+     "the|s",
+     "most|s"
+    ],
+    [
+     "useful|x",
+     "part.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "chapter": "Quick recap",
+   "say": "Let's do a quick recap.",
+   "lines": [
+    [
+     "Let's|s",
+     "do|s",
+     "a|s"
+    ],
+    [
+     "quick|s",
+     "recap.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "razor",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "King Gillette made the razor famous. But he only cut the razor price after his patents ran out.",
+   "lines": [
+    [
+     "Gillette|s",
+     "cut|s",
+     "the|s"
+    ],
+    [
+     "razor|s",
+     "price|s"
+    ],
+    [
+     "only|s",
+     "after|b"
+    ],
+    [
+     "the|s",
+     "patents|i",
+     "ran|i",
+     "out.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cartridge",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "Today, HP makes about two thirds of its printing sales from supplies, mostly ink.",
+   "lines": [
+    [
+     "HP:|s",
+     "about|s"
+    ],
+    [
+     "two|x",
+     "thirds|x"
+    ],
+    [
+     "of|s",
+     "printing|s",
+     "sales|s"
+    ],
+    [
+     "from|s",
+     "supplies.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Computers",
+       "value": 2.2,
+       "label_value": "$2.2B"
+      },
+      {
+       "label": "Printing",
+       "value": 3.3,
+       "label_value": "$3.3B",
+       "hi": true
+      }
+     ],
+     "atw": 1
+    }
+   ],
+   "say": "The printing business is half the size of its computer business, but it makes more profit.",
+   "lines": [
+    [
+     "Half|s",
+     "the|s",
+     "size.|s"
+    ],
+    [
+     "More profit.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "It works because of the installed base, lock in, and the pain of switching.",
+   "lines": [
+    [
+     "Installed|s",
+     "base.|s"
+    ],
+    [
+     "Lock|b",
+     "in.|b"
+    ],
+    [
+     "The|s",
+     "pain|s"
+    ],
+    [
+     "of|s",
+     "switching.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "coffeepods",
+     "x": 520,
+     "y": 420,
+     "w": 420,
+     "rot": 4,
+     "atw": 0
+    },
+    {
+     "type": "img",
+     "img": "toothbrush",
+     "x": 420,
+     "y": 760,
+     "w": 320,
+     "rot": -6,
+     "atw": 1
+    },
+    {
+     "type": "img",
+     "img": "controller",
+     "x": 760,
+     "y": 780,
+     "w": 320,
+     "rot": 8,
+     "atw": 2
+    }
+   ],
+   "say": "And you'll find the same trick in coffee pods, toothbrushes and game consoles.",
+   "lines": [
+    [
+     "Coffee|s",
+     "pods.|s"
+    ],
+    [
+     "Toothbrushes.|s"
+    ],
+    [
+     "Game|s",
+     "consoles.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "chapter": "The money lesson",
+   "say": "So what's the money lesson?",
+   "lines": [
+    [
+     "So|s",
+     "what's|s",
+     "the|s"
+    ],
+    [
+     "money|x",
+     "lesson?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "tag",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Never judge a product by its price tag alone. Judge it by its total cost.",
+   "lines": [
+    [
+     "Don't|s",
+     "judge|s",
+     "the|s"
+    ],
+    [
+     "price|b",
+     "tag.|b"
+    ],
+    [
+     "Judge|s",
+     "the|s"
+    ],
+    [
+     "total cost.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "printer",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "Here's a simple example. Imagine a sixty dollar printer.",
+   "lines": [
+    [
+     "Imagine|s",
+     "a|s"
+    ],
+    [
+     "$60|c"
+    ],
+    [
+     "printer.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cartridge",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "Now imagine it needs a forty dollar cartridge four times a year.",
+   "lines": [
+    [
+     "It|s",
+     "needs|s",
+     "a|s"
+    ],
+    [
+     "$40|c"
+    ],
+    [
+     "cartridge|s"
+    ],
+    [
+     "4|x",
+     "times|x"
+    ],
+    [
+     "a|s",
+     "year.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "calculator",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "That's one hundred sixty dollars of ink every year. Over three years, that's four hundred eighty dollars.",
+   "lines": [
+    [
+     "That's|s",
+     "$160|c"
+    ],
+    [
+     "a|s",
+     "year.|s"
+    ],
+    [
+     "Over|s",
+     "3|s",
+     "years:|s"
+    ],
+    [
+     "$480.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "inkdrop",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "The printer was the cheap part. The ink was the real price.",
+   "lines": [
+    [
+     "The|s",
+     "printer|s",
+     "was|s"
+    ],
+    [
+     "the|s",
+     "cheap|i",
+     "part.|i"
+    ],
+    [
+     "The|s",
+     "ink|s",
+     "was|s"
+    ],
+    [
+     "the|s",
+     "real|x",
+     "price.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "calculator",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "So before you buy anything that needs refills, do a quick check.",
+   "lines": [
+    [
+     "Before|s",
+     "you|s",
+     "buy|s"
+    ],
+    [
+     "anything|s",
+     "with|s"
+    ],
+    [
+     "refills,|b"
+    ],
+    [
+     "do|s",
+     "a|s",
+     "quick|i",
+     "check.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Find the price of one refill. Guess how many you'll need in a year. Then multiply by three years.",
+   "lines": [
+    [
+     "Refill|s",
+     "price.|s"
+    ],
+    [
+     "×|s",
+     "refills|s",
+     "a|s",
+     "year.|s"
+    ],
+    [
+     "×|s",
+     "3|i",
+     "years.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "scale",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Sometimes the more expensive machine with cheap refills is the better deal.",
+   "lines": [
+    [
+     "Sometimes|s",
+     "the|s"
+    ],
+    [
+     "pricier machine|r"
+    ],
+    [
+     "is|s",
+     "the|s",
+     "better|b",
+     "deal.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Companies know you look at the price today. They make their money from the price of tomorrow.",
+   "lines": [
+    [
+     "They|s",
+     "make|s",
+     "money|s"
+    ],
+    [
+     "from|s",
+     "the|s",
+     "price|s"
+    ],
+    [
+     "of|s",
+     "tomorrow.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "piggy",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "Now you know the trick. And once you see it, you'll see it everywhere.",
+   "lines": [
+    [
+     "Now|s",
+     "you|s",
+     "know|i"
+    ],
+    [
+     "the|s",
+     "trick.|s"
+    ],
+    [
+     "You'll|s",
+     "see|s",
+     "it|s"
+    ],
+    [
+     "everywhere.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [
+    {
+     "type": "follow",
+     "x": 1500,
+     "y": 560,
+     "lag": 0.4,
+     "atw": 0
+    }
+   ],
+   "say": "Subscribe for a new money story every day.",
+   "lines": [
+    [
+     "Subscribe|s",
+     "for|s",
+     "a|s",
+     "new|s"
+    ],
+    [
+     "money|i",
+     "story|i"
+    ],
+    [
+     "every|x",
+     "day.|x"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "HP Inc. Annual Report (Form 10-K) for fiscal 2024: Printing net revenue (about $17.3 billion), Supplies net revenue (about $11.3 billion), segment earnings from operations for Printing and Personal Systems",
+  "HP Inc. fiscal 2024 full-year results press release (Exhibit 99.1): Printing operating margin 19.0%, Personal Systems operating margin 6.1%",
+  "Randal C. Picker, \"The Razors-and-Blades Myth(s)\", University of Chicago Law Review, vol. 78 (2011): Gillette patents 1904 to 1921, $5 razor price",
+  "CBC Radio, The Current (2017): King Camp Gillette's 1904 patent for a safety razor with disposable blades"
+ ],
+ "id": "2026-12-15-long-printer-ink",
+ "format": "long",
+ "publish_date": "2026-12-15",
+ "label": "Ep. 009",
+ "thumbnail": {
+  "bg": "black",
+  "pos": "left",
+  "lines": [
+   [
+    "The|s"
+   ],
+   [
+    "INK|r"
+   ],
+   [
+    "trap|i"
+   ]
+  ],
+  "els": [
+   {
+    "type": "img",
+    "img": "cartridge",
+    "x": 1400,
+    "y": 540,
+    "w": 804,
+    "rot": -4
+   },
+   {
+    "type": "circle",
+    "x": 1400,
+    "y": 540,
+    "w": 1006,
+    "h": 724
+   }
+  ]
+ }
+}

@@ -1,0 +1,402 @@
+id: 2026-12-17-long-starbucks-bank
+format: long
+publish_date: 2026-12-17
+label: Ep. 010
+title: How Starbucks Became a Bank (Without Being One)
+tags: starbucks, how starbucks makes money, starbucks business model, starbucks gift card, starbucks card balance, starbucks rewards, gift card breakage, prepaid cards, customer float, loyalty programs, hidden business models, business explained, how companies make money, money explained, business case study, gift cards, money lesson
+description:
+  Starbucks sells coffee, but it also quietly holds well over a billion dollars of its customers' money. In this video we explain how prepaid Starbucks cards and the Starbucks app turned a coffee chain into something that works a lot like a bank.
+
+  You'll learn what "float" means, why Starbucks counts your card balance as money it owes you, how about 200 million dollars a year in forgotten card money turns into revenue (called "breakage"), and why the rewards app keeps people coming back. We finish with a simple money lesson about gift cards and prepaid balances.
+
+  #starbucks #business #money #businessexplained #giftcards
+source: Starbucks Corporation Annual Report (Form 10-K) for fiscal 2024: stored value card accounting, breakage of $187.6 million (company-operated stores) and $20.0 million (licensed stores), U.S. cards with no expiration date or service fees
+source: Starbucks Form 10-K for fiscal 2025, Deferred Revenue note: stored value cards and loyalty program balance (about $1.72 billion at fiscal 2024 year end, about $1.75 billion at fiscal 2025 year end), about $15.2 billion of deferrals in fiscal 2025
+source: Starbucks Q4 and full fiscal year 2024 results press release: $36.2 billion revenue, 40,199 stores, 33.8 million U.S. Starbucks Rewards 90-day active members
+source: Consumer Financial Protection Bureau (CFPB): gift card money generally can't expire for at least five years in the U.S.
+image cup: plain white paper coffee cup with brown sleeve and lid, no logo, studio product photo | seed=61
+image beans: pile of roasted coffee beans, product photo | seed=15
+image croissant: golden butter croissant, food product photo | seed=26
+image cash: thick stack of US hundred dollar bills with paper band, product photo | seed=4
+image coins: small pile of shiny gold coins, product photo | seed=22
+image piggy: pink ceramic piggy bank, product photo | seed=8
+image vault: heavy round steel bank vault door, product photo | seed=37
+image safe: small black metal safe with dial, product photo | seed=42
+image bank: classic stone bank building with columns, architectural model, product photo | seed=14
+image giftbox: small wrapped gift box with green ribbon, product photo | seed=33
+image envelope: plain kraft paper envelope, product photo | seed=10
+image hourglass: wooden hourglass with sand, product photo | seed=18
+image star: shiny gold star trophy, product photo | seed=9
+image moneybag: brown canvas money bag tied with rope, product photo | seed=28
+image leak: glass jar of coins with a small crack, product photo | seed=47
+image key: vintage brass key, macro product photo | seed=5
+image scale: old brass balance scale, product photo | seed=36
+image drawer: small wooden desk drawer slightly open, product photo | seed=52
+image wallet: brown leather wallet, product photo | seed=3
+image cafe: empty cozy coffee shop interior with wooden tables, morning light, photograph | seed=12 | photo | wide
+image street: empty city street corner with a small coffee shop at morning, photograph | seed=27 | photo | wide
+image bankhall: empty grand old bank hall with marble floor, photograph | seed=31 | photo | wide
+thumbnail: black left | Starbucks / is a / [BANK?] | @img cup | @circle
+
+== paper left
+chapter: Intro
+say: Starbucks sells coffee in about forty thousand stores around the world.
+show: Starbucks sells coffee / in about / #40,000# / *stores.*
+@img cup atw=start
+
+== black center
+say: But one of its smartest money moves has nothing to do with coffee.
+show: But its smartest / money move / has [nothing] / to do with *coffee.*
+
+== white left
+say: Right now, Starbucks is holding well over a billion dollars of its customers' money.
+show: Starbucks is holding / !!$1 billion+!! / of *your* money.
+@img cash atw=3
+
+== paper right
+say: Money people handed over before they ordered a single drink.
+show: Money people / handed over / **before** / they *ordered.*
+@img cup atw=3
+
+== black center
+say: It pays no interest on that money. And some of it is never spent at all.
+show: It pays / [no interest.] / And some of it / is *never spent.*
+
+== white left
+say: In a way, Starbucks works a lot like a bank.
+show: In a way, / Starbucks works / like a / !!bank.!!
+@img bank atw=3
+
+== paper center
+say: In this video, you'll see how it works, how much money it really is, and what it means for your wallet.
+show: How it **works,** / how much money / it *really* is, / and what it means [for you.]
+
+== black left
+chapter: The card in your pocket
+say: Let's start with something simple. A Starbucks card.
+show: Let's start / with something / **simple.** / A Starbucks *card.*
+@img giftbox atw=4
+
+== white left
+say: You load money onto it, maybe twenty or fifty dollars. Or you load it into the app.
+show: You load money / onto it. / {$20} / or {$50.}
+@img wallet atw=3
+
+== paper right
+say: Then you spend it, a coffee at a time.
+show: Then you spend it, / a *coffee* / at a / !!time.!!
+@img cup atw=2
+
+== black center
+say: Feels normal, right? But think about it from the company's side.
+show: Feels *normal,* / right? / But think like / [the company.]
+
+== white left
+say: You gave Starbucks the money today. But you get the coffee next week, or next month.
+show: You pay / **today.** / You get the coffee / *next month.*
+@img hourglass atw=4
+
+== paper left
+say: In the meantime, that money sits with Starbucks.
+show: In the meantime, / that money sits / with !!Starbucks.!!
+@img safe atw=4
+
+== black left
+say: Starbucks can't count it as a sale yet. On its books, it's money it still owes you.
+show: It's not a *sale* yet. / It's money / Starbucks / [still owes you.]
+@img scale atw=4
+
+== white center
+say: Accountants call it deferred revenue. Deferred just means later.
+show: Accountants call it / **deferred** revenue. / Deferred means / !!later.!!
+
+== paper left
+say: And that money isn't small. At the end of its 2024 fiscal year, Starbucks held about one point seven billion dollars on cards and rewards.
+show: At the end of 2024: / about / #$1.7 billion# / on cards and *rewards.*
+@img moneybag atw=4
+
+== black left
+say: A year later, it was even higher. About one point seven five billion.
+show: A year later, / even **higher.** / About / {$1.75 billion.}
+@img coins atw=2
+@arrow atw=4 dir=up
+
+== white center
+say: And that's just what's sitting there at one moment. The amount flowing through is far bigger.
+show: That's just what's / *sitting there.* / The flow is / [far bigger.]
+
+== paper left
+say: In its 2025 fiscal year, customers added about fifteen billion dollars to Starbucks cards and rewards.
+show: In one year, / customers added / about / !!$15 billion.!!
+@img cash atw=3
+
+== black center
+say: But wait. Why does it matter who holds the money for a few weeks? That's where the bank part comes in.
+show: Why does it matter / who *holds* the money? / Here comes the / [bank part.]
+
+== white left
+chapter: Free money
+say: Think about how a bank works.
+show: Think about / how a / !!bank!! / *works.*
+@photo bankhall atw=2
+
+== paper left
+say: You give the bank your money. The bank pays you a little interest for it.
+show: You give the bank / your money. / The bank pays you / *interest.*
+@img bank atw=2
+
+== black left
+say: Interest is like rent. It's what someone pays to use your money for a while.
+show: Interest is / like !!rent!! / for using / your *money.*
+@img key atw=2
+
+== white center
+say: Now look at Starbucks. You give it your money, and it pays you zero interest.
+show: Starbucks pays you / [zero] / *interest.*
+
+== paper left
+say: Money that a company holds before it has to deliver anything is sometimes called float.
+show: Money a company holds / **before** it delivers / is called / !!float.!!
+@img coins atw=5
+
+== black center
+say: Float is like a free loan from customers. No interest. No bank. No paperwork.
+show: A **free loan** / from customers. / No interest. / No *bank.*
+
+== white left
+say: A company can use cash like that to run its business, while it waits for you to come back and spend it.
+show: It can use that cash / to run the *business* / while it waits / [for you.]
+@img safe atw=3
+
+== paper right
+say: And every customer with a balance has a reason to come back.
+show: Every balance / is a reason / to [come back.]
+@img cup atw=3
+
+== black center
+say: But here's the part almost nobody thinks about. What happens to the money people forget?
+show: What happens / to the money / people [forget?]
+
+== white left
+chapter: The forgotten dollars
+say: Picture the old gift card in the back of your drawer.
+show: Picture the old / gift card in your / !!drawer.!!
+@img drawer atw=4
+
+== paper left
+say: Maybe it has three dollars and twenty cents left on it. Not enough for a drink. So you never use it.
+show: It has / {$3.20} / left on it. / So you *never use it.*
+@img coins atw=3
+
+== black left
+say: Now multiply that by millions of people.
+show: Now multiply / that by / !!millions!! / of *people.*
+@img piggy atw=2
+
+== white center
+say: Starbucks says that, based on its history, some card money will simply never be spent.
+show: Some card money / will *never* / be spent.
+
+== paper left
+say: So it slowly counts that money as revenue. The name for this is breakage.
+show: It counts it / as *revenue.* / The name is / [breakage.]
+@img leak atw=6
+
+== black left
+say: In its 2024 fiscal year, Starbucks recorded about two hundred million dollars of breakage.
+show: In one year: / about / #$200 million# / in *breakage.*
+@img moneybag atw=2
+
+== white center
+say: That's money for coffee nobody ever drank.
+show: Money for coffee / !!nobody!! / ever *drank.*
+
+== paper left
+say: To be fair, Starbucks says most card money gets used within a year. And in the U.S., its cards don't expire or charge fees.
+show: Most card money is / used within a **year.** / U.S. cards don't / *expire.*
+@img hourglass atw=4
+
+== black center
+say: But even a small share of a huge number is still a big number.
+show: A small share / of a **huge** number / is still a / [big number.]
+
+== white center
+say: And the gift card is only the start. The real machine is the app.
+show: The gift card is / only the *start.* / The real machine: / !!the app.!!
+
+== paper right
+chapter: The rewards machine
+say: Starbucks Rewards lets you earn stars every time you buy something.
+show: Starbucks Rewards: / earn **stars** / every time / you *buy.*
+@img star atw=3
+
+== black left
+say: Collect enough stars, and you get a free drink or a snack.
+show: Collect enough / stars, / get a free / [drink.]
+@img croissant atw=4
+
+== white left
+say: In the U.S., about thirty four million people used Starbucks Rewards at least once in a three month period.
+show: About / #34 million# / active *members* / in the U.S.
+@img star atw=1
+
+== paper center
+say: Many of them pay through the app, using money they've already loaded.
+show: They pay with / money they've / !!already loaded.!!
+
+== black right
+say: That's important. When the money is already loaded, spending it doesn't feel like spending.
+show: When it's already / loaded, / spending doesn't / *feel* like [spending.]
+@img wallet atw=2
+
+== white center
+say: You don't open your wallet. You don't count bills. You just tap and walk away.
+show: No wallet. / No bills. / Just *tap* / and **go.**
+
+== paper left
+say: That makes it easier to add a pastry, or pick a bigger size.
+show: Easier to add / a **pastry,** / or pick a / !!bigger size.!!
+@img croissant atw=3
+
+== black left
+say: And when the balance runs low, a lot of people top it back up. Often with a round number like twenty five dollars.
+show: Balance low? / Top it back up. / Often a / round {$25.}
+@img cash atw=6
+
+== white center
+say: Round numbers almost always leave a little money behind. And that keeps you coming back.
+show: Round numbers leave / a little money / [behind.]
+
+== paper right
+say: Stars work the same way. Once you're halfway to a free drink, it feels silly to buy coffee anywhere else.
+show: Halfway to a / free drink? / Why go / **anywhere** *else?*
+@img star atw=2
+
+== black center
+say: And here's the thing. The app also tells Starbucks what you buy, when you buy it, and where.
+show: The app tells Starbucks / what, *when,* / and [where.]
+
+== white left
+say: That helps it send you offers that get you back through the door.
+show: It sends you / *offers* / to get you back / through the !!door.!!
+@photo cafe atw=5
+
+== paper center
+say: So is this all a sneaky trick? Not exactly. There's another side to this story.
+show: Is it a / [sneaky trick?] / Not *exactly.*
+
+== black left
+chapter: The other side
+say: First, the money is not free forever. Starbucks still owes you that coffee.
+show: Starbucks still / **owes you** / that *coffee.*
+@img cup atw=3
+
+== white center
+say: That's why it shows up on its books as a debt to customers, not as profit.
+show: It's a / !!debt!! / to customers, / not *profit.*
+
+== paper left
+say: Second, customers get something too. Free drinks, birthday rewards, and a faster way to pay.
+show: Customers get / free drinks, / rewards, / and a *faster* [way to pay.]
+@img giftbox atw=1
+
+== black center
+say: Third, Starbucks is not the only one doing this.
+show: Starbucks is / **not** the only one / doing *this.*
+
+== white left
+say: Any store that sells gift cards, any app where you load money first, uses the same idea.
+show: Any store with / **gift cards,** / any app you / [load first.]
+@img envelope atw=2
+
+== paper right
+say: Starbucks is just one of the biggest and best known examples.
+show: Starbucks is just / one of the / !!biggest!! / *examples.*
+@photo street atw=3
+
+== black center
+say: But that brings up a question worth asking. Is your money working for you, or for someone else?
+show: Is your money / working for *you,* / or for [someone else?]
+
+== white center
+chapter: Quick recap
+say: Let's do a quick recap.
+show: Let's do a / quick !!recap.!!
+
+== paper left
+say: When you load a Starbucks card or the app, you pay before you get anything.
+show: You pay / **before** / you get / *anything.*
+@img wallet atw=1
+
+== black left
+say: That gives Starbucks about one point seven billion dollars of customer money at any moment.
+show: About / {$1.7 billion} / of customer money / at *any moment.*
+@img moneybag atw=1
+
+== white center
+say: It's like a free loan. Starbucks pays no interest on it.
+show: A **free loan.** / [No interest.]
+
+== paper left
+say: The money people forget turns into breakage. About two hundred million dollars in one year.
+show: Forgotten money / becomes *breakage.* / About / !!$200 million.!!
+@img leak atw=4
+
+== black center
+say: And the rewards app makes spending feel easy, so people come back again and again.
+show: The app makes / spending feel *easy.* / People come back / [again and again.]
+
+== white left
+chapter: The money lesson
+say: So what's the money lesson?
+show: So what's the / !!money lesson?!!
+@img key atw=3
+
+== paper left
+say: Lesson one. A prepaid balance is your money, sitting in someone else's pocket.
+show: A prepaid balance / is *your money* / in someone else's / [pocket.]
+@img wallet atw=2
+
+== black left
+say: So don't load more than you'll spend soon. Small top ups beat big ones.
+show: Don't load / **more** / than you'll / *spend soon.*
+@img piggy atw=2
+
+== white left
+say: Lesson two. Use up your gift cards. Go find the old ones in your drawer this week.
+show: Use up your / !!gift cards.!! / Check the *drawer* / this week.
+@img drawer atw=3
+
+== paper center
+say: In the U.S., most gift card money can't expire for at least five years. But a card you forgot is still money you lost.
+show: Most U.S. gift card money / lasts at least / {5 years.} / But forgotten = [lost.]
+
+== black left
+say: Lesson three. Rewards are nice, but only if you were going to buy it anyway.
+show: Rewards are nice / **only** if you were / going to buy it / *anyway.*
+@img star atw=2
+
+== white left
+say: A free drink is not free if it took ten extra coffees to earn it.
+show: A free drink / is [not free] / if it took / !!10 extra!! coffees.
+@img cup atw=2
+@xmark atw=4
+
+== paper left
+say: And here's the big idea. Businesses love it when you pay first. So should you, but only for yourself.
+show: Businesses love it / when you **pay first.** / So should you: / pay [yourself] first.
+@img safe atw=4
+
+== black left
+say: Put your money in your own savings before you spend it. Then your money waits for you, not for a coffee chain.
+show: Save **before** / you spend. / Let your money / wait for *you.*
+@img piggy atw=2
+
+== white center
+say: Because the smartest bank in town might be the one you build yourself.
+show: The smartest bank / might be the one / you !!build yourself.!!
+
+== paper center
+say: Subscribe for a new money story every day.
+show: Subscribe for a new / *money story* / !!every day.!!
+@follow

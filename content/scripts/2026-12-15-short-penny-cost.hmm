@@ -1,0 +1,74 @@
+id: 2026-12-15-short-penny-cost
+format: short
+publish_date: 2026-12-15
+label: Ep. 008
+title: Why America Stopped Making the Penny 🪙
+tags: penny, us penny, penny cost to make, why the penny was discontinued, us mint, last penny, cost of making coins, nickel cost, coins explained, money facts, money explained, economics explained, business explained, shorts
+description:
+  In 2024, it cost the U.S. Mint about 3.7 cents to make and ship one penny, a coin worth just one cent.
+
+  The Mint shipped over 3 billion pennies that year and lost money on every single one. So in November 2025, it pressed its final pennies for circulation after 232 years. Pennies are still legal money, and about 300 billion of them are still out there. The twist: the nickel costs almost 14 cents to make.
+
+  #shorts #money #penny #economics #moneyfacts
+source: United States Mint 2024 Annual Report: unit cost of the penny (3.69 cents) and nickel (13.78 cents), pennies shipped in fiscal 2024
+source: United States Mint press release, November 2025: ceremonial strike for the final production of the circulating one-cent coin
+source: NBC News / PBS NewsHour (Associated Press), November 12, 2025: final penny pressed in Philadelphia, about 300 billion pennies in circulation
+image penny: single shiny copper coin, macro product photo, centered | seed=11
+image pile: big pile of copper coins, product photo | seed=23
+image jar: glass jar full of copper coins, product photo | seed=6
+image piggy: pink ceramic piggy bank, product photo | seed=8
+image nickel: single shiny silver coin, macro product photo | seed=14
+image press: old heavy industrial metal coin press machine, product photo | seed=19
+
+== paper top
+say: This coin costs almost four cents to make.
+show: This coin / costs almost / !!4 cents!! / to *make.*
+@img penny atw=start y=1360 w=620
+
+== black center
+say: But it's only worth one. And that's not even the weird part.
+show: But it's only / worth {one.} / That's *not* / the [weird part.]
+
+== white top
+say: In 2024, America shipped over three billion pennies.
+show: In 2024, / America shipped / !!3 billion!! / *pennies.*
+@img pile atw=4 y=1380 w=600
+
+== paper top
+say: And it lost money on every single one.
+show: And it / **lost money** / on every / [single one.]
+@img jar atw=1 y=1380 w=520
+@xmark atw=5
+
+== black top
+say: About eighty five million dollars, in just one year.
+show: About / #$85 million,# / in just / *one year.*
+@img piggy atw=3 y=1380 w=520
+
+== white top
+say: So in November 2025, the U.S. Mint pressed its final everyday pennies.
+show: So in **2025,** / the U.S. Mint / pressed its / [final pennies.]
+@img press atw=5 y=1380 w=560
+
+== paper center
+say: After two hundred thirty two years.
+show: After / !!232!! / *years.*
+
+== black top
+say: But here's the twist. The nickel is even worse.
+show: Here's the *twist.* / The nickel is / even !!worse.!!
+@img nickel atw=4 y=1360 w=560
+
+== white top
+say: It costs almost fourteen cents to make a five cent coin.
+show: It costs almost / {14 cents} / to make a / **5 cent** *coin.*
+@bars Value=5=5¢ Cost=13.78=14¢=hi atw=3 y=1320
+
+== red center
+say: Your old pennies still work. About three hundred billion are still out there.
+show: Your pennies / still *work.* / About / [300 billion] / are still out there.
+
+== paper center
+say: Follow for more money secrets.
+show: Follow for more / *money* / !!secrets.!!
+@follow
