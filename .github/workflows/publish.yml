@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: "5 15 * * *"   # Short: ready around 15:20 UTC (10 AM New York, 3 PM London)
     - cron: "10 20 * * *"  # Long video: ready around 21:30 UTC (4:30 PM New York, 9:30 PM London)
+  push:
+    paths: [".github/test-run"]   # edit this file to make a test video (never uploads)
   workflow_dispatch:
     inputs:
       format:
@@ -32,18 +34,19 @@ jobs:
       HF_HOME: ${{ github.workspace }}/.cache/hf
       U2NET_HOME: ${{ github.workspace }}/.cache/u2net
     steps:
+      - uses: actions/checkout@v4
+
       - name: Pick format
         id: fmt
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then F="${{ inputs.format }}";
+          elif [ "${{ github.event_name }}" = "push" ]; then F=$(grep -q long .github/test-run 2>/dev/null && echo long || echo short);
           elif [ "${{ github.event.schedule }}" = "5 15 * * *" ]; then F=short; else F=long; fi
           echo "format=$F" >> "$GITHUB_OUTPUT"
           echo "Making a $F video"
 
       - name: Free disk space
         run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
-
-      - uses: actions/checkout@v4
 
       - uses: actions/setup-python@v5
         with:
@@ -73,7 +76,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.upload }}" = "false" ]; then
+          if [ "${{ github.event_name }}" = "push" ] || { [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.upload }}" = "false" ]; }; then
             python robot/run_next.py ${{ steps.fmt.outputs.format }} --no-upload
           else
             python robot/run_next.py ${{ steps.fmt.outputs.format }}
@@ -91,6 +94,7 @@ jobs:
           if-no-files-found: ignore
 
       - name: Save published log
+        if: github.event_name != 'push'
         run: |
           git config user.name "how-money-moves-robot"
           git config user.email "robot@users.noreply.github.com"
