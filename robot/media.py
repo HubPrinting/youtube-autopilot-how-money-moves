@@ -51,7 +51,27 @@ def _sdxl():
         from diffusers import AutoPipelineForText2Image
         torch.set_num_threads(os.cpu_count() or 4)
         _pipe = AutoPipelineForText2Image.from_pretrained("stabilityai/sdxl-turbo", torch_dtype=torch.bfloat16, variant="fp16")
+        if not _fast_bf16():
+            # CPUs without native bfloat16 (e.g. AMD EPYC runners) run bf16 math hundreds of times slower.
+            # Keep the big UNet stored in bf16 to save memory, but compute every layer in float32.
+            _pipe.text_encoder.float(); _pipe.text_encoder_2.float(); _pipe.vae.float()
+            _pipe.unet.enable_layerwise_casting(storage_dtype=torch.bfloat16, compute_dtype=torch.float32,
+                                                skip_modules_pattern=(), skip_modules_classes=())
+            for m in _pipe.unet.modules():  # norm layers are not cast by the hooks: keep them in float32 (tiny)
+                if isinstance(m, (torch.nn.GroupNorm, torch.nn.LayerNorm)):
+                    m.float()
+        print(f"[robot] image model ready ({'bf16' if _fast_bf16() else 'float32 compute: this CPU has no fast bf16'})", flush=True)
     return _pipe
+
+
+def _fast_bf16():
+    if os.environ.get("HMM_FORCE_FP32"):
+        return False
+    try:
+        flags = Path("/proc/cpuinfo").read_text()
+    except OSError:
+        return False
+    return "avx512_bf16" in flags or "amx_bf16" in flags
 
 
 _rembg = None

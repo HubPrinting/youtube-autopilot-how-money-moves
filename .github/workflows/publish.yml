@@ -28,7 +28,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 120
     env:
       HMM_CACHE: ${{ github.workspace }}/.cache/hmm
       HF_HOME: ${{ github.workspace }}/.cache/hf
@@ -44,6 +44,8 @@ jobs:
           elif [ "${{ github.event.schedule }}" = "5 15 * * *" ]; then F=short; else F=long; fi
           echo "format=$F" >> "$GITHUB_OUTPUT"
           echo "Making a $F video"
+          echo "CPU: $(grep -m1 'model name' /proc/cpuinfo | cut -d: -f2) ($(nproc) cores, $(free -g | awk '/Mem/{print $2}') GB RAM)"
+          grep -q -E 'avx512_bf16|amx_bf16' /proc/cpuinfo && echo "fast bf16: yes" || echo "fast bf16: no (images use float32 compute)"
 
       - name: Free disk space
         run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
@@ -78,6 +80,7 @@ jobs:
         run: python robot/upload.py --whoami
 
       - name: Make and upload video
+        timeout-minutes: 75
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
