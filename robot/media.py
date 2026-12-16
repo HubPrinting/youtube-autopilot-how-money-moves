@@ -53,13 +53,26 @@ def _sdxl():
         _pipe = AutoPipelineForText2Image.from_pretrained("stabilityai/sdxl-turbo", torch_dtype=torch.bfloat16, variant="fp16")
         if not _fast_bf16():
             # CPUs without native bfloat16 (e.g. AMD EPYC runners) run bf16 math hundreds of times slower.
-            # Keep the big UNet stored in bf16 to save memory, but compute every layer in float32.
-            _pipe.text_encoder.float(); _pipe.text_encoder_2.float(); _pipe.vae.float()
-            _pipe.unet.enable_layerwise_casting(storage_dtype=torch.bfloat16, compute_dtype=torch.float32,
-                                                skip_modules_pattern=(), skip_modules_classes=())
-            for m in _pipe.unet.modules():  # norm layers are not cast by the hooks: keep them in float32 (tiny)
-                if isinstance(m, (torch.nn.GroupNorm, torch.nn.LayerNorm)):
-                    m.float()
+            # Keep the weights stored in bf16 (memory stays ~7 GB) but compute every layer in float32.
+            from diffusers.hooks import apply_layerwise_casting
+            for part in (_pipe.unet, _pipe.text_encoder, _pipe.text_encoder_2):
+                apply_layerwise_casting(part, storage_dtype=torch.bfloat16, compute_dtype=torch.float32,
+                                        skip_modules_pattern=(), skip_modules_classes=())
+                for m in part.modules():  # norm layers are not cast by the hooks: keep them in float32 (tiny)
+                    if isinstance(m, (torch.nn.GroupNorm, torch.nn.LayerNorm)):
+                        m.float()
+            _pipe.vae.float()
+
+            def to_fp32(x):
+                if torch.is_tensor(x) and x.is_floating_point():
+                    return x.float()
+                if isinstance(x, dict):
+                    return {k: to_fp32(v) for k, v in x.items()}
+                if isinstance(x, (list, tuple)):
+                    return type(x)(to_fp32(v) for v in x)
+                return x
+            # the pipeline passes bf16 latents and text embeddings: give the UNet float32 inputs
+            _pipe.unet.register_forward_pre_hook(lambda mod, args, kwargs: (to_fp32(args), to_fp32(kwargs)), with_kwargs=True)
         print(f"[robot] image model ready ({'bf16' if _fast_bf16() else 'float32 compute: this CPU has no fast bf16'})", flush=True)
     return _pipe
 
@@ -77,6 +90,14 @@ def _fast_bf16():
 _rembg = None
 
 
+def _trim():
+    import ctypes
+    try:
+        ctypes.CDLL("libc.so.6").malloc_trim(0)   # hand freed memory back to the system
+    except OSError:
+        pass
+
+
 def free_models():
     """Drop the image, cutout, voice and speech models so their memory is free for rendering."""
     global _pipe, _rembg, _tts, _asr
@@ -84,12 +105,9 @@ def free_models():
     g = globals()
     if "_tts" in g: _tts = None
     if "_asr" in g: _asr = None
-    import gc, ctypes
+    import gc
     gc.collect()
-    try:
-        ctypes.CDLL("libc.so.6").malloc_trim(0)   # hand freed memory back to the system
-    except OSError:
-        pass
+    _trim()
 
 
 def _cutout(im):
@@ -133,8 +151,10 @@ def make_image(name: str, spec: dict, out: Path) -> Path:
         w, h = (768, 512) if wide else (512, 512)
 
         def gen(sd):
-            im = _sdxl()(prompt=prompt, num_inference_steps=2, guidance_scale=0.0, width=w, height=h,
-                         generator=torch.manual_seed(sd)).images[0]
+            with torch.no_grad():
+                im = _sdxl()(prompt=prompt, num_inference_steps=2, guidance_scale=0.0, width=w, height=h,
+                             generator=torch.manual_seed(sd)).images[0]
+            _trim()
             return im.convert("RGB").resize((w * 2, h * 2), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2, 80, 2))
         if cut:
             best = None
