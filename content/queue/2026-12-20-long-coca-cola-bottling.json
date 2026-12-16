@@ -1,0 +1,3413 @@
+{
+ "youtube": {
+  "title": "Why Coca-Cola Sold Its Bottling Rights for $1",
+  "tags": [
+   "coca-cola",
+   "coke",
+   "how coca-cola makes money",
+   "coca-cola business model",
+   "coca-cola bottlers",
+   "concentrate business",
+   "coca-cola history",
+   "bottling rights for one dollar",
+   "franchise business model",
+   "gross margin explained",
+   "asset light business",
+   "hidden business models",
+   "business explained",
+   "how companies make money",
+   "money explained",
+   "business case study",
+   "business history",
+   "money lesson"
+  ],
+  "description": "In 1899, Coca-Cola let two lawyers bottle its drink across most of the United States for one dollar. It sounds like the worst deal in business history, but it shaped how Coca-Cola still makes money today.\n\nYou'll learn how a drink that sold about nine glasses a day in 1886 grew into about 2.2 billion servings a day, why Coca-Cola mostly sells concentrate and a brand instead of bottles, why its own bottling business keeps only a few cents of each dollar, and what this means for your own money and work.\n\n#cocacola #business #money #businessexplained #businesshistory"
+ },
+ "images": {
+  "bottle": {
+   "prompt": "classic curvy glass soda bottle filled with dark cola, no label, studio product photo",
+   "seed": 14
+  },
+  "glass": {
+   "prompt": "tall glass of dark cola with ice cubes and bubbles, food product photo",
+   "seed": 9
+  },
+  "syrup": {
+   "prompt": "small glass jar of thick dark brown syrup, unlabeled, product photo",
+   "seed": 27
+  },
+  "nickel": {
+   "prompt": "single shiny silver nickel coin, macro product photo",
+   "seed": 5
+  },
+  "coins": {
+   "prompt": "small pile of shiny gold coins, product photo",
+   "seed": 22
+  },
+  "dollar": {
+   "prompt": "single folded green US one dollar bill, product photo",
+   "seed": 31
+  },
+  "cash": {
+   "prompt": "thick stack of US hundred dollar bills with paper band, product photo",
+   "seed": 4
+  },
+  "moneybag": {
+   "prompt": "brown canvas money bag tied with rope, product photo",
+   "seed": 28
+  },
+  "goldbars": {
+   "prompt": "stack of shiny gold bars, product photo",
+   "seed": 44
+  },
+  "crate": {
+   "prompt": "old wooden crate full of empty glass bottles, product photo",
+   "seed": 16
+  },
+  "truck": {
+   "prompt": "red toy delivery truck, product photo",
+   "seed": 13
+  },
+  "factory": {
+   "prompt": "red brick factory building with chimney, architectural model, product photo",
+   "seed": 36
+  },
+  "building": {
+   "prompt": "tall modern glass office tower, architectural model, product photo",
+   "seed": 41
+  },
+  "key": {
+   "prompt": "vintage brass key, macro product photo",
+   "seed": 5
+  },
+  "padlock": {
+   "prompt": "heavy steel padlock, product photo",
+   "seed": 41
+  },
+  "notebook": {
+   "prompt": "closed red leather notebook tied with string, product photo",
+   "seed": 19
+  },
+  "globe": {
+   "prompt": "vintage world globe on wooden stand, product photo",
+   "seed": 3
+  },
+  "scale": {
+   "prompt": "old brass balance scale, product photo",
+   "seed": 36
+  },
+  "iceberg": {
+   "prompt": "iceberg floating in blue water, product photo",
+   "seed": 40
+  },
+  "megaphone": {
+   "prompt": "red megaphone, product photo",
+   "seed": 9
+  },
+  "ice": {
+   "prompt": "pile of clear ice cubes, product photo",
+   "seed": 23
+  },
+  "lemon": {
+   "prompt": "fresh lemon cut in half, food product photo",
+   "seed": 11
+  },
+  "piggy": {
+   "prompt": "pink ceramic piggy bank, product photo",
+   "seed": 8
+  },
+  "plant": {
+   "prompt": "small green plant growing out of a pile of coins, product photo",
+   "seed": 16
+  },
+  "hourglass": {
+   "prompt": "wooden hourglass with sand, product photo",
+   "seed": 18
+  },
+  "tools": {
+   "prompt": "wooden toolbox with hammer and wrench, product photo",
+   "seed": 12
+  },
+  "house": {
+   "prompt": "small model house with red roof, product photo",
+   "seed": 6
+  },
+  "pharmacy": {
+   "prompt": "vintage 1890s soda fountain counter with marble top and tall stools, empty, old photograph",
+   "seed": 52,
+   "cutout": false,
+   "wide": true
+  },
+  "bottling": {
+   "prompt": "long row of empty glass bottles moving on a factory conveyor belt, photograph",
+   "seed": 46,
+   "cutout": false,
+   "wide": true
+  },
+  "street": {
+   "prompt": "small town main street with old brick shops, early 1900s, empty, old photograph",
+   "seed": 27,
+   "cutout": false,
+   "wide": true
+  }
+ },
+ "scenes": [
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "dollar",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": "start"
+    }
+   ],
+   "chapter": "Intro",
+   "say": "In 1899, Coca-Cola let two men bottle its drink across most of America. The price was one dollar.",
+   "lines": [
+    [
+     "In|s",
+     "1899,|c"
+    ],
+    [
+     "Coca-Cola|s",
+     "sold|s",
+     "its|s"
+    ],
+    [
+     "bottling|s",
+     "rights|s"
+    ],
+    [
+     "for|s",
+     "$1.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "One dollar. For the right to bottle one of the most famous drinks on Earth.",
+   "lines": [
+    [
+     "One|s",
+     "dollar.|s"
+    ],
+    [
+     "For|s",
+     "one|s",
+     "of|s",
+     "the|s"
+    ],
+    [
+     "most|b",
+     "famous|b",
+     "drinks|b"
+    ],
+    [
+     "on|s",
+     "Earth.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "bottle",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "It sounds like the worst deal in business history.",
+   "lines": [
+    [
+     "The|s"
+    ],
+    [
+     "worst deal|r"
+    ],
+    [
+     "in|s",
+     "business|s",
+     "history?|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "goldbars",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "But here's the strange part. That one dollar deal may be the reason Coca-Cola is so rich today.",
+   "lines": [
+    [
+     "But|s",
+     "that|s",
+     "deal|s"
+    ],
+    [
+     "may|s",
+     "be|s",
+     "why|s",
+     "Coke|s"
+    ],
+    [
+     "is|s",
+     "so|s"
+    ],
+    [
+     "rich|x",
+     "today.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "glass",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "Because Coca-Cola doesn't really make its money the way you think.",
+   "lines": [
+    [
+     "Coke|s",
+     "doesn't|s",
+     "make|s"
+    ],
+    [
+     "its|s",
+     "money|s"
+    ],
+    [
+     "the|s",
+     "way|s"
+    ],
+    [
+     "you|i",
+     "think.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Today, we'll follow the money from a small pharmacy counter to billions of drinks a day.",
+   "lines": [
+    [
+     "From|s",
+     "one|s",
+     "small|s"
+    ],
+    [
+     "pharmacy|b",
+     "counter|b"
+    ],
+    [
+     "to|s",
+     "billions|i"
+    ],
+    [
+     "of|s",
+     "drinks|s",
+     "a|s",
+     "day.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "piggy",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "And at the end, there's a simple lesson you can use with your own money.",
+   "lines": [
+    [
+     "And|s",
+     "a|s",
+     "simple|s"
+    ],
+    [
+     "lesson|x"
+    ],
+    [
+     "for|s",
+     "your|i",
+     "money.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "pharmacy",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "chapter": "Five cents a glass",
+   "say": "Let's go back to 1886, in Atlanta, Georgia.",
+   "lines": [
+    [
+     "Back|s",
+     "to|s"
+    ],
+    [
+     "1886,|x"
+    ],
+    [
+     "Atlanta.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "syrup",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "A pharmacist brought a new syrup to a drugstore called Jacobs' Pharmacy.",
+   "lines": [
+    [
+     "A|s",
+     "pharmacist|s",
+     "brought|s"
+    ],
+    [
+     "a|s",
+     "new|s"
+    ],
+    [
+     "syrup|b"
+    ],
+    [
+     "to|s",
+     "a|s",
+     "drugstore.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "nickel",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "The syrup was mixed with soda water and sold at the counter for five cents a glass.",
+   "lines": [
+    [
+     "Mixed|s",
+     "with|s",
+     "soda|s",
+     "water.|s"
+    ],
+    [
+     "Sold|s",
+     "for|s"
+    ],
+    [
+     "5|x",
+     "cents|x"
+    ],
+    [
+     "a|s",
+     "glass.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "glass",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "And how many did it sell? About nine drinks a day.",
+   "lines": [
+    [
+     "How|s",
+     "many|s",
+     "a|s",
+     "day?|s"
+    ],
+    [
+     "About|s"
+    ],
+    [
+     "9|counter"
+    ],
+    [
+     "drinks.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Nine. Not nine thousand. Just nine.",
+   "lines": [
+    [
+     "Nine.|s"
+    ],
+    [
+     "Not|s",
+     "nine|i",
+     "thousand.|i"
+    ],
+    [
+     "Just|s"
+    ],
+    [
+     "nine.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "lemon",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "In its first year, the drink was a tiny local product. Nobody knew it would become huge.",
+   "lines": [
+    [
+     "A|s",
+     "tiny|b"
+    ],
+    [
+     "local|s",
+     "drink.|s"
+    ],
+    [
+     "Nobody|s",
+     "knew|s"
+    ],
+    [
+     "it|s",
+     "would|s",
+     "be|s",
+     "huge.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "A businessman named Asa Candler bought control of the company, piece by piece.",
+   "lines": [
+    [
+     "A|s",
+     "businessman|s"
+    ],
+    [
+     "named|s",
+     "Asa|i",
+     "Candler|i"
+    ],
+    [
+     "bought|s",
+     "control,|s"
+    ],
+    [
+     "piece|b",
+     "by|b",
+     "piece.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 6
+    }
+   ],
+   "say": "By 1891, he owned all of it. The total cost was about two thousand three hundred dollars.",
+   "lines": [
+    [
+     "By|s",
+     "1891,|s",
+     "he|s",
+     "owned|s",
+     "it|s",
+     "all|s"
+    ],
+    [
+     "for|s",
+     "about|s"
+    ],
+    [
+     "$2,300|counter"
+    ],
+    [
+     "total.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Think about that. The whole Coca-Cola company, for the price of a used car today.",
+   "lines": [
+    [
+     "The|s",
+     "whole|s",
+     "company|s"
+    ],
+    [
+     "for|s",
+     "the|s",
+     "price|s",
+     "of|s"
+    ],
+    [
+     "a|s"
+    ],
+    [
+     "used|x",
+     "car.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "megaphone",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "Candler was great at one thing. Selling syrup to soda fountains, and making the name famous.",
+   "lines": [
+    [
+     "He|s",
+     "was|s",
+     "great|s",
+     "at|s"
+    ],
+    [
+     "selling|s",
+     "syrup|b"
+    ],
+    [
+     "and|s",
+     "making|s",
+     "the|s",
+     "name|s"
+    ],
+    [
+     "famous.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "hourglass",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "But he had a blind spot. And it led to that strange one dollar deal.",
+   "lines": [
+    [
+     "But|s",
+     "he|s",
+     "had|s"
+    ],
+    [
+     "a|s"
+    ],
+    [
+     "blind spot.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "pharmacy",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": 4,
+     "atw": 6
+    }
+   ],
+   "chapter": "The one dollar deal",
+   "say": "In the 1890s, most people drank Coca-Cola at a soda fountain counter.",
+   "lines": [
+    [
+     "In|s",
+     "the|s",
+     "1890s,|s"
+    ],
+    [
+     "you|s",
+     "drank|s",
+     "Coke|s"
+    ],
+    [
+     "at|s",
+     "a|s"
+    ],
+    [
+     "soda|b",
+     "fountain.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "street",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "If you lived far from a fountain, you couldn't really buy it.",
+   "lines": [
+    [
+     "Far|s",
+     "from|s",
+     "a|s",
+     "fountain?|s"
+    ],
+    [
+     "You|s",
+     "couldn't|i"
+    ],
+    [
+     "buy|b",
+     "it.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Bottles could fix that. People could drink Coke at home, at work, or at a picnic.",
+   "lines": [
+    [
+     "Bottles|s",
+     "could|s",
+     "fix|s",
+     "it:|s"
+    ],
+    [
+     "at|s",
+     "home,|b"
+    ],
+    [
+     "at|s",
+     "work,|i"
+    ],
+    [
+     "at|s",
+     "a|s",
+     "picnic.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "bottle",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "But Candler wasn't very interested in bottles.",
+   "lines": [
+    [
+     "But|s",
+     "Candler|s"
+    ],
+    [
+     "wasn't|s",
+     "interested|s"
+    ],
+    [
+     "in|s"
+    ],
+    [
+     "bottles.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "factory",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "Bottling meant glass, machines, factories and trucks. Lots of cost, lots of risk.",
+   "lines": [
+    [
+     "Glass,|s",
+     "machines,|s"
+    ],
+    [
+     "factories,|s",
+     "trucks.|s"
+    ],
+    [
+     "Lots|s",
+     "of|s"
+    ],
+    [
+     "cost and risk.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "notebook",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "So in 1899, two lawyers from Chattanooga, Tennessee, asked for the bottling rights.",
+   "lines": [
+    [
+     "In|s",
+     "1899,|s"
+    ],
+    [
+     "two|b",
+     "lawyers|b"
+    ],
+    [
+     "from|s",
+     "Tennessee|s"
+    ],
+    [
+     "asked|s",
+     "for|s",
+     "the|s",
+     "rights.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "key",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "Their names were Benjamin Thomas and Joseph Whitehead. And Candler said yes.",
+   "lines": [
+    [
+     "Benjamin|s",
+     "Thomas|s"
+    ],
+    [
+     "and|s",
+     "Joseph|s",
+     "Whitehead.|s"
+    ],
+    [
+     "Candler|s"
+    ],
+    [
+     "said|x",
+     "yes.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "The rights covered almost the entire United States. The price was one dollar.",
+   "lines": [
+    [
+     "Almost|s",
+     "the|s",
+     "whole|s"
+    ],
+    [
+     "United|b",
+     "States.|b"
+    ],
+    [
+     "Price:|s"
+    ],
+    [
+     "$1.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "dollar",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 6
+    }
+   ],
+   "say": "Some stories even say Candler never collected the dollar.",
+   "lines": [
+    [
+     "Some|s",
+     "stories|s",
+     "say|s"
+    ],
+    [
+     "he|s",
+     "never|s",
+     "collected|i"
+    ],
+    [
+     "the|s"
+    ],
+    [
+     "dollar.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Now, here's where it gets crazy.",
+   "lines": [
+    [
+     "Now,|s",
+     "here's|s",
+     "where|s"
+    ],
+    [
+     "it|s",
+     "gets|s"
+    ],
+    [
+     "crazy.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "street",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": 4,
+     "atw": 7
+    }
+   ],
+   "say": "The new bottlers didn't build every plant themselves. They gave local business owners the right to bottle in their own towns.",
+   "lines": [
+    [
+     "They|s",
+     "gave|s",
+     "local|b",
+     "owners|b"
+    ],
+    [
+     "the|s",
+     "right|s",
+     "to|s",
+     "bottle|s"
+    ],
+    [
+     "in|s",
+     "their|s"
+    ],
+    [
+     "own|i",
+     "towns.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "truck",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 8
+    }
+   ],
+   "say": "Each local bottler paid for its own building, machines and trucks.",
+   "lines": [
+    [
+     "Each|s",
+     "bottler|s",
+     "paid|s",
+     "for|s"
+    ],
+    [
+     "its|s",
+     "own|s",
+     "building,|b"
+    ],
+    [
+     "machines|i"
+    ],
+    [
+     "and|s",
+     "trucks.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "syrup",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "And every bottle they sold needed one thing they couldn't make themselves. Coca-Cola syrup.",
+   "lines": [
+    [
+     "Every|s",
+     "bottle|s",
+     "needed|s"
+    ],
+    [
+     "one|s",
+     "thing|s"
+    ],
+    [
+     "they|s",
+     "couldn't|s",
+     "make:|s"
+    ],
+    [
+     "the|x",
+     "syrup.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "right",
+   "els": [
+    {
+     "type": "photo",
+     "img": "bottling",
+     "x": 520,
+     "y": 540,
+     "w": 735,
+     "rot": 4,
+     "atw": 7
+    }
+   ],
+   "say": "In about twenty years, bottling plants grew from two to more than one thousand.",
+   "lines": [
+    [
+     "Bottling|s",
+     "plants|s",
+     "grew|s"
+    ],
+    [
+     "from|s",
+     "two|i"
+    ],
+    [
+     "to|s",
+     "more|s",
+     "than|s"
+    ],
+    [
+     "1,000|counter"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Coca-Cola spent almost nothing on those plants. But it sold syrup to every single one.",
+   "lines": [
+    [
+     "Coke|s",
+     "spent|s",
+     "almost|i",
+     "nothing|i"
+    ],
+    [
+     "on|s",
+     "the|s",
+     "plants.|s"
+    ],
+    [
+     "But|s",
+     "sold|s",
+     "syrup|s"
+    ],
+    [
+     "to|s",
+     "every one.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "tools",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 8
+    }
+   ],
+   "say": "That one dollar deal didn't give away the money. It gave away the hard work.",
+   "lines": [
+    [
+     "The|s",
+     "deal|s",
+     "didn't|s",
+     "give|s",
+     "away|s"
+    ],
+    [
+     "the|s",
+     "money.|s"
+    ],
+    [
+     "It|s",
+     "gave|s",
+     "away|s"
+    ],
+    [
+     "the|s",
+     "hard|x",
+     "work.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "bottle",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 7
+    }
+   ],
+   "chapter": "What Coke really sells",
+   "say": "So what does Coca-Cola really sell today? Mostly, it doesn't sell bottles.",
+   "lines": [
+    [
+     "What|s",
+     "does|s",
+     "Coke|s"
+    ],
+    [
+     "really|s",
+     "sell?|s"
+    ],
+    [
+     "Mostly|i",
+     "not|s"
+    ],
+    [
+     "bottles.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "syrup",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "It sells concentrate. That's a thick flavor base, the secret part of the drink.",
+   "lines": [
+    [
+     "It|s",
+     "sells|s"
+    ],
+    [
+     "concentrate:|x"
+    ],
+    [
+     "the|s",
+     "flavor|s",
+     "base.|s"
+    ],
+    [
+     "The|s",
+     "secret|i",
+     "part.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Its bottling partners buy the concentrate, then add water, sweetener and bubbles.",
+   "lines": [
+    [
+     "Bottlers|s",
+     "buy|s",
+     "it,|s"
+    ],
+    [
+     "then|s",
+     "add|s"
+    ],
+    [
+     "water,|b",
+     "sweetener|b"
+    ],
+    [
+     "and|s",
+     "bubbles.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "truck",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "The bottlers fill the cans and bottles, load the trucks, and deliver to stores.",
+   "lines": [
+    [
+     "They|s",
+     "fill|b",
+     "the|s",
+     "bottles,|s"
+    ],
+    [
+     "load|s",
+     "the|s",
+     "trucks,|i"
+    ],
+    [
+     "and|s",
+     "deliver|s"
+    ],
+    [
+     "to|s",
+     "stores.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "building",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "Coca-Cola's annual report says its bottlers are independent contractors.",
+   "lines": [
+    [
+     "Coke's|s",
+     "annual|s",
+     "report:|s"
+    ],
+    [
+     "bottlers|s",
+     "are|s"
+    ],
+    [
+     "independent.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "factory",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "In other words, most of them are separate businesses, not part of Coca-Cola itself.",
+   "lines": [
+    [
+     "Most|s",
+     "are|s"
+    ],
+    [
+     "separate|b",
+     "businesses,|b"
+    ],
+    [
+     "not|s",
+     "part|s",
+     "of|s"
+    ],
+    [
+     "Coca-Cola|i",
+     "itself.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "padlock",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "So who does what? Coca-Cola owns the brand, the recipe and the marketing.",
+   "lines": [
+    [
+     "Coke|s",
+     "owns|s"
+    ],
+    [
+     "the|s",
+     "brand,|b"
+    ],
+    [
+     "the|s",
+     "recipe|i"
+    ],
+    [
+     "and|s",
+     "the|s",
+     "marketing.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "factory",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "The bottlers own the heavy stuff. The factories, the machines and the trucks.",
+   "lines": [
+    [
+     "Bottlers|s",
+     "own|s"
+    ],
+    [
+     "the|s",
+     "heavy|s",
+     "stuff:|s"
+    ],
+    [
+     "factories|x"
+    ],
+    [
+     "and|s",
+     "trucks.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Think of it like this. Coca-Cola sells the magic ingredient. The bottlers do everything else.",
+   "lines": [
+    [
+     "Coke|s",
+     "sells|s",
+     "the|s"
+    ],
+    [
+     "magic|b",
+     "ingredient.|b"
+    ],
+    [
+     "Bottlers|s",
+     "do|s"
+    ],
+    [
+     "everything else.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "megaphone",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "And Coca-Cola spends huge amounts on ads, so you keep wanting the drink.",
+   "lines": [
+    [
+     "And|s",
+     "Coke|s",
+     "spends|s",
+     "huge|b"
+    ],
+    [
+     "on|s",
+     "ads,|s",
+     "so|s",
+     "you|s"
+    ],
+    [
+     "keep|s",
+     "wanting|i"
+    ],
+    [
+     "the|s",
+     "drink.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "glass",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "When you want it more, the stores order more. Then the bottlers buy more concentrate.",
+   "lines": [
+    [
+     "You|s",
+     "want|s",
+     "more.|s"
+    ],
+    [
+     "Stores|s",
+     "order|s",
+     "more.|s"
+    ],
+    [
+     "Bottlers|s",
+     "buy|s"
+    ],
+    [
+     "more|x",
+     "concentrate.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "scale",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Everybody in the chain makes money. But not everybody makes the same amount.",
+   "lines": [
+    [
+     "Everybody|s",
+     "makes|s",
+     "money.|s"
+    ],
+    [
+     "But|s",
+     "not|s"
+    ],
+    [
+     "the|s"
+    ],
+    [
+     "same|i",
+     "amount.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "And this is the part most people never see.",
+   "lines": [
+    [
+     "This|s",
+     "is|s",
+     "the|s",
+     "part|s"
+    ],
+    [
+     "most|s",
+     "people|s"
+    ],
+    [
+     "never see.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "chapter": "Why syrup beats bottles",
+   "say": "Let's look at the real numbers from Coca-Cola's 2024 results.",
+   "lines": [
+    [
+     "Let's|s",
+     "look|s",
+     "at|s",
+     "the|s"
+    ],
+    [
+     "real|x",
+     "numbers|x"
+    ],
+    [
+     "from|s",
+     "2024.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "moneybag",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "In 2024, Coca-Cola had about forty seven billion dollars in revenue.",
+   "lines": [
+    [
+     "2024|s",
+     "revenue:|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$47 billion|counter"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Revenue is all the money that comes in from sales, before any costs.",
+   "lines": [
+    [
+     "Revenue|s",
+     "=|s"
+    ],
+    [
+     "all|b",
+     "the|b",
+     "money|b",
+     "in,|b"
+    ],
+    [
+     "before|i"
+    ],
+    [
+     "any|s",
+     "costs.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "goldbars",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 7
+    }
+   ],
+   "say": "After paying for ingredients and making the products, it kept about twenty nine billion dollars.",
+   "lines": [
+    [
+     "After|s",
+     "making|s",
+     "the|s",
+     "products,|s"
+    ],
+    [
+     "it|s",
+     "kept|s",
+     "about|s"
+    ],
+    [
+     "$29 billion|counter"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "That's called gross profit. It's about sixty one cents out of every dollar.",
+   "lines": [
+    [
+     "That's|s",
+     "gross|b",
+     "profit:|b"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "61|x",
+     "cents|x"
+    ],
+    [
+     "per|s",
+     "dollar.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "glass",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "For a company that makes drinks, that is a very big slice.",
+   "lines": [
+    [
+     "For|s",
+     "a|s",
+     "drinks|s",
+     "company,|s"
+    ],
+    [
+     "that's|s",
+     "a|s"
+    ],
+    [
+     "very big slice.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "But that's not the crazy part.",
+   "lines": [
+    [
+     "But|s",
+     "that's|s",
+     "not|s"
+    ],
+    [
+     "the|s"
+    ],
+    [
+     "crazy|x",
+     "part.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "factory",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Coca-Cola still owns a few bottling companies of its own. It reports them as a separate group.",
+   "lines": [
+    [
+     "Coke|s",
+     "still|s",
+     "owns|s"
+    ],
+    [
+     "a|b",
+     "few|b",
+     "bottlers.|b"
+    ],
+    [
+     "It|s",
+     "reports|s",
+     "them|s"
+    ],
+    [
+     "separately.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "In 2024, that bottling group had about six billion dollars in revenue.",
+   "lines": [
+    [
+     "Its|s",
+     "bottling|s",
+     "group:|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$6 billion|counter"
+    ],
+    [
+     "in|s",
+     "revenue.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "But its operating profit was only about half a billion dollars.",
+   "lines": [
+    [
+     "But|s",
+     "its|s",
+     "profit|s"
+    ],
+    [
+     "was|s",
+     "only|s",
+     "about|s"
+    ],
+    [
+     "half a billion.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Operating profit is what's left after the normal costs of running the business.",
+   "lines": [
+    [
+     "Operating|s",
+     "profit|s",
+     "=|s"
+    ],
+    [
+     "what's|s",
+     "left|b"
+    ],
+    [
+     "after|s",
+     "normal|s"
+    ],
+    [
+     "running|i",
+     "costs.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "nickel",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "That's only about eight cents of profit on every dollar of sales.",
+   "lines": [
+    [
+     "Only|s",
+     "about|s"
+    ],
+    [
+     "8|x",
+     "cents|x"
+    ],
+    [
+     "on|s",
+     "every|s"
+    ],
+    [
+     "dollar.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "goldbars",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "Meanwhile, the whole company had an operating margin of about twenty one cents per dollar.",
+   "lines": [
+    [
+     "The|s",
+     "whole|s",
+     "company:|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "21|b",
+     "cents|b"
+    ],
+    [
+     "per|s",
+     "dollar.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "hourglass",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "And that was even after a big one time charge that year.",
+   "lines": [
+    [
+     "Even|s",
+     "after|s",
+     "a|s"
+    ],
+    [
+     "big|b",
+     "one-time|b"
+    ],
+    [
+     "charge.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "So bottling is the low-profit part. Selling concentrate and the brand is the high-profit part.",
+   "lines": [
+    [
+     "Bottling:|s"
+    ],
+    [
+     "low|i",
+     "profit.|i"
+    ],
+    [
+     "Concentrate|s",
+     "and|s",
+     "brand:|s"
+    ],
+    [
+     "high|x",
+     "profit.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "building",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "The annual report says it plainly. Bottling brings in more revenue, but lower margins.",
+   "lines": [
+    [
+     "The|s",
+     "report|s",
+     "says:|s"
+    ],
+    [
+     "bottling|s",
+     "brings|s"
+    ],
+    [
+     "more|b",
+     "revenue,|b"
+    ],
+    [
+     "but|s",
+     "lower margins.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "dollar",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "That's why the one dollar deal was so smart.",
+   "lines": [
+    [
+     "That's|s",
+     "why|s",
+     "the|s"
+    ],
+    [
+     "$1|x",
+     "deal|x"
+    ],
+    [
+     "was|s",
+     "so|s",
+     "smart.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "key",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "Candler gave away the hard, expensive, low-profit part. And kept the easy, high-profit part.",
+   "lines": [
+    [
+     "Gave|s",
+     "away|s",
+     "the|s"
+    ],
+    [
+     "hard|b",
+     "part.|b"
+    ],
+    [
+     "Kept|s",
+     "the|s"
+    ],
+    [
+     "high-profit part.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "chapter": "Billions of drinks a day",
+   "say": "Now let's see how big this machine has grown.",
+   "lines": [
+    [
+     "How|s",
+     "big|s",
+     "did|s"
+    ],
+    [
+     "this|s",
+     "machine|s"
+    ],
+    [
+     "grow?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "lemon",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "Remember, the first year, it sold about nine drinks a day.",
+   "lines": [
+    [
+     "Remember:|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "9|counter"
+    ],
+    [
+     "drinks|s",
+     "a|s",
+     "day.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "glass",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "Today, drinks with Coca-Cola's brands are served about two point two billion times every day.",
+   "lines": [
+    [
+     "Today:|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "2.2 billion|counter"
+    ],
+    [
+     "servings|i",
+     "a|i",
+     "day.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "globe",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "That includes Coke and its other drink brands, sold in more than two hundred countries and territories.",
+   "lines": [
+    [
+     "Sold|s",
+     "in|s"
+    ],
+    [
+     "more|s",
+     "than|s"
+    ],
+    [
+     "200|counter"
+    ],
+    [
+     "countries|s",
+     "and|s",
+     "territories.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "That's like a drink for more than one in four people on Earth. Every single day.",
+   "lines": [
+    [
+     "Like|s",
+     "a|s",
+     "drink|s",
+     "for|s"
+    ],
+    [
+     "one|b",
+     "in|b",
+     "four|b",
+     "people|b"
+    ],
+    [
+     "on|s",
+     "Earth.|s"
+    ],
+    [
+     "Every|x",
+     "day.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "building",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "And yet, Coca-Cola itself had only about seventy thousand employees at the end of 2024.",
+   "lines": [
+    [
+     "Coke|s",
+     "had|s",
+     "only|s",
+     "about|s"
+    ],
+    [
+     "70,000|counter"
+    ],
+    [
+     "employees.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "truck",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Because the bottlers do most of the heavy work, the company stays lighter.",
+   "lines": [
+    [
+     "Bottlers|s",
+     "do|s",
+     "the|s"
+    ],
+    [
+     "heavy|b",
+     "work.|b"
+    ],
+    [
+     "Coke|s",
+     "stays|s"
+    ],
+    [
+     "light.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "house",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Business people call this asset light. It means you don't own many expensive things like factories.",
+   "lines": [
+    [
+     "This|s",
+     "is|s",
+     "called|s"
+    ],
+    [
+     "asset|x",
+     "light:|x"
+    ],
+    [
+     "few|s",
+     "expensive|i",
+     "things|i"
+    ],
+    [
+     "to|s",
+     "own.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Fewer factories means less money tied up. And more money left over.",
+   "lines": [
+    [
+     "Fewer|s",
+     "factories.|s"
+    ],
+    [
+     "Less|i",
+     "money|i",
+     "tied|s",
+     "up.|s"
+    ],
+    [
+     "More|s",
+     "money|s"
+    ],
+    [
+     "left over.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "notebook",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "But wait. Didn't Coca-Cola buy back many bottling rights later?",
+   "lines": [
+    [
+     "But|s",
+     "wait.|s"
+    ],
+    [
+     "Didn't|s",
+     "Coke|s"
+    ],
+    [
+     "buy|s",
+     "back|s"
+    ],
+    [
+     "the|b",
+     "rights?|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "key",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Yes. Starting in the 1920s, it bought back many of them, to get more control.",
+   "lines": [
+    [
+     "Yes.|s",
+     "From|s",
+     "the|s",
+     "1920s,|i"
+    ],
+    [
+     "it|s",
+     "bought|s"
+    ],
+    [
+     "many|s",
+     "back|s"
+    ],
+    [
+     "for|s",
+     "control.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "factory",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "Over the years, it has owned some bottlers, then sold them again to partners.",
+   "lines": [
+    [
+     "It|s",
+     "owned|s",
+     "some,|s"
+    ],
+    [
+     "then|s",
+     "sold|b",
+     "them|b"
+    ],
+    [
+     "to|s",
+     "partners|i"
+    ],
+    [
+     "again.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "But the core idea never changed. Own the recipe and the brand. Let others carry the heavy load.",
+   "lines": [
+    [
+     "Own|s",
+     "the|s"
+    ],
+    [
+     "recipe|b",
+     "and|b",
+     "brand.|b"
+    ],
+    [
+     "Let|s",
+     "others|s",
+     "carry|s"
+    ],
+    [
+     "the|s",
+     "heavy|x",
+     "load.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "house",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "It's the same playbook as a franchise. One company owns the name. Local owners run the operation.",
+   "lines": [
+    [
+     "Like|s",
+     "a|s"
+    ],
+    [
+     "franchise:|x"
+    ],
+    [
+     "one|s",
+     "owns|s",
+     "the|s",
+     "name,|i"
+    ],
+    [
+     "locals|s",
+     "run|s",
+     "it.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "dollar",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 7
+    }
+   ],
+   "say": "And it all started with a deal so cheap, it sounds like a joke.",
+   "lines": [
+    [
+     "And|s",
+     "it|s",
+     "started|s",
+     "with|s"
+    ],
+    [
+     "a|s",
+     "deal|s"
+    ],
+    [
+     "so|s",
+     "cheap|s"
+    ],
+    [
+     "it|s",
+     "sounds|s",
+     "like|s",
+     "a|s",
+     "joke.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "hourglass",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "chapter": "Quick recap",
+   "say": "Let's do a quick recap.",
+   "lines": [
+    [
+     "Quick|s"
+    ],
+    [
+     "recap.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "nickel",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "In 1886, Coca-Cola sold about nine drinks a day, for five cents a glass.",
+   "lines": [
+    [
+     "1886:|s"
+    ],
+    [
+     "about|s",
+     "9|b",
+     "drinks|b"
+    ],
+    [
+     "a|s",
+     "day,|s"
+    ],
+    [
+     "5|i",
+     "cents|i",
+     "each.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "In 1899, the rights to bottle it across most of America went for one dollar.",
+   "lines": [
+    [
+     "1899:|s",
+     "bottling|s",
+     "rights|s"
+    ],
+    [
+     "for|s"
+    ],
+    [
+     "$1.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "syrup",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Local bottlers paid for the plants and trucks. Coca-Cola sold them syrup.",
+   "lines": [
+    [
+     "Bottlers|s",
+     "paid|s",
+     "for|s"
+    ],
+    [
+     "plants|b",
+     "and|b",
+     "trucks.|b"
+    ],
+    [
+     "Coke|s",
+     "sold|s"
+    ],
+    [
+     "the|i",
+     "syrup.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "Today, Coca-Cola keeps about sixty one cents of every dollar as gross profit.",
+   "lines": [
+    [
+     "Today:|s",
+     "about|s"
+    ],
+    [
+     "61|x",
+     "cents|x"
+    ],
+    [
+     "per|s",
+     "dollar|s"
+    ],
+    [
+     "gross|i",
+     "profit.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "factory",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "While its own bottling group keeps only about eight cents of operating profit.",
+   "lines": [
+    [
+     "Its|s",
+     "own|s",
+     "bottlers:|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "8 cents.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "The money is in the recipe and the brand, not in the bottle.",
+   "lines": [
+    [
+     "The|s",
+     "money|s",
+     "is|s",
+     "in|s"
+    ],
+    [
+     "the|b",
+     "recipe|b"
+    ],
+    [
+     "and|s",
+     "the|s",
+     "brand.|s"
+    ],
+    [
+     "Not|i",
+     "the|i",
+     "bottle.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "piggy",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "chapter": "The money lesson",
+   "say": "So what can you learn from this? Here are three simple lessons.",
+   "lines": [
+    [
+     "What|s",
+     "can|s",
+     "you|s",
+     "learn?|s"
+    ],
+    [
+     "Three|x"
+    ],
+    [
+     "simple|i",
+     "lessons.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "padlock",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "Lesson one. Find the part of the work that is hard to copy.",
+   "lines": [
+    [
+     "Lesson|s",
+     "one:|s"
+    ],
+    [
+     "find|s",
+     "the|s",
+     "part|s"
+    ],
+    [
+     "that's|s"
+    ],
+    [
+     "hard|b",
+     "to|b",
+     "copy.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "truck",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "For Coca-Cola, that was the recipe and the brand. Anyone can buy a truck. Nobody else can sell Coke.",
+   "lines": [
+    [
+     "Anyone|s",
+     "can|s",
+     "buy|s"
+    ],
+    [
+     "a|s",
+     "truck.|b"
+    ],
+    [
+     "Nobody|s",
+     "else|s",
+     "can|s"
+    ],
+    [
+     "sell Coke.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "tools",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "In your job, that might be a skill few people have, or trust that took years to build.",
+   "lines": [
+    [
+     "For|s",
+     "you:|s"
+    ],
+    [
+     "a|s",
+     "rare|b",
+     "skill,|b"
+    ],
+    [
+     "or|s",
+     "trust|i"
+    ],
+    [
+     "that|s",
+     "took|s",
+     "years.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Lesson two. Look at profit, not just revenue.",
+   "lines": [
+    [
+     "Lesson|s",
+     "two:|s"
+    ],
+    [
+     "look|s",
+     "at|s"
+    ],
+    [
+     "profit,|x"
+    ],
+    [
+     "not|s",
+     "just|s",
+     "revenue.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "A side hustle that brings in a thousand dollars a month sounds great.",
+   "lines": [
+    [
+     "A|s",
+     "side|s",
+     "hustle|s"
+    ],
+    [
+     "bringing|s",
+     "in|s"
+    ],
+    [
+     "$1,000|counter"
+    ],
+    [
+     "a|s",
+     "month.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "But if it costs nine hundred dollars to run, you only keep one hundred.",
+   "lines": [
+    [
+     "But|s",
+     "if|s",
+     "it|s",
+     "costs|s"
+    ],
+    [
+     "$900|b"
+    ],
+    [
+     "to|s",
+     "run,|s"
+    ],
+    [
+     "you|s",
+     "keep|s",
+     "$100.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "scale",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "Bottling has big revenue and small profit. Make sure your own work isn't like that.",
+   "lines": [
+    [
+     "Big|s",
+     "revenue.|s"
+    ],
+    [
+     "Small|i",
+     "profit.|i"
+    ],
+    [
+     "Don't|s",
+     "let|s",
+     "your|s",
+     "work|s"
+    ],
+    [
+     "be|s",
+     "like|b",
+     "that.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "key",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "Lesson three. Don't buy what you can rent, if you don't need to own it.",
+   "lines": [
+    [
+     "Lesson|s",
+     "three:|s"
+    ],
+    [
+     "don't|s",
+     "buy|s"
+    ],
+    [
+     "what|s",
+     "you|s",
+     "can|s"
+    ],
+    [
+     "rent.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "factory",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Coca-Cola let others own the expensive machines. That kept its money free for what mattered most.",
+   "lines": [
+    [
+     "Others|s",
+     "owned|s"
+    ],
+    [
+     "the|s",
+     "machines.|b"
+    ],
+    [
+     "Coke|s",
+     "kept|s",
+     "its|s",
+     "money|s"
+    ],
+    [
+     "free.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "hourglass",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "Before you buy a costly tool or gadget, ask if you will use it enough to be worth owning.",
+   "lines": [
+    [
+     "Before|s",
+     "a|s",
+     "costly|s",
+     "buy,|s",
+     "ask:|s"
+    ],
+    [
+     "will|s",
+     "I|s",
+     "use|s",
+     "it|s"
+    ],
+    [
+     "enough|b"
+    ],
+    [
+     "to|s",
+     "own|i",
+     "it?|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Sometimes the smartest deal isn't about getting the most money today. It's about keeping the part that pays forever.",
+   "lines": [
+    [
+     "Keep|s",
+     "the|s",
+     "part|s"
+    ],
+    [
+     "that|s",
+     "pays|s"
+    ],
+    [
+     "forever.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "plant",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Just like a one dollar deal that built one of the biggest drink businesses in history.",
+   "lines": [
+    [
+     "Like|s",
+     "a|s"
+    ],
+    [
+     "$1|b",
+     "deal|b"
+    ],
+    [
+     "that|s",
+     "built|s",
+     "a|s"
+    ],
+    [
+     "giant.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [
+    {
+     "type": "follow",
+     "x": 960,
+     "y": 900,
+     "lag": 0.4,
+     "atw": 0
+    }
+   ],
+   "say": "Subscribe for a new money story every day.",
+   "lines": [
+    [
+     "Subscribe|s",
+     "for|s",
+     "a|s",
+     "new|s"
+    ],
+    [
+     "money|i",
+     "story|i"
+    ],
+    [
+     "every|x",
+     "day.|x"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "The Coca-Cola Company, \"The Birth of a Refreshing Idea\" (coca-colacompany.com history): first glass poured at Jacobs' Pharmacy in Atlanta in 1886; about nine drinks a day in the first year; five cents a glass",
+  "The Coca-Cola Company, \"The Asa Candler Era\" (coca-colacompany.com history): Candler gained sole ownership in 1891 for a total of $2,300; 1899 bottling rights to Benjamin F. Thomas and Joseph B. Whitehead; bottling plants grew from two to more than 1,000 in about 20 years",
+  "Georgia Encyclopedia, \"Coca-Cola Company\"; Tennessee Encyclopedia, \"Coca-Cola Bottling Company\": 1899 bottling rights sold for $1",
+  "The Coca-Cola Company 2024 Form 10-K: products sold in more than 200 countries and territories; about 2.2 billion servings a day of drinks bearing its trademarks; bottlers are independent contractors; concentrate operations have higher gross margins than finished product operations; about 69,700 employees at the end of 2024",
+  "The Coca-Cola Company fourth quarter and full year 2024 results (Feb 2025): net operating revenues $47.061 billion; gross profit $28.737 billion; operating margin 21.2%; Bottling Investments segment net operating revenues $6.223 billion and operating income $0.496 billion"
+ ],
+ "id": "2026-12-20-long-coca-cola-bottling",
+ "format": "long",
+ "publish_date": "2026-12-20",
+ "label": "Ep. 016",
+ "thumbnail": {
+  "bg": "black",
+  "pos": "left",
+  "lines": [
+   [
+    "Coke|s",
+    "sold|s",
+    "it|s"
+   ],
+   [
+    "for|s"
+   ],
+   [
+    "$1|r"
+   ]
+  ],
+  "els": [
+   {
+    "type": "img",
+    "img": "bottle",
+    "x": 1400,
+    "y": 540,
+    "w": 804,
+    "rot": 4
+   },
+   {
+    "type": "circle",
+    "x": 1400,
+    "y": 540,
+    "w": 1006,
+    "h": 724
+   }
+  ]
+ }
+}

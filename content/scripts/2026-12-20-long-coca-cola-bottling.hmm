@@ -1,0 +1,538 @@
+id: 2026-12-20-long-coca-cola-bottling
+format: long
+publish_date: 2026-12-20
+label: Ep. 016
+title: Why Coca-Cola Sold Its Bottling Rights for $1
+tags: coca-cola, coke, how coca-cola makes money, coca-cola business model, coca-cola bottlers, concentrate business, coca-cola history, bottling rights for one dollar, franchise business model, gross margin explained, asset light business, hidden business models, business explained, how companies make money, money explained, business case study, business history, money lesson
+description:
+  In 1899, Coca-Cola let two lawyers bottle its drink across most of the United States for one dollar. It sounds like the worst deal in business history, but it shaped how Coca-Cola still makes money today.
+
+  You'll learn how a drink that sold about nine glasses a day in 1886 grew into about 2.2 billion servings a day, why Coca-Cola mostly sells concentrate and a brand instead of bottles, why its own bottling business keeps only a few cents of each dollar, and what this means for your own money and work.
+
+  #cocacola #business #money #businessexplained #businesshistory
+source: The Coca-Cola Company, "The Birth of a Refreshing Idea" (coca-colacompany.com history): first glass poured at Jacobs' Pharmacy in Atlanta in 1886; about nine drinks a day in the first year; five cents a glass
+source: The Coca-Cola Company, "The Asa Candler Era" (coca-colacompany.com history): Candler gained sole ownership in 1891 for a total of $2,300; 1899 bottling rights to Benjamin F. Thomas and Joseph B. Whitehead; bottling plants grew from two to more than 1,000 in about 20 years
+source: Georgia Encyclopedia, "Coca-Cola Company"; Tennessee Encyclopedia, "Coca-Cola Bottling Company": 1899 bottling rights sold for $1
+source: The Coca-Cola Company 2024 Form 10-K: products sold in more than 200 countries and territories; about 2.2 billion servings a day of drinks bearing its trademarks; bottlers are independent contractors; concentrate operations have higher gross margins than finished product operations; about 69,700 employees at the end of 2024
+source: The Coca-Cola Company fourth quarter and full year 2024 results (Feb 2025): net operating revenues $47.061 billion; gross profit $28.737 billion; operating margin 21.2%; Bottling Investments segment net operating revenues $6.223 billion and operating income $0.496 billion
+image bottle: classic curvy glass soda bottle filled with dark cola, no label, studio product photo | seed=14
+image glass: tall glass of dark cola with ice cubes and bubbles, food product photo | seed=9
+image syrup: small glass jar of thick dark brown syrup, unlabeled, product photo | seed=27
+image nickel: single shiny silver nickel coin, macro product photo | seed=5
+image coins: small pile of shiny gold coins, product photo | seed=22
+image dollar: single folded green US one dollar bill, product photo | seed=31
+image cash: thick stack of US hundred dollar bills with paper band, product photo | seed=4
+image moneybag: brown canvas money bag tied with rope, product photo | seed=28
+image goldbars: stack of shiny gold bars, product photo | seed=44
+image crate: old wooden crate full of empty glass bottles, product photo | seed=16
+image truck: red toy delivery truck, product photo | seed=13
+image factory: red brick factory building with chimney, architectural model, product photo | seed=36
+image building: tall modern glass office tower, architectural model, product photo | seed=41
+image key: vintage brass key, macro product photo | seed=5
+image padlock: heavy steel padlock, product photo | seed=41
+image notebook: closed red leather notebook tied with string, product photo | seed=19
+image globe: vintage world globe on wooden stand, product photo | seed=3
+image scale: old brass balance scale, product photo | seed=36
+image iceberg: iceberg floating in blue water, product photo | seed=40
+image megaphone: red megaphone, product photo | seed=9
+image ice: pile of clear ice cubes, product photo | seed=23
+image lemon: fresh lemon cut in half, food product photo | seed=11
+image piggy: pink ceramic piggy bank, product photo | seed=8
+image plant: small green plant growing out of a pile of coins, product photo | seed=16
+image hourglass: wooden hourglass with sand, product photo | seed=18
+image tools: wooden toolbox with hammer and wrench, product photo | seed=12
+image house: small model house with red roof, product photo | seed=6
+image pharmacy: vintage 1890s soda fountain counter with marble top and tall stools, empty, old photograph | seed=52 | photo | wide
+image bottling: long row of empty glass bottles moving on a factory conveyor belt, photograph | seed=46 | photo | wide
+image street: small town main street with old brick shops, early 1900s, empty, old photograph | seed=27 | photo | wide
+thumbnail: black left | Coke sold it / for / [$1] | @img bottle | @circle
+
+== paper left
+chapter: Intro
+say: In 1899, Coca-Cola let two men bottle its drink across most of America. The price was one dollar.
+show: In {1899,} / Coca-Cola sold its / bottling rights / for !!$1.!!
+@img dollar atw=start
+
+== black center
+say: One dollar. For the right to bottle one of the most famous drinks on Earth.
+show: One dollar. / For one of the / **most famous drinks** / on *Earth.*
+
+== white left
+say: It sounds like the worst deal in business history.
+show: The / [worst deal] / in business *history?*
+@img bottle atw=1
+
+== paper right
+say: But here's the strange part. That one dollar deal may be the reason Coca-Cola is so rich today.
+show: But that deal / may be why Coke / is so / !!rich today.!!
+@img goldbars atw=4
+
+== black left
+say: Because Coca-Cola doesn't really make its money the way you think.
+show: Coke doesn't make / its money / the way / *you think.*
+@img glass atw=2
+
+== white center
+say: Today, we'll follow the money from a small pharmacy counter to billions of drinks a day.
+show: From one small / **pharmacy counter** / to *billions* / of drinks a day.
+
+== paper left
+say: And at the end, there's a simple lesson you can use with your own money.
+show: And a simple / !!lesson!! / for *your money.*
+@img piggy atw=2
+
+== black left
+chapter: Five cents a glass
+say: Let's go back to 1886, in Atlanta, Georgia.
+show: Back to / !!1886,!! / *Atlanta.*
+@photo pharmacy atw=1
+
+== paper left
+say: A pharmacist brought a new syrup to a drugstore called Jacobs' Pharmacy.
+show: A pharmacist brought / a new / **syrup** / to a *drugstore.*
+@img syrup atw=3
+
+== white right
+say: The syrup was mixed with soda water and sold at the counter for five cents a glass.
+show: Mixed with soda water. / Sold for / !!5 cents!! / a glass.
+@img nickel atw=3
+
+== paper left
+say: And how many did it sell? About nine drinks a day.
+show: How many a day? / About / #9# / *drinks.*
+@img glass atw=3
+
+== black center
+say: Nine. Not nine thousand. Just nine.
+show: Nine. / Not *nine thousand.* / Just / [nine.]
+
+== white left
+say: In its first year, the drink was a tiny local product. Nobody knew it would become huge.
+show: A **tiny** / local drink. / Nobody knew / it would be *huge.*
+@img lemon atw=1
+
+== paper right
+say: A businessman named Asa Candler bought control of the company, piece by piece.
+show: A businessman / named *Asa Candler* / bought control, / **piece by piece.**
+@img coins atw=4
+
+== black left
+say: By 1891, he owned all of it. The total cost was about two thousand three hundred dollars.
+show: By 1891, he owned it all / for about / #$2,300# / *total.*
+@img cash atw=6
+
+== white center
+say: Think about that. The whole Coca-Cola company, for the price of a used car today.
+show: The whole company / for the price of / a / !!used car.!!
+
+== paper left
+say: Candler was great at one thing. Selling syrup to soda fountains, and making the name famous.
+show: He was great at / selling **syrup** / and making the name / *famous.*
+@img megaphone atw=5
+
+== black right
+say: But he had a blind spot. And it led to that strange one dollar deal.
+show: But he had / a / [blind spot.]
+@img hourglass atw=2
+
+== paper left
+chapter: The one dollar deal
+say: In the 1890s, most people drank Coca-Cola at a soda fountain counter.
+show: In the 1890s, / you drank Coke / at a / **soda fountain.**
+@photo pharmacy atw=6
+
+== white left
+say: If you lived far from a fountain, you couldn't really buy it.
+show: Far from a fountain? / You *couldn't* / **buy it.**
+@photo street atw=3
+
+== black center
+say: Bottles could fix that. People could drink Coke at home, at work, or at a picnic.
+show: Bottles could fix it: / at **home,** / at *work,* / at a !!picnic.!!
+
+== paper right
+say: But Candler wasn't very interested in bottles.
+show: But Candler / wasn't interested / in / **bottles.**
+@img bottle atw=5
+
+== white left
+say: Bottling meant glass, machines, factories and trucks. Lots of cost, lots of risk.
+show: Glass, machines, / factories, trucks. / Lots of / [cost and risk.]
+@img factory atw=4
+
+== paper left
+say: So in 1899, two lawyers from Chattanooga, Tennessee, asked for the bottling rights.
+show: In 1899, / **two lawyers** / from Tennessee / asked for the *rights.*
+@img notebook atw=3
+
+== black right
+say: Their names were Benjamin Thomas and Joseph Whitehead. And Candler said yes.
+show: Benjamin Thomas / and Joseph Whitehead. / Candler / !!said yes.!!
+@img key atw=6
+
+== white center
+say: The rights covered almost the entire United States. The price was one dollar.
+show: Almost the whole / **United States.** / Price: / !!$1.!!
+
+== paper left
+say: Some stories even say Candler never collected the dollar.
+show: Some stories say / he never *collected* / the / [dollar.]
+@img dollar atw=6
+
+== black center
+say: Now, here's where it gets crazy.
+show: Now, here's where / it gets / !!crazy.!!
+
+== white left
+say: The new bottlers didn't build every plant themselves. They gave local business owners the right to bottle in their own towns.
+show: They gave **local owners** / the right to bottle / in their / *own towns.*
+@photo street atw=7
+
+== paper right
+say: Each local bottler paid for its own building, machines and trucks.
+show: Each bottler paid for / its own **building,** / *machines* / and trucks.
+@img truck atw=8
+
+== black left
+say: And every bottle they sold needed one thing they couldn't make themselves. Coca-Cola syrup.
+show: Every bottle needed / one thing / they couldn't make: / !!the syrup.!!
+@img syrup atw=6
+
+== white right
+say: In about twenty years, bottling plants grew from two to more than one thousand.
+show: Bottling plants grew / from *two* / to more than / #1,000#
+@photo bottling atw=7
+
+== paper center
+say: Coca-Cola spent almost nothing on those plants. But it sold syrup to every single one.
+show: Coke spent *almost nothing* / on the plants. / But sold syrup / to [every one.]
+
+== black left
+say: That one dollar deal didn't give away the money. It gave away the hard work.
+show: The deal didn't give away / the money. / It gave away / the !!hard work.!!
+@img tools atw=8
+
+== white left
+chapter: What Coke really sells
+say: So what does Coca-Cola really sell today? Mostly, it doesn't sell bottles.
+show: What does Coke / really sell? / *Mostly* not / **bottles.**
+@img bottle atw=7
+
+== paper right
+say: It sells concentrate. That's a thick flavor base, the secret part of the drink.
+show: It sells / !!concentrate:!! / the flavor base. / The *secret part.*
+@img syrup atw=2
+
+== black center
+say: Its bottling partners buy the concentrate, then add water, sweetener and bubbles.
+show: Bottlers buy it, / then add / **water, sweetener** / and *bubbles.*
+
+== white left
+say: The bottlers fill the cans and bottles, load the trucks, and deliver to stores.
+show: They **fill** the bottles, / load the *trucks,* / and deliver / to stores.
+@img truck atw=5
+
+== paper left
+say: Coca-Cola's annual report says its bottlers are independent contractors.
+show: Coke's annual report: / bottlers are / [independent.]
+@img building atw=3
+
+== black right
+say: In other words, most of them are separate businesses, not part of Coca-Cola itself.
+show: Most are / **separate businesses,** / not part of / *Coca-Cola itself.*
+@img factory atw=3
+
+== white left
+say: So who does what? Coca-Cola owns the brand, the recipe and the marketing.
+show: Coke owns / the **brand,** / the *recipe* / and the marketing.
+@img padlock atw=3
+
+== paper right
+say: The bottlers own the heavy stuff. The factories, the machines and the trucks.
+show: Bottlers own / the heavy stuff: / !!factories!! / and *trucks.*
+@img factory atw=5
+
+== black center
+say: Think of it like this. Coca-Cola sells the magic ingredient. The bottlers do everything else.
+show: Coke sells the / **magic ingredient.** / Bottlers do / [everything else.]
+
+== white left
+say: And Coca-Cola spends huge amounts on ads, so you keep wanting the drink.
+show: And Coke spends **huge** / on ads, so you / keep *wanting* / the drink.
+@img megaphone atw=5
+
+== paper left
+say: When you want it more, the stores order more. Then the bottlers buy more concentrate.
+show: You want more. / Stores order more. / Bottlers buy / !!more concentrate.!!
+@img glass atw=6
+
+== black right
+say: Everybody in the chain makes money. But not everybody makes the same amount.
+show: Everybody makes money. / But not / the / *same amount.*
+@img scale atw=3
+
+== paper center
+say: And this is the part most people never see.
+show: This is the part / most people / [never see.]
+
+== white left
+chapter: Why syrup beats bottles
+say: Let's look at the real numbers from Coca-Cola's 2024 results.
+show: Let's look at the / !!real numbers!! / from *2024.*
+@img cash atw=4
+
+== paper left
+say: In 2024, Coca-Cola had about forty seven billion dollars in revenue.
+show: 2024 revenue: / about / #$47 billion#
+@img moneybag atw=2
+
+== black center
+say: Revenue is all the money that comes in from sales, before any costs.
+show: Revenue = / **all the money in,** / *before* / any costs.
+
+== white right
+say: After paying for ingredients and making the products, it kept about twenty nine billion dollars.
+show: After making the products, / it kept about / #$29 billion#
+@img goldbars atw=7
+
+== paper left
+say: That's called gross profit. It's about sixty one cents out of every dollar.
+show: That's **gross profit:** / about / !!61 cents!! / per dollar.
+@img coins atw=4
+
+== black left
+say: For a company that makes drinks, that is a very big slice.
+show: For a drinks company, / that's a / [very big slice.]
+@img glass atw=4
+
+== white center
+say: But that's not the crazy part.
+show: But that's not / the / !!crazy part.!!
+
+== paper right
+say: Coca-Cola still owns a few bottling companies of its own. It reports them as a separate group.
+show: Coke still owns / **a few bottlers.** / It reports them / *separately.*
+@img factory atw=3
+
+== black left
+say: In 2024, that bottling group had about six billion dollars in revenue.
+show: Its bottling group: / about / #$6 billion# / in revenue.
+@img cash atw=3
+
+== white left
+say: But its operating profit was only about half a billion dollars.
+show: But its profit / was only about / [half a billion.]
+@img coins atw=5
+
+== paper center
+say: Operating profit is what's left after the normal costs of running the business.
+show: Operating profit = / what's **left** / after normal / *running costs.*
+
+== black right
+say: That's only about eight cents of profit on every dollar of sales.
+show: Only about / !!8 cents!! / on every / *dollar.*
+@img nickel atw=2
+
+== white left
+say: Meanwhile, the whole company had an operating margin of about twenty one cents per dollar.
+show: The whole company: / about / **21 cents** / per dollar.
+@img goldbars atw=4
+
+== paper left
+say: And that was even after a big one time charge that year.
+show: Even after a / **big one-time** / *charge.*
+@img hourglass atw=2
+
+== black center
+say: So bottling is the low-profit part. Selling concentrate and the brand is the high-profit part.
+show: Bottling: / *low profit.* / Concentrate and brand: / !!high profit.!!
+
+== white right
+say: The annual report says it plainly. Bottling brings in more revenue, but lower margins.
+show: The report says: / bottling brings / **more revenue,** / but [lower margins.]
+@img building atw=5
+
+== paper left
+say: That's why the one dollar deal was so smart.
+show: That's why the / !!$1 deal!! / was so *smart.*
+@img dollar atw=3
+
+== black left
+say: Candler gave away the hard, expensive, low-profit part. And kept the easy, high-profit part.
+show: Gave away the / **hard part.** / Kept the / [high-profit part.]
+@img key atw=6
+
+== paper center
+chapter: Billions of drinks a day
+say: Now let's see how big this machine has grown.
+show: How big did / this machine / !!grow?!!
+
+== white left
+say: Remember, the first year, it sold about nine drinks a day.
+show: Remember: / about / #9# / drinks a day.
+@img lemon atw=2
+
+== black right
+say: Today, drinks with Coca-Cola's brands are served about two point two billion times every day.
+show: Today: / about / #2.2 billion# / *servings a day.*
+@img glass atw=2
+
+== paper left
+say: That includes Coke and its other drink brands, sold in more than two hundred countries and territories.
+show: Sold in / more than / #200# / countries and territories.
+@img globe atw=3
+
+== white center
+say: That's like a drink for more than one in four people on Earth. Every single day.
+show: Like a drink for / **one in four people** / on Earth. / !!Every day.!!
+
+== black left
+say: And yet, Coca-Cola itself had only about seventy thousand employees at the end of 2024.
+show: Coke had only about / #70,000# / employees.
+@img building atw=4
+
+== paper right
+say: Because the bottlers do most of the heavy work, the company stays lighter.
+show: Bottlers do the / **heavy work.** / Coke stays / *light.*
+@img truck atw=3
+
+== white left
+say: Business people call this asset light. It means you don't own many expensive things like factories.
+show: This is called / !!asset light:!! / few *expensive things* / to own.
+@img house atw=3
+
+== black center
+say: Fewer factories means less money tied up. And more money left over.
+show: Fewer factories. / *Less money* tied up. / More money / [left over.]
+
+== paper left
+say: But wait. Didn't Coca-Cola buy back many bottling rights later?
+show: But wait. / Didn't Coke / buy back / **the rights?**
+@img notebook atw=4
+
+== white right
+say: Yes. Starting in the 1920s, it bought back many of them, to get more control.
+show: Yes. From the *1920s,* / it bought / many back / for **control.**
+@img key atw=3
+
+== black left
+say: Over the years, it has owned some bottlers, then sold them again to partners.
+show: It owned some, / then **sold them** / to *partners* / again.
+@img factory atw=4
+
+== paper center
+say: But the core idea never changed. Own the recipe and the brand. Let others carry the heavy load.
+show: Own the / **recipe and brand.** / Let others carry / the !!heavy load.!!
+
+== white left
+say: It's the same playbook as a franchise. One company owns the name. Local owners run the operation.
+show: Like a / !!franchise:!! / one owns the *name,* / locals run it.
+@img house atw=2
+
+== black right
+say: And it all started with a deal so cheap, it sounds like a joke.
+show: And it started with / a deal / so cheap / it sounds like a [joke.]
+@img dollar atw=7
+
+== paper left
+chapter: Quick recap
+say: Let's do a quick recap.
+show: Quick / !!recap.!!
+@img hourglass atw=1
+
+== white left
+say: In 1886, Coca-Cola sold about nine drinks a day, for five cents a glass.
+show: 1886: / about **9 drinks** / a day, / *5 cents* each.
+@img nickel atw=2
+
+== black center
+say: In 1899, the rights to bottle it across most of America went for one dollar.
+show: 1899: bottling rights / for / !!$1.!!
+
+== paper right
+say: Local bottlers paid for the plants and trucks. Coca-Cola sold them syrup.
+show: Bottlers paid for / **plants and trucks.** / Coke sold / *the syrup.*
+@img syrup atw=3
+
+== white left
+say: Today, Coca-Cola keeps about sixty one cents of every dollar as gross profit.
+show: Today: about / !!61 cents!! / per dollar / *gross profit.*
+@img coins atw=2
+
+== black right
+say: While its own bottling group keeps only about eight cents of operating profit.
+show: Its own bottlers: / about / [8 cents.]
+@img factory atw=3
+
+== paper center
+say: The money is in the recipe and the brand, not in the bottle.
+show: The money is in / **the recipe** / and the brand. / *Not the bottle.*
+
+== white left
+chapter: The money lesson
+say: So what can you learn from this? Here are three simple lessons.
+show: What can you learn? / !!Three!! / *simple lessons.*
+@img piggy atw=4
+
+== black left
+say: Lesson one. Find the part of the work that is hard to copy.
+show: Lesson one: / find the part / that's / **hard to copy.**
+@img padlock atw=6
+
+== paper right
+say: For Coca-Cola, that was the recipe and the brand. Anyone can buy a truck. Nobody else can sell Coke.
+show: Anyone can buy / a **truck.** / Nobody else can / [sell Coke.]
+@img truck atw=3
+
+== white left
+say: In your job, that might be a skill few people have, or trust that took years to build.
+show: For you: / a **rare skill,** / or *trust* / that took years.
+@img tools atw=3
+
+== black center
+say: Lesson two. Look at profit, not just revenue.
+show: Lesson two: / look at / !!profit,!! / not just *revenue.*
+
+== paper left
+say: A side hustle that brings in a thousand dollars a month sounds great.
+show: A side hustle / bringing in / #$1,000# / a month.
+@img cash atw=4
+
+== white right
+say: But if it costs nine hundred dollars to run, you only keep one hundred.
+show: But if it costs / **$900** / to run, / you keep [$100.]
+@img coins atw=3
+
+== black left
+say: Bottling has big revenue and small profit. Make sure your own work isn't like that.
+show: Big revenue. / *Small profit.* / Don't let your work / be **like that.**
+@img scale atw=4
+
+== paper left
+say: Lesson three. Don't buy what you can rent, if you don't need to own it.
+show: Lesson three: / don't buy / what you can / !!rent.!!
+@img key atw=6
+
+== white left
+say: Coca-Cola let others own the expensive machines. That kept its money free for what mattered most.
+show: Others owned / the **machines.** / Coke kept its money / *free.*
+@img factory atw=3
+
+== black right
+say: Before you buy a costly tool or gadget, ask if you will use it enough to be worth owning.
+show: Before a costly buy, ask: / will I use it / **enough** / to *own it?*
+@img hourglass atw=6
+
+== paper center
+say: Sometimes the smartest deal isn't about getting the most money today. It's about keeping the part that pays forever.
+show: Keep the part / that pays / !!forever.!!
+
+== white left
+say: Just like a one dollar deal that built one of the biggest drink businesses in history.
+show: Like a / **$1 deal** / that built a / *giant.*
+@img plant atw=3
+
+== black center
+say: Subscribe for a new money story every day.
+show: Subscribe for a new / *money story* / !!every day.!!
+@follow

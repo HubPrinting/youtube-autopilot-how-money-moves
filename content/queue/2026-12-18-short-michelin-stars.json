@@ -1,0 +1,379 @@
+{
+ "youtube": {
+  "title": "Why a Tire Company Gives Out Restaurant Stars 🛞",
+  "tags": [
+   "michelin",
+   "michelin guide",
+   "michelin stars",
+   "michelin guide history",
+   "why michelin gives stars",
+   "tire company",
+   "content marketing",
+   "marketing strategy",
+   "business explained",
+   "money explained",
+   "business facts",
+   "business history",
+   "hidden business models",
+   "shorts"
+  ],
+  "description": "The world's most famous restaurant stars come from a tire company, and it all started as a trick to sell more tires.\n\nIn 1900, when France had only about 3,000 cars, the Michelin brothers gave away about 35,000 free guides with maps, mechanics and hotels, so people would drive more and wear out their tires. In 1920 they started charging for the guide, and in 1926 they began giving stars to great restaurants.\n\n#shorts #michelin #business #marketing #money"
+ },
+ "images": {
+  "tire": {
+   "prompt": "single black car tire, studio product photo",
+   "seed": 12
+  },
+  "car": {
+   "prompt": "vintage 1900s red open-top car, toy model, product photo",
+   "seed": 7
+  },
+  "book": {
+   "prompt": "small closed red hardcover book, no text, product photo",
+   "seed": 21
+  },
+  "bench": {
+   "prompt": "old wooden workbench with tools, product photo",
+   "seed": 33
+  },
+  "plate": {
+   "prompt": "elegant fine dining plate with small gourmet dish, food photo",
+   "seed": 18
+  },
+  "coins": {
+   "prompt": "small pile of shiny gold coins, product photo",
+   "seed": 22
+  }
+ },
+ "scenes": [
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "tire",
+     "x": 540,
+     "y": 1360,
+     "w": 520,
+     "rot": 4,
+     "atw": "start"
+    }
+   ],
+   "say": "The world's most famous restaurant stars come from a tire company.",
+   "lines": [
+    [
+     "The|s",
+     "most|s",
+     "famous|s"
+    ],
+    [
+     "restaurant|b",
+     "stars|b"
+    ],
+    [
+     "come|s",
+     "from|s",
+     "a|s"
+    ],
+    [
+     "tire|x",
+     "company.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "tire",
+     "x": 540,
+     "y": 1400,
+     "w": 420,
+     "rot": 8,
+     "atw": 4
+    }
+   ],
+   "say": "And it started as a trick to make you wear out your tires.",
+   "lines": [
+    [
+     "It|s",
+     "was|s",
+     "a|s",
+     "trick|i"
+    ],
+    [
+     "to|s",
+     "make|s",
+     "you|s"
+    ],
+    [
+     "wear out|r"
+    ],
+    [
+     "your|s",
+     "tires.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "car",
+     "x": 540,
+     "y": 1400,
+     "w": 560,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "In 1900, France had only about three thousand cars.",
+   "lines": [
+    [
+     "In|s",
+     "1900,|c"
+    ],
+    [
+     "France|s",
+     "had|s",
+     "only|s",
+     "about|s"
+    ],
+    [
+     "3,000|counter"
+    ],
+    [
+     "cars.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "book",
+     "x": 540,
+     "y": 1380,
+     "w": 440,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "Two brothers who sold tires gave away a free guide, with maps, mechanics and hotels.",
+   "lines": [
+    [
+     "Two|s",
+     "brothers|s"
+    ],
+    [
+     "gave|s",
+     "away|s",
+     "a|s"
+    ],
+    [
+     "free|x"
+    ],
+    [
+     "guide.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "About thirty five thousand copies. More trips meant more worn tires, and more tires sold.",
+   "lines": [
+    [
+     "About|s",
+     "35,000|counter",
+     "copies.|s"
+    ],
+    [
+     "More|s",
+     "trips|s",
+     "=|s"
+    ],
+    [
+     "more|s",
+     "tires|i",
+     "sold.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "bench",
+     "x": 540,
+     "y": 1400,
+     "w": 560,
+     "rot": -4,
+     "atw": 7
+    }
+   ],
+   "say": "Here's the twist. Years later, one brother saw his free guides holding up a workbench.",
+   "lines": [
+    [
+     "The|s",
+     "twist:|s"
+    ],
+    [
+     "his|s",
+     "free|s",
+     "guides|s"
+    ],
+    [
+     "were|s",
+     "holding|s",
+     "up|s",
+     "a|s"
+    ],
+    [
+     "workbench.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 540,
+     "y": 1420,
+     "w": 440,
+     "rot": -4,
+     "atw": 7
+    }
+   ],
+   "say": "People don't value what's free. So in 1920, they started charging for it.",
+   "lines": [
+    [
+     "People|s",
+     "don't|s",
+     "value|s"
+    ],
+    [
+     "what's|s",
+     "free.|i"
+    ],
+    [
+     "So|s",
+     "they|s",
+     "started|s"
+    ],
+    [
+     "charging.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "plate",
+     "x": 540,
+     "y": 1400,
+     "w": 520,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "Then, in 1926, they began giving stars to great restaurants.",
+   "lines": [
+    [
+     "Then|s",
+     "in|s",
+     "1926,|c"
+    ],
+    [
+     "they|s",
+     "began|s",
+     "giving|s"
+    ],
+    [
+     "stars|b"
+    ],
+    [
+     "to|s",
+     "restaurants.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "Now people drive for hours to eat at one. On tires, of course.",
+   "lines": [
+    [
+     "Now|s",
+     "people|s"
+    ],
+    [
+     "drive|s",
+     "for|s",
+     "hours.|s"
+    ],
+    [
+     "On|s",
+     "tires,|x"
+    ],
+    [
+     "of|i",
+     "course.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [
+    {
+     "type": "follow",
+     "x": 540,
+     "y": 1350,
+     "lag": 0.4,
+     "atw": 0
+    }
+   ],
+   "say": "Follow for more money secrets.",
+   "lines": [
+    [
+     "Follow|s",
+     "for|s",
+     "more|s"
+    ],
+    [
+     "money|i"
+    ],
+    [
+     "secrets.|x"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "MICHELIN Guide, \"History of the MICHELIN Guide\" (guide.michelin.com): first edition 1900, about 35,000 free copies; paid from 1920; stars from 1926",
+  "Michelin UK blog, \"History of the Michelin Guide\" (michelin.co.uk): about 3,000 cars in France in 1900; guides used to prop up a workbench",
+  "National Geographic, \"100 years on: the story behind the Michelin stars\" (2026)"
+ ],
+ "id": "2026-12-18-short-michelin-stars",
+ "format": "short",
+ "publish_date": "2026-12-18",
+ "label": "Ep. 015"
+}
