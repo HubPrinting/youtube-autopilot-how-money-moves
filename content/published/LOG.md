@@ -5,3 +5,4 @@
 - 2026-12-15T16:51 · short · [Why Prices End in .99 (Your Brain Gets Tricked)](https://youtu.be/_TTgwPyCHlA) · public
 - 2026-12-15T17:17 · short · [Why America Stopped Making the Penny 🪙](https://youtu.be/svzkoc_72XY) · public
 - 2026-12-15T20:19 · long · [Why Printers Are Cheap but Ink Costs a Fortune](https://youtu.be/Iv2Y6hq29AM) · public
+- 2026-12-16T15:55 · short · [Why Movie Theater Popcorn Costs So Much 🍿](https://youtu.be/ZVZqwF6x_b8) · public
