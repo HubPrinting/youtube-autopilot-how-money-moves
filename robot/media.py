@@ -77,6 +77,21 @@ def _fast_bf16():
 _rembg = None
 
 
+def free_models():
+    """Drop the image, cutout, voice and speech models so their memory is free for rendering."""
+    global _pipe, _rembg, _tts, _asr
+    _pipe = _rembg = None
+    g = globals()
+    if "_tts" in g: _tts = None
+    if "_asr" in g: _asr = None
+    import gc, ctypes
+    gc.collect()
+    try:
+        ctypes.CDLL("libc.so.6").malloc_trim(0)   # hand freed memory back to the system
+    except OSError:
+        pass
+
+
 def _cutout(im):
     global _rembg
     from rembg import remove, new_session

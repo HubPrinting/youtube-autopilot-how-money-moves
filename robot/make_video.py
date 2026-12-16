@@ -35,6 +35,7 @@ def build(spec_path: Path, out: Path):
         files[name] = media.make_image(name, im, work)
         log("image", name)
     log(f"images done in {time.time() - t0:.0f}s")
+    media.free_models()
 
     # voice, scene by scene
     voice = [np.zeros(int(0.12 * SR), np.float32)]
@@ -73,6 +74,7 @@ def build(spec_path: Path, out: Path):
     total = t + (0.9 if fmt == "short" else 1.5)
     segs[-1]["end"] = total
     log(f"voice done: {total:.1f}s of video, {time.time() - t0:.0f}s elapsed")
+    media.free_models()
 
     raw = work / "voice_raw.wav"; sf.write(raw, np.concatenate(voice), SR)
     proc = work / "voice.wav"; media.energize(raw, proc)
