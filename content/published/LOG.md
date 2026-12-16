@@ -6,3 +6,4 @@
 - 2026-12-15T17:17 · short · [Why America Stopped Making the Penny 🪙](https://youtu.be/svzkoc_72XY) · public
 - 2026-12-15T20:19 · long · [Why Printers Are Cheap but Ink Costs a Fortune](https://youtu.be/Iv2Y6hq29AM) · public
 - 2026-12-16T15:55 · short · [Why Movie Theater Popcorn Costs So Much 🍿](https://youtu.be/ZVZqwF6x_b8) · public
+- 2026-12-16T21:11 · long · [How McDonald's Really Makes Money (It's Not Burgers)](https://youtu.be/i6wK67-LuBs) · public
