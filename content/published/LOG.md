@@ -8,3 +8,4 @@
 - 2026-12-16T15:55 · short · [Why Movie Theater Popcorn Costs So Much 🍿](https://youtu.be/ZVZqwF6x_b8) · public
 - 2026-12-16T21:11 · long · [How McDonald's Really Makes Money (It's Not Burgers)](https://youtu.be/i6wK67-LuBs) · public
 - 2026-12-17T15:48 · short · [The Decoy Price Trick That Makes You Spend More 🧠](https://youtu.be/eXS7PPFHRjQ) · public
+- 2026-12-17T21:41 · long · [How Starbucks Became a Bank (Without Being One)](https://youtu.be/3KcOIcWz8hY) · public
