@@ -1,0 +1,552 @@
+id: 2026-12-21-long-disney-parks
+format: long
+publish_date: 2026-12-21
+label: Ep. 017
+title: Disney's Real Money Machine Isn't Movies
+tags: disney, how disney makes money, disney business model, disney theme parks, disney parks profit, disney experiences segment, disneyland history, disney flywheel, disney synergy map, theme park business, hidden business models, business explained, how companies make money, money explained, business case study, business history, money lesson
+description:
+  Disney is famous for movies, but most of its profit now comes from somewhere else: its theme parks, cruises, hotels and toys. In fiscal 2025, that Experiences business brought in about 38 cents of every dollar of revenue, but more than half of the company's segment profit.
+
+  You'll learn how Disneyland started as a risky $17 million bet on old orange groves, how one 1957 drawing turned stories into a money machine, why a day at the park is worth more to Disney than a movie ticket, and what this teaches you about your own money.
+
+  #disney #business #money #businessexplained #themeparks
+source: The Walt Disney Company, fourth quarter and full year earnings for fiscal 2025 (Nov 2025, also filed with the SEC): revenue $94.4 billion; total segment operating income $17.6 billion; Experiences revenue $36.156 billion and segment operating income about $10.0 billion; Entertainment revenue $42.466 billion and segment operating income $4.674 billion; Sports revenue $17.672 billion and segment operating income $2.882 billion
+source: The Walt Disney Company 2025 Form 10-K: Experiences segment includes theme parks and resorts, cruise line, vacation club and consumer products such as merchandise licensing and retail
+source: HISTORY.com, "Disneyland opens" (July 17, 1955); CNBC, "This is how much Disneyland cost when it opened" (2015): about $17 million cost versus an $11 million plan; built on about 160 acres of orange groves in Anaheim; adult admission about $1 with rides extra
+source: The Walt Disney Company, "'Disneyland' on ABC: An Entertainment Inflection Point 70 Years Later": ABC supported Disneyland in exchange for Disney programming; weekly Disneyland show first aired October 27, 1954
+source: Harvard Business Review, Todd Zenger, on Walt Disney's 1957 corporate strategy drawing with films at the center feeding TV, music, publishing, merchandise and Disneyland
+image castle: small fairytale castle with blue towers, toy model, product photo | seed=12
+image popcorn: red and white striped box full of popcorn, food product photo | seed=7
+image coaster: toy model of a wooden roller coaster, product photo | seed=21
+image ship: white toy model of a cruise ship, product photo | seed=33
+image bear: soft brown plush teddy bear, product photo | seed=15
+image balloons: bunch of shiny red balloons, product photo | seed=9
+image reel: vintage metal film reel, product photo | seed=26
+image oranges: pile of fresh oranges with green leaves, food product photo | seed=4
+image cash: thick stack of US hundred dollar bills with paper band, product photo | seed=4
+image coins: small pile of shiny gold coins, product photo | seed=22
+image moneybag: brown canvas money bag tied with rope, product photo | seed=28
+image goldbars: stack of shiny gold bars, product photo | seed=44
+image dollar: single folded green US one dollar bill, product photo | seed=31
+image piggy: pink ceramic piggy bank, product photo | seed=8
+image hotel: tall pink resort hotel building, architectural model, product photo | seed=18
+image icecream: ice cream cone with three colorful scoops, food product photo | seed=11
+image carousel: colorful carousel horse on a gold pole, product photo | seed=29
+image wheel: toy model of a ferris wheel, product photo | seed=17
+image gear: large shiny metal gear wheel, product photo | seed=40
+image globe: vintage world globe on wooden stand, product photo | seed=3
+image key: vintage brass key, macro product photo | seed=5
+image hourglass: wooden hourglass with sand, product photo | seed=18
+image scale: old brass balance scale, product photo | seed=36
+image plant: small green plant growing out of a pile of coins, product photo | seed=16
+image padlock: heavy steel padlock, product photo | seed=41
+image crown: small golden crown with red jewels, product photo | seed=24
+image notebook: closed blue leather notebook tied with string, product photo | seed=19
+image tools: wooden toolbox with hammer and wrench, product photo | seed=12
+image grove: rows of orange trees in a sunny orchard, 1950s, old photograph | seed=37 | photo | wide
+image park: empty amusement park at dusk with glowing rides and lights, photograph | seed=48 | photo | wide
+image street: quiet old-fashioned main street with colorful shop fronts, empty, photograph | seed=27 | photo | wide
+image sea: large white cruise ship sailing on blue ocean, photograph | seed=52 | photo | wide
+thumbnail: black left | Disney's money / is *not* / [movies] | @img castle | @circle
+
+== paper left
+chapter: Intro
+say: Disney is famous for movies. But movies are not where most of its profit comes from.
+show: Disney is famous / for movies. / But that's *not* / where the !!profit is.!!
+@img reel atw=start
+
+== black center
+say: Not the cartoons. Not the big blockbusters. Not even streaming.
+show: Not the *cartoons.* / Not the **blockbusters.** / Not even / [streaming.]
+
+== white left
+say: In 2025, more than half of Disney's profit came from one part of the business.
+show: In 2025, / more than / !!half!! / of the *profit*
+@img goldbars atw=3
+
+== paper right
+say: And it's a part that started as a risky bet on some old orange groves.
+show: It started as / a **risky bet** / on old / *orange groves.*
+@img oranges atw=5
+
+== black left
+say: Here's the secret. Disney's real money machine is the place where you walk inside the story.
+show: Disney's real / money machine / is where you / !!walk inside!! the story.
+@img castle atw=6
+
+== white center
+say: Today, we'll follow the money from one small park in California to billions of dollars a year.
+show: From **one small park** / to *billions* / of dollars / a year.
+
+== paper left
+say: And at the end, there's a simple lesson you can use with your own money.
+show: And a simple / !!lesson!! / for *your money.*
+@img piggy atw=2
+
+== black left
+chapter: The park nobody wanted
+say: Let's go back to the early 1950s.
+show: Back to / the early / !!1950s.!!
+@img hourglass atw=2
+
+== paper right
+say: Disney was a movie studio. It made cartoons and films, and that was about it.
+show: Disney was / a **movie studio.** / Cartoons and films. / *That's it.*
+@img reel atw=3
+
+== white left
+say: But Walt Disney had a dream. A clean, magical park where parents and kids could have fun together.
+show: Walt had a dream: / a **magical park** / for parents and kids / *together.*
+@img carousel atw=4
+
+== paper left
+say: Back then, many amusement parks were dirty and a little scary. Not a place for a family day out.
+show: Many parks were / *dirty* / and a little / [scary.]
+@img coaster atw=4
+
+== black center
+say: There was one big problem. Building a park costs a fortune.
+show: One big problem: / a park costs / a / !!fortune.!!
+
+== white right
+say: A study said the park would cost about eleven million dollars.
+show: The plan said / about / #$11 million#
+@img cash atw=3
+
+== paper left
+say: The money was hard to find. So Walt made a deal with the ABC television network.
+show: Money was **hard to find.** / So Walt made / a *TV deal.*
+@img notebook atw=5
+
+== black right
+say: ABC helped back the park. In return, Disney made a weekly TV show called Disneyland.
+show: The network helped / **back the park.** / Disney made / a *weekly show.*
+@img key atw=3
+
+== white left
+say: The show gave people sneak peeks of the park while it was being built.
+show: The show gave / **sneak peeks** / while it was / *being built.*
+@photo park atw=3
+
+== paper center
+say: So millions of families were excited before the gates even opened. That's free advertising.
+show: Families were excited / *before* it opened. / That's / [free advertising.]
+
+== black left
+say: The park was built on about one hundred sixty acres of orange groves in Anaheim, California.
+show: Built on about / #160# / acres of / *orange groves.*
+@photo grove atw=2
+
+== white right
+say: And the costs kept growing. By opening day, the bill was about seventeen million dollars.
+show: The costs grew. / By opening day: / about / #$17 million#
+@img moneybag atw=6
+
+== paper left
+say: Disneyland opened on July 17th, 1955. Adult admission was about one dollar, and rides cost extra.
+show: Opened in {1955.} / Admission: about / !!$1,!! / rides *extra.*
+@img dollar atw=4
+
+== black center
+say: Opening day was a mess. It was very hot, and far more people showed up than planned.
+show: Opening day / was a / [mess.]
+
+== white left
+say: But families kept coming. And that risky bet changed Disney forever.
+show: But families / **kept coming.** / And Disney / *changed forever.*
+@img castle atw=3
+
+== paper right
+say: But the park was only one piece. The real genius was how everything connected.
+show: The park was / one piece. / The real genius: / !!how it connected.!!
+@img gear atw=5
+
+== black left
+chapter: The 1957 drawing
+say: In 1957, Disney made a famous drawing of how the company works.
+show: In 1957, / a famous / !!drawing!! / of the company.
+@img notebook atw=3
+
+== white center
+say: In the middle were the movies. Around them were TV, music, books, toys and Disneyland.
+show: In the middle: / **the movies.** / Around them: / TV, music, books, *toys,* the park.
+
+== paper left
+say: Arrows ran between all of them. Each part helped the others make money.
+show: Arrows between / *all of them.* / Each part / [helps the others.]
+@img gear atw=4
+
+== black right
+say: Here's how it works. A new movie makes you fall in love with a character.
+show: A new **movie** / makes you / fall in love / with a *character.*
+@img reel atw=1
+
+== white left
+say: Then you buy the toy, the book and the song.
+show: Then you buy / the !!toy,!! / the *book* / and the song.
+@img bear atw=3
+
+== paper right
+say: Then you want to visit the park and meet that character in real life.
+show: Then you want / to **visit the park** / and meet them / *in real life.*
+@img castle atw=3
+
+== black center
+say: And the park reminds you of the movies, so you watch the next one. And the circle starts again.
+show: The park makes you / watch the next one. / And the circle / !!starts again.!!
+
+== white left
+say: Business people call this a flywheel. It's like a heavy wheel. Each push makes it spin faster.
+show: This is a / !!flywheel:!! / each push / spins it *faster.*
+@img wheel atw=2
+
+== paper left
+say: One great story isn't sold once. It's sold again and again, in many different ways.
+show: One story / isn't sold *once.* / It's sold / [again and again.]
+@img coins atw=7
+
+== black right
+say: But here's the twist. Over the years, the center of that drawing quietly moved.
+show: But over time, / the center / of the drawing / !!moved.!!
+@img globe atw=5
+
+== paper center
+say: The movies still start the story. But they're no longer where most of the money ends up.
+show: Movies still / **start the story.** / But that's not / where the *money ends up.*
+
+== white left
+chapter: Follow the money
+say: Let's look at the real numbers from Disney's 2025 results.
+show: Let's look at the / !!real numbers!! / from *2025.*
+@img cash atw=4
+
+== paper left
+say: In its 2025 fiscal year, Disney brought in about ninety four billion dollars in revenue.
+show: 2025 revenue: / about / #$94 billion#
+@img moneybag atw=2
+
+== black center
+say: Revenue is all the money that comes in from sales, before any costs are paid.
+show: Revenue = / **all the money in,** / *before* / any costs.
+
+== white right
+say: Disney splits its business into three big groups. Entertainment, Sports, and Experiences.
+show: Three big groups: / **Entertainment,** / *Sports,* / and !!Experiences.!!
+@img scale atw=3
+
+== paper left
+say: Entertainment is movies, TV shows and streaming. Sports is mostly ESPN.
+show: Entertainment: / **movies, TV, streaming.** / Sports: / *mostly ESPN.*
+@img reel atw=2
+
+== black right
+say: And Experiences is the parks, the hotels, the cruise ships, and the toys and merchandise.
+show: Experiences: / **parks, hotels,** / *cruise ships* / and toys.
+@img ship atw=2
+
+== white left
+say: Now, which group brings in the most money? Entertainment. About forty two billion dollars.
+show: Most revenue? / Entertainment. / About / #$42 billion#
+@img popcorn atw=2
+
+== paper right
+say: Experiences brought in less. About thirty six billion dollars.
+show: Experiences / brought in *less:* / about / #$36 billion#
+@img castle atw=0
+
+== black center
+say: So movies and streaming win, right? Not so fast.
+show: So movies win, right? / Not / so / !!fast.!!
+
+== white left
+say: Revenue is not what you keep. What matters is profit.
+show: Revenue is not / what you **keep.** / What matters is / [profit.]
+@img piggy atw=6
+
+== paper left
+say: Disney uses a number called segment operating income. It's the profit each group makes from running its business.
+show: Segment operating income: / the **profit** / each group makes / from *running it.*
+@img goldbars atw=4
+
+== black right
+say: Entertainment made about four point seven billion dollars of operating profit.
+show: Entertainment profit: / about / #$4.7 billion#
+@img popcorn atw=2
+
+== white left
+say: Sports made about two point nine billion dollars.
+show: Sports profit: / about / #$2.9 billion#
+@img coins atw=2
+
+== paper center
+say: And Experiences? About ten billion dollars. A record.
+show: And Experiences? / About / !!$10 billion.!! / A *record.*
+
+== black left
+say: That's more than Entertainment and Sports put together.
+show: More than / Entertainment / and Sports / [put together.]
+@img scale atw=2
+
+== white right
+say: Out of about seventeen and a half billion in total segment profit, the parks group made more than half.
+show: Of about **$17.6 billion** / in total, / Experiences made / !!more than half.!!
+@img castle atw=6
+
+== paper left
+say: So the parks bring in about thirty eight cents of every revenue dollar, but more than half of the profit.
+show: About *38 cents* / of revenue. / But more than half / of the [profit.]
+@img coins atw=1
+
+== black center
+say: But that's not the crazy part.
+show: But that's not / the / !!crazy part.!!
+
+== white left
+chapter: Why parks make so much
+say: Look at how much profit each group keeps from every dollar.
+show: How much profit / from / every / !!dollar?!!
+@img dollar atw=3
+
+== paper right
+say: Entertainment keeps about eleven cents of operating profit from each dollar of sales.
+show: Entertainment keeps / about / !!11 cents!! / per dollar.
+@img coins atw=3
+
+== black left
+say: Experiences keeps about twenty eight cents. That's more than twice as much.
+show: Experiences keeps / about **28 cents.** / That's / [more than twice.]
+@img goldbars atw=3
+
+== white center
+say: Why? Think about how you spend money on a movie compared with a park.
+show: Why? / Compare a / **movie** / with a *park.*
+
+== paper left
+say: A movie ticket is a short visit. You pay once, you watch for two hours, and you go home.
+show: A movie: / you pay *once,* / watch for two hours, / and **go home.**
+@img popcorn atw=3
+
+== black right
+say: A park visit is a whole day. Often a whole week.
+show: A park visit / is a **whole day.** / Often a / !!whole week.!!
+@img park atw=4
+
+== white left
+say: First, you buy a ticket. For one day, that can be more than a hundred dollars.
+show: First, a ticket. / One day can be / more than / #$100#
+@img cash atw=5
+
+== paper right
+say: Then you need somewhere to sleep. So you book a Disney hotel.
+show: Then you need / **somewhere to sleep.** / So you book / a *Disney hotel.*
+@img hotel atw=4
+
+== black left
+say: Then you get hungry. Lunch, snacks, dinner, and of course ice cream.
+show: Then you get hungry: / lunch, snacks, dinner / and / !!ice cream.!!
+@img icecream atw=7
+
+== white right
+say: Then the kids see the toy shop. And the exit of many rides goes right through a store.
+show: Then the kids see / the **toy shop.** / Many rides exit / *through a store.*
+@img bear atw=4
+
+== paper center
+say: From the moment you arrive to the moment you leave, Disney gets almost every dollar you spend.
+show: From arrival / to goodbye, / Disney gets almost / [every dollar.]
+
+== black left
+say: And here's the big secret. Nobody else can sell you that day.
+show: And the big secret: / **nobody else** / can sell you / !!that day.!!
+@img padlock atw=4
+
+== white left
+say: You can watch a movie on any screen. But there is only one place to walk into that castle.
+show: Any screen / can show a movie. / Only *one place* / has [that castle.]
+@img castle atw=7
+
+== paper right
+say: When something can't be copied, people are willing to pay more for it.
+show: When it **can't be copied,** / people pay / !!more.!!
+@img crown atw=6
+
+== black center
+say: Now, parks are not cheap to run. Rides, staff, power and repairs cost a lot.
+show: Parks are *not cheap* / to run: / rides, staff, power / and **repairs.**
+
+== white left
+say: But once a ride is built, it can thrill millions of visitors for many years.
+show: But one ride / can thrill / **millions** / for *many years.*
+@img coaster atw=4
+
+== paper left
+say: And every new movie gives the parks a new reason to build, and a new reason to visit.
+show: Every new movie / gives a new / !!reason to visit.!!
+@img reel atw=2
+
+== black right
+say: So where does Disney put its money next? Not just into films.
+show: So where does / the money go *next?* / Not just / [into films.]
+@img moneybag atw=5
+
+== paper center
+chapter: Parks on water
+say: Disney keeps building bigger. And some of its newest parks float.
+show: Disney keeps / building bigger. / And some new parks / !!float.!!
+
+== white left
+say: Disney's cruise ships are like moving resorts, with rooms, shows, pools and characters.
+show: Cruise ships are / **moving resorts:** / rooms, shows, / *pools.*
+@photo sea atw=3
+
+== black right
+say: A new ship called the Disney Destiny set sail in late 2025. And more ships are planned after it.
+show: A new ship / sailed in *late 2025.* / And more / !!are planned.!!
+@img ship atw=1
+
+== paper left
+say: Disney has also planned expansions at every one of its theme parks.
+show: Expansions at / **every** / theme park.
+@img tools atw=2
+
+== white right
+say: And it announced plans for a new park in Abu Dhabi, in the Middle East.
+show: And a new park / planned in / !!Abu Dhabi.!!
+@img globe atw=4
+
+== black left
+say: Why spend so much? Because each new ship or land is another place where the flywheel can spin.
+show: Each new ship / or land is / another place / for the [flywheel to spin.]
+@img wheel atw=7
+
+== paper center
+say: It's the same idea from 1955. Build a place people can't get anywhere else, then sell them a whole day inside it.
+show: Build a place / they can't get *anywhere else.* / Then sell / !!a whole day.!!
+
+== white left
+say: But there's a risk too. And it's the same one that almost sank Disneyland.
+show: But there's a / **risk too.**
+@img hourglass atw=4
+
+== black right
+say: Parks need huge amounts of money before they earn a single dollar.
+show: Parks need / **huge money** / before they earn / a *single dollar.*
+@img cash atw=3
+
+== paper left
+say: If people stop traveling, the parks get quiet fast, and the costs keep running.
+show: If people stop traveling, / parks get *quiet* / and the costs / [keep running.]
+@photo street atw=4
+
+== white center
+say: So it's a big machine. It makes big money when it spins, and it hurts when it stops.
+show: Big money / when it **spins.** / It hurts / when it *stops.*
+
+== black left
+say: Still, after seventy years, the bet on those orange groves keeps paying off.
+show: After seventy years, / the orange grove bet / !!keeps paying.!!
+@img oranges atw=3
+
+== paper left
+chapter: Quick recap
+say: Let's do a quick recap.
+show: Quick / !!recap.!!
+@img hourglass atw=1
+
+== white right
+say: In 1955, Disneyland opened on old orange groves. It cost about seventeen million dollars.
+show: 1955: Disneyland / on orange groves, / about / #$17 million#
+@img oranges atw=3
+
+== black left
+say: A 1957 drawing showed how movies, toys, TV and the park all feed each other.
+show: 1957: movies, toys, / TV and parks / **feed each other.**
+@img gear atw=6
+
+== paper right
+say: In 2025, Entertainment brought in the most revenue. About forty two billion dollars.
+show: 2025: Entertainment / had the most revenue, / about / *$42 billion.*
+@img popcorn atw=2
+
+== white left
+say: But Experiences made about ten billion dollars of profit. More than half of the total.
+show: But Experiences made / about / !!$10 billion!! / of profit.
+@img castle atw=3
+
+== black center
+say: Because a park visit is a whole day of spending. And no one else can copy it.
+show: A park visit is / **a whole day** / of spending. / [No one can copy it.]
+
+== paper left
+say: The movies start the story. The parks collect the money.
+show: Movies / *start the story.* / Parks / !!collect the money.!!
+@img moneybag atw=4
+
+== white left
+chapter: The money lesson
+say: So what can you learn from this? Here are three simple lessons.
+show: What can you learn? / !!Three!! / *simple lessons.*
+@img piggy atw=4
+
+== black left
+say: Lesson one. Revenue is not the same as profit.
+show: Lesson one: / revenue is / *not* / [profit.]
+@img scale atw=3
+
+== paper right
+say: The part of Disney that brought in the most money did not keep the most money.
+show: The biggest earner / did **not** / keep the / *most money.*
+@img coins atw=2
+
+== white left
+say: It's the same with your income. A big salary doesn't help if most of it is gone by the end of the month.
+show: A **big salary** / doesn't help / if it's / !!all gone!! by month end.
+@img cash atw=1
+
+== black center
+say: Watch what you keep, not just what you earn.
+show: Watch what you / !!keep,!! / not just what / you *earn.*
+
+== paper left
+say: Lesson two. Make one effort pay you many times.
+show: Lesson two: / make one effort / pay you / **many times.**
+@img gear atw=7
+
+== white right
+say: Disney makes one story, then earns from it in movies, toys, parks and more.
+show: One story. / Earned from in / *movies, toys,* / and !!parks.!!
+@img bear atw=4
+
+== black left
+say: You can do the same. A skill you learn once can earn you money for years.
+show: A skill / you learn *once* / can earn / [for years.]
+@img tools atw=1
+
+== paper left
+say: Lesson three. Watch out for the store at the exit.
+show: Lesson three: / watch out for / the store / at the !!exit.!!
+@img padlock atw=7
+
+== white left
+say: Disney plans every step of your day so spending feels easy and fun.
+show: Every step is / **planned** / so spending / feels *easy.*
+@img balloons atw=3
+
+== black right
+say: Many shops and apps do the same. So before a trip or a big day out, set a budget first.
+show: Before a big day out, / set a / !!budget!! / *first.*
+@img piggy atw=6
+
+== paper center
+say: Decide what you'll spend before the magic starts. Then enjoy it without regret.
+show: Decide before / **the magic** / starts. / Then enjoy it *without regret.*
+
+== white left
+say: Because the smartest businesses don't just sell you one thing. They sell you the whole day.
+show: Smart businesses / don't sell *one thing.* / They sell / !!the whole day.!!
+@img plant atw=4
+
+== black center
+say: Subscribe for a new money story every day.
+show: Subscribe for a new / *money story* / !!every day.!!
+@follow
