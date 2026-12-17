@@ -1,0 +1,393 @@
+{
+  "youtube": {
+    "title": "The Decoy Price Trick That Makes You Spend More 🧠",
+    "tags": [
+      "decoy effect",
+      "decoy pricing",
+      "pricing psychology",
+      "predictably irrational",
+      "dan ariely",
+      "psychology of money",
+      "marketing tricks",
+      "how stores trick you",
+      "consumer psychology",
+      "behavioral economics",
+      "shopping tips",
+      "business explained",
+      "money facts",
+      "shorts"
+    ],
+    "description": "The decoy effect: why adding an option nobody wants makes people spend more.\n\nIn a famous test, 100 students saw three magazine deals: online for $59, print for $125, or print plus online for $125. Nobody chose print only, and 84 chose the combo. When the useless print-only option was removed, only 32 chose the combo. The \"bad\" option was there to make the expensive one look like a bargain.\n\n#shorts #psychology #money #marketing #pricing"
+  },
+  "images": {
+    "brain": {
+      "prompt": "anatomical brain model, product photo",
+      "seed": 7
+    },
+    "cash": {
+      "prompt": "neat stack of US dollar bills, product photo",
+      "seed": 4
+    },
+    "scale": {
+      "prompt": "old brass balance scale, product photo",
+      "seed": 36
+    },
+    "giftbox": {
+      "prompt": "small wrapped gift box with red ribbon, product photo",
+      "seed": 33
+    },
+    "popcorn": {
+      "prompt": "three popcorn buckets in small, medium and large sizes, product photo",
+      "seed": 14
+    },
+    "magnifier": {
+      "prompt": "vintage brass magnifying glass, product photo",
+      "seed": 12
+    }
+  },
+  "scenes": [
+    {
+      "bg": "paper",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "brain",
+          "x": 540,
+          "y": 1350,
+          "w": 540,
+          "rot": -4,
+          "atw": "start"
+        }
+      ],
+      "say": "Nobody wanted this option. But it made people spend more.",
+      "lines": [
+        [
+          "Nobody|s",
+          "wanted|s"
+        ],
+        [
+          "this|x",
+          "option.|x"
+        ],
+        [
+          "But|s",
+          "it|s",
+          "made|s",
+          "people|s"
+        ],
+        [
+          "spend|i",
+          "more.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "scale",
+          "x": 540,
+          "y": 1350,
+          "w": 460,
+          "rot": -4,
+          "atw": 4
+        }
+      ],
+      "say": "Here's the trick. It's called the decoy.",
+      "lines": [
+        [
+          "Here's|s",
+          "the|s",
+          "trick.|i"
+        ],
+        [
+          "It's|s",
+          "called|s"
+        ],
+        [
+          "the|s",
+          "decoy.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "top",
+      "els": [],
+      "say": "A professor showed one hundred students three magazine deals.",
+      "lines": [
+        [
+          "A|s",
+          "professor|s",
+          "showed|s"
+        ],
+        [
+          "100|counter"
+        ],
+        [
+          "students|s"
+        ],
+        [
+          "three|s",
+          "deals.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "cash",
+          "x": 540,
+          "y": 1420,
+          "w": 440,
+          "rot": 4,
+          "atw": 2
+        }
+      ],
+      "say": "Online only for fifty nine dollars. Print only for one twenty five. Or print plus online, also one twenty five.",
+      "lines": [
+        [
+          "Online:|s",
+          "$59|c"
+        ],
+        [
+          "Print:|s",
+          "$125|c"
+        ],
+        [
+          "Print|s",
+          "+|s",
+          "online:|s"
+        ],
+        [
+          "$125|c"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "Nobody picked print only. But eighty four students picked the combo.",
+      "lines": [
+        [
+          "Print|s",
+          "only:|s"
+        ],
+        [
+          "zero.|b"
+        ],
+        [
+          "The|s",
+          "combo:|s"
+        ],
+        [
+          "84|counter",
+          "students.|s"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "scale",
+          "x": 540,
+          "y": 1350,
+          "w": 440,
+          "rot": -4,
+          "atw": 3
+        },
+        {
+          "type": "xmark",
+          "x": 540,
+          "y": 1350,
+          "w": 352,
+          "atw": 4
+        }
+      ],
+      "say": "Then he removed the useless print only option.",
+      "lines": [
+        [
+          "Then|s",
+          "he|s",
+          "removed|s"
+        ],
+        [
+          "the|s",
+          "useless|i"
+        ],
+        [
+          "option.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "red",
+      "pos": "center",
+      "els": [],
+      "say": "Now most students picked the cheap one. Only thirty two chose the combo.",
+      "lines": [
+        [
+          "Now|s",
+          "only|s"
+        ],
+        [
+          "32|counter"
+        ],
+        [
+          "picked|s",
+          "the|s",
+          "combo.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "giftbox",
+          "x": 540,
+          "y": 1380,
+          "w": 460,
+          "rot": -4,
+          "atw": 6
+        }
+      ],
+      "say": "The decoy made the combo look like a free gift.",
+      "lines": [
+        [
+          "The|s",
+          "decoy|s",
+          "made|s"
+        ],
+        [
+          "the|s",
+          "combo|s",
+          "look|s",
+          "like|s"
+        ],
+        [
+          "a|s",
+          "free|x",
+          "gift.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "popcorn",
+          "x": 540,
+          "y": 1400,
+          "w": 560,
+          "rot": -4,
+          "atw": 4
+        }
+      ],
+      "say": "You see it everywhere. Like a medium popcorn priced almost like the large.",
+      "lines": [
+        [
+          "You|s",
+          "see|s",
+          "it|s"
+        ],
+        [
+          "everywhere.|i"
+        ],
+        [
+          "Medium|s",
+          "priced|s"
+        ],
+        [
+          "almost|s",
+          "like|s",
+          "the|s",
+          "large.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "magnifier",
+          "x": 540,
+          "y": 1350,
+          "w": 420,
+          "rot": -4,
+          "atw": 2
+        }
+      ],
+      "say": "So when one deal looks amazing, ask: what's the option nobody buys?",
+      "lines": [
+        [
+          "Ask:|s"
+        ],
+        [
+          "what's|s",
+          "the|s",
+          "option|s"
+        ],
+        [
+          "nobody buys?|r"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "center",
+      "els": [
+        {
+          "type": "follow",
+          "x": 540,
+          "y": 1350,
+          "lag": 0.4,
+          "atw": 0
+        }
+      ],
+      "say": "Follow for more money secrets.",
+      "lines": [
+        [
+          "Follow|s",
+          "for|s",
+          "more|s"
+        ],
+        [
+          "money|i"
+        ],
+        [
+          "secrets.|x"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    "Dan Ariely, \"Predictably Irrational\" (2008), Chapter 1 \"The Truth About Relativity\": magazine subscription experiment with 100 MIT Sloan students (16 / 0 / 84, then 68 / 32)"
+  ],
+  "id": "2026-12-17-short-decoy-price",
+  "format": "short",
+  "publish_date": "2026-12-17",
+  "label": "Ep. 012",
+  "published": {
+    "video_id": "eXS7PPFHRjQ",
+    "url": "https://youtu.be/eXS7PPFHRjQ",
+    "privacy": "public",
+    "at": "2026-12-17T15:48:49+00:00"
+  }
+}
