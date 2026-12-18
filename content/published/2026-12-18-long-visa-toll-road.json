@@ -1,0 +1,3494 @@
+{
+  "youtube": {
+    "title": "How Visa Makes Billions Without Lending a Cent",
+    "tags": [
+      "visa",
+      "how visa makes money",
+      "visa business model",
+      "how credit cards work",
+      "card networks",
+      "interchange fees",
+      "swipe fees",
+      "payment networks",
+      "what happens when you tap your card",
+      "visa vs banks",
+      "credit card fees",
+      "network effect",
+      "hidden business models",
+      "business explained",
+      "how companies make money",
+      "money explained",
+      "business case study",
+      "money lesson"
+    ],
+    "description": "Visa doesn't lend you money, doesn't issue your card and doesn't charge you interest. So how does it make billions of dollars a year? In this video we follow one tap of a card and see where every cent goes.\n\nYou'll learn the difference between the card network and the bank, what swipe fees are and who pays them, why Visa keeps only a tiny slice of each purchase, and why that tiny slice adds up to about $35.9 billion in revenue in one year. We finish with a simple money lesson about what your card really costs you.\n\n#visa #creditcards #business #money #businessexplained"
+  },
+  "images": {
+    "coffee": {
+      "prompt": "plain white paper coffee cup with lid, no logo, studio product photo",
+      "seed": 61
+    },
+    "coins": {
+      "prompt": "small pile of shiny gold coins, product photo",
+      "seed": 22
+    },
+    "cash": {
+      "prompt": "thick stack of US hundred dollar bills with paper band, product photo",
+      "seed": 4
+    },
+    "bank": {
+      "prompt": "classic stone bank building with columns, architectural model, product photo",
+      "seed": 14
+    },
+    "globe": {
+      "prompt": "vintage world globe on wooden stand, product photo",
+      "seed": 3
+    },
+    "lightning": {
+      "prompt": "glowing yellow lightning bolt, 3d icon, product photo",
+      "seed": 19
+    },
+    "piggy": {
+      "prompt": "pink ceramic piggy bank, product photo",
+      "seed": 8
+    },
+    "moneybag": {
+      "prompt": "brown canvas money bag tied with rope, product photo",
+      "seed": 28
+    },
+    "scale": {
+      "prompt": "old brass balance scale, product photo",
+      "seed": 36
+    },
+    "padlock": {
+      "prompt": "heavy steel padlock, product photo",
+      "seed": 41
+    },
+    "key": {
+      "prompt": "vintage brass key, macro product photo",
+      "seed": 5
+    },
+    "bag": {
+      "prompt": "paper shopping bag with handles, product photo",
+      "seed": 12
+    },
+    "groceries": {
+      "prompt": "paper grocery bag full of fresh vegetables and bread, product photo",
+      "seed": 27
+    },
+    "hourglass": {
+      "prompt": "wooden hourglass with sand, product photo",
+      "seed": 18
+    },
+    "pizza": {
+      "prompt": "slice of pepperoni pizza, food product photo",
+      "seed": 33
+    },
+    "wallet": {
+      "prompt": "brown leather wallet, product photo",
+      "seed": 3
+    },
+    "goldbars": {
+      "prompt": "stack of shiny gold bars, product photo",
+      "seed": 44
+    },
+    "bridge": {
+      "prompt": "small model of a steel suspension bridge, product photo",
+      "seed": 21
+    },
+    "plant": {
+      "prompt": "small green plant growing out of a pile of coins, product photo",
+      "seed": 16
+    },
+    "trophy": {
+      "prompt": "shiny gold trophy cup, product photo",
+      "seed": 9
+    },
+    "anchor": {
+      "prompt": "heavy iron ship anchor, product photo",
+      "seed": 30
+    },
+    "sofa": {
+      "prompt": "small green velvet sofa, product photo",
+      "seed": 11
+    },
+    "plane": {
+      "prompt": "white toy passenger airplane, product photo",
+      "seed": 13
+    },
+    "tollbooth": {
+      "prompt": "empty highway toll booth at dawn, photograph",
+      "seed": 52,
+      "cutout": false,
+      "wide": true
+    },
+    "highway": {
+      "prompt": "empty multi-lane highway stretching to the horizon, photograph",
+      "seed": 24,
+      "cutout": false,
+      "wide": true
+    },
+    "store": {
+      "prompt": "empty small corner shop interior with shelves, photograph",
+      "seed": 37,
+      "cutout": false,
+      "wide": true
+    },
+    "oldtown": {
+      "prompt": "quiet 1950s American main street with low buildings, vintage photograph",
+      "seed": 58,
+      "cutout": false,
+      "wide": true
+    }
+  },
+  "scenes": [
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "coffee",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": "start"
+        }
+      ],
+      "chapter": "Intro",
+      "say": "Every time you tap a Visa card, a tiny fee gets taken. You never see it.",
+      "lines": [
+        [
+          "Every|s",
+          "time|s",
+          "you|s",
+          "tap,|i"
+        ],
+        [
+          "a|s",
+          "tiny|x",
+          "fee|x"
+        ],
+        [
+          "gets|s",
+          "taken.|s"
+        ],
+        [
+          "You|s",
+          "never|s",
+          "see|s",
+          "it.|s"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "But Visa doesn't lend you money. It doesn't even give you the card.",
+      "lines": [
+        [
+          "But|s",
+          "Visa|s",
+          "doesn't|s"
+        ],
+        [
+          "lend|b",
+          "you|s",
+          "money.|s"
+        ],
+        [
+          "It|s",
+          "doesn't|s",
+          "even|s"
+        ],
+        [
+          "give|s",
+          "you|s",
+          "the card.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "coins",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 5
+        },
+        {
+          "type": "xmark",
+          "x": 1400,
+          "y": 540,
+          "w": 560,
+          "atw": 6
+        }
+      ],
+      "say": "And it doesn't charge you interest. Not one cent.",
+      "lines": [
+        [
+          "It|s",
+          "doesn't|s",
+          "charge|s"
+        ],
+        [
+          "you|s",
+          "interest.|i"
+        ],
+        [
+          "Not|s"
+        ],
+        [
+          "one|x",
+          "cent.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "goldbars",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 3
+        }
+      ],
+      "say": "Yet in one year, Visa brought in about thirty six billion dollars of revenue.",
+      "lines": [
+        [
+          "Yet|s",
+          "in|s",
+          "one|s",
+          "year:|s"
+        ],
+        [
+          "about|s"
+        ],
+        [
+          "$35.9 billion|counter"
+        ],
+        [
+          "of|s",
+          "revenue.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "moneybag",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 1
+        }
+      ],
+      "say": "And it kept more than half of that as profit.",
+      "lines": [
+        [
+          "It|s",
+          "kept|s"
+        ],
+        [
+          "more than half|r"
+        ],
+        [
+          "as|s",
+          "profit.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "How does a company make that much from money that isn't even its own?",
+      "lines": [
+        [
+          "How|s",
+          "do|s",
+          "you|s",
+          "make|s",
+          "that|i",
+          "much|i"
+        ],
+        [
+          "from|s",
+          "money|s"
+        ],
+        [
+          "that|s",
+          "isn't|s"
+        ],
+        [
+          "even|x",
+          "yours?|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "photo",
+          "img": "tollbooth",
+          "x": 1400,
+          "y": 540,
+          "w": 735,
+          "rot": -4,
+          "atw": 6
+        }
+      ],
+      "say": "The answer is one of the cleverest business models in the world. It works like a toll road.",
+      "lines": [
+        [
+          "One|s",
+          "of|s",
+          "the|s"
+        ],
+        [
+          "cleverest|b"
+        ],
+        [
+          "business|s",
+          "models:|s"
+        ],
+        [
+          "a|s",
+          "toll road.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "Let's follow one tap and see where every cent goes.",
+      "lines": [
+        [
+          "Let's|s",
+          "follow|s"
+        ],
+        [
+          "one|b",
+          "tap|b"
+        ],
+        [
+          "and|s",
+          "see|s",
+          "where|s"
+        ],
+        [
+          "every|s",
+          "cent|i",
+          "goes.|s"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "coffee",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 3
+        }
+      ],
+      "chapter": "One tap, five players",
+      "say": "Imagine you buy a coffee for five dollars with your card.",
+      "lines": [
+        [
+          "You|s",
+          "buy|s",
+          "a|s",
+          "coffee|s"
+        ],
+        [
+          "for|s"
+        ],
+        [
+          "$5|x"
+        ],
+        [
+          "with|s",
+          "your|s",
+          "card.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "lightning",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 2
+        }
+      ],
+      "say": "It takes about two seconds. But in those two seconds, a lot happens.",
+      "lines": [
+        [
+          "It|s",
+          "takes|s",
+          "about|s"
+        ],
+        [
+          "two|b",
+          "seconds.|b"
+        ],
+        [
+          "But|s",
+          "a|s",
+          "lot|s"
+        ],
+        [
+          "happens.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "There are five players in this story. Let's meet them.",
+      "lines": [
+        [
+          "There|s",
+          "are|s"
+        ],
+        [
+          "5|counter"
+        ],
+        [
+          "players.|s"
+        ],
+        [
+          "Let's|s",
+          "meet|i",
+          "them.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "wallet",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 2
+        }
+      ],
+      "say": "Player one is you, the shopper.",
+      "lines": [
+        [
+          "Player|s",
+          "one:|s"
+        ],
+        [
+          "you,|x"
+        ],
+        [
+          "the|s",
+          "shopper.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "photo",
+          "img": "store",
+          "x": 1400,
+          "y": 540,
+          "w": 735,
+          "rot": -4,
+          "atw": 2
+        }
+      ],
+      "say": "Player two is the coffee shop, the merchant.",
+      "lines": [
+        [
+          "Player|s",
+          "two:|s"
+        ],
+        [
+          "the|s",
+          "coffee|s",
+          "shop,|s"
+        ],
+        [
+          "the|s",
+          "merchant.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "bank",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 2
+        }
+      ],
+      "say": "Player three is your bank. The bank that gave you the card. It's called the issuer.",
+      "lines": [
+        [
+          "Player|s",
+          "three:|s"
+        ],
+        [
+          "your|b",
+          "bank.|b"
+        ],
+        [
+          "It's|s",
+          "called|s"
+        ],
+        [
+          "the|s",
+          "issuer.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "bank",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 2
+        }
+      ],
+      "say": "Player four is the shop's bank, or payment company. It's called the acquirer.",
+      "lines": [
+        [
+          "Player|s",
+          "four:|s"
+        ],
+        [
+          "the|s",
+          "shop's|b",
+          "bank.|b"
+        ],
+        [
+          "It's|s",
+          "called|s"
+        ],
+        [
+          "the|s",
+          "acquirer.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "center",
+      "els": [],
+      "say": "And player five sits in the middle, connecting everyone. That's Visa.",
+      "lines": [
+        [
+          "Player|s",
+          "five|s",
+          "sits|s"
+        ],
+        [
+          "in|s",
+          "the|s",
+          "middle.|i"
+        ],
+        [
+          "That's|s"
+        ],
+        [
+          "Visa.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "padlock",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 4
+        }
+      ],
+      "say": "When you tap, the shop asks the network, is this card good for five dollars?",
+      "lines": [
+        [
+          "The|s",
+          "shop|s",
+          "asks:|s"
+        ],
+        [
+          "is|s",
+          "this|s",
+          "card|s"
+        ],
+        [
+          "good|s",
+          "for|s"
+        ],
+        [
+          "$5?|c"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "key",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 4
+        }
+      ],
+      "say": "Visa passes the question to your bank. Your bank says yes or no.",
+      "lines": [
+        [
+          "Visa|s",
+          "asks|s",
+          "your|b",
+          "bank.|b"
+        ],
+        [
+          "Your|s",
+          "bank|s",
+          "says|s"
+        ],
+        [
+          "yes|i"
+        ],
+        [
+          "or|s",
+          "no.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "center",
+      "els": [],
+      "say": "Then the answer races all the way back. All in about two seconds.",
+      "lines": [
+        [
+          "The|s",
+          "answer|s",
+          "races|s"
+        ],
+        [
+          "all|i",
+          "the|i",
+          "way|i",
+          "back.|i"
+        ],
+        [
+          "In|s",
+          "about|s"
+        ],
+        [
+          "two|x",
+          "seconds.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "padlock",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 6
+        }
+      ],
+      "say": "Your bank checks if you have enough money or credit. It also checks if the payment looks like fraud.",
+      "lines": [
+        [
+          "Your|s",
+          "bank|s",
+          "checks|s"
+        ],
+        [
+          "your|s",
+          "money,|b"
+        ],
+        [
+          "and|s",
+          "whether|s",
+          "it|s",
+          "looks|s"
+        ],
+        [
+          "like|s",
+          "fraud.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "lightning",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 4
+        }
+      ],
+      "say": "Visa says it processed about two hundred thirty four billion of these in one year.",
+      "lines": [
+        [
+          "Visa|s",
+          "processed|s"
+        ],
+        [
+          "about|s"
+        ],
+        [
+          "234 billion|counter"
+        ],
+        [
+          "transactions|s",
+          "in|i",
+          "one|i",
+          "year.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "That's around six hundred forty million every single day.",
+      "lines": [
+        [
+          "That's|s",
+          "around|s"
+        ],
+        [
+          "640|b",
+          "million|b"
+        ],
+        [
+          "every|s"
+        ],
+        [
+          "single|i",
+          "day.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "center",
+      "els": [],
+      "say": "So who pays for all this? Not you. At least, not directly. And that's where it gets interesting.",
+      "lines": [
+        [
+          "Who|s",
+          "pays?|s"
+        ],
+        [
+          "Not|s",
+          "you.|i"
+        ],
+        [
+          "At|s",
+          "least,|s"
+        ],
+        [
+          "not directly.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "coins",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 0
+        }
+      ],
+      "chapter": "Who pays the fee",
+      "say": "The shop pays. Every time you tap, the shop gets a little less than five dollars.",
+      "lines": [
+        [
+          "The|s",
+          "shop|b",
+          "pays.|s"
+        ],
+        [
+          "It|s",
+          "gets|s",
+          "a|s",
+          "little|s"
+        ],
+        [
+          "less|i",
+          "than|i"
+        ],
+        [
+          "$5.|c"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "scale",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 2
+        }
+      ],
+      "say": "In the U.S., the average Visa or Mastercard fee was about two point three percent in 2023.",
+      "lines": [
+        [
+          "The|s",
+          "average|s",
+          "fee:|s"
+        ],
+        [
+          "about|s"
+        ],
+        [
+          "2.3%|counter"
+        ],
+        [
+          "in|s",
+          "2023.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "coffee",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 1
+        }
+      ],
+      "say": "On a five dollar coffee, that's about eleven cents.",
+      "lines": [
+        [
+          "On|s",
+          "a|s",
+          "$5|s",
+          "coffee,|s"
+        ],
+        [
+          "that's|s",
+          "about|s"
+        ],
+        [
+          "11|x",
+          "cents.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "sofa",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 2
+        }
+      ],
+      "say": "On a one thousand dollar sofa, it's more like twenty three dollars.",
+      "lines": [
+        [
+          "On|s",
+          "a|s",
+          "$1,000|s",
+          "sofa,|s"
+        ],
+        [
+          "it's|s",
+          "more|s",
+          "like|s"
+        ],
+        [
+          "$23.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "Eleven cents sounds tiny. But add up every shop in America.",
+      "lines": [
+        [
+          "Tiny?|s"
+        ],
+        [
+          "Now|s",
+          "add|s",
+          "up|s"
+        ],
+        [
+          "every|b",
+          "shop|b"
+        ],
+        [
+          "in|s",
+          "America.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "cash",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 3
+        }
+      ],
+      "say": "In 2023, U.S. stores paid about one hundred seventy two billion dollars in card fees.",
+      "lines": [
+        [
+          "In|s",
+          "2023,|s",
+          "stores|s",
+          "paid|s"
+        ],
+        [
+          "about|s"
+        ],
+        [
+          "$172 billion|counter"
+        ],
+        [
+          "in|s",
+          "card|s",
+          "fees.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "moneybag",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 2
+        }
+      ],
+      "say": "But here's the surprise. Most of that money does not go to Visa.",
+      "lines": [
+        [
+          "Here's|s",
+          "the|s",
+          "surprise.|i"
+        ],
+        [
+          "Most|s",
+          "of|s",
+          "it|s"
+        ],
+        [
+          "does|s",
+          "not|r"
+        ],
+        [
+          "go|s",
+          "to|s",
+          "Visa.|s"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "bank",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 4
+        }
+      ],
+      "say": "The biggest part is called the interchange fee. And it goes to your bank, the one that gave you the card.",
+      "lines": [
+        [
+          "The|s",
+          "biggest|s",
+          "part:|s"
+        ],
+        [
+          "the|s",
+          "interchange|b",
+          "fee.|b"
+        ],
+        [
+          "It|s",
+          "goes|s",
+          "to|s"
+        ],
+        [
+          "your|i",
+          "bank.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "Visa sets the default rates for that fee. But in its own words, it doesn't earn revenue from it.",
+      "lines": [
+        [
+          "Visa|s",
+          "sets|s",
+          "the|s",
+          "rates.|i"
+        ],
+        [
+          "But|s",
+          "it|s",
+          "doesn't|s"
+        ],
+        [
+          "earn|s",
+          "revenue|r"
+        ],
+        [
+          "from|s",
+          "it.|s"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "bank",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 3
+        }
+      ],
+      "say": "Another part goes to the shop's bank, for handling the payment.",
+      "lines": [
+        [
+          "Another|s",
+          "part|s"
+        ],
+        [
+          "goes|s",
+          "to|s",
+          "the|s"
+        ],
+        [
+          "shop's|x",
+          "bank.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "pizza",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 3
+        }
+      ],
+      "say": "Think of the fee like a pizza. Your bank gets the biggest slice. The shop's bank gets a smaller one.",
+      "lines": [
+        [
+          "Think|s",
+          "of|s",
+          "it|s",
+          "like|s"
+        ],
+        [
+          "a|s",
+          "pizza.|x"
+        ],
+        [
+          "Your|s",
+          "bank:|s"
+        ],
+        [
+          "the|s",
+          "biggest|i",
+          "slice.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "So if Visa doesn't get the big piece, what does it get? This is the part most people never hear about.",
+      "lines": [
+        [
+          "So|s",
+          "what|s",
+          "does|s"
+        ],
+        [
+          "Visa|s",
+          "get?|s"
+        ],
+        [
+          "The|s",
+          "part|s",
+          "most|s",
+          "people|s"
+        ],
+        [
+          "never hear.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "coins",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 2
+        }
+      ],
+      "chapter": "Visa's tiny slice",
+      "say": "Visa gets small fees from the banks for using its network.",
+      "lines": [
+        [
+          "Visa|s",
+          "gets|s"
+        ],
+        [
+          "small|b",
+          "fees|b"
+        ],
+        [
+          "from|s",
+          "the|s",
+          "banks|s"
+        ],
+        [
+          "for|s",
+          "its|s",
+          "network.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "lightning",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 4
+        }
+      ],
+      "say": "A fee based on how much money flows through. A fee for each transaction it handles.",
+      "lines": [
+        [
+          "A|s",
+          "fee|s",
+          "for|s",
+          "how|s",
+          "much|s"
+        ],
+        [
+          "money|s",
+          "flows.|i"
+        ],
+        [
+          "A|s",
+          "fee|s",
+          "for|s"
+        ],
+        [
+          "each|s",
+          "transaction.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "plane",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 1
+        }
+      ],
+      "say": "And a bigger fee when you pay in another country, or buy from a shop abroad.",
+      "lines": [
+        [
+          "A|s",
+          "bigger|b",
+          "fee|s"
+        ],
+        [
+          "when|s",
+          "you|s",
+          "pay|s"
+        ],
+        [
+          "in|s",
+          "another|s",
+          "country.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "globe",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 4
+        }
+      ],
+      "say": "Changing dollars into pounds or euros takes extra work. So Visa charges more for it.",
+      "lines": [
+        [
+          "Dollars|s",
+          "into|s"
+        ],
+        [
+          "pounds|i",
+          "or|s",
+          "euros?|i"
+        ],
+        [
+          "That|s",
+          "costs|s"
+        ],
+        [
+          "extra.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "Let's do the math. In one year, about sixteen trillion dollars moved through Visa.",
+      "lines": [
+        [
+          "Let's|s",
+          "do|s",
+          "the|s",
+          "math.|i"
+        ],
+        [
+          "In|s",
+          "one|s",
+          "year,|s"
+        ],
+        [
+          "about|s"
+        ],
+        [
+          "$16 trillion|counter"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "cash",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 3
+        }
+      ],
+      "say": "Visa's revenue was about thirty six billion. That's about twenty two cents for every hundred dollars.",
+      "lines": [
+        [
+          "About|s"
+        ],
+        [
+          "22|b",
+          "cents|b"
+        ],
+        [
+          "for|s",
+          "every|s"
+        ],
+        [
+          "$100.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "Less than a quarter of one percent. A slice so thin you'd never notice.",
+      "lines": [
+        [
+          "Less|s",
+          "than|s"
+        ],
+        [
+          "a quarter|r"
+        ],
+        [
+          "of|s"
+        ],
+        [
+          "one|s",
+          "percent.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "coins",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 2
+        }
+      ],
+      "say": "If you divide its revenue by the number of transactions, it's about fifteen cents each.",
+      "lines": [
+        [
+          "Per|s",
+          "transaction:|s"
+        ],
+        [
+          "about|s"
+        ],
+        [
+          "15 cents|counter"
+        ],
+        [
+          "each.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "center",
+      "els": [],
+      "say": "Fifteen cents, two hundred thirty four billion times. That's how you get to thirty six billion dollars.",
+      "lines": [
+        [
+          "15|s",
+          "cents,|s"
+        ],
+        [
+          "234|b",
+          "billion|b"
+        ],
+        [
+          "times.|s"
+        ],
+        [
+          "That's|s",
+          "$36|i",
+          "billion.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "plant",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 3
+        }
+      ],
+      "say": "Tiny amounts, repeated billions of times, become giant amounts. Remember that idea. It comes back at the end.",
+      "lines": [
+        [
+          "Tiny|s",
+          "amounts,|s"
+        ],
+        [
+          "repeated|s",
+          "billions|b"
+        ],
+        [
+          "of|s",
+          "times,|s"
+        ],
+        [
+          "become|s",
+          "giant.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "trophy",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 3
+        }
+      ],
+      "say": "But revenue is one thing. Profit is another. And Visa's profit is the crazy part.",
+      "lines": [
+        [
+          "Revenue|s",
+          "is|s",
+          "one|s",
+          "thing.|s"
+        ],
+        [
+          "Profit|i"
+        ],
+        [
+          "is|s",
+          "the|s"
+        ],
+        [
+          "crazy part.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "goldbars",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 2
+        }
+      ],
+      "chapter": "Why it's a toll road",
+      "say": "Visa's profit in that year was about twenty billion dollars.",
+      "lines": [
+        [
+          "Visa's|s",
+          "profit:|s"
+        ],
+        [
+          "about|s"
+        ],
+        [
+          "$19.7 billion|counter"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "center",
+      "els": [],
+      "say": "That means for every dollar of revenue, about fifty five cents was left as profit.",
+      "lines": [
+        [
+          "For|s",
+          "every|s"
+        ],
+        [
+          "$1|c"
+        ],
+        [
+          "of|s",
+          "revenue,|s"
+        ],
+        [
+          "about|s",
+          "55|x",
+          "cents|x"
+        ],
+        [
+          "was|s",
+          "profit.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "scale",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 4
+        }
+      ],
+      "say": "Most big companies would be happy to keep ten or fifteen cents. Why can Visa keep so much?",
+      "lines": [
+        [
+          "Most|s",
+          "companies|s",
+          "keep|s"
+        ],
+        [
+          "10|b",
+          "or|b",
+          "15|b",
+          "cents.|b"
+        ],
+        [
+          "Why|s",
+          "can|s",
+          "Visa|s"
+        ],
+        [
+          "keep|s",
+          "so much?|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "padlock",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 2
+        }
+      ],
+      "say": "Reason one. Visa doesn't lend money. So it doesn't lose money when people don't pay back.",
+      "lines": [
+        [
+          "Reason|s",
+          "one:|s"
+        ],
+        [
+          "it|s",
+          "doesn't|s",
+          "lend.|i"
+        ],
+        [
+          "No|s",
+          "losses|s"
+        ],
+        [
+          "from|s",
+          "unpaid bills.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "bank",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 3
+        }
+      ],
+      "say": "If you never pay your card bill, that's your bank's problem. Not Visa's.",
+      "lines": [
+        [
+          "Unpaid|s",
+          "card|s",
+          "bill?|s"
+        ],
+        [
+          "That's|s",
+          "your|s"
+        ],
+        [
+          "bank's|b",
+          "problem.|s"
+        ],
+        [
+          "Not|s",
+          "Visa's.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "Reason two. It doesn't build stores, or ship boxes, or fill warehouses.",
+      "lines": [
+        [
+          "It|s",
+          "doesn't|s",
+          "build|s"
+        ],
+        [
+          "stores,|i"
+        ],
+        [
+          "ship|s",
+          "boxes,|s"
+        ],
+        [
+          "or|s",
+          "fill|s",
+          "warehouses.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "highway",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 4
+        }
+      ],
+      "say": "Once the network is built, one more payment costs it almost nothing.",
+      "lines": [
+        [
+          "Once|s",
+          "it's|s",
+          "built,|s"
+        ],
+        [
+          "one|s",
+          "more|s",
+          "payment|s"
+        ],
+        [
+          "costs|s",
+          "almost|s"
+        ],
+        [
+          "nothing.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "Visa still spends billions on computers, security and staff. But that cost doesn't grow nearly as fast as the payments do.",
+      "lines": [
+        [
+          "It|s",
+          "still|s",
+          "spends|s"
+        ],
+        [
+          "billions.|b"
+        ],
+        [
+          "But|s",
+          "costs|s",
+          "grow|s"
+        ],
+        [
+          "slower|r"
+        ],
+        [
+          "than|s",
+          "payments.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "photo",
+          "img": "tollbooth",
+          "x": 520,
+          "y": 540,
+          "w": 735,
+          "rot": -4,
+          "atw": 3
+        }
+      ],
+      "say": "Think of a toll road. Building it is expensive. But every car after that is mostly profit.",
+      "lines": [
+        [
+          "Building|s",
+          "a|s",
+          "road|s"
+        ],
+        [
+          "is|s",
+          "expensive.|i"
+        ],
+        [
+          "Every|s",
+          "car|s",
+          "after:|s"
+        ],
+        [
+          "mostly|s",
+          "profit.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "globe",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 4
+        }
+      ],
+      "say": "Reason three is the strongest. Everybody uses it because everybody uses it.",
+      "lines": [
+        [
+          "Reason|s",
+          "three:|s"
+        ],
+        [
+          "everybody|s",
+          "uses|s",
+          "it|s"
+        ],
+        [
+          "because|s"
+        ],
+        [
+          "everybody|x",
+          "uses|x",
+          "it.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "Shops accept Visa because shoppers carry it. Shoppers carry it because shops accept it.",
+      "lines": [
+        [
+          "Shops|s",
+          "accept|s",
+          "it|s"
+        ],
+        [
+          "because|s",
+          "shoppers|b",
+          "carry|s",
+          "it.|s"
+        ],
+        [
+          "And|s",
+          "the|s"
+        ],
+        [
+          "other|i",
+          "way|i",
+          "around.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "wallet",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 3
+        }
+      ],
+      "say": "Visa says there are about four point six billion Visa cards and accounts.",
+      "lines": [
+        [
+          "About|s"
+        ],
+        [
+          "4.6 billion|counter"
+        ],
+        [
+          "Visa|s",
+          "cards|s"
+        ],
+        [
+          "and|s",
+          "accounts.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "globe",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 4
+        }
+      ],
+      "say": "That's more than half the number of people on Earth.",
+      "lines": [
+        [
+          "That's|s",
+          "more|s",
+          "than|s"
+        ],
+        [
+          "half|i"
+        ],
+        [
+          "the|s",
+          "people|s"
+        ],
+        [
+          "on|s",
+          "Earth.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "globe",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 3
+        }
+      ],
+      "say": "And they work at more than one hundred fifty million shop locations around the world.",
+      "lines": [
+        [
+          "Working|s",
+          "at|s"
+        ],
+        [
+          "more|s",
+          "than|s"
+        ],
+        [
+          "150 million|r"
+        ],
+        [
+          "shop|s",
+          "locations.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "Economists call this a network effect. Each new user makes it more useful for everyone else.",
+      "lines": [
+        [
+          "It's|s",
+          "called|s",
+          "a|s"
+        ],
+        [
+          "network|b",
+          "effect.|b"
+        ],
+        [
+          "Each|s",
+          "new|s",
+          "user|s"
+        ],
+        [
+          "helps|s",
+          "everyone.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "anchor",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 4
+        }
+      ],
+      "say": "For a new company, breaking into that circle is very, very hard. It's like a castle with a deep moat.",
+      "lines": [
+        [
+          "For|s",
+          "a|s",
+          "newcomer,|s"
+        ],
+        [
+          "it's|s",
+          "very|b",
+          "hard.|b"
+        ],
+        [
+          "A|s",
+          "castle|s"
+        ],
+        [
+          "with|s",
+          "a|s",
+          "deep moat.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "But how did Visa end up in the middle in the first place? The story starts with a bank in California.",
+      "lines": [
+        [
+          "How|s",
+          "did|s",
+          "Visa|s"
+        ],
+        [
+          "end|s",
+          "up|s",
+          "in|i",
+          "the|i",
+          "middle?|i"
+        ],
+        [
+          "It|s",
+          "starts|s"
+        ],
+        [
+          "with|s",
+          "a|s",
+          "bank.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "photo",
+          "img": "oldtown",
+          "x": 1400,
+          "y": 540,
+          "w": 735,
+          "rot": -4,
+          "atw": 1
+        }
+      ],
+      "chapter": "How it started",
+      "say": "In 1958, Bank of America mailed out a new kind of card in Fresno, California.",
+      "lines": [
+        [
+          "In|s"
+        ],
+        [
+          "1958,|counter"
+        ],
+        [
+          "a|s",
+          "new|s",
+          "card|s"
+        ],
+        [
+          "in|s",
+          "Fresno,|i",
+          "California.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "Back then, most people paid with cash or checks. Buying on credit meant a separate account at each store.",
+      "lines": [
+        [
+          "Back|s",
+          "then:|s"
+        ],
+        [
+          "cash|i"
+        ],
+        [
+          "or|s",
+          "checks.|s"
+        ],
+        [
+          "Credit|s",
+          "meant|s"
+        ],
+        [
+          "one|s",
+          "account|s",
+          "per store.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "bank",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 2
+        }
+      ],
+      "say": "It was called BankAmericard. You could buy now, and pay the bank back over time.",
+      "lines": [
+        [
+          "It|s",
+          "was|s",
+          "called|s"
+        ],
+        [
+          "BankAmericard.|b"
+        ],
+        [
+          "Buy|s",
+          "now,|s"
+        ],
+        [
+          "pay later.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "key",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 2
+        }
+      ],
+      "say": "Other banks wanted in. But they didn't want to depend on a rival bank.",
+      "lines": [
+        [
+          "Other|s",
+          "banks|s"
+        ],
+        [
+          "wanted|s",
+          "in.|s"
+        ],
+        [
+          "But|s",
+          "not|s",
+          "with|s"
+        ],
+        [
+          "a|s",
+          "rival|i",
+          "bank.|s"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "So the card network was split off and shared by many banks. In 1976, it got a new name. Visa.",
+      "lines": [
+        [
+          "The|s",
+          "network|s",
+          "was|s"
+        ],
+        [
+          "shared|b",
+          "by|s",
+          "many|s",
+          "banks.|s"
+        ],
+        [
+          "In|s",
+          "1976:|s"
+        ],
+        [
+          "Visa.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "highway",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 3
+        }
+      ],
+      "say": "That one choice explains everything. Visa became the road. The banks became the drivers.",
+      "lines": [
+        [
+          "Visa|s",
+          "became|s"
+        ],
+        [
+          "the|s",
+          "road.|i"
+        ],
+        [
+          "The|s",
+          "banks|s",
+          "became|s"
+        ],
+        [
+          "the|s",
+          "drivers.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "Visa doesn't compete with the banks. It works for them. And every bank that joins makes the road busier.",
+      "lines": [
+        [
+          "Visa|s",
+          "doesn't|s",
+          "compete|i"
+        ],
+        [
+          "with|s",
+          "the|s",
+          "banks.|s"
+        ],
+        [
+          "Every|s",
+          "bank|s",
+          "that|s",
+          "joins|s"
+        ],
+        [
+          "makes|s",
+          "the|s",
+          "road|s",
+          "busier.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "coins",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 5
+        }
+      ],
+      "say": "The banks take the risk and earn the interest. Visa collects a small toll on every trip.",
+      "lines": [
+        [
+          "The|s",
+          "banks|s",
+          "take|s"
+        ],
+        [
+          "the|s",
+          "risk.|b"
+        ],
+        [
+          "Visa|s",
+          "collects|s"
+        ],
+        [
+          "a|s",
+          "toll.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "So far, it sounds like shoppers get a free ride. But do they? Here's the catch.",
+      "lines": [
+        [
+          "Shoppers|s",
+          "get|s",
+          "a|s"
+        ],
+        [
+          "free|i",
+          "ride?|i"
+        ],
+        [
+          "Here's|s"
+        ],
+        [
+          "the|x",
+          "catch.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "photo",
+          "img": "store",
+          "x": 1400,
+          "y": 540,
+          "w": 735,
+          "rot": -4,
+          "atw": 1
+        }
+      ],
+      "chapter": "Who really pays",
+      "say": "Remember, the shop pays the fee. But the shop doesn't just eat that cost.",
+      "lines": [
+        [
+          "The|s",
+          "shop|s",
+          "pays|s"
+        ],
+        [
+          "the|s",
+          "fee.|s"
+        ],
+        [
+          "But|s",
+          "it|s",
+          "doesn't|s"
+        ],
+        [
+          "just|s",
+          "eat it.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "Card fees are a business cost, like rent or electricity. And costs end up in prices.",
+      "lines": [
+        [
+          "Card|s",
+          "fees|s",
+          "are|s",
+          "a|s",
+          "cost,|s"
+        ],
+        [
+          "like|s",
+          "rent.|b"
+        ],
+        [
+          "Costs|s",
+          "end|s",
+          "up|s"
+        ],
+        [
+          "in|s",
+          "prices.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "pizza",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 2
+        }
+      ],
+      "say": "In most shops, a sandwich costs the same whether you pay with cash or a card.",
+      "lines": [
+        [
+          "Most|s",
+          "shops|s",
+          "charge|s"
+        ],
+        [
+          "the|s",
+          "same|b",
+          "price|b"
+        ],
+        [
+          "for|s",
+          "cash|s"
+        ],
+        [
+          "or|s",
+          "card.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "cash",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 3
+        }
+      ],
+      "say": "Some shops do add a small surcharge for cards, or give a discount for cash. That's the fee, showing up in plain sight.",
+      "lines": [
+        [
+          "A|s",
+          "card|s",
+          "surcharge,|b"
+        ],
+        [
+          "or|s",
+          "a|s",
+          "cash|s",
+          "discount?|i"
+        ],
+        [
+          "That's|s",
+          "the|s",
+          "fee|s"
+        ],
+        [
+          "in plain sight.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "cash",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 4
+        }
+      ],
+      "say": "So the price is a little higher for everyone. Even people who pay with cash.",
+      "lines": [
+        [
+          "A|s",
+          "little|s",
+          "higher|s"
+        ],
+        [
+          "for|s",
+          "everyone.|i"
+        ],
+        [
+          "Even|s",
+          "people|s"
+        ],
+        [
+          "who|s",
+          "pay cash.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "trophy",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 1
+        }
+      ],
+      "say": "And fancy reward cards often cost shops more to accept. Those points have to be paid for by someone.",
+      "lines": [
+        [
+          "Fancy|s",
+          "reward|b",
+          "cards|b"
+        ],
+        [
+          "cost|s",
+          "shops|s"
+        ],
+        [
+          "more.|s"
+        ],
+        [
+          "Someone|s",
+          "pays|s",
+          "for|s",
+          "those points.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "To be fair, cards bring a lot of value too. They're fast, safe, and work almost anywhere.",
+      "lines": [
+        [
+          "To|s",
+          "be|s",
+          "fair,|s"
+        ],
+        [
+          "cards|s",
+          "are|s",
+          "fast,|i"
+        ],
+        [
+          "safe,|s",
+          "and|s",
+          "work|s"
+        ],
+        [
+          "almost|x",
+          "anywhere.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "bag",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 1
+        }
+      ],
+      "say": "Shops also accept cards because people tend to buy more when they don't have to count cash.",
+      "lines": [
+        [
+          "People|s",
+          "tend|s",
+          "to|s"
+        ],
+        [
+          "buy|b",
+          "more|b"
+        ],
+        [
+          "when|s",
+          "they|s",
+          "don't|s"
+        ],
+        [
+          "count|s",
+          "cash.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "So it's a trade. Everyone pays a little, and the system runs smoothly. And Visa sits in the middle of all of it.",
+      "lines": [
+        [
+          "Everyone|s",
+          "pays|s"
+        ],
+        [
+          "a|s",
+          "little.|s"
+        ],
+        [
+          "And|s",
+          "Visa|s",
+          "sits|s"
+        ],
+        [
+          "in|s",
+          "the|s",
+          "middle.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "piggy",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 2
+        }
+      ],
+      "say": "But there's one more player we haven't talked about. The one that can really cost you money.",
+      "lines": [
+        [
+          "One|s",
+          "more|s",
+          "player|s"
+        ],
+        [
+          "can|s",
+          "really|s"
+        ],
+        [
+          "cost|x",
+          "you|x"
+        ],
+        [
+          "money.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "hourglass",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 2
+        }
+      ],
+      "chapter": "Quick recap",
+      "say": "Let's do a quick recap.",
+      "lines": [
+        [
+          "Let's|s",
+          "do|s",
+          "a|s"
+        ],
+        [
+          "quick|s",
+          "recap.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "padlock",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 0
+        }
+      ],
+      "say": "Visa doesn't lend money, issue cards, or charge you interest.",
+      "lines": [
+        [
+          "No|s",
+          "lending.|i"
+        ],
+        [
+          "No|s",
+          "cards.|s"
+        ],
+        [
+          "No|s",
+          "interest.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "bank",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 3
+        }
+      ],
+      "say": "Shops pay a fee of a bit over two percent. Most of it goes to the banks.",
+      "lines": [
+        [
+          "Shops|s",
+          "pay|s",
+          "a|s"
+        ],
+        [
+          "bit|s",
+          "over|s",
+          "2%.|b"
+        ],
+        [
+          "Most|s",
+          "goes|s"
+        ],
+        [
+          "to|s",
+          "the|s",
+          "banks.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "center",
+      "els": [],
+      "say": "Visa keeps a tiny slice, about twenty two cents per hundred dollars. But on sixteen trillion dollars, that's huge.",
+      "lines": [
+        [
+          "Visa's|s",
+          "slice:|s"
+        ],
+        [
+          "about|s",
+          "22|b",
+          "cents|b"
+        ],
+        [
+          "per|s",
+          "$100.|s"
+        ],
+        [
+          "On|s",
+          "$16|s",
+          "trillion:|s"
+        ],
+        [
+          "huge.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "right",
+      "els": [
+        {
+          "type": "photo",
+          "img": "tollbooth",
+          "x": 520,
+          "y": 540,
+          "w": 735,
+          "rot": -4,
+          "atw": 6
+        }
+      ],
+      "say": "And because it takes almost no risk, it keeps about half its revenue as profit. Just like a toll road.",
+      "lines": [
+        [
+          "Almost|s",
+          "no|b",
+          "risk.|b"
+        ],
+        [
+          "About|s",
+          "half|s"
+        ],
+        [
+          "is|s",
+          "profit.|s"
+        ],
+        [
+          "A|s",
+          "toll road.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "key",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 3
+        }
+      ],
+      "chapter": "The money lesson",
+      "say": "So what's the money lesson?",
+      "lines": [
+        [
+          "So|s",
+          "what's|s",
+          "the|s"
+        ],
+        [
+          "money|x",
+          "lesson?|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "coins",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 3
+        }
+      ],
+      "say": "Lesson one. The card itself doesn't cost you much. The interest does.",
+      "lines": [
+        [
+          "The|s",
+          "card|s",
+          "isn't|s"
+        ],
+        [
+          "the|s",
+          "cost.|b"
+        ],
+        [
+          "The|s"
+        ],
+        [
+          "interest|r"
+        ],
+        [
+          "is.|s"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "bank",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 4
+        }
+      ],
+      "say": "On average, Visa makes about fifteen cents when you tap. Your bank can make far more if you don't pay your bill on time.",
+      "lines": [
+        [
+          "Visa:|s",
+          "about|s",
+          "15|b",
+          "cents.|b"
+        ],
+        [
+          "Your|s",
+          "bank:|s"
+        ],
+        [
+          "far|s",
+          "more|s"
+        ],
+        [
+          "if|s",
+          "you|s",
+          "pay late.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "The interest comes from your bank, not Visa. And on credit cards, it's often more than twenty percent a year.",
+      "lines": [
+        [
+          "Interest|s",
+          "comes|s"
+        ],
+        [
+          "from|s",
+          "your|i",
+          "bank.|i"
+        ],
+        [
+          "Often|s",
+          "more|s",
+          "than|s"
+        ],
+        [
+          "20%|counter"
+        ],
+        [
+          "a|s",
+          "year.|s"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "moneybag",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 5
+        }
+      ],
+      "say": "So if you carry a balance, a fifteen cent toll turns into a huge bill.",
+      "lines": [
+        [
+          "Carry|s",
+          "a|s",
+          "balance,|s"
+        ],
+        [
+          "and|s",
+          "a|s",
+          "tiny|i",
+          "toll|i"
+        ],
+        [
+          "becomes|s",
+          "a|s"
+        ],
+        [
+          "huge|x",
+          "bill.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "piggy",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 1
+        }
+      ],
+      "say": "The fix is simple. Pay the full balance every month, and the card becomes almost free to use.",
+      "lines": [
+        [
+          "Pay|s",
+          "the|s",
+          "full|b",
+          "balance|b"
+        ],
+        [
+          "every|s",
+          "month.|s"
+        ],
+        [
+          "Then|s",
+          "it's|s"
+        ],
+        [
+          "almost|s",
+          "free.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "Set up an automatic payment for the full amount, so you never forget.",
+      "lines": [
+        [
+          "Set|s",
+          "up|s",
+          "an|s"
+        ],
+        [
+          "automatic|x",
+          "payment|x"
+        ],
+        [
+          "for|s",
+          "the|s",
+          "full|i",
+          "amount.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "trophy",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 1
+        }
+      ],
+      "say": "Lesson two. Rewards aren't really free. They're partly paid for by higher prices.",
+      "lines": [
+        [
+          "Rewards|s",
+          "aren't|s"
+        ],
+        [
+          "really|s",
+          "free.|i"
+        ],
+        [
+          "They're|s",
+          "paid|s",
+          "by|s"
+        ],
+        [
+          "higher prices.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "So if you pay in full, using rewards is smart. If you don't, the interest wipes them out.",
+      "lines": [
+        [
+          "Pay|s",
+          "in|s",
+          "full?|s"
+        ],
+        [
+          "Rewards|s",
+          "are|s",
+          "smart.|b"
+        ],
+        [
+          "If|s",
+          "not,|s"
+        ],
+        [
+          "interest|s",
+          "wipes|i",
+          "them|i",
+          "out.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "highway",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 1
+        }
+      ],
+      "say": "Lesson three is the big one. Look for the toll roads in your own life.",
+      "lines": [
+        [
+          "Look|s",
+          "for|s",
+          "the|s"
+        ],
+        [
+          "toll|x",
+          "roads|x"
+        ],
+        [
+          "in|s",
+          "your|s"
+        ],
+        [
+          "own|s",
+          "life.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "hourglass",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 2
+        }
+      ],
+      "say": "Small fees that happen again and again add up. Bank fees, late fees, subscriptions you forgot.",
+      "lines": [
+        [
+          "Small|s",
+          "fees|s",
+          "that|s"
+        ],
+        [
+          "repeat|b"
+        ],
+        [
+          "add|s",
+          "up.|s"
+        ],
+        [
+          "Late|s",
+          "fees.|s",
+          "Forgotten|i",
+          "subscriptions.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "piggy",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 4
+        }
+      ],
+      "say": "Five dollars a month doesn't feel like much. But that's sixty dollars a year, for something you may not even use.",
+      "lines": [
+        [
+          "$5|c",
+          "a|s",
+          "month|s"
+        ],
+        [
+          "feels|s",
+          "small.|s"
+        ],
+        [
+          "But|s",
+          "that's|s"
+        ],
+        [
+          "$60|x"
+        ],
+        [
+          "a|s",
+          "year.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "plant",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 2
+        }
+      ],
+      "say": "Visa got rich from tiny fees. Don't let tiny fees get rich from you.",
+      "lines": [
+        [
+          "Visa|s",
+          "got|s",
+          "rich|s"
+        ],
+        [
+          "from|s",
+          "tiny|b",
+          "fees.|b"
+        ],
+        [
+          "Don't|s",
+          "let|s",
+          "them|s"
+        ],
+        [
+          "get|s",
+          "rich|s",
+          "from you.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "Find them, cancel the ones you don't need, and keep those tolls in your own pocket.",
+      "lines": [
+        [
+          "Find|s",
+          "them.|s"
+        ],
+        [
+          "Cancel|b",
+          "them.|s"
+        ],
+        [
+          "Keep|s",
+          "the|s",
+          "tolls|s"
+        ],
+        [
+          "in|s",
+          "your pocket.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "center",
+      "els": [
+        {
+          "type": "follow",
+          "x": 1500,
+          "y": 560,
+          "lag": 0.4,
+          "atw": 0
+        }
+      ],
+      "say": "Subscribe for a new money story every day.",
+      "lines": [
+        [
+          "Subscribe|s",
+          "for|s",
+          "a|s",
+          "new|s"
+        ],
+        [
+          "money|i",
+          "story|i"
+        ],
+        [
+          "every|x",
+          "day.|x"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    "Visa Inc. Form 10-K for fiscal 2024: \"Visa is not a financial institution. We do not issue cards, extend credit or set rates and fees for account holders\"; interchange reimbursement fees are generally paid by acquirers to issuers; $16 trillion total payments and cash volume; 4.6 billion payment credentials; more than 150 million merchant locations",
+    "Visa fiscal fourth quarter and full-year 2024 results press release: net revenue $35.9 billion, GAAP net income $19.7 billion, 233.8 billion processed transactions",
+    "The Nilson Report (via NBC News and NACS): U.S. merchants paid about $172 billion in card processing fees in 2023; average Visa and Mastercard swipe fee about 2.26%",
+    "Visa company history: BankAmericard launched by Bank of America in 1958 in Fresno, California; renamed Visa in 1976",
+    "Federal Reserve G.19 Consumer Credit release: average credit card interest rate on accounts assessed interest above 20% in 2024"
+  ],
+  "id": "2026-12-18-long-visa-toll-road",
+  "format": "long",
+  "publish_date": "2026-12-18",
+  "label": "Ep. 013",
+  "thumbnail": {
+    "bg": "black",
+    "pos": "left",
+    "lines": [
+      [
+        "Visa|s",
+        "lends|s"
+      ],
+      [
+        "nothing.|i"
+      ],
+      [
+        "So how?|r"
+      ]
+    ],
+    "els": [
+      {
+        "type": "img",
+        "img": "goldbars",
+        "x": 1400,
+        "y": 540,
+        "w": 804,
+        "rot": 4
+      },
+      {
+        "type": "circle",
+        "x": 1400,
+        "y": 540,
+        "w": 1006,
+        "h": 724
+      }
+    ]
+  },
+  "_chapters": [
+    {
+      "t": 0.0,
+      "title": "Intro"
+    },
+    {
+      "t": 25.936,
+      "title": "One tap, five players"
+    },
+    {
+      "t": 76.59,
+      "title": "Who pays the fee"
+    },
+    {
+      "t": 128.7,
+      "title": "Visa's tiny slice"
+    },
+    {
+      "t": 178.457,
+      "title": "Why it's a toll road"
+    },
+    {
+      "t": 253.243,
+      "title": "How it started"
+    },
+    {
+      "t": 297.181,
+      "title": "Who really pays"
+    },
+    {
+      "t": 345.461,
+      "title": "Quick recap"
+    },
+    {
+      "t": 365.111,
+      "title": "The money lesson"
+    }
+  ],
+  "published": {
+    "video_id": "FSE3dBLV7cI",
+    "url": "https://youtu.be/FSE3dBLV7cI",
+    "privacy": "public",
+    "at": "2026-12-18T21:22:39+00:00"
+  }
+}
