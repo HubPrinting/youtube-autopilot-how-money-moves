@@ -9,3 +9,4 @@
 - 2026-12-16T21:11 · long · [How McDonald's Really Makes Money (It's Not Burgers)](https://youtu.be/i6wK67-LuBs) · public
 - 2026-12-17T15:48 · short · [The Decoy Price Trick That Makes You Spend More 🧠](https://youtu.be/eXS7PPFHRjQ) · public
 - 2026-12-17T21:41 · long · [How Starbucks Became a Bank (Without Being One)](https://youtu.be/3KcOIcWz8hY) · public
+- 2026-12-18T15:50 · short · [Why a Tire Company Gives Out Restaurant Stars 🛞](https://youtu.be/dFdfcqZq5ng) · public
