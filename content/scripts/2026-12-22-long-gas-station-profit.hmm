@@ -1,0 +1,541 @@
+id: 2026-12-22-long-gas-station-profit
+format: long
+publish_date: 2026-12-22
+label: Ep. 018
+title: Why Gas Stations Barely Make Money on Gas
+tags: gas stations, how gas stations make money, gas station business model, convenience store business, gas station profit margin, fuel margin per gallon, where your gas money goes, gas price breakdown, convenience store profits, loss leader, hidden business models, business explained, how companies make money, money explained, everyday economics, money lesson, saving money on gas
+description:
+  Gas stations sell fuel, but fuel is not where most of their profit comes from. After card fees, wages and rent, a typical US station keeps only about 13 cents from a gallon of gas, according to the convenience store industry group NACS.
+
+  You'll learn where every part of a gallon's price goes, why the real money is in the coffee, snacks and hot food inside, why stores fight so hard over a few cents on the price board, and a simple trick to stop the "cheap gas, expensive snack" trap.
+
+  #gasstation #business #money #businessexplained #economics
+source: NACS (National Association of Convenience Stores), "Who Makes Money Selling Gas?": example gallon about $3.11; crude oil about 60%; refining about 13%; federal tax 18.4 cents and about 51 cents average total taxes; retail gross margin about 35 cents per gallon; card fees about 8.4 cents per gallon (2023); net margin about 13 cents per gallon; 57% of customers go inside after fueling
+source: NACS press release, "U.S. Convenience In-Store Sales Top $340 Billion" (April 2026): 2025 in-store sales $341.2 billion; fuel sales $476.3 billion; fuel 65.0% of sales dollars but 38.8% of gross profit dollars; foodservice 28.5% of in-store sales and 38.9% of in-store gross profit; convenience stores sell an estimated 80% of US fuel
+source: NACS/NIQ TDLinx 2026 Convenience Industry Store Count: 151,975 US convenience stores, 122,620 of them selling fuel
+source: NACS Consumer Fuels Survey 2025 (NACS Daily, July 2025): 69% would drive five minutes out of their way to save 5 cents per gallon; 72% say price is the most important factor in choosing where to buy gas
+source: Heinz History Center, "Was the World's First Gas Station in Pittsburgh?": Gulf's drive-in station opened in Pittsburgh on December 1, 1913; Pittsburgh Post-Gazette (2013): sold gas at 27 cents a gallon
+image can: red metal jerry can fuel container, product photo | seed=14
+image car: small shiny red toy car, product photo | seed=6
+image barrel: blue steel oil barrel, product photo | seed=23
+image drop: glossy black drop of oil, 3d render, product photo | seed=11
+image truck: toy model of a silver fuel tanker truck, product photo | seed=30
+image coffee: white ceramic mug of hot black coffee with steam, product photo | seed=9
+image hotdog: hot dog with mustard on a bun, food product photo | seed=31
+image donut: pink frosted donut with sprinkles, food product photo | seed=5
+image soda: large plain red paper soda cup with lid and straw, product photo | seed=19
+image candy: glass jar full of colorful hard candies, product photo | seed=27
+image chips: bowl of golden potato chips, food product photo | seed=12
+image pizza: slice of pepperoni pizza, food product photo | seed=8
+image sandwich: fresh sub sandwich with lettuce and tomato, food product photo | seed=17
+image ice: metal bucket full of ice cubes, product photo | seed=36
+image basket: empty red wire shopping basket, product photo | seed=21
+image cash: thick stack of US hundred dollar bills with paper band, product photo | seed=4
+image coins: small pile of shiny gold coins, product photo | seed=22
+image dimes: small stack of silver US dimes, macro product photo | seed=13
+image dollar: single folded green US one dollar bill, product photo | seed=31
+image piggy: pink ceramic piggy bank, product photo | seed=8
+image moneybag: brown canvas money bag tied with rope, product photo | seed=28
+image goldbars: stack of shiny gold bars, product photo | seed=44
+image hourglass: wooden hourglass with sand, product photo | seed=18
+image scale: old brass balance scale, product photo | seed=36
+image magnifier: brass magnifying glass, product photo | seed=7
+image key: vintage brass car key, macro product photo | seed=5
+image wallet: brown leather wallet, closed, product photo | seed=26
+image globe: vintage world globe on wooden stand, product photo | seed=3
+image plant: small green plant growing out of a pile of coins, product photo | seed=16
+image fishhook: shiny steel fishing hook, macro product photo | seed=42
+image station: empty modern gas station at night with bright canopy lights, no signs, photograph | seed=47 | photo | wide
+image refinery: oil refinery towers at sunset, photograph | seed=52 | photo | wide
+image oilfield: oil pumpjack in a dry field at sunrise, photograph | seed=33 | photo | wide
+image road: empty highway through open countryside at dusk, photograph | seed=29 | photo | wide
+image oldcar: vintage 1910s automobile parked on a cobblestone street, old sepia photograph | seed=38 | photo | wide
+thumbnail: black left | They make / *almost* / [nothing] on gas | @img can | @circle
+
+== paper left
+chapter: Intro
+say: Every time you fill up your car, the gas station makes almost nothing on the gas.
+show: Fill up your car, / and the station makes / almost / !!nothing!! on the gas.
+@img can atw=start
+
+== black center
+say: Not a dollar a gallon. Not fifty cents. Usually about thirteen cents.
+show: Not *a dollar.* / Not **fifty cents.** / About / [13 cents.]
+
+== white left
+say: So why are there more than one hundred twenty thousand stores in America selling gas?
+show: So why do / more than / #120,000# / stores *sell gas?*
+@img station atw=1
+
+== paper right
+say: Here's the secret. The gas is not the product. The gas is the bait.
+show: The gas is / *not* the product. / The gas is / !!the bait.!!
+@img fishhook atw=7
+
+== white center
+say: It gets you to pull off the road. And once you stop, the store gets its real chance.
+show: It gets you / to **stop.** / Then the store / gets its [real chance.]
+
+== black left
+say: The real money is hiding a few steps away, behind a glass door.
+show: The real money / is hiding / behind a / **glass door.**
+@img coffee atw=4
+
+== white center
+say: Today, we'll follow one gallon of gas and see exactly who gets paid.
+show: We'll follow / **one gallon** / and see / *who gets paid.*
+
+== paper left
+say: And at the end, there's a simple trick that can save you money every single week.
+show: And a simple / !!trick!! / that saves you / *every week.*
+@img piggy atw=2
+
+== black left
+chapter: The 27-cent start
+say: Let's go back to 1913, in Pittsburgh.
+show: Back to / !!1913,!! / in *Pittsburgh.*
+@img hourglass atw=1
+
+== paper right
+say: Cars were still new. Drivers often bought fuel in cans from shops or hardware stores.
+show: Cars were **new.** / Fuel came / in *cans* / from shops.
+@photo oldcar atw=1
+
+== white left
+say: Then an oil company opened one of the first stations built just for cars to drive in.
+show: One of the first / stations built / for cars to / !!drive in.!!
+@img car atw=7
+
+== paper center
+say: Before that, filling up could mean pouring fuel from a can, right on the street.
+show: Before that, / you poured fuel / *from a can,* / on the !!street.!!
+
+== black center
+say: On its first day, it sold gas for twenty seven cents a gallon.
+show: On day one, / gas cost / #27# / *cents a gallon.*
+
+== white left
+say: Gas was cheap back then. But so were cars. And there weren't many of them yet.
+show: Gas was **cheap.** / But cars were / *few* / and !!new.!!
+@photo oldcar atw=4
+
+== paper left
+say: The idea was simple. Make filling up quick and easy, and drivers will keep coming back.
+show: Make it **quick** / and **easy,** / and drivers / *keep coming back.*
+@img key atw=4
+
+== white right
+say: Over the years, stations added air, car washes, and then small shops with snacks and drinks.
+show: Then came / *car washes,* / and small shops / with **snacks.**
+@img chips atw=7
+
+== paper left
+say: As more families bought cars, stations popped up on almost every busy corner.
+show: More cars meant / stations on / almost / every *busy corner.*
+@photo road atw=4
+
+== black left
+say: Today, most gas is sold at convenience stores. They sell an estimated eighty percent of the fuel in the US.
+show: Convenience stores / sell about / #80%# / of *US fuel.*
+@img globe atw=4
+
+== paper center
+say: There are about one hundred fifty two thousand of these stores. And about eight in ten sell gas.
+show: About **152,000** stores. / *Eight in ten* / sell / !!gas.!!
+
+== white left
+say: So if gas is such a big deal, it must be a gold mine, right?
+show: So gas must be / a / !!gold mine,!! / *right?*
+@img goldbars atw=3
+
+== black center
+say: Well, not quite. To see why, we need to break open one gallon.
+show: Not quite. / Let's break open / **one** / [gallon.]
+
+== paper left
+chapter: Where your money goes
+say: Let's use an example from the convenience store industry group. One gallon costs about three dollars and eleven cents.
+show: One gallon costs / about / #$3.11# / *in this example.*
+@img can atw=3
+
+== white right
+say: The biggest slice goes to the oil itself. About sixty percent of the price is crude oil.
+show: The biggest slice: / *crude oil,* / about / !!60%!!
+@photo oilfield atw=2
+
+== paper center
+say: The price of oil goes up and down every day, based on the whole world's supply and demand.
+show: Oil prices move / **every day,** / based on / *the whole world.*
+
+== black left
+say: Crude oil comes out of the ground thick and dark. You can't put it in your car yet.
+show: Crude oil is / **thick and dark.** / Not ready / *for your car.*
+@img drop atw=4
+
+== paper right
+say: So next it goes to a refinery, which turns it into gasoline. That's about thirteen percent of the price.
+show: The **refinery** / turns it into gas: / about / #13%#
+@photo refinery atw=1
+
+== white left
+say: Then come taxes. The federal government takes about eighteen cents a gallon.
+show: Then come / **taxes.** / Federal: / about *18 cents.*
+@img scale atw=3
+
+== paper center
+say: So before a single drop reaches your town, almost three quarters of the price is already gone.
+show: Before it reaches / your town, / almost / [three quarters] is gone.
+
+== black center
+say: States add their own tax too. All together, taxes average about fifty one cents a gallon.
+show: States add more. / All together, / about / [51 cents.]
+
+== white left
+say: Some states charge much more than others. That's one reason prices change from state to state.
+show: Taxes change / **from state** / to state. / So do *prices.*
+@img globe atw=4
+
+== paper left
+say: Then trucks carry the fuel from big storage tanks to your local station. That costs a few more cents.
+show: **Trucks** / carry it / to your station, / *a few more cents.*
+@img truck atw=0
+
+== white right
+say: Add all that up, and the station has already paid about two dollars and seventy six cents.
+show: The station / has already paid / about / #$2.76#
+@img cash atw=4
+
+== black left
+say: So out of three dollars and eleven cents, the store gets about thirty five cents. That's its markup.
+show: The store's / markup: / about / !!35 cents.!!
+@img dimes atw=3
+
+== paper center
+say: Thirty five cents sounds okay. But wait. The store hasn't paid its own bills yet.
+show: Sounds *okay.* / But the store / hasn't paid / its own **bills** yet.
+
+== white left
+chapter: The tiny slice
+say: Here's the part most drivers never think about. Card fees.
+show: Here's the part / drivers *never* / think about: / !!card fees.!!
+@img wallet atw=6
+
+== black right
+say: Most people pay with a card. And every swipe costs the store money.
+show: Most people pay / with a **card.** / Every swipe / *costs the store.*
+@img coins atw=4
+
+== paper center
+say: Each time you tap or swipe, the banks take a small cut.
+show: Each tap or swipe, / the banks / take a / !!small cut.!!
+
+== white left
+say: In 2023, card fees cost stores about eight cents for every gallon sold.
+show: Card fees: / about / #8 cents# / *per gallon.*
+@img dimes atw=2
+
+== black center
+say: That's more than half of what the store ends up keeping. Just to accept your card.
+show: More than / **half** of what / the store keeps. / *Just for cards.*
+
+== white center
+say: Then there's the rest. Workers, rent, electricity, repairs and keeping the lights on all night.
+show: Then **workers,** / *rent,* / power and / [repairs.]
+
+== black left
+say: When it's all paid, the store keeps only about thirteen cents a gallon.
+show: In the end, / the store keeps / about / !!13 cents.!!
+@img dimes atw=4
+
+== paper right
+say: Let's make that real. Say you put twelve gallons in your car.
+show: Say you put / **12 gallons** / in your / *car.*
+@img car atw=2
+
+== white left
+say: You might pay more than thirty six dollars. The store keeps about a dollar fifty.
+show: You pay / more than **$36.** / The store keeps / about [$1.50.]
+@img dollar atw=6
+
+== black center
+say: That's less than the price of a cup of coffee. For a whole tank of gas.
+show: Less than / *a cup of coffee.* / For a / !!whole tank.!!
+
+== paper left
+say: And it can get worse. When oil prices suddenly jump, the store often pays more before it can raise its price.
+show: When oil prices / **jump,** / the store often / *pays more first.*
+@img barrel atw=3
+
+== white right
+say: For a few days, that tiny slice can shrink even more. So why on earth would anyone sell gas?
+show: Why on earth / would anyone / sell / !!gas?!!
+@img magnifier atw=6
+
+== black left
+chapter: The real business
+say: Here's the answer. It's what happens after the pump clicks off.
+show: It's what happens / after the pump / **clicks** / *off.*
+@img key atw=4
+
+== paper center
+say: According to the industry group, about fifty seven percent of drivers walk inside the store after they fill up.
+show: About / #57%# / of drivers / *walk inside.*
+
+== white left
+say: And inside, the money is very different.
+show: Inside, / the money is / !!very!! / *different.*
+@img basket atw=3
+
+== paper center
+say: Some grab a drink. Some grab a snack. Some grab breakfast.
+show: A *drink.* / A **snack.** / Some grab / !!breakfast.!!
+
+== black right
+say: Look at the numbers for 2025. Gas made up about sixty five percent of convenience store sales.
+show: In 2025, / gas was about / #65%# / of *sales.*
+@img can atw=4
+
+== paper left
+say: But it brought in less than forty percent of the profit before costs. That's called gross profit.
+show: But less than / !!40%!! / of the / *gross profit.*
+@img coins atw=2
+
+== white center
+say: So the smaller part of the store, the shop, brings in the bigger part of the profit.
+show: The **smaller** part / of the store / brings the / [bigger profit.]
+
+== black left
+say: Why? Because a bag of chips or a cold drink can earn a much bigger slice than a gallon of gas.
+show: A **cold drink** / earns a / much bigger / !!slice.!!
+@img soda atw=2
+
+== paper right
+say: Think about it. Gas prices are on a giant board by the road. Everyone can compare them.
+show: Gas prices / are on a / **giant board.** / Everyone *compares.*
+@photo road atw=5
+
+== white left
+say: But who checks the price of a donut before buying it at six in the morning?
+show: But who checks / the price / of a / !!donut?!!
+@img donut atw=4
+
+== black center
+say: Inside, you're tired, hungry and in a hurry. You're not shopping around.
+show: You're *tired,* / **hungry** / and in / [a hurry.]
+
+== white left
+say: That's the magic of the shop. The prices are not on a sign by the road, so there's no price war.
+show: No price / on the road. / So / [no price war.]
+@img chips atw=3
+
+== paper left
+say: And the biggest winner of all? Hot food and coffee.
+show: The biggest / winner? / Hot food / and !!coffee.!!
+@img coffee atw=6
+
+== black center
+say: But the real profit stars are not even on the shelves.
+show: The real / profit stars / are *not* / on the !!shelves.!!
+
+== white right
+say: In 2025, food made in the store was about twenty eight percent of shop sales.
+show: Store-made food: / about / #28%# / of *shop sales.*
+@img hotdog atw=3
+
+== black left
+say: But it brought in about thirty nine percent of the shop's gross profit.
+show: But about / **39%** / of the shop's / !!profit.!!
+@img pizza atw=1
+
+== paper center
+say: That's why so many stations now sell pizza, sandwiches and fresh coffee. It's where the real money is.
+show: Pizza. *Sandwiches.* / Fresh coffee. / That's where / [the money is.]
+
+== black left
+say: Coffee costs the store very little to make. But it sells for much more.
+show: Coffee costs / *very little* / to make, / but sells for **more.**
+@img coffee atw=4
+
+== white left
+say: But that's not the clever part. The clever part is how the store gets you inside.
+show: The clever part: / how they / get you / !!inside.!!
+@img magnifier atw=5
+
+== black right
+chapter: The price board battle
+say: Remember that giant price board by the road? It's the store's most powerful ad.
+show: That price board / is the store's / most powerful / *ad.*
+@photo station atw=2
+
+== paper left
+say: Drivers care a lot about a few cents. In a 2025 survey, seventy two percent said price is the most important thing when choosing where to buy gas.
+show: For / #72%# / of drivers, / *price comes first.*
+@img dimes atw=1
+
+== white center
+say: Sixty nine percent said they would drive five minutes out of their way to save five cents a gallon.
+show: **69%** would drive / *five minutes* / to save / [5 cents.]
+
+== black left
+say: Five cents on twelve gallons is sixty cents. That's it. But people love a deal.
+show: Five cents on / 12 gallons? / Just / !!60 cents.!!
+@img coins atw=5
+
+== paper right
+say: So stores fight hard over the gas price. Sometimes they keep it low, even if they make almost nothing.
+show: Stores keep gas / **low,** / even if they make / *almost nothing.*
+@img scale atw=3
+
+== white left
+say: This is a famous business idea called a loss leader.
+show: It's called / a / !!loss leader.!!
+@img fishhook atw=2
+
+== black center
+say: You sell one thing cheap to pull people in. Then you earn money on everything else they buy.
+show: Sell one thing **cheap.** / Pull people in. / Earn on / [everything else.]
+
+== paper left
+say: Supermarkets do it with milk and eggs. Gas stations do it with fuel.
+show: Supermarkets use / *milk and eggs.* / Stations use / !!fuel.!!
+@img can atw=6
+
+== black left
+say: The ice is another favorite. A bag of frozen water, sold on a hot day, is a very good business.
+show: Even **ice** / on a hot day / is a very / *good business.*
+@img ice atw=1
+
+== white right
+say: Once you're inside, the store is designed to make you grab one more thing.
+show: Inside, it's made / to make you grab / **one more** / *thing.*
+@img basket atw=4
+
+== black left
+say: Cold drinks along the walls. Candy right next to the counter. The smell of fresh coffee in the air.
+show: Cold *drinks.* / Candy by / the **counter.** / Fresh !!coffee.!!
+@img candy atw=2
+
+== paper center
+say: Each extra item is small. But on millions of visits a day, it adds up to billions.
+show: Small items. / Millions of visits. / It adds up / to [billions.]
+
+== white left
+say: In 2025, US convenience stores sold more than three hundred forty billion dollars of stuff inside their shops.
+show: Shop sales / in 2025: / more than / #$340 billion#
+@img moneybag atw=5
+
+== black center
+say: From snacks, drinks and coffee. One small purchase at a time.
+show: From *snacks,* / **drinks** / and / !!coffee.!!
+
+== white right
+say: Now here's a strange twist. What happens if everyone switches to electric cars?
+show: Here's a twist: / what if everyone / goes / !!electric?!!
+@img car atw=6
+
+== paper left
+chapter: The bigger picture
+say: Charging a car takes much longer than filling a tank. Often twenty minutes or more.
+show: Charging takes / *much longer* / than / **filling a tank.**
+@img hourglass atw=4
+
+== white right
+say: For a store, that's not a problem. It's an opportunity. Every extra minute is another chance to sell you a coffee.
+show: Every extra minute / is another chance / to sell you / !!a coffee.!!
+@img coffee atw=8
+
+== paper center
+say: Twenty minutes of waiting. With a store full of food right next to you.
+show: Twenty minutes / of waiting, / next to / a store full of [food.]
+
+== black center
+say: That's why stores keep adding seating, better food and cleaner restrooms. They want you to stay.
+show: Seating. *Better food.* / Clean restrooms. / They want you / [to stay.]
+
+== paper left
+say: So whatever fuel your car uses, the plan stays the same. Bring you in with fuel. Earn money on everything else.
+show: Bring you in / with **fuel.** / Earn on / *everything else.*
+@img plant atw=6
+
+== white center
+say: Let's pull it all together.
+show: Let's / pull it / !!all together.!!
+
+== black left
+chapter: Quick recap
+say: One. Most of what you pay for gas goes to oil, refining and taxes.
+show: One: / most of the price / is **oil, refining** / and *taxes.*
+@img barrel atw=4
+
+== paper right
+say: Two. After card fees and costs, the store keeps only about thirteen cents a gallon.
+show: Two: / the store keeps / about / !!13 cents.!!
+@img dimes atw=4
+
+== white left
+say: Three. The real profit is inside: drinks, snacks and especially hot food and coffee.
+show: Three: / the real profit / is inside: / *food and* **coffee.**
+@img hotdog atw=6
+
+== black center
+say: Four. The gas price is bait. A loss leader to get you through the door.
+show: Four: / the gas price / is / [bait.]
+
+== paper left
+say: So the next time you stop for gas, you'll know what the store really wants.
+show: Next time, / you'll know what / the store / !!really wants.!!
+@img station atw=6
+
+== white right
+chapter: The money lesson
+say: Now, here's the lesson you can use every single week.
+show: Here's the lesson / you can use / !!every!! / *week.*
+@img piggy atw=6
+
+== black left
+say: Lots of drivers chase a few cents off the gas price. Then they walk inside and spend much more.
+show: Drivers chase / **a few cents.** / Then spend / *much more inside.*
+@img wallet atw=6
+
+== paper center
+say: Think about it. Driving five minutes to save sixty cents makes no sense if you then buy a three dollar snack you didn't plan.
+show: Save **60 cents,** / then buy a / *$3 snack?* / That's a / [loss.]
+
+== white left
+say: So here's the trick. Decide before you stop. Gas only, or gas and one thing.
+show: Decide **before** / you stop: / gas only, / or *one thing.*
+@img key atw=2
+
+== black right
+say: Keep a drink and a snack in your car or bag from the grocery store. They usually cost much less there.
+show: Bring a / **drink and snack** / from the / !!grocery store.!!
+@img soda atw=6
+
+== paper left
+say: Don't let the price board decide for you. You decide.
+show: Don't let / the price board / decide. / !!You decide.!!
+@img scale atw=5
+
+== black left
+say: If you stop twice a week and skip a three dollar impulse buy each time, that's about three hundred dollars a year.
+show: Skip $3, / twice a week: / about / #$300 a year#
+@img piggy atw=6
+
+== white center
+say: That's far more than chasing five cents a gallon will ever save you.
+show: Far more than / *chasing* / **five cents** / a [gallon.]
+
+== black left
+say: And remember the bigger idea. When something is cheap or free, ask yourself what they really want you to buy next.
+show: When something is / **cheap or free,** / ask what / !!they really want.!!
+@img fishhook atw=7
+
+== paper right
+say: Because the smartest businesses don't make money on the thing you came for. They make it on the thing you grab on the way out.
+show: They make money / on the thing / you grab / *on the way out.*
+@img candy atw=7
+
+== black center
+say: Subscribe for a new money story every day.
+show: Subscribe for a new / *money story* / !!every day.!!
+@follow
