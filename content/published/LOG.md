@@ -12,3 +12,4 @@
 - 2026-12-18T15:50 · short · [Why a Tire Company Gives Out Restaurant Stars 🛞](https://youtu.be/dFdfcqZq5ng) · public
 - 2026-12-18T21:22 · long · [How Visa Makes Billions Without Lending a Cent](https://youtu.be/FSE3dBLV7cI) · public
 - 2026-12-19T15:45 · short · [The Rule of 72: When Will Your Money Double?](https://youtu.be/gA7fqgknUFU) · public
+- 2026-12-19T21:50 · long · [Amazon's Real Money Isn't From Selling Stuff](https://youtu.be/Re3IfSOB_Gw) · public
