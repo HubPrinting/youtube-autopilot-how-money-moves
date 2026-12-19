@@ -1,0 +1,68 @@
+id: 2026-12-23-short-dollar-bill-lifespan
+format: short
+publish_date: 2026-12-23
+label: Ep. 020
+title: Why a $100 Bill Lives 3x Longer Than a $1 💵
+tags: dollar bill lifespan, how long does a dollar bill last, 100 dollar bill, 1 dollar bill, us paper money, federal reserve, cash facts, money facts, how money works, currency, economics explained, money explained, business explained, shorts
+description:
+  A US $100 bill lasts about 24 years, but a $1 bill lasts only about 7, according to the Federal Reserve.
+
+  The reason is how we use them. Small bills change hands all day in shops, tips and vending machines, so they wear out fast and get shredded. Big bills mostly sit still in safes and drawers. That's also why there are now more $100 bills in circulation than $1 bills.
+
+  #shorts #money #cash #economics #moneyfacts
+source: Federal Reserve Board FAQ, "How long is the lifespan of U.S. paper money?" (estimates as of May 2025): $1 about 7.2 years, $5 about 5.8 years, $20 about 11.1 years, $100 about 24.0 years
+source: Federal Reserve Board, "Currency in Circulation: Volume" (as of December 31, 2025): 15.2 billion $1 notes and 19.9 billion $100 notes
+image hundred: crisp US hundred dollar bill lying flat, product photo | seed=4
+image one: single crumpled green US one dollar bill, product photo | seed=31
+image cash: thick stack of US hundred dollar bills with paper band, product photo | seed=12
+image jar: glass tip jar with a few crumpled green bills inside, product photo | seed=9
+image safe: small black steel safe with the door slightly open, product photo | seed=22
+image hourglass: wooden hourglass with sand, product photo | seed=18
+
+== paper top
+say: A hundred dollar bill lives more than three times longer than a one dollar bill.
+show: A **$100 bill** / lives / !!3x longer!! / than a *$1 bill.*
+@img hundred atw=start y=1350 w=560
+
+== black center
+say: Same paper. Same ink. So why does the little one die so fast?
+show: Same paper. / Same ink. / So why does / [the $1 die fast?]
+
+== white top
+say: The Federal Reserve says a one dollar bill lasts about seven years.
+show: A $1 bill / lasts about / #7# / *years.*
+@img one atw=0 y=1380 w=480
+
+== paper top
+say: A hundred lasts about twenty four years.
+show: A $100 / lasts about / !!24 years.!!
+@img hourglass atw=4 y=1380 w=380
+
+== black top
+say: Here's why. Small bills work all day. Coffee, tips, vending machines.
+show: Small bills / **work all day.** / Coffee, tips, / *vending machines.*
+@img jar atw=3 y=1400 w=440
+
+== white top
+say: Every fold and every pocket wears them out, until the bank shreds them.
+show: Every **fold** wears / them out, / until the bank / [shreds them.]
+@img one atw=1 y=1400 w=420 rot=8
+
+== paper top
+say: But big bills mostly sit still, in safes and drawers.
+show: Big bills mostly / !!sit still,!! / in *safes* / and drawers.
+@img safe atw=4 y=1400 w=440
+
+== black top
+say: That's why there are now more hundreds out there than ones. About twenty billion of them.
+show: There are now / **more $100s** / than $1s. / About {20 billion.}
+@img cash atw=2 y=1420 w=520
+
+== red center
+say: Money that moves wears out. Money that rests lasts.
+show: Money that moves / *wears out.* / Money that rests / !!lasts.!!
+
+== paper center
+say: Follow for more money secrets.
+show: Follow for more / *money* / !!secrets.!!
+@follow
