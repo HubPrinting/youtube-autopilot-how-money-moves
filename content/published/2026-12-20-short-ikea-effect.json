@@ -1,0 +1,337 @@
+{
+  "youtube": {
+    "title": "Why IKEA Makes You Build Your Own Furniture",
+    "tags": [
+      "ikea",
+      "ikea effect",
+      "ikea business model",
+      "flat pack furniture",
+      "how ikea makes money",
+      "psychology",
+      "business explained",
+      "money explained",
+      "business facts",
+      "retail strategy",
+      "consumer psychology",
+      "shorts"
+    ],
+    "description": "IKEA makes you build your own furniture, and it's one of the smartest moves in retail.\n\nThe flat-pack idea started in 1956, when an IKEA designer took the legs off a table so it would fit in a car. Flat boxes take up far less space, so more furniture fits in every truck and warehouse, and prices drop. And there's a psychology bonus: researchers found people value things more when they build them. They called it the IKEA effect.\n\n#shorts #ikea #business #psychology #money"
+  },
+  "images": {
+    "box": {
+      "prompt": "flat brown cardboard furniture box, product photo",
+      "seed": 11
+    },
+    "hexkey": {
+      "prompt": "silver allen hex key tool, macro product photo",
+      "seed": 2
+    },
+    "chair": {
+      "prompt": "simple wooden chair, scandinavian design, product photo",
+      "seed": 6
+    },
+    "truck": {
+      "prompt": "toy delivery truck, product photo",
+      "seed": 13
+    },
+    "table": {
+      "prompt": "small wooden coffee table, scandinavian design, product photo",
+      "seed": 21
+    }
+  },
+  "scenes": [
+    {
+      "bg": "paper",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "hexkey",
+          "x": 540,
+          "y": 1350,
+          "w": 520,
+          "rot": 4,
+          "atw": "start"
+        }
+      ],
+      "say": "IKEA makes you build your own furniture. And you love it more because of that.",
+      "lines": [
+        [
+          "IKEA|s",
+          "makes|s",
+          "you|s"
+        ],
+        [
+          "build|b",
+          "it|b",
+          "yourself.|b"
+        ],
+        [
+          "And|s",
+          "you|s",
+          "love|i",
+          "it|i",
+          "more|i"
+        ],
+        [
+          "because|s",
+          "of|s",
+          "that.|s"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "table",
+          "x": 540,
+          "y": 1400,
+          "w": 520,
+          "rot": -4,
+          "atw": 6
+        }
+      ],
+      "say": "It started in 1956, when an IKEA designer took the legs off a table so it would fit in a car.",
+      "lines": [
+        [
+          "In|s"
+        ],
+        [
+          "1956,|x"
+        ],
+        [
+          "a|s",
+          "designer|s",
+          "took|s",
+          "the|s",
+          "legs|s"
+        ],
+        [
+          "off|s",
+          "a|s",
+          "table|s"
+        ],
+        [
+          "to|s",
+          "fit|s",
+          "it|s",
+          "in|i",
+          "a|i",
+          "car.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "box",
+          "x": 540,
+          "y": 1350,
+          "w": 560,
+          "rot": -4,
+          "atw": 0
+        }
+      ],
+      "say": "Flat boxes take up much less space.",
+      "lines": [
+        [
+          "Flat|s",
+          "boxes|s"
+        ],
+        [
+          "take|s",
+          "up|s"
+        ],
+        [
+          "much|s"
+        ],
+        [
+          "less space.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "truck",
+          "x": 540,
+          "y": 1420,
+          "w": 480,
+          "rot": -4,
+          "atw": 3
+        }
+      ],
+      "say": "So more furniture fits in every truck and every warehouse. Shipping costs drop, and prices drop.",
+      "lines": [
+        [
+          "More|s",
+          "fits|s",
+          "in|s",
+          "every|s"
+        ],
+        [
+          "truck|b",
+          "and|b",
+          "warehouse.|b"
+        ],
+        [
+          "Shipping|s",
+          "costs|s",
+          "drop,|s"
+        ],
+        [
+          "and|s",
+          "prices drop.|c"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "And you do the building for free.",
+      "lines": [
+        [
+          "And|s",
+          "you|s",
+          "do|s"
+        ],
+        [
+          "the|s",
+          "building|s"
+        ],
+        [
+          "for|s",
+          "free.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "chair",
+          "x": 540,
+          "y": 1400,
+          "w": 420,
+          "rot": -4,
+          "atw": 6
+        }
+      ],
+      "say": "But here's the twist. Researchers found that people value things more when they build them.",
+      "lines": [
+        [
+          "The|s",
+          "twist:|s"
+        ],
+        [
+          "people|s",
+          "value|s",
+          "things|s"
+        ],
+        [
+          "more|b"
+        ],
+        [
+          "when|s",
+          "they|s",
+          "build|i",
+          "them.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "red",
+      "pos": "center",
+      "els": [],
+      "say": "They called it the IKEA effect.",
+      "lines": [
+        [
+          "They|s",
+          "called|s",
+          "it|s"
+        ],
+        [
+          "the|s"
+        ],
+        [
+          "IKEA effect.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "So the furniture is cheaper, and you feel prouder of it.",
+      "lines": [
+        [
+          "Cheaper|s"
+        ],
+        [
+          "furniture.|s"
+        ],
+        [
+          "And|s",
+          "you|s",
+          "feel|s"
+        ],
+        [
+          "prouder.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "center",
+      "els": [
+        {
+          "type": "follow",
+          "x": 540,
+          "y": 1350,
+          "lag": 0.4,
+          "atw": 0
+        }
+      ],
+      "say": "Follow for more money secrets.",
+      "lines": [
+        [
+          "Follow|s",
+          "for|s",
+          "more|s"
+        ],
+        [
+          "money|i"
+        ],
+        [
+          "secrets.|x"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    "IKEA history: Gillis Lundgren and the first flat-pack table (1956)",
+    "Norton, Mochon & Ariely (2012), \"The IKEA effect: When labor leads to love\", Journal of Consumer Psychology"
+  ],
+  "id": "2026-12-20-short-ikea-effect",
+  "format": "short",
+  "publish_date": "2026-12-20",
+  "label": "Ep. 005",
+  "published": {
+    "video_id": "KLkBgXnLM14",
+    "url": "https://youtu.be/KLkBgXnLM14",
+    "privacy": "public",
+    "at": "2026-12-20T15:48:37+00:00"
+  }
+}
