@@ -14,3 +14,4 @@
 - 2026-12-19T15:45 · short · [The Rule of 72: When Will Your Money Double?](https://youtu.be/gA7fqgknUFU) · public
 - 2026-12-19T21:50 · long · [Amazon's Real Money Isn't From Selling Stuff](https://youtu.be/Re3IfSOB_Gw) · public
 - 2026-12-20T15:48 · short · [Why IKEA Makes You Build Your Own Furniture](https://youtu.be/KLkBgXnLM14) · public
+- 2026-12-20T21:35 · long · [Why Coca-Cola Sold Its Bottling Rights for $1](https://youtu.be/k7We6LETcrY) · public
