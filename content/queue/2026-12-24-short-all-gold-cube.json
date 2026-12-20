@@ -1,0 +1,369 @@
+{
+ "youtube": {
+  "title": "All the Gold Ever Mined Fits in One Cube 🪙",
+  "tags": [
+   "how much gold is in the world",
+   "all the gold ever mined",
+   "gold cube",
+   "why is gold expensive",
+   "gold facts",
+   "world gold council",
+   "gold supply",
+   "gold scarcity",
+   "precious metals",
+   "money facts",
+   "economics explained",
+   "money explained",
+   "business explained",
+   "how money works",
+   "shorts"
+  ],
+  "description": "All the gold humans have ever mined, about 222,600 tonnes, would fit in a single cube about 22.6 metres (74 feet) on each side, according to the World Gold Council.\n\nThat tiny cube is worth about 30 trillion dollars. Gold is valuable because there is so little of it, it never rusts, and almost none of it is ever used up. About two-thirds of it was mined after 1950, and nearly half of all gold today is jewellery.\n\n#shorts #gold #money #economics #moneyfacts"
+ },
+ "images": {
+  "goldbars": {
+   "prompt": "stack of shiny gold bars, product photo",
+   "seed": 44
+  },
+  "cube": {
+   "prompt": "single solid shiny gold cube, product photo",
+   "seed": 7
+  },
+  "coins": {
+   "prompt": "small pile of shiny gold coins, product photo",
+   "seed": 21
+  },
+  "ring": {
+   "prompt": "simple shiny gold ring, macro product photo",
+   "seed": 13
+  },
+  "necklace": {
+   "prompt": "gold chain necklace lying in a curve, product photo",
+   "seed": 26
+  },
+  "house": {
+   "prompt": "small white two-storey house with red roof, product photo",
+   "seed": 9
+  }
+ },
+ "scenes": [
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "cube",
+     "x": 540,
+     "y": 1350,
+     "w": 520,
+     "rot": 4,
+     "atw": "start"
+    }
+   ],
+   "say": "Every bit of gold humans have ever mined would fit in one cube.",
+   "lines": [
+    [
+     "Every|s",
+     "bit|s",
+     "of|s"
+    ],
+    [
+     "gold|b",
+     "ever|s",
+     "mined|s"
+    ],
+    [
+     "fits|s",
+     "in|s"
+    ],
+    [
+     "one|x",
+     "cube.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "And the size of that cube is the whole reason gold is so expensive.",
+   "lines": [
+    [
+     "And|s",
+     "that|s",
+     "cube's|s"
+    ],
+    [
+     "size|i"
+    ],
+    [
+     "is|s",
+     "why|s",
+     "gold|s",
+     "is|s"
+    ],
+    [
+     "so expensive.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "goldbars",
+     "x": 540,
+     "y": 1400,
+     "w": 500,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "We've mined about two hundred and twenty thousand tonnes. Ever.",
+   "lines": [
+    [
+     "We've|s",
+     "mined|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "220,000|counter"
+    ],
+    [
+     "tonnes.|i",
+     "Ever.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "cube",
+     "x": 540,
+     "y": 1400,
+     "w": 440,
+     "rot": 6,
+     "atw": 3
+    }
+   ],
+   "say": "Melt it down, and it makes a cube just twenty two metres wide. About seventy four feet.",
+   "lines": [
+    [
+     "Melted|s",
+     "down:|s"
+    ],
+    [
+     "a|s",
+     "cube|s"
+    ],
+    [
+     "22|x",
+     "metres|x"
+    ],
+    [
+     "wide.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "house",
+     "x": 540,
+     "y": 1420,
+     "w": 420,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "That's about as tall as a seven storey building.",
+   "lines": [
+    [
+     "About|s",
+     "as|s",
+     "tall|s"
+    ],
+    [
+     "as|s",
+     "a|s"
+    ],
+    [
+     "7-storey|b"
+    ],
+    [
+     "building.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 540,
+     "y": 1400,
+     "w": 480,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "But that little cube is worth about thirty trillion dollars.",
+   "lines": [
+    [
+     "But|s",
+     "it's|s"
+    ],
+    [
+     "worth|s",
+     "about|s"
+    ],
+    [
+     "$30 trillion.|c"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "ring",
+     "x": 540,
+     "y": 1420,
+     "w": 400,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "Here's the trick. Gold doesn't rust, and almost none of it gets used up.",
+   "lines": [
+    [
+     "Gold|s",
+     "doesn't|s"
+    ],
+    [
+     "rust,|b"
+    ],
+    [
+     "and|s",
+     "almost|s",
+     "none|s"
+    ],
+    [
+     "gets|s",
+     "used up.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "necklace",
+     "x": 540,
+     "y": 1420,
+     "w": 460,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "Nearly half is jewelry. Almost a fifth sits in central bank vaults.",
+   "lines": [
+    [
+     "Nearly|s",
+     "half|s",
+     "is|s"
+    ],
+    [
+     "jewelry.|i"
+    ],
+    [
+     "Almost|s",
+     "a|s",
+     "fifth|s"
+    ],
+    [
+     "sits|s",
+     "in|s",
+     "vaults.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "So it piles up slowly, but it stays rare. And rare things hold value.",
+   "lines": [
+    [
+     "It|s",
+     "piles|s",
+     "up,|s"
+    ],
+    [
+     "but|s",
+     "stays|s"
+    ],
+    [
+     "rare.|x"
+    ],
+    [
+     "Rare|s",
+     "holds|i",
+     "value.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [
+    {
+     "type": "follow",
+     "x": 540,
+     "y": 1350,
+     "lag": 0.4,
+     "atw": 0
+    }
+   ],
+   "say": "Follow for more money secrets.",
+   "lines": [
+    [
+     "Follow|s",
+     "for|s",
+     "more|s"
+    ],
+    [
+     "money|i"
+    ],
+    [
+     "secrets.|x"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "World Gold Council, \"How much gold has been mined?\" (updated 3 November 2026): about 222,600 tonnes mined in history; would form a cube of about 22.6 metres per side; around two-thirds mined since 1950",
+  "World Gold Council, \"Above-ground stocks\" (end-Q3 2026): about 224,200 tonnes worth about US$30.0 trillion; jewellery about 44%, central banks about 18%, private bars and coins about 21%"
+ ],
+ "id": "2026-12-24-short-all-gold-cube",
+ "format": "short",
+ "publish_date": "2026-12-24",
+ "label": "Ep. 022"
+}

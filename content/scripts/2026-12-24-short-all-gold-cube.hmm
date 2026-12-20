@@ -1,0 +1,68 @@
+id: 2026-12-24-short-all-gold-cube
+format: short
+publish_date: 2026-12-24
+label: Ep. 022
+title: All the Gold Ever Mined Fits in One Cube 🪙
+tags: how much gold is in the world, all the gold ever mined, gold cube, why is gold expensive, gold facts, world gold council, gold supply, gold scarcity, precious metals, money facts, economics explained, money explained, business explained, how money works, shorts
+description:
+  All the gold humans have ever mined, about 222,600 tonnes, would fit in a single cube about 22.6 metres (74 feet) on each side, according to the World Gold Council.
+
+  That tiny cube is worth about 30 trillion dollars. Gold is valuable because there is so little of it, it never rusts, and almost none of it is ever used up. About two-thirds of it was mined after 1950, and nearly half of all gold today is jewellery.
+
+  #shorts #gold #money #economics #moneyfacts
+source: World Gold Council, "How much gold has been mined?" (updated 3 November 2026): about 222,600 tonnes mined in history; would form a cube of about 22.6 metres per side; around two-thirds mined since 1950
+source: World Gold Council, "Above-ground stocks" (end-Q3 2026): about 224,200 tonnes worth about US$30.0 trillion; jewellery about 44%, central banks about 18%, private bars and coins about 21%
+image goldbars: stack of shiny gold bars, product photo | seed=44
+image cube: single solid shiny gold cube, product photo | seed=7
+image coins: small pile of shiny gold coins, product photo | seed=21
+image ring: simple shiny gold ring, macro product photo | seed=13
+image necklace: gold chain necklace lying in a curve, product photo | seed=26
+image house: small white two-storey house with red roof, product photo | seed=9
+
+== paper top
+say: Every bit of gold humans have ever mined would fit in one cube.
+show: Every bit of / **gold** ever mined / fits in / !!one cube.!!
+@img cube atw=start y=1350 w=520
+
+== black center
+say: And the size of that cube is the whole reason gold is so expensive.
+show: And that cube's / *size* / is why gold is / [so expensive.]
+
+== white top
+say: We've mined about two hundred and twenty thousand tonnes. Ever.
+show: We've mined / about / #220,000# / *tonnes. Ever.*
+@img goldbars atw=1 y=1400 w=500
+
+== paper top
+say: Melt it down, and it makes a cube just twenty two metres wide. About seventy four feet.
+show: Melted down: / a cube / !!22 metres!! / *wide.*
+@img cube atw=3 y=1400 w=440 rot=6
+
+== black top
+say: That's about as tall as a seven storey building.
+show: About as tall / as a / **7-storey** / *building.*
+@img house atw=2 y=1420 w=420
+
+== white top
+say: But that little cube is worth about thirty trillion dollars.
+show: But it's / worth about / {$30 trillion.}
+@img coins atw=2 y=1400 w=480
+
+== paper top
+say: Here's the trick. Gold doesn't rust, and almost none of it gets used up.
+show: Gold doesn't / **rust,** / and almost none / gets [used up.]
+@img ring atw=2 y=1420 w=400
+
+== black top
+say: Nearly half is jewelry. Almost a fifth sits in central bank vaults.
+show: Nearly half is / *jewelry.* / Almost a fifth / sits in **vaults.**
+@img necklace atw=3 y=1420 w=460
+
+== red center
+say: So it piles up slowly, but it stays rare. And rare things hold value.
+show: It piles up, / but stays / !!rare.!! / Rare *holds value.*
+
+== paper center
+say: Follow for more money secrets.
+show: Follow for more / *money* / !!secrets.!!
+@follow

@@ -1,0 +1,550 @@
+id: 2026-12-24-long-lego-comeback
+format: long
+publish_date: 2026-12-24
+label: Ep. 021
+title: How LEGO Went From Near Bankruptcy to Billions
+tags: lego, how lego makes money, lego business model, lego comeback, lego near bankruptcy, lego turnaround, lego history, toy industry, toy company profit, lego star wars, business turnaround, hidden business models, business explained, how companies make money, money explained, everyday economics, money lesson, business strategy
+description:
+  How did LEGO go from nearly going broke to one of the most profitable toy makers on Earth? In 2004 the company lost about 1.9 billion Danish kroner. In 2025 it made a record profit of about 16.7 billion kroner, roughly 2.6 billion dollars, on sales about 13 times bigger.
+
+  You'll learn how too many new pieces almost sank the company, the simple fixes that saved it, why a 1958 brick design is its secret weapon, how movies and licences turned toys into a money machine, and the money lesson you can use on your own budget.
+
+  #lego #business #money #businessexplained #toys
+source: LEGO Group, "The LEGO Group delivers record results in 2025" (March 2026) and 2025 Financial Highlights: revenue DKK 83,530m (2024: DKK 74,325m); operating profit DKK 22,034m; net profit DKK 16,710m; consumer sales up 16% vs toy market up 7%; over 860 products, around half new; sold in more than 120 countries
+source: RTÉ News, "Lego annual results" (10 March 2026): net profit 16.7 billion kroner ($2.6 billion), highest ever; six factories around the world
+source: NBC News / Associated Press, "Lego reports return to profitability in 2005" (2006): 2005 net profit DKK 505m after a 2004 net loss of DKK 1.93bn; 2005 revenue DKK 7.05bn vs DKK 6.32bn in 2004; four Legoland parks sold to Blackstone for €375m; 2003 its worst year; closed a Swiss plant and moved distribution centres to the Czech Republic
+source: Blackstone press release, "Major new force in European leisure as Blackstone acquires Legoland" (July 2005): parks bought for €375m, merged with Merlin Entertainments
+source: Entrepreneur, "How Lego Came Back From the Brink of Bankruptcy" (2014): element count grew from about 6,000 to over 12,000; some kits cost more in parts than their selling price; costs of many bricks were unknown; parts cut back to about 6,000; Star Wars sets from 1999 were the first licensed series; The Lego Movie opened with $69 million
+source: BCG, "At LEGO, Growth and Culture Are Not Kid Stuff" (2017): LEGO was on the brink of bankruptcy in 2004 when Jørgen Vig Knudstorp became CEO
+source: LEGO Group history, "The stud and tube principle": patent for the modern brick filed 28 January 1958; bricks from 1958 still fit today's bricks
+source: Dollar revenue (about $13 billion) and "13 times bigger" are our own calculations from the figures above, using the same exchange rate as RTÉ's profit conversion
+image bricks: pile of colorful plastic toy building bricks, plain studs with no text, product photo | seed=11
+image brick: single red plastic toy building brick with plain studs, no text, product photo | seed=7
+image tower: tall tower of stacked colorful toy building bricks, no text, product photo | seed=19
+image toyhouse: small house built from colorful toy building bricks, no text, product photo | seed=23
+image toycar: small car built from colorful toy building bricks, no text, product photo | seed=31
+image spaceship: spaceship model built from grey and blue toy building bricks, no text, product photo | seed=42
+image castle: small castle built from grey toy building bricks, no text, product photo | seed=36
+image mess: huge messy heap of many different colorful plastic toy parts, product photo | seed=15
+image drawers: wooden cabinet with many small drawers, product photo | seed=26
+image mould: shiny steel injection mould block, product photo | seed=14
+image factory: large modern factory building with no signs, photograph | seed=52 | photo | wide
+image warehouse: empty warehouse with tall shelves, no signs, photograph | seed=47 | photo | wide
+image coaster: colorful roller coaster track against blue sky, photograph | seed=29 | photo | wide
+image popcorn: red and white striped popcorn bucket full of popcorn, no text, product photo | seed=9
+image globe: vintage world globe on wooden stand, product photo | seed=3
+image moneybag: brown canvas money bag tied with rope, product photo | seed=28
+image goldbars: stack of shiny gold bars, product photo | seed=44
+image coins: small pile of shiny gold coins, product photo | seed=21
+image cash: thick stack of US dollar bills with paper band, product photo | seed=4
+image piggy: pink ceramic piggy bank, product photo | seed=8
+image brokenpiggy: broken pink ceramic piggy bank in pieces, product photo | seed=17
+image scale: old brass balance scale, product photo | seed=36
+image magnifier: brass magnifying glass, product photo | seed=7
+image scissors: large steel scissors, open, product photo | seed=12
+image key: vintage brass key, macro product photo | seed=5
+image lock: heavy brass padlock, product photo | seed=33
+image hourglass: wooden hourglass with sand, product photo | seed=18
+image toolbox: red metal toolbox, closed, product photo | seed=22
+image plant: small green plant growing out of a pile of coins, product photo | seed=16
+image anchor: heavy iron ship anchor, product photo | seed=38
+image wallet: brown leather wallet, closed, product photo | seed=26
+image notebook: stack of colorful notebooks, product photo | seed=13
+thumbnail: black left | Almost / *broke.* / [Now billions.] | @img brick | @circle
+
+== paper left
+chapter: Intro
+say: About twenty years ago, LEGO was close to going broke.
+show: About 20 years ago, / LEGO was / close to / !!going broke.!!
+@img brokenpiggy atw=start
+
+== black center
+say: In two thousand four, it lost almost two billion Danish kroner.
+show: In 2004, / it lost almost / [2 billion kroner.]
+
+== white right
+say: Today, it makes a profit of about two and a half billion dollars a year.
+show: Today, it makes / about / #$2.6# / *billion a year.*
+@img goldbars atw=3
+
+== paper left
+say: Same company. Same little plastic brick. So what changed?
+show: Same company. / Same little / **brick.** / So what *changed?*
+@img brick atw=4
+
+== black left
+say: Here's the twist. LEGO didn't get saved by doing more. It got saved by doing less.
+show: LEGO wasn't saved / by doing *more.* / It was saved by / !!doing less.!!
+@img scissors atw=8
+
+== white center
+say: Today, we'll see how a toy company almost broke itself, and how it fixed the problem.
+show: How it **broke** itself. / And how it / [fixed it.]
+
+== black center
+say: Then we'll see how it makes its money now.
+show: And how it / makes its / !!money now.!!
+
+== paper right
+say: And at the end, there's a simple money lesson you can use on your own budget this week.
+show: And a simple / !!money lesson!! / for your / *own budget.*
+@img piggy atw=2
+
+== black left
+chapter: The perfect brick
+say: First, the brick itself. Because it's more clever than it looks.
+show: First, / the **brick.** / It's more / !!clever!! than it looks.
+@img brick atw=1
+
+== white center
+say: LEGO started in Denmark in nineteen thirty two, making wooden toys.
+show: LEGO started / in Denmark / in **1932,** / making *wooden toys.*
+
+== paper left
+say: But the big moment came in nineteen fifty eight, when it filed a patent for the brick we know today.
+show: In / !!1958,!! / it patented / *the brick.*
+@img mould atw=4
+
+== black right
+say: The trick was tubes on the inside.
+show: The trick: / !!tubes!! / on the / *inside.*
+@img brick atw=1 rot=-8
+
+== paper left
+say: They grip the bumps of the brick below, so builds stay locked together.
+show: They **grip** / the brick below, / so builds / [stay locked.]
+@img tower atw=1
+
+== white left
+say: And here's the crazy part. A brick made in nineteen fifty eight still fits a brick made today.
+show: A brick from **1958** / still fits / a brick / !!made today.!!
+@img brick atw=4 rot=8
+
+== paper center
+say: Think about what that means for business. Every new set works with every old set.
+show: Every new set / works with / every / [old set.]
+
+== black left
+say: So a kid with one box always has a reason to want the next one.
+show: One box / is always / a reason / to want *the next one.*
+@img bricks atw=1
+
+== paper center
+say: It's like a game console. Once you own it, you keep buying games for it.
+show: It's like a / **game console.** / Once you own it, / you *keep buying.*
+
+== white right
+say: It's a system, not just a toy. And systems keep customers coming back for years.
+show: It's a **system,** / not a toy. / Systems keep you / !!coming back.!!
+@img key atw=2
+
+== paper left
+say: So with a brick that good, how on earth did LEGO nearly go broke?
+show: With a brick / that good, / how did it / !!nearly go broke?!!
+@img brokenpiggy atw=4
+
+== black center
+chapter: Too many pieces
+say: In the late nineteen nineties, toys were changing fast. Kids were turning to video games.
+show: In the late 1990s, / kids were turning to / !!video games.!!
+
+== white left
+say: LEGO panicked a little. It decided it had to invent new things, and fast.
+show: LEGO **panicked.** / It had to / invent new things, / *fast.*
+@img hourglass atw=6
+
+== paper right
+say: It launched theme parks, clothes, and video games.
+show: Theme parks. / **Clothes.** / !!Video games.!!
+@photo coaster atw=0 color=true
+
+== white center
+say: And lots of new toy lines that didn't look much like LEGO at all.
+show: New toy lines / that didn't / look like / [LEGO at all.]
+
+== black left
+say: And the designers kept inventing brand new special pieces for each set.
+show: Designers kept making / **brand new** / special / *pieces.*
+@img mess atw=3
+
+== white center
+say: The number of different parts went from about six thousand to more than twelve thousand.
+show: Different parts / went from about / 6,000 / to over !!12,000.!!
+
+== paper left
+say: That sounds like a small detail. It wasn't. It was a disaster hiding in plain sight.
+show: A small detail? / No. / A / [hidden disaster.]
+@img magnifier atw=4
+
+== black right
+say: Every new piece needs its own steel mould. And moulds are very expensive.
+show: Every new piece / needs its own / !!steel mould.!! / *Expensive.*
+@img mould atw=5
+
+== white left
+say: Every piece needs space in the warehouse, and a spot in the computer, and someone to track it.
+show: Every piece needs / **warehouse space,** / and someone / *to track it.*
+@photo warehouse atw=3 color=true
+
+== paper center
+say: More pieces meant more cost. But it didn't mean more sales.
+show: More pieces meant / *more cost.* / But not / [more sales.]
+
+== black left
+say: Here's the scary part. The company didn't even know what many of its bricks cost to make.
+show: It didn't even / *know* / what its bricks / !!cost to make.!!
+@img scale atw=2
+
+== white right
+say: Some sets used parts that cost more than the price of the whole box.
+show: Some sets / **cost more** / to make / than they *sold for.*
+@img spaceship atw=2
+
+== paper left
+say: So every time someone bought one, LEGO lost money. And it had no idea.
+show: Every sale / **lost money.** / And it had / !!no idea.!!
+@img brokenpiggy atw=1
+
+== black center
+say: Twenty oh three was the worst year in its history. Twenty oh four was another huge loss.
+show: 2003: / the worst year / ever. / [2004: another loss.]
+
+== white left
+say: In two thousand four, sales were about six point three billion kroner. The loss was almost two billion.
+show: Sales: / about **6.3 billion.** / Loss: / almost !!2 billion.!!
+@img moneybag atw=5
+
+== paper right
+say: For a company that size, that's like losing about thirty cents of every dollar of sales.
+show: Like losing / about / #30# / *cents per dollar.*
+@img coins atw=2
+
+== black center
+say: The company was running out of time. And then a new boss walked in.
+show: It was running out / of time. / Then / !!a new boss!! walked in.
+
+== white left
+chapter: The big cleanup
+say: In two thousand four, Jørgen Vig Knudstorp became the chief executive.
+show: In **2004,** / a new / !!chief executive!! / *took over.*
+@img key atw=2
+
+== black center
+say: He was the first boss from outside the founding family.
+show: The first boss / from / *outside* / [the family.]
+
+== paper left
+say: He didn't start with a big new idea.
+show: He didn't start / with a / **big** / *new idea.*
+@img toolbox atw=2
+
+== white right
+say: He started with a simple question. What actually makes money?
+show: His question: / what / **actually** / !!makes money?!!
+@img magnifier atw=1
+
+== black right
+say: Step one. Find out the true cost of every piece and every set.
+show: Step one: / the **true cost** / of every / *piece.*
+@img scale atw=2
+
+== white center
+say: Step two. Cut. The number of parts was cut back to about six thousand.
+show: Step two: / **cut.** / Back to about / !!6,000 parts.!!
+
+== paper left
+say: Fewer parts meant fewer moulds, less storage, and far less waste.
+show: Fewer moulds. / Less storage. / Far / [less waste.]
+@img drawers atw=2
+
+== black center
+say: Step three. Sell what isn't the core business.
+show: Step three: / sell what isn't / !!the core.!!
+
+== paper left
+say: In two thousand five, LEGO sold its four theme parks.
+show: In 2005, / it sold its / **four** / *theme parks.*
+@photo coaster atw=3 color=true
+
+== white right
+say: An investment firm paid about three hundred and seventy five million euros for them.
+show: They sold for / about / !!€375 million.!!
+@img moneybag atw=3
+
+== paper left
+say: The video game team was closed too. Outside studios made the games instead, under licence.
+show: The game team / was **closed.** / Others made the games / *under licence.*
+@img lock atw=3
+
+== black center
+say: Step four. Cut the cost of making and shipping.
+show: Step four: / cut the cost / of / !!making and shipping.!!
+
+== paper right
+say: A factory in Switzerland closed, and warehouses moved to cheaper places.
+show: A factory **closed.** / Warehouses moved / to / [cheaper places.]
+@photo factory atw=1 color=true
+
+== white left
+say: It was painful. Jobs were lost. But it worked faster than anyone expected.
+show: It was / **painful.** / But it worked / !!fast.!!
+@img hourglass atw=3
+
+== paper right
+say: Just one year later, in two thousand five, LEGO made a profit again. About five hundred million kroner.
+show: One year later: / a profit / of about / #500# / *million kroner.*
+@img plant atw=2
+
+== black left
+say: So LEGO survived. But surviving isn't the same as winning. The real money machine came next.
+show: Surviving isn't / **winning.** / The real machine / !!came next.!!
+@img goldbars atw=5
+
+== white center
+chapter: Borrowed stories
+say: Remember those new toy lines that almost sank the company? Here's the one that worked.
+show: Most new lines / almost **sank it.** / But one / [worked.]
+
+== paper left
+say: In nineteen ninety nine, LEGO launched its first sets based on someone else's story. Star Wars.
+show: In 1999, / its first sets / from someone else's / !!story.!!
+@img spaceship atw=1
+
+== black right
+say: That's called a licence.
+show: That's / called a / !!licence.!!
+@img key atw=2
+
+== white center
+say: LEGO pays the owner of the story a fee, and gets to sell sets that fans already love.
+show: LEGO pays a **fee,** / and sells / what fans / [already love.]
+
+== white left
+say: Why is that so powerful? Because LEGO doesn't have to make you care. The movie already did.
+show: LEGO doesn't / have to / *make you care.* / The movie [already did.]
+@img popcorn atw=6
+
+== paper center
+say: Every new film or show is like a free advert for the next box of bricks.
+show: Every new film / is a / !!free advert!! / for the *next box.*
+
+== black left
+say: Then LEGO went one step further. It made its own movie.
+show: Then LEGO / went further. / It made / its *own movie.*
+@img popcorn atw=4 rot=7
+
+== white right
+say: The Lego Movie came out in two thousand fourteen.
+show: The Lego Movie / came out / in / !!2014.!!
+@img popcorn atw=2
+
+== black center
+say: It earned about sixty nine million dollars in its first weekend.
+show: First weekend: / about / [$69 million.]
+
+== paper left
+say: Think about that. People paid to watch what was, in a way, a ninety minute ad for bricks.
+show: People **paid** / to watch / a / [90-minute ad.]
+@img bricks atw=2
+
+== black center
+say: But the smartest move was something else. LEGO stopped making toys only for kids.
+show: The smartest move? / LEGO stopped / making toys / !!only for kids.!!
+
+== white left
+chapter: Grown-up money
+say: Walk into a toy shop today, and you'll see big, detailed sets made for adults.
+show: Today, you'll see / **big, detailed sets** / made for / *adults.*
+@img castle atw=6
+
+== paper right
+say: Famous buildings. Classic cars. Flowers. Even space rockets you can put on a shelf.
+show: Buildings. / **Classic cars.** / Flowers. / *Space rockets.*
+@img toycar atw=1
+
+== black left
+say: Why does this matter? Because grown ups have their own money, and they spend more on a hobby.
+show: Grown-ups have / **their own money,** / and spend more / on a *hobby.*
+@img wallet atw=2
+
+== white center
+say: A kid gets a set on a birthday. An adult can buy one any weekend.
+show: A kid gets a set / on a *birthday.* / An adult buys one / !!any weekend.!!
+
+== paper left
+say: And many of those fans grew up with LEGO. The same brick system they loved as kids still fits.
+show: Many fans / **grew up** with it. / The same system / still [fits.]
+@img tower atw=3
+
+== black right
+say: LEGO also keeps things fresh. It sells more than eight hundred and sixty products, and around half of them are new each year.
+show: Over / **860 products,** / and about / *half are new.*
+@img bricks atw=2
+
+== white left
+say: New sets give you a reason to buy. Old sets retire, so collectors feel they must buy before it's gone.
+show: New sets: / a reason **to buy.** / Old sets retire, / so buy !!before it's gone.!!
+@img hourglass atw=8
+
+== paper center
+say: So what does all this add up to today? The numbers are huge.
+show: What does it / add up to / today? / [Huge numbers.]
+
+== black left
+chapter: The money today
+say: In twenty twenty five, LEGO's revenue was about eighty three and a half billion kroner.
+show: In 2025, / revenue was about / !!83.5 billion!! / *kroner.*
+@img goldbars atw=4
+
+== white right
+say: That's roughly thirteen billion dollars. And about thirteen times bigger than in two thousand four.
+show: About **$13 billion.** / And about / #13# / *times bigger.*
+@img tower atw=4
+
+== paper left
+say: Its net profit, the money left after every cost and tax, was about sixteen point seven billion kroner.
+show: Net profit: / about / !!16.7 billion!! / *kroner.*
+@img moneybag atw=3
+
+== red center
+say: That's about two point six billion dollars. The highest in its history.
+show: About **$2.6 billion.** / The highest / in its / [history.]
+
+== paper left
+say: And here's a number that shows how lean the business is.
+show: Here's how / **lean** / the business / !!really is.!!
+@img magnifier atw=1
+
+== white left
+say: Before tax and interest, about twenty six cents of every dollar of sales was profit.
+show: About / #26# / cents of every dollar / *was profit.*
+@img coins atw=1
+
+== paper right
+say: While the whole toy market grew about seven percent, LEGO's sales to shoppers grew about sixteen percent.
+show: The toy market: / about **7%.** / LEGO: / about !!16%.!!
+@img globe atw=4
+
+== black left
+say: It now sells in more than one hundred and twenty countries, from six factories around the world.
+show: More than / **120 countries.** / Six / *factories.*
+@photo factory atw=4 color=true
+
+== white center
+say: But wait. Isn't it strange that cutting stuff led to so much growth?
+show: Wait. / Cutting stuff / led to / !!this much growth?!!
+
+== paper left
+say: Not really. When you stop wasting money, every good idea gets the cash it needs to grow.
+show: Stop **wasting money,** / and good ideas / get the cash / *to grow.*
+@img plant atw=2
+
+== black right
+say: LEGO didn't win by doing everything.
+show: LEGO didn't win / by doing / !!everything.!!
+@img mess atw=4
+
+== paper left
+say: It won by doing one thing really well, and saying no to the rest.
+show: It won by / doing **one thing** / really well, / and [saying no.]
+@img brick atw=4
+
+== white left
+chapter: Recap
+say: Let's recap the whole story.
+show: Let's / recap the / !!whole story.!!
+@img notebook atw=2
+
+== paper center
+say: One. The brick is a system. Every set fits with every other set, so customers keep coming back.
+show: **One.** / The brick / is a / [system.]
+
+== black left
+say: Two. Too many new pieces and side projects almost broke the company. It lost almost two billion kroner in two thousand four.
+show: **Two.** / Too many pieces / almost / !!broke it.!!
+@img mess atw=3
+
+== white right
+say: Three. It fixed things by learning its true costs, cutting parts, and selling what wasn't core.
+show: **Three.** / True costs. / Fewer parts. / *Sell the extras.*
+@img scissors atw=2
+
+== paper left
+say: Four. Licences and movies made people want sets before they even saw the box.
+show: **Four.** / Licences and movies / build the / [want.]
+@img popcorn atw=2
+
+== black center
+say: Five. Adult fans and new sets every year turned a kids' toy into a lifelong hobby.
+show: **Five.** / A kids' toy / became a / !!lifelong hobby.!!
+
+== white left
+say: And together, that turned a near bankruptcy into a profit of about two and a half billion dollars a year.
+show: Near bankruptcy / to about / #$2.6# / *billion a year.*
+@img goldbars atw=4
+
+== paper center
+chapter: The money lesson
+say: So what can you learn from a box of bricks?
+show: What can **you** / learn from / a box / of !!bricks?!!
+
+== black left
+say: Here's the lesson. LEGO nearly went broke because it didn't know where its money was going.
+show: It nearly / **went broke** / because it didn't know / [where money went.]
+@img brokenpiggy atw=2
+
+== white right
+say: Lots of households do the same thing. Not with bricks, but with small costs that pile up.
+show: Lots of homes / do the same, / with small costs / that !!pile up.!!
+@img coins atw=7
+
+== paper left
+say: Subscriptions you forgot about. Apps. Memberships. Delivery fees. Each one feels tiny.
+show: **Subscriptions.** / Apps. / Delivery fees. / Each one *feels tiny.*
+@img wallet atw=0
+
+== black center
+say: So try LEGO's first step. Find your true costs.
+show: Try LEGO's / first step. / Find your / [true costs.]
+
+== white left
+say: This week, take one hour. Write down every regular payment that leaves your bank account.
+show: Take **one hour.** / Write down / every / *regular payment.*
+@img notebook atw=4
+
+== paper right
+say: Then ask LEGO's question about each one. Is this actually worth what it costs me?
+show: Ask about each one: / is this / !!worth!! / *what it costs?*
+@img scale atw=4
+
+== black left
+say: Then do step two. Cut. Keep what you really use, and drop the rest.
+show: Step two: / **cut.** / Keep what you use. / [Drop the rest.]
+@img scissors atw=3
+
+== paper center
+say: Be honest. If you haven't used it in a month, you probably won't miss it.
+show: Not used / in a month? / You won't / !!miss it.!!
+
+== white center
+say: Cancel just three forgotten payments of ten dollars a month, and that's three hundred and sixty dollars a year.
+show: Three payments / of $10 a month / = / !!$360 a year.!!
+
+== paper left
+say: Move that money into savings, and let it grow, like LEGO moved its cash into the ideas that worked.
+show: Move it / into **savings,** / and let it / *grow.*
+@img piggy atw=3
+
+== black right
+say: You don't get richer by doing more of everything. You get richer by knowing what pays, and saying no to what doesn't.
+show: Know what **pays.** / Say *no* / to what / [doesn't.]
+@img plant atw=1
+
+== white center
+say: That's how a little plastic brick went from almost broke to billions.
+show: From / *almost broke* / to / !!billions.!!
+
+== paper center
+say: Subscribe for a new money story every day.
+show: Subscribe for a new / *money story* / !!every day.!!
+@follow
