@@ -1,0 +1,3589 @@
+{
+  "youtube": {
+    "title": "Disney's Real Money Machine Isn't Movies",
+    "tags": [
+      "disney",
+      "how disney makes money",
+      "disney business model",
+      "disney theme parks",
+      "disney parks profit",
+      "disney experiences segment",
+      "disneyland history",
+      "disney flywheel",
+      "disney synergy map",
+      "theme park business",
+      "hidden business models",
+      "business explained",
+      "how companies make money",
+      "money explained",
+      "business case study",
+      "business history",
+      "money lesson"
+    ],
+    "description": "Disney is famous for movies, but most of its profit now comes from somewhere else: its theme parks, cruises, hotels and toys. In fiscal 2025, that Experiences business brought in about 38 cents of every dollar of revenue, but more than half of the company's segment profit.\n\nYou'll learn how Disneyland started as a risky $17 million bet on old orange groves, how one 1957 drawing turned stories into a money machine, why a day at the park is worth more to Disney than a movie ticket, and what this teaches you about your own money.\n\n#disney #business #money #businessexplained #themeparks"
+  },
+  "images": {
+    "castle": {
+      "prompt": "small fairytale castle with blue towers, toy model, product photo",
+      "seed": 12
+    },
+    "popcorn": {
+      "prompt": "red and white striped box full of popcorn, food product photo",
+      "seed": 7
+    },
+    "coaster": {
+      "prompt": "toy model of a wooden roller coaster, product photo",
+      "seed": 21
+    },
+    "ship": {
+      "prompt": "white toy model of a cruise ship, product photo",
+      "seed": 33
+    },
+    "bear": {
+      "prompt": "soft brown plush teddy bear, product photo",
+      "seed": 15
+    },
+    "balloons": {
+      "prompt": "bunch of shiny red balloons, product photo",
+      "seed": 9
+    },
+    "reel": {
+      "prompt": "vintage metal film reel, product photo",
+      "seed": 26
+    },
+    "oranges": {
+      "prompt": "pile of fresh oranges with green leaves, food product photo",
+      "seed": 4
+    },
+    "cash": {
+      "prompt": "thick stack of US hundred dollar bills with paper band, product photo",
+      "seed": 4
+    },
+    "coins": {
+      "prompt": "small pile of shiny gold coins, product photo",
+      "seed": 22
+    },
+    "moneybag": {
+      "prompt": "brown canvas money bag tied with rope, product photo",
+      "seed": 28
+    },
+    "goldbars": {
+      "prompt": "stack of shiny gold bars, product photo",
+      "seed": 44
+    },
+    "dollar": {
+      "prompt": "single folded green US one dollar bill, product photo",
+      "seed": 31
+    },
+    "piggy": {
+      "prompt": "pink ceramic piggy bank, product photo",
+      "seed": 8
+    },
+    "hotel": {
+      "prompt": "tall pink resort hotel building, architectural model, product photo",
+      "seed": 18
+    },
+    "icecream": {
+      "prompt": "ice cream cone with three colorful scoops, food product photo",
+      "seed": 11
+    },
+    "carousel": {
+      "prompt": "colorful carousel horse on a gold pole, product photo",
+      "seed": 29
+    },
+    "wheel": {
+      "prompt": "toy model of a ferris wheel, product photo",
+      "seed": 17
+    },
+    "gear": {
+      "prompt": "large shiny metal gear wheel, product photo",
+      "seed": 40
+    },
+    "globe": {
+      "prompt": "vintage world globe on wooden stand, product photo",
+      "seed": 3
+    },
+    "key": {
+      "prompt": "vintage brass key, macro product photo",
+      "seed": 5
+    },
+    "hourglass": {
+      "prompt": "wooden hourglass with sand, product photo",
+      "seed": 18
+    },
+    "scale": {
+      "prompt": "old brass balance scale, product photo",
+      "seed": 36
+    },
+    "plant": {
+      "prompt": "small green plant growing out of a pile of coins, product photo",
+      "seed": 16
+    },
+    "padlock": {
+      "prompt": "heavy steel padlock, product photo",
+      "seed": 41
+    },
+    "crown": {
+      "prompt": "small golden crown with red jewels, product photo",
+      "seed": 24
+    },
+    "notebook": {
+      "prompt": "closed blue leather notebook tied with string, product photo",
+      "seed": 19
+    },
+    "tools": {
+      "prompt": "wooden toolbox with hammer and wrench, product photo",
+      "seed": 12
+    },
+    "grove": {
+      "prompt": "rows of orange trees in a sunny orchard, 1950s, old photograph",
+      "seed": 37,
+      "cutout": false,
+      "wide": true
+    },
+    "park": {
+      "prompt": "empty amusement park at dusk with glowing rides and lights, photograph",
+      "seed": 48,
+      "cutout": false,
+      "wide": true
+    },
+    "street": {
+      "prompt": "quiet old-fashioned main street with colorful shop fronts, empty, photograph",
+      "seed": 27,
+      "cutout": false,
+      "wide": true
+    },
+    "sea": {
+      "prompt": "large white cruise ship sailing on blue ocean, photograph",
+      "seed": 52,
+      "cutout": false,
+      "wide": true
+    }
+  },
+  "scenes": [
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "reel",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": "start"
+        }
+      ],
+      "chapter": "Intro",
+      "say": "Disney is famous for movies. But movies are not where most of its profit comes from.",
+      "lines": [
+        [
+          "Disney|s",
+          "is|s",
+          "famous|s"
+        ],
+        [
+          "for|s",
+          "movies.|s"
+        ],
+        [
+          "But|s",
+          "that's|s",
+          "not|i"
+        ],
+        [
+          "where|s",
+          "the|s",
+          "profit|x",
+          "is.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "Not the cartoons. Not the big blockbusters. Not even streaming.",
+      "lines": [
+        [
+          "Not|s",
+          "the|s",
+          "cartoons.|i"
+        ],
+        [
+          "Not|s",
+          "the|s",
+          "blockbusters.|b"
+        ],
+        [
+          "Not|s",
+          "even|s"
+        ],
+        [
+          "streaming.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "goldbars",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 3
+        }
+      ],
+      "say": "In 2025, more than half of Disney's profit came from one part of the business.",
+      "lines": [
+        [
+          "In|s",
+          "2025,|s"
+        ],
+        [
+          "more|s",
+          "than|s"
+        ],
+        [
+          "half|x"
+        ],
+        [
+          "of|s",
+          "the|s",
+          "profit|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "oranges",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 5
+        }
+      ],
+      "say": "And it's a part that started as a risky bet on some old orange groves.",
+      "lines": [
+        [
+          "It|s",
+          "started|s",
+          "as|s"
+        ],
+        [
+          "a|s",
+          "risky|b",
+          "bet|b"
+        ],
+        [
+          "on|s",
+          "old|s"
+        ],
+        [
+          "orange|i",
+          "groves.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "castle",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 6
+        }
+      ],
+      "say": "Here's the secret. Disney's real money machine is the place where you walk inside the story.",
+      "lines": [
+        [
+          "Disney's|s",
+          "real|s"
+        ],
+        [
+          "money|s",
+          "machine|s"
+        ],
+        [
+          "is|s",
+          "where|s",
+          "you|s"
+        ],
+        [
+          "walk|x",
+          "inside|x",
+          "the|s",
+          "story.|s"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "Today, we'll follow the money from one small park in California to billions of dollars a year.",
+      "lines": [
+        [
+          "From|s",
+          "one|b",
+          "small|b",
+          "park|b"
+        ],
+        [
+          "to|s",
+          "billions|i"
+        ],
+        [
+          "of|s",
+          "dollars|s"
+        ],
+        [
+          "a|s",
+          "year.|s"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "piggy",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 2
+        }
+      ],
+      "say": "And at the end, there's a simple lesson you can use with your own money.",
+      "lines": [
+        [
+          "And|s",
+          "a|s",
+          "simple|s"
+        ],
+        [
+          "lesson|x"
+        ],
+        [
+          "for|s",
+          "your|i",
+          "money.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "hourglass",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 2
+        }
+      ],
+      "chapter": "The park nobody wanted",
+      "say": "Let's go back to the early 1950s.",
+      "lines": [
+        [
+          "Back|s",
+          "to|s"
+        ],
+        [
+          "the|s",
+          "early|s"
+        ],
+        [
+          "1950s.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "reel",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 3
+        }
+      ],
+      "say": "Disney was a movie studio. It made cartoons and films, and that was about it.",
+      "lines": [
+        [
+          "Disney|s",
+          "was|s"
+        ],
+        [
+          "a|s",
+          "movie|b",
+          "studio.|b"
+        ],
+        [
+          "Cartoons|s",
+          "and|s",
+          "films.|s"
+        ],
+        [
+          "That's|i",
+          "it.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "carousel",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 4
+        }
+      ],
+      "say": "But Walt Disney had a dream. A clean, magical park where parents and kids could have fun together.",
+      "lines": [
+        [
+          "Walt|s",
+          "had|s",
+          "a|s",
+          "dream:|s"
+        ],
+        [
+          "a|s",
+          "magical|b",
+          "park|b"
+        ],
+        [
+          "for|s",
+          "parents|s",
+          "and|s",
+          "kids|s"
+        ],
+        [
+          "together.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "coaster",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 4
+        }
+      ],
+      "say": "Back then, many amusement parks were dirty and a little scary. Not a place for a family day out.",
+      "lines": [
+        [
+          "Many|s",
+          "parks|s",
+          "were|s"
+        ],
+        [
+          "dirty|i"
+        ],
+        [
+          "and|s",
+          "a|s",
+          "little|s"
+        ],
+        [
+          "scary.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "There was one big problem. Building a park costs a fortune.",
+      "lines": [
+        [
+          "One|s",
+          "big|s",
+          "problem:|s"
+        ],
+        [
+          "a|s",
+          "park|s",
+          "costs|s"
+        ],
+        [
+          "a|s"
+        ],
+        [
+          "fortune.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "cash",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 3
+        }
+      ],
+      "say": "A study said the park would cost about eleven million dollars.",
+      "lines": [
+        [
+          "The|s",
+          "plan|s",
+          "said|s"
+        ],
+        [
+          "about|s"
+        ],
+        [
+          "$11 million|counter"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "notebook",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 5
+        }
+      ],
+      "say": "The money was hard to find. So Walt made a deal with the ABC television network.",
+      "lines": [
+        [
+          "Money|s",
+          "was|s",
+          "hard|b",
+          "to|b",
+          "find.|b"
+        ],
+        [
+          "So|s",
+          "Walt|s",
+          "made|s"
+        ],
+        [
+          "a|s",
+          "TV|i",
+          "deal.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "key",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 3
+        }
+      ],
+      "say": "ABC helped back the park. In return, Disney made a weekly TV show called Disneyland.",
+      "lines": [
+        [
+          "The|s",
+          "network|s",
+          "helped|s"
+        ],
+        [
+          "back|b",
+          "the|b",
+          "park.|b"
+        ],
+        [
+          "Disney|s",
+          "made|s"
+        ],
+        [
+          "a|s",
+          "weekly|i",
+          "show.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "photo",
+          "img": "park",
+          "x": 1400,
+          "y": 540,
+          "w": 735,
+          "rot": 4,
+          "atw": 3
+        }
+      ],
+      "say": "The show gave people sneak peeks of the park while it was being built.",
+      "lines": [
+        [
+          "The|s",
+          "show|s",
+          "gave|s"
+        ],
+        [
+          "sneak|b",
+          "peeks|b"
+        ],
+        [
+          "while|s",
+          "it|s",
+          "was|s"
+        ],
+        [
+          "being|i",
+          "built.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "center",
+      "els": [],
+      "say": "So millions of families were excited before the gates even opened. That's free advertising.",
+      "lines": [
+        [
+          "Families|s",
+          "were|s",
+          "excited|s"
+        ],
+        [
+          "before|i",
+          "it|s",
+          "opened.|s"
+        ],
+        [
+          "That's|s"
+        ],
+        [
+          "free advertising.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "photo",
+          "img": "grove",
+          "x": 1400,
+          "y": 540,
+          "w": 735,
+          "rot": -4,
+          "atw": 2
+        }
+      ],
+      "say": "The park was built on about one hundred sixty acres of orange groves in Anaheim, California.",
+      "lines": [
+        [
+          "Built|s",
+          "on|s",
+          "about|s"
+        ],
+        [
+          "160|counter"
+        ],
+        [
+          "acres|s",
+          "of|s"
+        ],
+        [
+          "orange|i",
+          "groves.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "moneybag",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 6
+        }
+      ],
+      "say": "And the costs kept growing. By opening day, the bill was about seventeen million dollars.",
+      "lines": [
+        [
+          "The|s",
+          "costs|s",
+          "grew.|s"
+        ],
+        [
+          "By|s",
+          "opening|s",
+          "day:|s"
+        ],
+        [
+          "about|s"
+        ],
+        [
+          "$17 million|counter"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "dollar",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 4
+        }
+      ],
+      "say": "Disneyland opened on July 17th, 1955. Adult admission was about one dollar, and rides cost extra.",
+      "lines": [
+        [
+          "Opened|s",
+          "in|s",
+          "1955.|c"
+        ],
+        [
+          "Admission:|s",
+          "about|s"
+        ],
+        [
+          "$1,|x"
+        ],
+        [
+          "rides|s",
+          "extra.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "Opening day was a mess. It was very hot, and far more people showed up than planned.",
+      "lines": [
+        [
+          "Opening|s",
+          "day|s"
+        ],
+        [
+          "was|s",
+          "a|s"
+        ],
+        [
+          "mess.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "castle",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 3
+        }
+      ],
+      "say": "But families kept coming. And that risky bet changed Disney forever.",
+      "lines": [
+        [
+          "But|s",
+          "families|s"
+        ],
+        [
+          "kept|b",
+          "coming.|b"
+        ],
+        [
+          "And|s",
+          "Disney|s"
+        ],
+        [
+          "changed|i",
+          "forever.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "gear",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 5
+        }
+      ],
+      "say": "But the park was only one piece. The real genius was how everything connected.",
+      "lines": [
+        [
+          "The|s",
+          "park|s",
+          "was|s"
+        ],
+        [
+          "one|s",
+          "piece.|s"
+        ],
+        [
+          "The|s",
+          "real|s",
+          "genius:|s"
+        ],
+        [
+          "how|x",
+          "it|x",
+          "connected.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "notebook",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 3
+        }
+      ],
+      "chapter": "The 1957 drawing",
+      "say": "In 1957, Disney made a famous drawing of how the company works.",
+      "lines": [
+        [
+          "In|s",
+          "1957,|s"
+        ],
+        [
+          "a|s",
+          "famous|s"
+        ],
+        [
+          "drawing|x"
+        ],
+        [
+          "of|s",
+          "the|s",
+          "company.|s"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "In the middle were the movies. Around them were TV, music, books, toys and Disneyland.",
+      "lines": [
+        [
+          "In|s",
+          "the|s",
+          "middle:|s"
+        ],
+        [
+          "the|b",
+          "movies.|b"
+        ],
+        [
+          "Around|s",
+          "them:|s"
+        ],
+        [
+          "TV,|s",
+          "music,|s",
+          "books,|s",
+          "toys,|i",
+          "the|s",
+          "park.|s"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "gear",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 4
+        }
+      ],
+      "say": "Arrows ran between all of them. Each part helped the others make money.",
+      "lines": [
+        [
+          "Arrows|s",
+          "between|s"
+        ],
+        [
+          "all|i",
+          "of|i",
+          "them.|i"
+        ],
+        [
+          "Each|s",
+          "part|s"
+        ],
+        [
+          "helps the others.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "reel",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 1
+        }
+      ],
+      "say": "Here's how it works. A new movie makes you fall in love with a character.",
+      "lines": [
+        [
+          "A|s",
+          "new|s",
+          "movie|b"
+        ],
+        [
+          "makes|s",
+          "you|s"
+        ],
+        [
+          "fall|s",
+          "in|s",
+          "love|s"
+        ],
+        [
+          "with|s",
+          "a|s",
+          "character.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "bear",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 3
+        }
+      ],
+      "say": "Then you buy the toy, the book and the song.",
+      "lines": [
+        [
+          "Then|s",
+          "you|s",
+          "buy|s"
+        ],
+        [
+          "the|s",
+          "toy,|x"
+        ],
+        [
+          "the|s",
+          "book|i"
+        ],
+        [
+          "and|s",
+          "the|s",
+          "song.|s"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "castle",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 3
+        }
+      ],
+      "say": "Then you want to visit the park and meet that character in real life.",
+      "lines": [
+        [
+          "Then|s",
+          "you|s",
+          "want|s"
+        ],
+        [
+          "to|s",
+          "visit|b",
+          "the|b",
+          "park|b"
+        ],
+        [
+          "and|s",
+          "meet|s",
+          "them|s"
+        ],
+        [
+          "in|i",
+          "real|i",
+          "life.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "And the park reminds you of the movies, so you watch the next one. And the circle starts again.",
+      "lines": [
+        [
+          "The|s",
+          "park|s",
+          "makes|s",
+          "you|s"
+        ],
+        [
+          "watch|s",
+          "the|s",
+          "next|s",
+          "one.|s"
+        ],
+        [
+          "And|s",
+          "the|s",
+          "circle|s"
+        ],
+        [
+          "starts|x",
+          "again.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "wheel",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 2
+        }
+      ],
+      "say": "Business people call this a flywheel. It's like a heavy wheel. Each push makes it spin faster.",
+      "lines": [
+        [
+          "This|s",
+          "is|s",
+          "a|s"
+        ],
+        [
+          "flywheel:|x"
+        ],
+        [
+          "each|s",
+          "push|s"
+        ],
+        [
+          "spins|s",
+          "it|s",
+          "faster.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "coins",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 7
+        }
+      ],
+      "say": "One great story isn't sold once. It's sold again and again, in many different ways.",
+      "lines": [
+        [
+          "One|s",
+          "story|s"
+        ],
+        [
+          "isn't|s",
+          "sold|s",
+          "once.|i"
+        ],
+        [
+          "It's|s",
+          "sold|s"
+        ],
+        [
+          "again and again.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "globe",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 5
+        }
+      ],
+      "say": "But here's the twist. Over the years, the center of that drawing quietly moved.",
+      "lines": [
+        [
+          "But|s",
+          "over|s",
+          "time,|s"
+        ],
+        [
+          "the|s",
+          "center|s"
+        ],
+        [
+          "of|s",
+          "the|s",
+          "drawing|s"
+        ],
+        [
+          "moved.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "center",
+      "els": [],
+      "say": "The movies still start the story. But they're no longer where most of the money ends up.",
+      "lines": [
+        [
+          "Movies|s",
+          "still|s"
+        ],
+        [
+          "start|b",
+          "the|b",
+          "story.|b"
+        ],
+        [
+          "But|s",
+          "that's|s",
+          "not|s"
+        ],
+        [
+          "where|s",
+          "the|s",
+          "money|i",
+          "ends|i",
+          "up.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "cash",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 4
+        }
+      ],
+      "chapter": "Follow the money",
+      "say": "Let's look at the real numbers from Disney's 2025 results.",
+      "lines": [
+        [
+          "Let's|s",
+          "look|s",
+          "at|s",
+          "the|s"
+        ],
+        [
+          "real|x",
+          "numbers|x"
+        ],
+        [
+          "from|s",
+          "2025.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "moneybag",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 2
+        }
+      ],
+      "say": "In its 2025 fiscal year, Disney brought in about ninety four billion dollars in revenue.",
+      "lines": [
+        [
+          "2025|s",
+          "revenue:|s"
+        ],
+        [
+          "about|s"
+        ],
+        [
+          "$94 billion|counter"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "Revenue is all the money that comes in from sales, before any costs are paid.",
+      "lines": [
+        [
+          "Revenue|s",
+          "=|s"
+        ],
+        [
+          "all|b",
+          "the|b",
+          "money|b",
+          "in,|b"
+        ],
+        [
+          "before|i"
+        ],
+        [
+          "any|s",
+          "costs.|s"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "scale",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 3
+        }
+      ],
+      "say": "Disney splits its business into three big groups. Entertainment, Sports, and Experiences.",
+      "lines": [
+        [
+          "Three|s",
+          "big|s",
+          "groups:|s"
+        ],
+        [
+          "Entertainment,|b"
+        ],
+        [
+          "Sports,|i"
+        ],
+        [
+          "and|s",
+          "Experiences.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "reel",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 2
+        }
+      ],
+      "say": "Entertainment is movies, TV shows and streaming. Sports is mostly ESPN.",
+      "lines": [
+        [
+          "Entertainment:|s"
+        ],
+        [
+          "movies,|b",
+          "TV,|b",
+          "streaming.|b"
+        ],
+        [
+          "Sports:|s"
+        ],
+        [
+          "mostly|i",
+          "ESPN.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "ship",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 2
+        }
+      ],
+      "say": "And Experiences is the parks, the hotels, the cruise ships, and the toys and merchandise.",
+      "lines": [
+        [
+          "Experiences:|s"
+        ],
+        [
+          "parks,|b",
+          "hotels,|b"
+        ],
+        [
+          "cruise|i",
+          "ships|i"
+        ],
+        [
+          "and|s",
+          "toys.|s"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "popcorn",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 2
+        }
+      ],
+      "say": "Now, which group brings in the most money? Entertainment. About forty two billion dollars.",
+      "lines": [
+        [
+          "Most|s",
+          "revenue?|s"
+        ],
+        [
+          "Entertainment.|s"
+        ],
+        [
+          "About|s"
+        ],
+        [
+          "$42 billion|counter"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "castle",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 0
+        }
+      ],
+      "say": "Experiences brought in less. About thirty six billion dollars.",
+      "lines": [
+        [
+          "Experiences|s"
+        ],
+        [
+          "brought|s",
+          "in|s",
+          "less:|i"
+        ],
+        [
+          "about|s"
+        ],
+        [
+          "$36 billion|counter"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "So movies and streaming win, right? Not so fast.",
+      "lines": [
+        [
+          "So|s",
+          "movies|s",
+          "win,|s",
+          "right?|s"
+        ],
+        [
+          "Not|s"
+        ],
+        [
+          "so|s"
+        ],
+        [
+          "fast.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "piggy",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 6
+        }
+      ],
+      "say": "Revenue is not what you keep. What matters is profit.",
+      "lines": [
+        [
+          "Revenue|s",
+          "is|s",
+          "not|s"
+        ],
+        [
+          "what|s",
+          "you|s",
+          "keep.|b"
+        ],
+        [
+          "What|s",
+          "matters|s",
+          "is|s"
+        ],
+        [
+          "profit.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "goldbars",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 4
+        }
+      ],
+      "say": "Disney uses a number called segment operating income. It's the profit each group makes from running its business.",
+      "lines": [
+        [
+          "Segment|s",
+          "operating|s",
+          "income:|s"
+        ],
+        [
+          "the|s",
+          "profit|b"
+        ],
+        [
+          "each|s",
+          "group|s",
+          "makes|s"
+        ],
+        [
+          "from|s",
+          "running|i",
+          "it.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "popcorn",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 2
+        }
+      ],
+      "say": "Entertainment made about four point seven billion dollars of operating profit.",
+      "lines": [
+        [
+          "Entertainment|s",
+          "profit:|s"
+        ],
+        [
+          "about|s"
+        ],
+        [
+          "$4.7 billion|counter"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "coins",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 2
+        }
+      ],
+      "say": "Sports made about two point nine billion dollars.",
+      "lines": [
+        [
+          "Sports|s",
+          "profit:|s"
+        ],
+        [
+          "about|s"
+        ],
+        [
+          "$2.9 billion|counter"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "center",
+      "els": [],
+      "say": "And Experiences? About ten billion dollars. A record.",
+      "lines": [
+        [
+          "And|s",
+          "Experiences?|s"
+        ],
+        [
+          "About|s"
+        ],
+        [
+          "$10|x",
+          "billion.|x"
+        ],
+        [
+          "A|s",
+          "record.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "scale",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 2
+        }
+      ],
+      "say": "That's more than Entertainment and Sports put together.",
+      "lines": [
+        [
+          "More|s",
+          "than|s"
+        ],
+        [
+          "Entertainment|s"
+        ],
+        [
+          "and|s",
+          "Sports|s"
+        ],
+        [
+          "put together.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "castle",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 6
+        }
+      ],
+      "say": "Out of about seventeen and a half billion in total segment profit, the parks group made more than half.",
+      "lines": [
+        [
+          "Of|s",
+          "about|s",
+          "$17.6|b",
+          "billion|b"
+        ],
+        [
+          "in|s",
+          "total,|s"
+        ],
+        [
+          "Experiences|s",
+          "made|s"
+        ],
+        [
+          "more|x",
+          "than|x",
+          "half.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "coins",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 1
+        }
+      ],
+      "say": "So the parks bring in about thirty eight cents of every revenue dollar, but more than half of the profit.",
+      "lines": [
+        [
+          "About|s",
+          "38|i",
+          "cents|i"
+        ],
+        [
+          "of|s",
+          "revenue.|s"
+        ],
+        [
+          "But|s",
+          "more|s",
+          "than|s",
+          "half|s"
+        ],
+        [
+          "of|s",
+          "the|s",
+          "profit.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "But that's not the crazy part.",
+      "lines": [
+        [
+          "But|s",
+          "that's|s",
+          "not|s"
+        ],
+        [
+          "the|s"
+        ],
+        [
+          "crazy|x",
+          "part.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "dollar",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 3
+        }
+      ],
+      "chapter": "Why parks make so much",
+      "say": "Look at how much profit each group keeps from every dollar.",
+      "lines": [
+        [
+          "How|s",
+          "much|s",
+          "profit|s"
+        ],
+        [
+          "from|s"
+        ],
+        [
+          "every|s"
+        ],
+        [
+          "dollar?|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "coins",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 3
+        }
+      ],
+      "say": "Entertainment keeps about eleven cents of operating profit from each dollar of sales.",
+      "lines": [
+        [
+          "Entertainment|s",
+          "keeps|s"
+        ],
+        [
+          "about|s"
+        ],
+        [
+          "11|x",
+          "cents|x"
+        ],
+        [
+          "per|s",
+          "dollar.|s"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "goldbars",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 3
+        }
+      ],
+      "say": "Experiences keeps about twenty eight cents. That's more than twice as much.",
+      "lines": [
+        [
+          "Experiences|s",
+          "keeps|s"
+        ],
+        [
+          "about|s",
+          "28|b",
+          "cents.|b"
+        ],
+        [
+          "That's|s"
+        ],
+        [
+          "more than twice.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "Why? Think about how you spend money on a movie compared with a park.",
+      "lines": [
+        [
+          "Why?|s"
+        ],
+        [
+          "Compare|s",
+          "a|s"
+        ],
+        [
+          "movie|b"
+        ],
+        [
+          "with|s",
+          "a|s",
+          "park.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "popcorn",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 3
+        }
+      ],
+      "say": "A movie ticket is a short visit. You pay once, you watch for two hours, and you go home.",
+      "lines": [
+        [
+          "A|s",
+          "movie:|s"
+        ],
+        [
+          "you|s",
+          "pay|s",
+          "once,|i"
+        ],
+        [
+          "watch|s",
+          "for|s",
+          "two|s",
+          "hours,|s"
+        ],
+        [
+          "and|s",
+          "go|b",
+          "home.|b"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "park",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 4
+        }
+      ],
+      "say": "A park visit is a whole day. Often a whole week.",
+      "lines": [
+        [
+          "A|s",
+          "park|s",
+          "visit|s"
+        ],
+        [
+          "is|s",
+          "a|s",
+          "whole|b",
+          "day.|b"
+        ],
+        [
+          "Often|s",
+          "a|s"
+        ],
+        [
+          "whole|x",
+          "week.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "cash",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 5
+        }
+      ],
+      "say": "First, you buy a ticket. For one day, that can be more than a hundred dollars.",
+      "lines": [
+        [
+          "First,|s",
+          "a|s",
+          "ticket.|s"
+        ],
+        [
+          "One|s",
+          "day|s",
+          "can|s",
+          "be|s"
+        ],
+        [
+          "more|s",
+          "than|s"
+        ],
+        [
+          "$100|counter"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "hotel",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 4
+        }
+      ],
+      "say": "Then you need somewhere to sleep. So you book a Disney hotel.",
+      "lines": [
+        [
+          "Then|s",
+          "you|s",
+          "need|s"
+        ],
+        [
+          "somewhere|b",
+          "to|b",
+          "sleep.|b"
+        ],
+        [
+          "So|s",
+          "you|s",
+          "book|s"
+        ],
+        [
+          "a|s",
+          "Disney|i",
+          "hotel.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "icecream",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 7
+        }
+      ],
+      "say": "Then you get hungry. Lunch, snacks, dinner, and of course ice cream.",
+      "lines": [
+        [
+          "Then|s",
+          "you|s",
+          "get|s",
+          "hungry:|s"
+        ],
+        [
+          "lunch,|s",
+          "snacks,|s",
+          "dinner|s"
+        ],
+        [
+          "and|s"
+        ],
+        [
+          "ice|x",
+          "cream.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "bear",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 4
+        }
+      ],
+      "say": "Then the kids see the toy shop. And the exit of many rides goes right through a store.",
+      "lines": [
+        [
+          "Then|s",
+          "the|s",
+          "kids|s",
+          "see|s"
+        ],
+        [
+          "the|s",
+          "toy|b",
+          "shop.|b"
+        ],
+        [
+          "Many|s",
+          "rides|s",
+          "exit|s"
+        ],
+        [
+          "through|i",
+          "a|i",
+          "store.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "center",
+      "els": [],
+      "say": "From the moment you arrive to the moment you leave, Disney gets almost every dollar you spend.",
+      "lines": [
+        [
+          "From|s",
+          "arrival|s"
+        ],
+        [
+          "to|s",
+          "goodbye,|s"
+        ],
+        [
+          "Disney|s",
+          "gets|s",
+          "almost|s"
+        ],
+        [
+          "every dollar.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "padlock",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 4
+        }
+      ],
+      "say": "And here's the big secret. Nobody else can sell you that day.",
+      "lines": [
+        [
+          "And|s",
+          "the|s",
+          "big|s",
+          "secret:|s"
+        ],
+        [
+          "nobody|b",
+          "else|b"
+        ],
+        [
+          "can|s",
+          "sell|s",
+          "you|s"
+        ],
+        [
+          "that|x",
+          "day.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "castle",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 7
+        }
+      ],
+      "say": "You can watch a movie on any screen. But there is only one place to walk into that castle.",
+      "lines": [
+        [
+          "Any|s",
+          "screen|s"
+        ],
+        [
+          "can|s",
+          "show|s",
+          "a|s",
+          "movie.|s"
+        ],
+        [
+          "Only|s",
+          "one|i",
+          "place|i"
+        ],
+        [
+          "has|s",
+          "that castle.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "crown",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 6
+        }
+      ],
+      "say": "When something can't be copied, people are willing to pay more for it.",
+      "lines": [
+        [
+          "When|s",
+          "it|s",
+          "can't|b",
+          "be|b",
+          "copied,|b"
+        ],
+        [
+          "people|s",
+          "pay|s"
+        ],
+        [
+          "more.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "Now, parks are not cheap to run. Rides, staff, power and repairs cost a lot.",
+      "lines": [
+        [
+          "Parks|s",
+          "are|s",
+          "not|i",
+          "cheap|i"
+        ],
+        [
+          "to|s",
+          "run:|s"
+        ],
+        [
+          "rides,|s",
+          "staff,|s",
+          "power|s"
+        ],
+        [
+          "and|s",
+          "repairs.|b"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "coaster",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 4
+        }
+      ],
+      "say": "But once a ride is built, it can thrill millions of visitors for many years.",
+      "lines": [
+        [
+          "But|s",
+          "one|s",
+          "ride|s"
+        ],
+        [
+          "can|s",
+          "thrill|s"
+        ],
+        [
+          "millions|b"
+        ],
+        [
+          "for|s",
+          "many|i",
+          "years.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "reel",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 2
+        }
+      ],
+      "say": "And every new movie gives the parks a new reason to build, and a new reason to visit.",
+      "lines": [
+        [
+          "Every|s",
+          "new|s",
+          "movie|s"
+        ],
+        [
+          "gives|s",
+          "a|s",
+          "new|s"
+        ],
+        [
+          "reason|x",
+          "to|x",
+          "visit.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "moneybag",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 5
+        }
+      ],
+      "say": "So where does Disney put its money next? Not just into films.",
+      "lines": [
+        [
+          "So|s",
+          "where|s",
+          "does|s"
+        ],
+        [
+          "the|s",
+          "money|s",
+          "go|s",
+          "next?|i"
+        ],
+        [
+          "Not|s",
+          "just|s"
+        ],
+        [
+          "into films.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "center",
+      "els": [],
+      "chapter": "Parks on water",
+      "say": "Disney keeps building bigger. And some of its newest parks float.",
+      "lines": [
+        [
+          "Disney|s",
+          "keeps|s"
+        ],
+        [
+          "building|s",
+          "bigger.|s"
+        ],
+        [
+          "And|s",
+          "some|s",
+          "new|s",
+          "parks|s"
+        ],
+        [
+          "float.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "photo",
+          "img": "sea",
+          "x": 1400,
+          "y": 540,
+          "w": 735,
+          "rot": -4,
+          "atw": 3
+        }
+      ],
+      "say": "Disney's cruise ships are like moving resorts, with rooms, shows, pools and characters.",
+      "lines": [
+        [
+          "Cruise|s",
+          "ships|s",
+          "are|s"
+        ],
+        [
+          "moving|b",
+          "resorts:|b"
+        ],
+        [
+          "rooms,|s",
+          "shows,|s"
+        ],
+        [
+          "pools.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "ship",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 1
+        }
+      ],
+      "say": "A new ship called the Disney Destiny set sail in late 2025. And more ships are planned after it.",
+      "lines": [
+        [
+          "A|s",
+          "new|s",
+          "ship|s"
+        ],
+        [
+          "sailed|s",
+          "in|s",
+          "late|i",
+          "2025.|i"
+        ],
+        [
+          "And|s",
+          "more|s"
+        ],
+        [
+          "are|x",
+          "planned.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "tools",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 2
+        }
+      ],
+      "say": "Disney has also planned expansions at every one of its theme parks.",
+      "lines": [
+        [
+          "Expansions|s",
+          "at|s"
+        ],
+        [
+          "every|b"
+        ],
+        [
+          "theme|s",
+          "park.|s"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "globe",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 4
+        }
+      ],
+      "say": "And it announced plans for a new park in Abu Dhabi, in the Middle East.",
+      "lines": [
+        [
+          "And|s",
+          "a|s",
+          "new|s",
+          "park|s"
+        ],
+        [
+          "planned|s",
+          "in|s"
+        ],
+        [
+          "Abu|x",
+          "Dhabi.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "wheel",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 7
+        }
+      ],
+      "say": "Why spend so much? Because each new ship or land is another place where the flywheel can spin.",
+      "lines": [
+        [
+          "Each|s",
+          "new|s",
+          "ship|s"
+        ],
+        [
+          "or|s",
+          "land|s",
+          "is|s"
+        ],
+        [
+          "another|s",
+          "place|s"
+        ],
+        [
+          "for|s",
+          "the|s",
+          "flywheel to spin.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "center",
+      "els": [],
+      "say": "It's the same idea from 1955. Build a place people can't get anywhere else, then sell them a whole day inside it.",
+      "lines": [
+        [
+          "Build|s",
+          "a|s",
+          "place|s"
+        ],
+        [
+          "they|s",
+          "can't|s",
+          "get|s",
+          "anywhere|i",
+          "else.|i"
+        ],
+        [
+          "Then|s",
+          "sell|s"
+        ],
+        [
+          "a|x",
+          "whole|x",
+          "day.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "hourglass",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 4
+        }
+      ],
+      "say": "But there's a risk too. And it's the same one that almost sank Disneyland.",
+      "lines": [
+        [
+          "But|s",
+          "there's|s",
+          "a|s"
+        ],
+        [
+          "risk|b",
+          "too.|b"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "cash",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 3
+        }
+      ],
+      "say": "Parks need huge amounts of money before they earn a single dollar.",
+      "lines": [
+        [
+          "Parks|s",
+          "need|s"
+        ],
+        [
+          "huge|b",
+          "money|b"
+        ],
+        [
+          "before|s",
+          "they|s",
+          "earn|s"
+        ],
+        [
+          "a|s",
+          "single|i",
+          "dollar.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "photo",
+          "img": "street",
+          "x": 1400,
+          "y": 540,
+          "w": 735,
+          "rot": 4,
+          "atw": 4
+        }
+      ],
+      "say": "If people stop traveling, the parks get quiet fast, and the costs keep running.",
+      "lines": [
+        [
+          "If|s",
+          "people|s",
+          "stop|s",
+          "traveling,|s"
+        ],
+        [
+          "parks|s",
+          "get|s",
+          "quiet|i"
+        ],
+        [
+          "and|s",
+          "the|s",
+          "costs|s"
+        ],
+        [
+          "keep running.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "So it's a big machine. It makes big money when it spins, and it hurts when it stops.",
+      "lines": [
+        [
+          "Big|s",
+          "money|s"
+        ],
+        [
+          "when|s",
+          "it|s",
+          "spins.|b"
+        ],
+        [
+          "It|s",
+          "hurts|s"
+        ],
+        [
+          "when|s",
+          "it|s",
+          "stops.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "oranges",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 3
+        }
+      ],
+      "say": "Still, after seventy years, the bet on those orange groves keeps paying off.",
+      "lines": [
+        [
+          "After|s",
+          "seventy|s",
+          "years,|s"
+        ],
+        [
+          "the|s",
+          "orange|s",
+          "grove|s",
+          "bet|s"
+        ],
+        [
+          "keeps|x",
+          "paying.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "hourglass",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 1
+        }
+      ],
+      "chapter": "Quick recap",
+      "say": "Let's do a quick recap.",
+      "lines": [
+        [
+          "Quick|s"
+        ],
+        [
+          "recap.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "oranges",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 3
+        }
+      ],
+      "say": "In 1955, Disneyland opened on old orange groves. It cost about seventeen million dollars.",
+      "lines": [
+        [
+          "1955:|s",
+          "Disneyland|s"
+        ],
+        [
+          "on|s",
+          "orange|s",
+          "groves,|s"
+        ],
+        [
+          "about|s"
+        ],
+        [
+          "$17 million|counter"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "gear",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 6
+        }
+      ],
+      "say": "A 1957 drawing showed how movies, toys, TV and the park all feed each other.",
+      "lines": [
+        [
+          "1957:|s",
+          "movies,|s",
+          "toys,|s"
+        ],
+        [
+          "TV|s",
+          "and|s",
+          "parks|s"
+        ],
+        [
+          "feed|b",
+          "each|b",
+          "other.|b"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "popcorn",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 2
+        }
+      ],
+      "say": "In 2025, Entertainment brought in the most revenue. About forty two billion dollars.",
+      "lines": [
+        [
+          "2025:|s",
+          "Entertainment|s"
+        ],
+        [
+          "had|s",
+          "the|s",
+          "most|s",
+          "revenue,|s"
+        ],
+        [
+          "about|s"
+        ],
+        [
+          "$42|i",
+          "billion.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "castle",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 3
+        }
+      ],
+      "say": "But Experiences made about ten billion dollars of profit. More than half of the total.",
+      "lines": [
+        [
+          "But|s",
+          "Experiences|s",
+          "made|s"
+        ],
+        [
+          "about|s"
+        ],
+        [
+          "$10|x",
+          "billion|x"
+        ],
+        [
+          "of|s",
+          "profit.|s"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "Because a park visit is a whole day of spending. And no one else can copy it.",
+      "lines": [
+        [
+          "A|s",
+          "park|s",
+          "visit|s",
+          "is|s"
+        ],
+        [
+          "a|b",
+          "whole|b",
+          "day|b"
+        ],
+        [
+          "of|s",
+          "spending.|s"
+        ],
+        [
+          "No one can copy it.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "moneybag",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 4
+        }
+      ],
+      "say": "The movies start the story. The parks collect the money.",
+      "lines": [
+        [
+          "Movies|s"
+        ],
+        [
+          "start|i",
+          "the|i",
+          "story.|i"
+        ],
+        [
+          "Parks|s"
+        ],
+        [
+          "collect|x",
+          "the|x",
+          "money.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "piggy",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 4
+        }
+      ],
+      "chapter": "The money lesson",
+      "say": "So what can you learn from this? Here are three simple lessons.",
+      "lines": [
+        [
+          "What|s",
+          "can|s",
+          "you|s",
+          "learn?|s"
+        ],
+        [
+          "Three|x"
+        ],
+        [
+          "simple|i",
+          "lessons.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "scale",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 3
+        }
+      ],
+      "say": "Lesson one. Revenue is not the same as profit.",
+      "lines": [
+        [
+          "Lesson|s",
+          "one:|s"
+        ],
+        [
+          "revenue|s",
+          "is|s"
+        ],
+        [
+          "not|i"
+        ],
+        [
+          "profit.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "coins",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 2
+        }
+      ],
+      "say": "The part of Disney that brought in the most money did not keep the most money.",
+      "lines": [
+        [
+          "The|s",
+          "biggest|s",
+          "earner|s"
+        ],
+        [
+          "did|s",
+          "not|b"
+        ],
+        [
+          "keep|s",
+          "the|s"
+        ],
+        [
+          "most|i",
+          "money.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "cash",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 1
+        }
+      ],
+      "say": "It's the same with your income. A big salary doesn't help if most of it is gone by the end of the month.",
+      "lines": [
+        [
+          "A|s",
+          "big|b",
+          "salary|b"
+        ],
+        [
+          "doesn't|s",
+          "help|s"
+        ],
+        [
+          "if|s",
+          "it's|s"
+        ],
+        [
+          "all|x",
+          "gone|x",
+          "by|s",
+          "month|s",
+          "end.|s"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "Watch what you keep, not just what you earn.",
+      "lines": [
+        [
+          "Watch|s",
+          "what|s",
+          "you|s"
+        ],
+        [
+          "keep,|x"
+        ],
+        [
+          "not|s",
+          "just|s",
+          "what|s"
+        ],
+        [
+          "you|s",
+          "earn.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "gear",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 7
+        }
+      ],
+      "say": "Lesson two. Make one effort pay you many times.",
+      "lines": [
+        [
+          "Lesson|s",
+          "two:|s"
+        ],
+        [
+          "make|s",
+          "one|s",
+          "effort|s"
+        ],
+        [
+          "pay|s",
+          "you|s"
+        ],
+        [
+          "many|b",
+          "times.|b"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "bear",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 4
+        }
+      ],
+      "say": "Disney makes one story, then earns from it in movies, toys, parks and more.",
+      "lines": [
+        [
+          "One|s",
+          "story.|s"
+        ],
+        [
+          "Earned|s",
+          "from|s",
+          "in|s"
+        ],
+        [
+          "movies,|i",
+          "toys,|i"
+        ],
+        [
+          "and|s",
+          "parks.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "tools",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 1
+        }
+      ],
+      "say": "You can do the same. A skill you learn once can earn you money for years.",
+      "lines": [
+        [
+          "A|s",
+          "skill|s"
+        ],
+        [
+          "you|s",
+          "learn|s",
+          "once|i"
+        ],
+        [
+          "can|s",
+          "earn|s"
+        ],
+        [
+          "for years.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "padlock",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 7
+        }
+      ],
+      "say": "Lesson three. Watch out for the store at the exit.",
+      "lines": [
+        [
+          "Lesson|s",
+          "three:|s"
+        ],
+        [
+          "watch|s",
+          "out|s",
+          "for|s"
+        ],
+        [
+          "the|s",
+          "store|s"
+        ],
+        [
+          "at|s",
+          "the|s",
+          "exit.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "balloons",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 3
+        }
+      ],
+      "say": "Disney plans every step of your day so spending feels easy and fun.",
+      "lines": [
+        [
+          "Every|s",
+          "step|s",
+          "is|s"
+        ],
+        [
+          "planned|b"
+        ],
+        [
+          "so|s",
+          "spending|s"
+        ],
+        [
+          "feels|s",
+          "easy.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "piggy",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 6
+        }
+      ],
+      "say": "Many shops and apps do the same. So before a trip or a big day out, set a budget first.",
+      "lines": [
+        [
+          "Before|s",
+          "a|s",
+          "big|s",
+          "day|s",
+          "out,|s"
+        ],
+        [
+          "set|s",
+          "a|s"
+        ],
+        [
+          "budget|x"
+        ],
+        [
+          "first.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "center",
+      "els": [],
+      "say": "Decide what you'll spend before the magic starts. Then enjoy it without regret.",
+      "lines": [
+        [
+          "Decide|s",
+          "before|s"
+        ],
+        [
+          "the|b",
+          "magic|b"
+        ],
+        [
+          "starts.|s"
+        ],
+        [
+          "Then|s",
+          "enjoy|s",
+          "it|s",
+          "without|i",
+          "regret.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "plant",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 4
+        }
+      ],
+      "say": "Because the smartest businesses don't just sell you one thing. They sell you the whole day.",
+      "lines": [
+        [
+          "Smart|s",
+          "businesses|s"
+        ],
+        [
+          "don't|s",
+          "sell|s",
+          "one|i",
+          "thing.|i"
+        ],
+        [
+          "They|s",
+          "sell|s"
+        ],
+        [
+          "the|x",
+          "whole|x",
+          "day.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [
+        {
+          "type": "follow",
+          "x": 960,
+          "y": 900,
+          "lag": 0.4,
+          "atw": 0
+        }
+      ],
+      "say": "Subscribe for a new money story every day.",
+      "lines": [
+        [
+          "Subscribe|s",
+          "for|s",
+          "a|s",
+          "new|s"
+        ],
+        [
+          "money|i",
+          "story|i"
+        ],
+        [
+          "every|x",
+          "day.|x"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    "The Walt Disney Company, fourth quarter and full year earnings for fiscal 2025 (Nov 2025, also filed with the SEC): revenue $94.4 billion; total segment operating income $17.6 billion; Experiences revenue $36.156 billion and segment operating income about $10.0 billion; Entertainment revenue $42.466 billion and segment operating income $4.674 billion; Sports revenue $17.672 billion and segment operating income $2.882 billion",
+    "The Walt Disney Company 2025 Form 10-K: Experiences segment includes theme parks and resorts, cruise line, vacation club and consumer products such as merchandise licensing and retail",
+    "HISTORY.com, \"Disneyland opens\" (July 17, 1955); CNBC, \"This is how much Disneyland cost when it opened\" (2015): about $17 million cost versus an $11 million plan; built on about 160 acres of orange groves in Anaheim; adult admission about $1 with rides extra",
+    "The Walt Disney Company, \"'Disneyland' on ABC: An Entertainment Inflection Point 70 Years Later\": ABC supported Disneyland in exchange for Disney programming; weekly Disneyland show first aired October 27, 1954",
+    "Harvard Business Review, Todd Zenger, on Walt Disney's 1957 corporate strategy drawing with films at the center feeding TV, music, publishing, merchandise and Disneyland"
+  ],
+  "id": "2026-12-21-long-disney-parks",
+  "format": "long",
+  "publish_date": "2026-12-21",
+  "label": "Ep. 017",
+  "thumbnail": {
+    "bg": "black",
+    "pos": "left",
+    "lines": [
+      [
+        "Disney's|s",
+        "money|s"
+      ],
+      [
+        "is|s",
+        "not|i"
+      ],
+      [
+        "movies|r"
+      ]
+    ],
+    "els": [
+      {
+        "type": "img",
+        "img": "castle",
+        "x": 1400,
+        "y": 540,
+        "w": 804,
+        "rot": 4
+      },
+      {
+        "type": "circle",
+        "x": 1400,
+        "y": 540,
+        "w": 1006,
+        "h": 724
+      }
+    ]
+  },
+  "_chapters": [
+    {
+      "t": 0.0,
+      "title": "Intro"
+    },
+    {
+      "t": 29.007,
+      "title": "The park nobody wanted"
+    },
+    {
+      "t": 99.67,
+      "title": "The 1957 drawing"
+    },
+    {
+      "t": 142.902,
+      "title": "Follow the money"
+    },
+    {
+      "t": 214.033,
+      "title": "Why parks make so much"
+    },
+    {
+      "t": 280.627,
+      "title": "Parks on water"
+    },
+    {
+      "t": 331.795,
+      "title": "Quick recap"
+    },
+    {
+      "t": 361.318,
+      "title": "The money lesson"
+    }
+  ],
+  "published": {
+    "video_id": "ATNnadMZWPo",
+    "url": "https://youtu.be/ATNnadMZWPo",
+    "privacy": "public",
+    "at": "2026-12-21T21:57:11+00:00"
+  }
+}
