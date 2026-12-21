@@ -1,0 +1,396 @@
+{
+ "youtube": {
+  "title": "The 12 Days of Christmas Now Cost $52,983 🎄",
+  "tags": [
+   "twelve days of christmas cost",
+   "christmas price index",
+   "pnc christmas price index",
+   "cost of christmas",
+   "12 days of christmas price",
+   "christmas inflation",
+   "inflation explained",
+   "holiday prices",
+   "christmas money facts",
+   "wage growth",
+   "money facts",
+   "economics explained",
+   "money explained",
+   "business explained",
+   "how money works",
+   "shorts"
+  ],
+  "description": "Buying every gift from \"The Twelve Days of Christmas\" once would cost $52,983.24 in 2026, according to PNC's Christmas Price Index, up 2.7% from last year.\n\nThe partridge costs the same, but the pear tree went up because it tracks house prices. The biggest jumps were for drummers and pipers, because people's pay rose faster than the price of birds. Buy every gift each time it's sung, all 364, and the bill is about $223,600.\n\n#shorts #christmas #inflation #money #moneyfacts"
+ },
+ "images": {
+  "gift": {
+   "prompt": "red wrapped gift box with gold ribbon bow, product photo",
+   "seed": 12
+  },
+  "pear": {
+   "prompt": "single ripe green pear, food product photo",
+   "seed": 7
+  },
+  "house": {
+   "prompt": "small white two-storey house with red roof, product photo",
+   "seed": 9
+  },
+  "rings": {
+   "prompt": "five shiny gold rings in a row, product photo",
+   "seed": 21
+  },
+  "drum": {
+   "prompt": "red and gold marching drum with drumsticks, product photo",
+   "seed": 33
+  },
+  "flute": {
+   "prompt": "wooden flute, product photo",
+   "seed": 18
+  },
+  "crown": {
+   "prompt": "golden royal crown with red velvet, product photo",
+   "seed": 26
+  },
+  "cash": {
+   "prompt": "thick stack of US dollar bills with paper band, product photo",
+   "seed": 4
+  }
+ },
+ "scenes": [
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "gift",
+     "x": 540,
+     "y": 1380,
+     "w": 520,
+     "rot": 4,
+     "atw": "start"
+    }
+   ],
+   "say": "The twelve days of Christmas now cost about fifty three thousand dollars.",
+   "lines": [
+    [
+     "The|s",
+     "12|b",
+     "days|b"
+    ],
+    [
+     "of|s",
+     "Christmas|s"
+    ],
+    [
+     "now|s",
+     "cost|s"
+    ],
+    [
+     "$52,983|counter"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "And the priciest gift isn't the gold rings.",
+   "lines": [
+    [
+     "And|s",
+     "the|s",
+     "priciest|s",
+     "gift|s"
+    ],
+    [
+     "isn't|i"
+    ],
+    [
+     "the gold rings.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 540,
+     "y": 1400,
+     "w": 460,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "A bank called PNC has priced every gift since nineteen eighty four.",
+   "lines": [
+    [
+     "A|s",
+     "bank|s",
+     "has|s",
+     "priced|s"
+    ],
+    [
+     "every|s",
+     "gift|s"
+    ],
+    [
+     "since|s"
+    ],
+    [
+     "1984.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "gift",
+     "x": 540,
+     "y": 1400,
+     "w": 440,
+     "rot": 6,
+     "atw": 1
+    }
+   ],
+   "say": "This year, the total is up about two point seven percent.",
+   "lines": [
+    [
+     "This|s",
+     "year:|s"
+    ],
+    [
+     "up|s",
+     "about|s"
+    ],
+    [
+     "2.7%|counter"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "pear",
+     "x": 540,
+     "y": 1400,
+     "w": 380,
+     "rot": 4,
+     "atw": 3
+    },
+    {
+     "type": "img",
+     "img": "house",
+     "x": 700,
+     "y": 1450,
+     "w": 300,
+     "rot": 6,
+     "atw": 8
+    }
+   ],
+   "say": "The partridge costs the same. But the pear tree went up, because it tracks house prices.",
+   "lines": [
+    [
+     "The|s",
+     "partridge:|s"
+    ],
+    [
+     "same.|i"
+    ],
+    [
+     "The|s",
+     "pear|s",
+     "tree:|s"
+    ],
+    [
+     "tracks|s",
+     "house|b",
+     "prices.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "rings",
+     "x": 540,
+     "y": 1400,
+     "w": 480,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "Five gold rings? Flat this year.",
+   "lines": [
+    [
+     "Five|s",
+     "gold|s",
+     "rings?|s"
+    ],
+    [
+     "Flat.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "drum",
+     "x": 540,
+     "y": 1380,
+     "w": 420,
+     "rot": 4,
+     "atw": 0
+    },
+    {
+     "type": "img",
+     "img": "flute",
+     "x": 640,
+     "y": 1470,
+     "w": 380,
+     "rot": -10,
+     "atw": 4
+    }
+   ],
+   "say": "The biggest jumps? Drummers, up over eight percent. Pipers, up over seven.",
+   "lines": [
+    [
+     "Drummers:|s"
+    ],
+    [
+     "up|s",
+     "over|s",
+     "8%.|b"
+    ],
+    [
+     "Pipers:|s"
+    ],
+    [
+     "up|s",
+     "over|s",
+     "7%.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Here's why. People's pay is rising faster than the price of birds.",
+   "lines": [
+    [
+     "People's|s",
+     "pay|b"
+    ],
+    [
+     "is|s",
+     "rising|s",
+     "faster|s"
+    ],
+    [
+     "than|s"
+    ],
+    [
+     "birds.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "crown",
+     "x": 540,
+     "y": 1400,
+     "w": 460,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "And the priciest gift? Ten lords a leaping.",
+   "lines": [
+    [
+     "The|s",
+     "priciest|s",
+     "gift?|s"
+    ],
+    [
+     "Ten|x",
+     "lords|x"
+    ],
+    [
+     "a-leaping.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "Buy all three hundred sixty four gifts, and it's about two hundred twenty four thousand dollars.",
+   "lines": [
+    [
+     "All|s",
+     "364|b",
+     "gifts?|s"
+    ],
+    [
+     "About|s"
+    ],
+    [
+     "$224,000.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [
+    {
+     "type": "follow",
+     "x": 540,
+     "y": 1350,
+     "lag": 0.4,
+     "atw": 0
+    }
+   ],
+   "say": "Follow for more money secrets.",
+   "lines": [
+    [
+     "Follow|s",
+     "for|s",
+     "more|s"
+    ],
+    [
+     "money|i"
+    ],
+    [
+     "secrets.|x"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "PNC, \"The Cost of Christmas Rises in PNC's 2026 Index\" (2026 PNC Christmas Price Index): total $52,983.24, up 2.7%; True Cost of Christmas for 364 gifts $223,602.76; partridge unchanged, pear tree up as a proxy for housing prices; five gold rings flat; twelve drummers up 8.4%, eleven pipers up 7.3%; ten lords-a-leaping the most expensive gift; index began in 1984"
+ ],
+ "id": "2026-12-25-short-twelve-days-cost",
+ "format": "short",
+ "publish_date": "2026-12-25",
+ "label": "Ep. 024"
+}

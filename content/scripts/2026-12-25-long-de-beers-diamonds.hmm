@@ -1,0 +1,544 @@
+id: 2026-12-25-long-de-beers-diamonds
+format: long
+publish_date: 2026-12-25
+label: Ep. 023
+title: How De Beers Convinced the World to Buy Diamonds
+tags: de beers, how de beers makes money, a diamond is forever, diamond engagement ring history, why are diamonds expensive, diamond marketing, lab grown diamonds, diamond prices falling, diamond resale value, de beers business model, marketing explained, hidden business models, business explained, how companies make money, money explained, everyday economics, money lesson, pricing psychology
+description:
+  Why does an engagement ring "need" a diamond? In 1938 only about 1 in 10 American engagement rings had one. Then the diamond company De Beers hired an ad agency, and four words changed what the world believes about love and money.
+
+  You'll learn how De Beers came to control most of the world's diamonds, how "A Diamond Is Forever" was born, why diamonds are so hard to sell again, how lab-grown stones are now crashing prices, and the money lesson to use before any big purchase.
+
+  #diamonds #debeers #business #marketing #money
+source: National Geographic, "The history of diamond engagement rings": diamonds found on the de Beer brothers' farm in the 1860s; Cecil Rhodes consolidated the mines; De Beers eventually owned up to 90% of the world's diamonds; N.W. Ayer lent diamonds to Hollywood stars and sent speakers to women's clubs and high schools; slogan coined by copywriter Frances Gerety
+source: South African History Online, "De Beers Consolidated Mines Ltd founded" (13 March 1888)
+source: Daily Maverick, "The history of the diamond engagement ring" (20 September 2021): Harry Oppenheimer met N.W. Ayer in September 1938; US diamond sales up 55% from 1938 to 1941; De Beers US diamond sales from $23 million in 1939 to $2.1 billion at wholesale in 1979; Japan: under 5% of engaged women got a diamond ring in 1967, about 60% of brides by 1981; resale story of a $100,000 ring no leading jeweller would buy
+source: Marketing Society, "Tagline: Forever" and secondary histories: about 10% of US engagement rings contained diamonds before the campaign
+source: Sotheby's, "How De Beers Changed the Diamond Market with One Simple Tagline": slogan written in 1947 for N.W. Ayer; one month's salary guideline in the 1970s-80s later rose to two to three months; Advertising Age named it the slogan of the century in 1999
+source: De Beers Group announcement (May 2025): intention to close Lightbox; lab-grown jewellery prices down about 90% at wholesale
+source: Rapaport / National Jeweler: Lightbox launched in 2018 at $800 per carat
+source: Yahoo Finance, "Price of diamonds crashes to lowest level this century" (April 2026): lab-grown stones over 45% of US engagement ring purchases in 2024 (BriteCo); natural 1-carat diamond about $4,200 in 2025 vs about $6,000 in 2021; De Beers price index down 25%; Anglo American owns 85% of De Beers; writedowns of $6.8 billion over three years
+source: Engineering News / Reuters (July 2026): Anglo American picked a preferred bidder for De Beers
+image diamond: single sparkling round cut diamond, macro product photo | seed=11
+image ring: gold engagement ring with one large diamond, product photo | seed=7
+image rough: rough uncut diamond crystal stone, macro product photo | seed=19
+image necklace: sparkling diamond necklace lying in a curve, product photo | seed=23
+image ringbox: open red velvet ring box with a diamond ring, product photo | seed=31
+image mine: huge open pit mine in a dry landscape, photograph | seed=42 | photo | wide
+image farm: old farmhouse on dry grassland, vintage photograph | seed=36 | photo | wide
+image pickaxe: old iron pickaxe, product photo | seed=15
+image vault: heavy round steel vault door, product photo | seed=26
+image lock: heavy brass padlock, product photo | seed=33
+image key: vintage brass key, macro product photo | seed=5
+image filmreel: vintage metal film reel, product photo | seed=14
+image radio: vintage 1940s wooden table radio, product photo | seed=52
+image rose: single red rose, product photo | seed=47
+image blossom: branch of pink cherry blossoms, product photo | seed=29
+image flask: glass laboratory flask with clear liquid, product photo | seed=9
+image globe: vintage world globe on wooden stand, product photo | seed=3
+image moneybag: brown canvas money bag tied with rope, product photo | seed=28
+image goldbars: stack of shiny gold bars, product photo | seed=44
+image coins: small pile of shiny gold coins, product photo | seed=21
+image cash: thick stack of US dollar bills with paper band, product photo | seed=4
+image piggy: pink ceramic piggy bank, product photo | seed=8
+image brokenpiggy: broken pink ceramic piggy bank in pieces, product photo | seed=17
+image scale: old brass balance scale, product photo | seed=36
+image magnifier: brass magnifying glass, product photo | seed=7
+image hourglass: wooden hourglass with sand, product photo | seed=18
+image wallet: brown leather wallet, closed, product photo | seed=26
+image notebook: stack of colorful notebooks, product photo | seed=13
+image plant: small green plant growing out of a pile of coins, product photo | seed=16
+thumbnail: black left | A diamond / *is* / [forever?] | @img diamond | @circle
+
+== paper left
+chapter: Intro
+say: In nineteen thirty eight, only about one in ten American engagement rings had a diamond.
+show: In 1938, / only about / !!1 in 10!! / *rings had a diamond.*
+@img ring atw=start
+
+== black center
+say: A few decades later, most of them did.
+show: A few decades later, / [most of them did.]
+
+== white right
+say: Love didn't change. People didn't suddenly get richer. So what happened?
+show: Love didn't **change.** / People didn't get *richer.* / So / !!what happened?!!
+@img rose atw=2
+
+== paper left
+say: Here's the twist. One company sold the world an idea. And the idea was worth more than the stones.
+show: One company / sold an / !!idea.!! / Worth more *than the stones.*
+@img diamond atw=3
+
+== black center
+say: Today, we'll see how De Beers took control of the world's diamonds.
+show: How De Beers / took **control** / of the / *world's diamonds.*
+
+== white left
+say: How four little words changed what people expect from love.
+show: How **four words** / changed / what people / [expect from love.]
+@img ringbox atw=1
+
+== paper right
+say: And why that whole machine is now cracking.
+show: And why the machine / is now / !!cracking.!!
+@img brokenpiggy atw=3
+
+== black center
+say: Stay to the end for a money lesson that can save you thousands on your next big purchase.
+show: Stay for a / **money lesson** / that can / *save you thousands.*
+
+== white left
+chapter: A pile of rocks
+say: Let's start in South Africa, in the eighteen sixties.
+show: South Africa, / the / !!1860s.!!
+@photo farm atw=1 color=true
+
+== paper left
+say: Diamonds were found on a farm owned by two brothers named de Beer.
+show: Diamonds were found / on a farm / owned by the / **de Beer** brothers.
+@img rough atw=0
+
+== black right
+say: Soon thousands of miners were digging there. And that created a problem.
+show: Soon, / **thousands** / were digging. / That was [a problem.]
+@img pickaxe atw=2
+
+== white center
+say: When lots of people sell the same rare thing, it stops being rare. And prices fall.
+show: Too many sellers, / and rare / stops being rare. / !!Prices fall.!!
+
+== paper left
+say: A British businessman named Cecil Rhodes had a plan. Buy up the mines, one by one.
+show: Cecil Rhodes / had a plan: / **buy up** / *the mines.*
+@photo mine atw=2 color=true
+
+== black center
+say: In eighteen eighty eight, he formed De Beers Consolidated Mines.
+show: In **1888,** / he formed / !!De Beers.!!
+
+== white right
+say: Over time, De Beers came to own or control up to about ninety percent of the world's diamonds.
+show: It came to control / up to about / #90%# / *of the world's diamonds.*
+@img globe atw=4
+
+== paper left
+say: Think about what that means. One seller, almost everywhere.
+show: One / **seller,** / almost / !!everywhere.!!
+@img lock atw=1
+
+== black left
+say: If you control the supply, you control the price.
+show: Control the **supply,** / and you control / the / [price.]
+@img vault atw=2
+
+== white center
+say: When demand was weak, fewer stones reached the market. That kept prices high.
+show: Weak demand? / **Fewer stones.** / That kept / !!prices high.!!
+
+== paper right
+say: Diamonds felt rare partly because the company controlled how many were sold.
+show: Diamonds felt **rare** / partly because / the company controlled / *how many were sold.*
+@img scale atw=2
+
+== black left
+say: But controlling supply only works if people want to buy. And by the nineteen thirties, they didn't.
+show: That only works / if people / **want to buy.** / By the 1930s, [they didn't.]
+@img hourglass atw=6
+
+== white right
+say: The Great Depression hit, and diamond sales fell. So De Beers needed something new.
+show: The Depression hit. / Sales **fell.** / De Beers needed / !!something new.!!
+@img brokenpiggy atw=3
+
+== paper center
+chapter: Selling a feeling
+say: In September nineteen thirty eight, Harry Oppenheimer of De Beers walked into a New York ad agency.
+show: September **1938.** / De Beers / walks into / [an ad agency.]
+
+== black left
+say: The agency was called N W Ayer. His request was simple. Make Americans want diamonds.
+show: His request: / make Americans / !!want!! / *diamonds.*
+@img diamond atw=3
+
+== white right
+say: Remember, back then only about one in ten engagement rings had one.
+show: Back then, / about / **1 in 10** / *engagement rings.*
+@img ring atw=2
+
+== paper left
+say: But here's the clever part. They didn't sell a stone. They sold a feeling.
+show: They didn't sell / a **stone.** / They sold / a !!feeling.!!
+@img rose atw=4
+
+== black center
+say: The message was simple. A bigger diamond means a bigger love.
+show: A bigger diamond / means / a / [bigger love.]
+
+== white left
+say: The agency lent diamonds to Hollywood stars, so they'd wear them on screen and in photos.
+show: Diamonds were **lent** / to / !!Hollywood stars.!!
+@img filmreel atw=3
+
+== paper right
+say: In nineteen forty six, it sent stories about stars' diamonds to about one hundred and twenty five newspapers.
+show: Star diamond stories / went to about / #125# / *newspapers.*
+@img radio atw=3
+
+== black left
+say: It even sent speakers into high schools, to talk to young people about engagement rings.
+show: It sent speakers / into / !!high schools.!!
+@img notebook atw=2
+
+== white center
+say: Teenagers learning that a diamond is part of love. Before they ever had money to spend.
+show: Learning a diamond / means love, / before they / had [money to spend.]
+
+== paper left
+say: And it worked. By nineteen forty one, American diamond sales were up about fifty five percent from nineteen thirty eight.
+show: By 1941, / US diamond sales / were up about / #55%#
+@img coins atw=4
+
+== black right
+say: But that's not the crazy part. The best was still to come. Four words.
+show: But that's not / the crazy part. / Next: / !!four words.!!
+@img key atw=4
+
+== white center
+chapter: Four little words
+say: In the late nineteen forties, an Ayer copywriter named Frances Gerety was writing an ad.
+show: Late **1940s.** / A copywriter / named / *Frances Gerety.*
+
+== paper left
+say: She needed a line to end it. And she wrote four words.
+show: She needed / a line. / She wrote / !!four words.!!
+@img notebook atw=6
+
+== red center
+say: A diamond is forever.
+show: A diamond / *is* / !!forever.!!
+
+== black left
+say: It sounds romantic. But look closer. It's also a very smart business message.
+show: Romantic? / **Yes.** / But also / a smart [business message.]
+@img magnifier atw=2
+
+== white right
+say: Forever means your love should last forever. Fine.
+show: Forever means / your **love** / should / *last forever.*
+@img rose atw=2
+
+== paper left
+say: But it also means the diamond should stay with you forever. So never sell it.
+show: It also means: / keep it / forever. / !!Never sell it.!!
+@img ringbox atw=5
+
+== black center
+say: Why does that matter so much? Because every diamond that's sold again competes with a new one.
+show: Every diamond / sold again / competes with / [a new one.]
+
+== white left
+say: If millions of old diamonds came back to the market, prices would drop.
+show: Millions of / **old diamonds** / back on sale? / !!Prices drop.!!
+@img necklace atw=2
+
+== paper right
+say: Forever keeps them in drawers and on fingers. Out of the market.
+show: Forever keeps them / in drawers, / on fingers, / [out of the market.]
+@img lock atw=6
+
+== black center
+say: In nineteen ninety nine, Advertising Age magazine named it the slogan of the century.
+show: In 1999, / it was named / the / !!slogan of the century.!!
+
+== white left
+say: Then came another rule you've probably heard. How much should a ring cost?
+show: Then came / another rule. / How much / should a *ring cost?*
+@img ring atw=4
+
+== paper left
+say: In the nineteen seventies and eighties, ads suggested about one month's salary.
+show: In the 1970s and 80s: / about / **one month's** / *salary.*
+@img wallet atw=4
+
+== black right
+say: Later, the idea grew to two or even three months.
+show: Later, / it grew to / !!two or three!! / *months.*
+@img cash atw=2
+
+== white center
+say: Notice what happened. A company turned its sales target into a social rule.
+show: A company turned / its **sales target** / into a / [social rule.]
+
+== paper left
+say: And once a rule feels normal, nobody asks where it came from.
+show: Once a rule / feels **normal,** / nobody asks / !!where it came from.!!
+@img scale atw=6
+
+== black center
+say: So America was done. But De Beers wasn't. It wanted the whole world.
+show: America: / done. / Next: / !!the whole world.!!
+
+== white right
+chapter: Going global
+say: Take Japan. There, diamond engagement rings were not a tradition at all.
+show: Take **Japan.** / Diamond rings / were not / a *tradition.*
+@img blossom atw=1
+
+== paper left
+say: When the campaign started there in nineteen sixty seven, fewer than five percent of engaged women got one.
+show: In 1967, / fewer than / #5%# / *got a diamond ring.*
+@img ringbox atw=3
+
+== black right
+say: By nineteen eighty one, about sixty percent of Japanese brides wore a diamond.
+show: By 1981, / about / #60%# / *of brides.*
+@img blossom atw=2
+
+== white center
+say: In about fourteen years, an old tradition was replaced by a new one. Made by an ad agency.
+show: In about 14 years, / a new tradition. / Made by / [an ad agency.]
+
+== paper left
+say: And in America, the money grew and grew.
+show: In America, / the money / !!grew and grew.!!
+@img plant atw=2
+
+== black right
+say: De Beers' American diamond sales went from about twenty three million dollars in nineteen thirty nine.
+show: From about / **$23 million** / in / *1939.*
+@img coins atw=1
+
+== white left
+say: To about two point one billion dollars at wholesale in nineteen seventy nine. Almost a hundred times more.
+show: To about / !!$2.1 billion!! / in 1979. / *Almost 100x.*
+@img goldbars atw=1
+
+== paper center
+say: So here's a question. If diamonds are so valuable, why is it so hard to sell one?
+show: If diamonds are / so **valuable,** / why are they / !!so hard to sell?!!
+
+== black left
+chapter: Try selling one
+say: Here's the part the ads never mention. Try selling a diamond you already own.
+show: The part ads / **never mention:** / try / [selling one.]
+@img diamond atw=6
+
+== white right
+say: Jewelers sell diamonds at retail prices. But they usually buy them back at much lower prices, if they buy at all.
+show: Jewelers sell **high.** / They buy back / *much lower,* / if !!at all.!!
+@img scale atw=1
+
+== paper left
+say: One famous story tells of a woman with a hundred thousand dollar ring.
+show: A woman with / a / #$100,000# / *ring.*
+@img ring atw=2
+
+== black center
+say: She tried to sell it. No leading jeweler would offer her money for it.
+show: She tried / to sell it. / No leading jeweler / [would buy it.]
+
+== white left
+say: Why? Because a diamond's price isn't just the stone. It's the story, the shop, the brand, and the box.
+show: The price is / the story, / the shop, / and !!the box.!!
+@img ringbox atw=8
+
+== paper left
+say: Think of a new car. It loses value the moment you drive it away. A diamond can be even worse.
+show: Like a **new car,** / it loses value / the moment you leave. / *Maybe worse.*
+@img key atw=2
+
+== black center
+say: You pay for the sparkle, and the shop's rent, and the advertising, all at once.
+show: You pay for / the sparkle, / the rent, / [the ads.]
+
+== paper right
+say: The moment you walk out of the shop, most of that is gone.
+show: Walk out / of the shop, / and most of it / is [gone.]
+@img brokenpiggy atw=4
+
+== black left
+say: So a diamond is great at holding feelings. It's much worse at holding money.
+show: Great at holding / **feelings.** / Worse at holding / !!money.!!
+@img moneybag atw=6
+
+== white center
+say: For decades, that didn't matter. The story held. But then someone found a way to make diamonds in a lab.
+show: The story held. / Then someone / made diamonds / !!in a lab.!!
+
+== paper left
+chapter: The lab-grown crash
+say: A lab-grown diamond is a real diamond. Same carbon, same sparkle. It's just made in a factory.
+show: A **real** diamond. / Same sparkle. / Just made / *in a factory.*
+@img flask atw=1
+
+== black right
+say: For years, De Beers fought them. Then in twenty eighteen, it launched its own lab-grown brand, called Lightbox.
+show: In **2018,** / De Beers launched / its own / !!lab-grown brand.!!
+@img flask atw=4
+
+== white left
+say: The price was about eight hundred dollars per carat. That's far below a natural stone.
+show: About / #$800# / per carat. / *Far below natural.*
+@img diamond atw=1
+
+== paper center
+say: The message was clever. Lab diamonds are cheap fun. Natural diamonds are forever.
+show: Lab: / **cheap fun.** / Natural: / [forever.]
+
+== black left
+say: But then factories, many of them in China, made more and more lab diamonds.
+show: Factories made / more / and more / !!lab diamonds.!!
+@img globe atw=4
+
+== white right
+say: Prices crashed. In twenty twenty five, De Beers said lab-grown jewelry prices had fallen about ninety percent at wholesale.
+show: Lab prices / fell about / #90%# / *at wholesale.*
+@img brokenpiggy atw=2
+
+== paper left
+say: That same year, De Beers said it would close Lightbox.
+show: That year, / De Beers said / it would / !!close it.!!
+@img lock atw=4
+
+== white center
+say: But wait. Why would De Beers sell cheap diamonds that compete with its own expensive ones?
+show: Why sell / **cheap** diamonds / that compete with / !!its own?!!
+
+== paper left
+say: To draw a line. If lab stones look like cheap toys, natural stones still feel special.
+show: To draw / **a line.** / Lab: toys. / Natural: [special.]
+@img necklace atw=6
+
+== black center
+say: But here's the real problem. Cheap lab diamonds didn't stay in their box.
+show: The real problem: / cheap lab diamonds / didn't stay / [in their box.]
+
+== white left
+say: In twenty twenty four, more than forty five percent of American engagement ring buyers chose lab-grown, one study found.
+show: In 2024, / over / #45%# / *chose lab-grown rings.*
+@img ring atw=2
+
+== paper right
+say: Remember, the whole business depends on people wanting natural stones. Now many don't.
+show: The business needs / people wanting / **natural stones.** / Now many [don't.]
+@img rough atw=4
+
+== black left
+say: A natural one carat diamond averaged about six thousand dollars in twenty twenty one.
+show: A natural 1-carat / in 2021: / about / !!$6,000.!!
+@img diamond atw=3
+
+== white right
+say: In twenty twenty five, it was about forty two hundred.
+show: In 2025: / about / #$4,200#
+@img coins atw=2
+
+== paper left
+say: De Beers' own price index dropped about twenty five percent.
+show: De Beers' / price index: / down about / #25%#
+@img scale atw=3
+
+== black center
+say: Its owner, the mining giant Anglo American, has written down the value of De Beers by about six point eight billion dollars in three years.
+show: Its owner wrote / its value down / by about / [$6.8 billion.]
+
+== white left
+say: And now, Anglo American is trying to sell it.
+show: And now / its owner is / !!trying to sell it.!!
+@img moneybag atw=3
+
+== paper right
+say: So the company that taught the world that a diamond is forever learned something too.
+show: The company / that said / **forever** / learned something *too.*
+@img hourglass atw=2
+
+== black center
+say: Rarity you control only lasts as long as nobody can copy it.
+show: Control only lasts / until / someone / !!can copy it.!!
+
+== white left
+chapter: Recap
+say: Let's recap the whole story.
+show: Let's / recap the / !!whole story.!!
+@img notebook atw=2
+
+== paper center
+say: One. De Beers bought up the mines and came to control up to about ninety percent of the world's diamonds.
+show: **One.** / Control / up to about / [90% of supply.]
+
+== black left
+say: Two. In nineteen thirty eight, it hired an ad agency to sell a feeling, not a stone.
+show: **Two.** / Sell a / !!feeling,!! / *not a stone.*
+@img rose atw=3
+
+== white right
+say: Three. A diamond is forever made people buy, and made them keep it, so old stones stayed off the market.
+show: **Three.** / Forever means / buy it, / and [keep it.]
+@img ringbox atw=4
+
+== paper left
+say: Four. The salary rule and the Japan campaign turned an ad into a tradition.
+show: **Four.** / An ad / became a / !!tradition.!!
+@img blossom atw=3
+
+== black center
+say: Five. Diamonds are hard to resell, because most of the price is the story.
+show: **Five.** / Most of the price / is / [the story.]
+
+== white left
+say: And six. Lab-grown diamonds broke the control, and prices are falling fast.
+show: **Six.** / Lab diamonds / broke / the !!control.!!
+@img flask atw=4
+
+== paper center
+chapter: The money lesson
+say: So what can you learn from all this?
+show: What can **you** / learn / from / !!all this?!!
+
+== black left
+say: Here's the lesson. Before any big purchase, ask one simple question.
+show: Before any / **big purchase,** / ask / [one question.]
+@img magnifier atw=1
+
+== white center
+say: What could I sell this for tomorrow?
+show: What could / I sell this / for / !!tomorrow?!!
+
+== paper right
+say: The gap between what you pay and what you could sell it for is the price of the story.
+show: The **gap** / between pay / and sell / is [the story.]
+@img scale atw=1
+
+== black left
+say: Sometimes the story is worth it. A ring can mean a lot. That's fine.
+show: Sometimes / the story is / **worth it.** / *That's fine.*
+@img ring atw=5
+
+== white right
+say: But know what you're paying for. Is it the thing itself, or the feeling someone sold you?
+show: Is it / the **thing,** / or the feeling / !!someone sold you?!!
+@img rose atw=3
+
+== paper left
+say: And watch out for rules that sound normal, like spend two months' pay. Ask who made that rule, and why.
+show: Rules like / **two months' pay?** / Ask / [who made it.]
+@img wallet atw=2
+
+== black center
+say: Spend the amount that's right for your budget. Not the amount an ad told you.
+show: Spend what's right / for **your** budget. / Not what / !!an ad told you.!!
+
+== white left
+say: The money you don't spend on the story can sit in savings and grow.
+show: The money you / don't spend / can / !!grow.!!
+@img plant atw=4
+
+== paper center
+say: Because the real thing that lasts isn't the stone. It's the habit of spending on purpose.
+show: What lasts / isn't the stone. / It's spending / [on purpose.]
+
+== black center
+say: Subscribe for a new money story every day.
+show: Subscribe for a / *new money story* / !!every day.!!
+@follow

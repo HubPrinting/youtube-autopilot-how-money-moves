@@ -1,0 +1,75 @@
+id: 2026-12-25-short-twelve-days-cost
+format: short
+publish_date: 2026-12-25
+label: Ep. 024
+title: The 12 Days of Christmas Now Cost $52,983 🎄
+tags: twelve days of christmas cost, christmas price index, pnc christmas price index, cost of christmas, 12 days of christmas price, christmas inflation, inflation explained, holiday prices, christmas money facts, wage growth, money facts, economics explained, money explained, business explained, how money works, shorts
+description:
+  Buying every gift from "The Twelve Days of Christmas" once would cost $52,983.24 in 2026, according to PNC's Christmas Price Index, up 2.7% from last year.
+
+  The partridge costs the same, but the pear tree went up because it tracks house prices. The biggest jumps were for drummers and pipers, because people's pay rose faster than the price of birds. Buy every gift each time it's sung, all 364, and the bill is about $223,600.
+
+  #shorts #christmas #inflation #money #moneyfacts
+source: PNC, "The Cost of Christmas Rises in PNC's 2026 Index" (2026 PNC Christmas Price Index): total $52,983.24, up 2.7%; True Cost of Christmas for 364 gifts $223,602.76; partridge unchanged, pear tree up as a proxy for housing prices; five gold rings flat; twelve drummers up 8.4%, eleven pipers up 7.3%; ten lords-a-leaping the most expensive gift; index began in 1984
+image gift: red wrapped gift box with gold ribbon bow, product photo | seed=12
+image pear: single ripe green pear, food product photo | seed=7
+image house: small white two-storey house with red roof, product photo | seed=9
+image rings: five shiny gold rings in a row, product photo | seed=21
+image drum: red and gold marching drum with drumsticks, product photo | seed=33
+image flute: wooden flute, product photo | seed=18
+image crown: golden royal crown with red velvet, product photo | seed=26
+image cash: thick stack of US dollar bills with paper band, product photo | seed=4
+
+== paper top
+say: The twelve days of Christmas now cost about fifty three thousand dollars.
+show: The **12 days** / of Christmas / now cost / #$52,983#
+@img gift atw=start y=1380 w=520
+
+== black center
+say: And the priciest gift isn't the gold rings.
+show: And the priciest gift / *isn't* / [the gold rings.]
+
+== white top
+say: A bank called PNC has priced every gift since nineteen eighty four.
+show: A bank has priced / every gift / since / !!1984.!!
+@img cash atw=2 y=1400 w=460
+
+== paper top
+say: This year, the total is up about two point seven percent.
+show: This year: / up about / #2.7%#
+@img gift atw=1 y=1400 w=440 rot=6
+
+== black top
+say: The partridge costs the same. But the pear tree went up, because it tracks house prices.
+show: The partridge: / *same.* / The pear tree: / tracks **house prices.**
+@img pear atw=3 y=1400 w=380
+@img house atw=8 x=700 y=1450 w=300 rot=6
+
+== white top
+say: Five gold rings? Flat this year.
+show: Five gold rings? / !!Flat.!!
+@img rings atw=1 y=1400 w=480
+
+== paper top
+say: The biggest jumps? Drummers, up over eight percent. Pipers, up over seven.
+show: Drummers: / up over **8%.** / Pipers: / up over *7%.*
+@img drum atw=0 y=1380 w=420
+@img flute atw=4 x=640 y=1470 w=380 rot=-10
+
+== black center
+say: Here's why. People's pay is rising faster than the price of birds.
+show: People's **pay** / is rising faster / than / [birds.]
+
+== white top
+say: And the priciest gift? Ten lords a leaping.
+show: The priciest gift? / !!Ten lords!! / *a-leaping.*
+@img crown atw=1 y=1400 w=460
+
+== red center
+say: Buy all three hundred sixty four gifts, and it's about two hundred twenty four thousand dollars.
+show: All **364** gifts? / About / !!$224,000.!!
+
+== paper center
+say: Follow for more money secrets.
+show: Follow for more / *money* / !!secrets.!!
+@follow
