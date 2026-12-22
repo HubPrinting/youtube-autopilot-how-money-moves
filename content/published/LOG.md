@@ -18,3 +18,4 @@
 - 2026-12-21T15:59 · short · [Why Airlines Sell More Tickets Than Seats](https://youtu.be/H0EvOJ1WqPg) · public
 - 2026-12-21T21:57 · long · [Disney's Real Money Machine Isn't Movies](https://youtu.be/ATNnadMZWPo) · public
 - 2026-12-22T15:57 · short · [Why Supermarkets Put Milk at the Back](https://youtu.be/azR2SfNTTJM) · public
+- 2026-12-22T21:51 · long · [Why Gas Stations Barely Make Money on Gas](https://youtu.be/PWrE0yw-fgc) · public
