@@ -1,0 +1,3519 @@
+{
+ "youtube": {
+  "title": "What Really Happens to the Stuff You Return",
+  "tags": [
+   "what happens to returned items",
+   "product returns",
+   "where do returns go",
+   "free returns",
+   "retail returns",
+   "amazon returns",
+   "return pallets",
+   "liquidation pallets",
+   "returnless refunds",
+   "keep it refund",
+   "reverse logistics",
+   "llbean return policy",
+   "hidden business models",
+   "business explained",
+   "how companies make money",
+   "money explained",
+   "everyday economics",
+   "money lesson",
+   "consumer psychology"
+  ],
+  "description": "What happens to the things you send back to a store? American shoppers were expected to return about $850 billion of products in 2025, and a lot of it never goes back on the same shelf. Some is sold by the pallet for a fraction of the price, some is thrown away, and sometimes the store simply tells you to keep it.\n\nYou'll learn why stores offer free returns at all, how one pair of boots built a famous guarantee, who buys truckloads of returned goods, who really pays for \"free\" returns, and a simple money habit that saves you cash every time you shop.\n\n#returns #shopping #business #money #businessexplained"
+ },
+ "images": {
+  "parcel": {
+   "prompt": "plain brown cardboard box sealed with tape, no text, product photo",
+   "seed": 11
+  },
+  "parcels": {
+   "prompt": "stack of plain brown cardboard boxes, no text, product photo",
+   "seed": 24
+  },
+  "pallet": {
+   "prompt": "wooden pallet stacked with plain cardboard boxes, no text, product photo",
+   "seed": 37
+  },
+  "truck": {
+   "prompt": "plain white delivery truck with no text, product photo",
+   "seed": 14
+  },
+  "warehouse": {
+   "prompt": "empty warehouse with tall shelves, no signs, photograph",
+   "seed": 47,
+   "cutout": false,
+   "wide": true
+  },
+  "landfill": {
+   "prompt": "large pile of mixed trash under a grey sky, photograph",
+   "seed": 35,
+   "cutout": false,
+   "wide": true
+  },
+  "street": {
+   "prompt": "quiet old small town main street with trees, vintage photograph",
+   "seed": 22,
+   "cutout": false,
+   "wide": true
+  },
+  "boots": {
+   "prompt": "pair of brown leather and rubber hunting boots, product photo",
+   "seed": 9
+  },
+  "sneakers": {
+   "prompt": "pair of plain white sneakers, product photo",
+   "seed": 18
+  },
+  "sweater": {
+   "prompt": "folded red knitted sweater, product photo",
+   "seed": 27
+  },
+  "tshirt": {
+   "prompt": "plain blue folded t-shirt, product photo",
+   "seed": 41
+  },
+  "mug": {
+   "prompt": "plain blue ceramic coffee mug, product photo",
+   "seed": 6
+  },
+  "toaster": {
+   "prompt": "shiny chrome toaster, product photo",
+   "seed": 33
+  },
+  "gift": {
+   "prompt": "red wrapped gift box with gold ribbon bow, product photo",
+   "seed": 12
+  },
+  "sofa": {
+   "prompt": "grey fabric sofa, product photo",
+   "seed": 15
+  },
+  "trashcan": {
+   "prompt": "metal trash can with lid, product photo",
+   "seed": 20
+  },
+  "cart": {
+   "prompt": "empty metal supermarket shopping cart, product photo",
+   "seed": 12
+  },
+  "needle": {
+   "prompt": "spool of thread with sewing needle, product photo",
+   "seed": 30
+  },
+  "scale": {
+   "prompt": "old brass balance scale, product photo",
+   "seed": 36
+  },
+  "magnifier": {
+   "prompt": "brass magnifying glass, product photo",
+   "seed": 7
+  },
+  "hourglass": {
+   "prompt": "wooden hourglass with sand, product photo",
+   "seed": 18
+  },
+  "lock": {
+   "prompt": "heavy brass padlock, product photo",
+   "seed": 33
+  },
+  "rock": {
+   "prompt": "single grey rock, product photo",
+   "seed": 16
+  },
+  "moneybag": {
+   "prompt": "brown canvas money bag tied with rope, product photo",
+   "seed": 28
+  },
+  "coins": {
+   "prompt": "small pile of shiny gold coins, product photo",
+   "seed": 21
+  },
+  "cash": {
+   "prompt": "thick stack of US dollar bills with paper band, product photo",
+   "seed": 4
+  },
+  "piggy": {
+   "prompt": "pink ceramic piggy bank, product photo",
+   "seed": 8
+  },
+  "brokenpiggy": {
+   "prompt": "broken pink ceramic piggy bank in pieces, product photo",
+   "seed": 17
+  },
+  "wallet": {
+   "prompt": "brown leather wallet, closed, product photo",
+   "seed": 26
+  },
+  "plant": {
+   "prompt": "small green plant growing out of a pile of coins, product photo",
+   "seed": 16
+  }
+ },
+ "scenes": [
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "sweater",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": "start"
+    }
+   ],
+   "chapter": "Intro",
+   "say": "That sweater you sent back? It may never go back on a store shelf.",
+   "lines": [
+    [
+     "That|s",
+     "sweater|s"
+    ],
+    [
+     "you|s",
+     "sent|b",
+     "back?|b"
+    ],
+    [
+     "It|s",
+     "may|s",
+     "never|s"
+    ],
+    [
+     "see|x",
+     "a|x",
+     "shelf.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "In twenty twenty five, American stores expected about eight hundred and fifty billion dollars of returns.",
+   "lines": [
+    [
+     "Expected|s",
+     "US|s",
+     "returns|s"
+    ],
+    [
+     "in|s",
+     "2025:|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$850|x",
+     "billion.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "parcels",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "That's more than two billion dollars of stuff. Every single day.",
+   "lines": [
+    [
+     "More|s",
+     "than|s"
+    ],
+    [
+     "$2 billion|counter"
+    ],
+    [
+     "of|s",
+     "stuff.|s"
+    ],
+    [
+     "Every|i",
+     "day.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "gift",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "And here's the strange part. Sometimes, the store would rather let you keep it for free.",
+   "lines": [
+    [
+     "Sometimes|s"
+    ],
+    [
+     "the|s",
+     "store|s",
+     "would|s",
+     "rather|s"
+    ],
+    [
+     "let|s",
+     "you|s"
+    ],
+    [
+     "keep it.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Why would any business do that?",
+   "lines": [
+    [
+     "Why|s",
+     "would|s"
+    ],
+    [
+     "any|i",
+     "business|i"
+    ],
+    [
+     "do|x",
+     "that?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "truck",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Today, we follow a returned product on its secret trip.",
+   "lines": [
+    [
+     "Today,|s"
+    ],
+    [
+     "we|s",
+     "follow|s"
+    ],
+    [
+     "a|s",
+     "return|s",
+     "on|s",
+     "its|s"
+    ],
+    [
+     "secret trip.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "pallet",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "We'll meet the people who buy other people's returns by the truckload.",
+   "lines": [
+    [
+     "People|s",
+     "who|s",
+     "buy|s"
+    ],
+    [
+     "returns|b"
+    ],
+    [
+     "by|s",
+     "the|s"
+    ],
+    [
+     "truckload.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "And we'll find out who really pays for a free return. Spoiler. It's probably you.",
+   "lines": [
+    [
+     "Who|s",
+     "really|s",
+     "pays|s"
+    ],
+    [
+     "for|s",
+     "a|s"
+    ],
+    [
+     "free|b",
+     "return?|b"
+    ],
+    [
+     "Probably you.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "parcel",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "chapter": "Why returns are free",
+   "say": "Let's start with a simple question. Why do stores let you return things at all?",
+   "lines": [
+    [
+     "Why|s",
+     "let|s",
+     "you|s"
+    ],
+    [
+     "return|b",
+     "things|s"
+    ],
+    [
+     "at|x",
+     "all?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "cart",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 6
+    }
+   ],
+   "say": "Because a return policy isn't really about returns. It's about getting you to buy.",
+   "lines": [
+    [
+     "A|s",
+     "return|s",
+     "policy|s"
+    ],
+    [
+     "isn't|s",
+     "about|s",
+     "returns.|s"
+    ],
+    [
+     "It's|s",
+     "about|s"
+    ],
+    [
+     "getting you to buy.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "wallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 6
+    }
+   ],
+   "say": "In one big survey, eighty two percent of shoppers said free returns matter a lot when they choose what to buy.",
+   "lines": [
+    [
+     "Free|s",
+     "returns|s"
+    ],
+    [
+     "matter|s",
+     "a|s",
+     "lot|s",
+     "to|s"
+    ],
+    [
+     "82%|counter"
+    ],
+    [
+     "of|i",
+     "shoppers.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Free returns take away the fear. If I hate it, I'll just send it back.",
+   "lines": [
+    [
+     "Free|s",
+     "returns|s"
+    ],
+    [
+     "remove|s",
+     "the|s"
+    ],
+    [
+     "fear.|x"
+    ],
+    [
+     "\"I'll|i",
+     "just|i",
+     "send|i",
+     "it|i",
+     "back.\"|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "magnifier",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "Researchers looked at more than twenty studies on this. Easier returns led to more returns, yes.",
+   "lines": [
+    [
+     "20+|s",
+     "studies:|s"
+    ],
+    [
+     "easier|s",
+     "returns|s"
+    ],
+    [
+     "mean|s"
+    ],
+    [
+     "more|b",
+     "returns.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "But they led to even more buying. The extra sales grew more than the returns did.",
+   "lines": [
+    [
+     "But|s",
+     "even|s",
+     "more|s"
+    ],
+    [
+     "buying.|x"
+    ],
+    [
+     "Sales|s",
+     "rose|s"
+    ],
+    [
+     "more|i",
+     "than|i",
+     "returns.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "lock",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "And there's a second trick. It lives inside your head.",
+   "lines": [
+    [
+     "And|s",
+     "a|s",
+     "second|s",
+     "trick.|s"
+    ],
+    [
+     "It|s",
+     "lives|s"
+    ],
+    [
+     "inside your head.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "mug",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "In a famous experiment, students were given a simple coffee mug.",
+   "lines": [
+    [
+     "A|s",
+     "famous|s"
+    ],
+    [
+     "experiment.|s"
+    ],
+    [
+     "Students|s",
+     "got|s"
+    ],
+    [
+     "a|s",
+     "coffee|b",
+     "mug.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Then they were asked, how much would you sell it for?",
+   "lines": [
+    [
+     "How|s",
+     "much|s"
+    ],
+    [
+     "would|s",
+     "you|s"
+    ],
+    [
+     "sell|x",
+     "it|x",
+     "for?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "mug",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "They wanted about twice as much as other people were willing to pay for the same mug.",
+   "lines": [
+    [
+     "Owners|s",
+     "wanted|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "2x|x"
+    ],
+    [
+     "what|i",
+     "buyers|i",
+     "would|i",
+     "pay.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "sweater",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "Once something is yours, it feels more valuable. So once it's in your home, it's harder to send back.",
+   "lines": [
+    [
+     "Once|s",
+     "it's|s",
+     "yours,|b"
+    ],
+    [
+     "it|s",
+     "feels|s"
+    ],
+    [
+     "worth|s",
+     "more.|s"
+    ],
+    [
+     "So you keep it.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "So the free return gets the box to your door. And your brain does the rest.",
+   "lines": [
+    [
+     "Free|s",
+     "returns|s"
+    ],
+    [
+     "get|s",
+     "it|s",
+     "to|s",
+     "your|s",
+     "door.|s"
+    ],
+    [
+     "Your|i",
+     "brain|i"
+    ],
+    [
+     "does|x",
+     "the|x",
+     "rest.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "boots",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 7
+    }
+   ],
+   "chapter": "The boots that came back",
+   "say": "One man understood this more than a hundred years ago. His name was Leon Leonwood Bean.",
+   "lines": [
+    [
+     "100+|s",
+     "years|s",
+     "ago,|s"
+    ],
+    [
+     "one|s",
+     "man|s"
+    ],
+    [
+     "understood|s",
+     "this:|s"
+    ],
+    [
+     "L.L.|b",
+     "Bean.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "street",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": 4,
+     "atw": 1,
+     "color": "true"
+    }
+   ],
+   "say": "In a small town in Maine, he started selling a new hunting boot by mail.",
+   "lines": [
+    [
+     "In|s",
+     "small-town|s"
+    ],
+    [
+     "Maine,|b"
+    ],
+    [
+     "he|s",
+     "sold|s",
+     "boots|s"
+    ],
+    [
+     "by|i",
+     "mail.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "He made a bold promise. If you're not happy, you get your money back.",
+   "lines": [
+    [
+     "His|s",
+     "promise:|s"
+    ],
+    [
+     "not|s",
+     "happy?|s"
+    ],
+    [
+     "Your|s"
+    ],
+    [
+     "money|x",
+     "back.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "Then came the disaster.",
+   "lines": [
+    [
+     "Then|s"
+    ],
+    [
+     "came|i",
+     "the|i"
+    ],
+    [
+     "disaster.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "needle",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "Of the first one hundred pairs he sold, ninety came back. The stitching had torn.",
+   "lines": [
+    [
+     "First|s",
+     "100|s",
+     "pairs.|s"
+    ],
+    [
+     "90|counter"
+    ],
+    [
+     "came|b",
+     "back.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "boots",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "Most people would have hidden. Bean paid everyone back, and then fixed the boot.",
+   "lines": [
+    [
+     "He|s",
+     "paid|b"
+    ],
+    [
+     "everyone|s",
+     "back.|s"
+    ],
+    [
+     "Then|s"
+    ],
+    [
+     "fixed the boot.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "plant",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "That promise helped turn a tiny boot business into a famous American brand.",
+   "lines": [
+    [
+     "That|s",
+     "promise|s"
+    ],
+    [
+     "helped|s",
+     "build|s"
+    ],
+    [
+     "a|s",
+     "famous|x"
+    ],
+    [
+     "American|i",
+     "brand.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "For decades, the company would take things back with almost no time limit.",
+   "lines": [
+    [
+     "For|s",
+     "decades:|s"
+    ],
+    [
+     "returns|s",
+     "with|s"
+    ],
+    [
+     "almost|s"
+    ],
+    [
+     "no|x",
+     "time|x",
+     "limit.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "tshirt",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "But some people treated that promise like a free wardrobe.",
+   "lines": [
+    [
+     "Some|s",
+     "people|s"
+    ],
+    [
+     "used|s",
+     "it|s",
+     "like|s"
+    ],
+    [
+     "a|s",
+     "free wardrobe.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "scale",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "By twenty eighteen, the company said about fifteen percent of returns were abusing the guarantee.",
+   "lines": [
+    [
+     "By|s",
+     "2018,|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "15%|counter"
+    ],
+    [
+     "of|s",
+     "returns|s",
+     "were|s",
+     "abuse.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "hourglass",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "So the lifetime promise ended. Now you get one year, with proof of purchase.",
+   "lines": [
+    [
+     "The|s",
+     "lifetime|s"
+    ],
+    [
+     "promise|s",
+     "ended.|s"
+    ],
+    [
+     "The|s",
+     "new|s",
+     "limit:|s"
+    ],
+    [
+     "one|x",
+     "year.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "One generous idea built the brand. And then it became too expensive to keep.",
+   "lines": [
+    [
+     "One|s",
+     "generous|s",
+     "idea|s"
+    ],
+    [
+     "built|s",
+     "the|s",
+     "brand.|s"
+    ],
+    [
+     "Then|s",
+     "it|s",
+     "got|s"
+    ],
+    [
+     "too expensive.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "To see why, let's look at what a return really costs.",
+   "lines": [
+    [
+     "So|s",
+     "what|s",
+     "does|s"
+    ],
+    [
+     "a|s",
+     "return|s"
+    ],
+    [
+     "really|x",
+     "cost?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "sneakers",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "chapter": "The long trip back",
+   "say": "Imagine you send back a pair of sneakers. They don't fit.",
+   "lines": [
+    [
+     "Imagine:|s"
+    ],
+    [
+     "you|s",
+     "send|s",
+     "back|s"
+    ],
+    [
+     "sneakers.|b"
+    ],
+    [
+     "Wrong|i",
+     "size.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "truck",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "First, someone has to pay to ship the box back.",
+   "lines": [
+    [
+     "First:|s"
+    ],
+    [
+     "someone|s",
+     "pays|s"
+    ],
+    [
+     "to|s"
+    ],
+    [
+     "ship it back.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "magnifier",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "Then a worker opens it, checks it, cleans it, and packs it again.",
+   "lines": [
+    [
+     "Open|s",
+     "it.|s"
+    ],
+    [
+     "Check|b",
+     "it.|b"
+    ],
+    [
+     "Clean|s",
+     "it.|s"
+    ],
+    [
+     "Pack|x",
+     "it|x",
+     "again.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "hourglass",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "Handling a return can take two to three times as long as sending the item out.",
+   "lines": [
+    [
+     "A|s",
+     "return|s",
+     "can|s",
+     "take|s"
+    ],
+    [
+     "2-3|x",
+     "times|x"
+    ],
+    [
+     "as|s",
+     "long|s",
+     "as|s"
+    ],
+    [
+     "sending|i",
+     "it|i",
+     "out.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Stores say processing costs average about fifteen percent of the price.",
+   "lines": [
+    [
+     "Average|s",
+     "cost:|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "15%|counter"
+    ],
+    [
+     "of|i",
+     "the|i",
+     "price.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "tshirt",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "But that's just the average. On a cheap item, it can cost more than the item is worth.",
+   "lines": [
+    [
+     "On|s",
+     "cheap|b",
+     "items,|s"
+    ],
+    [
+     "it|s",
+     "can|s",
+     "cost|s"
+    ],
+    [
+     "more|s",
+     "than|s"
+    ],
+    [
+     "the item itself.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "hourglass",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "And while the box is traveling, the clock is ticking.",
+   "lines": [
+    [
+     "While|s",
+     "it|s",
+     "travels,|s"
+    ],
+    [
+     "the|s",
+     "clock|s"
+    ],
+    [
+     "is|s"
+    ],
+    [
+     "ticking.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "sweater",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "A winter coat that comes back in March is suddenly a discount coat.",
+   "lines": [
+    [
+     "A|s",
+     "winter|s",
+     "coat|s"
+    ],
+    [
+     "back|s",
+     "in|s",
+     "March|b"
+    ],
+    [
+     "is|s",
+     "now|s",
+     "a|s"
+    ],
+    [
+     "discount coat.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Now add the holidays. For the twenty twenty six season, stores expect almost nineteen percent of holiday sales to come back.",
+   "lines": [
+    [
+     "Holiday|s",
+     "sales|s"
+    ],
+    [
+     "expected|s",
+     "back|s"
+    ],
+    [
+     "in|s",
+     "2026:|s"
+    ],
+    [
+     "almost|x",
+     "19%.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "gift",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "That's close to one dollar in every five.",
+   "lines": [
+    [
+     "Close|s",
+     "to|s"
+    ],
+    [
+     "$1|b"
+    ],
+    [
+     "in|s",
+     "every|s"
+    ],
+    [
+     "$5.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "So the store has a mountain of stuff, and every item is losing value. It has four choices.",
+   "lines": [
+    [
+     "A|s",
+     "mountain|s"
+    ],
+    [
+     "of|s",
+     "stuff,|s"
+    ],
+    [
+     "losing|s",
+     "value.|s"
+    ],
+    [
+     "Four choices.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "sneakers",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "Choice one. If it's perfect, put it back on sale. That's the dream.",
+   "lines": [
+    [
+     "One.|b"
+    ],
+    [
+     "It's|s",
+     "perfect?|s"
+    ],
+    [
+     "Sell|x",
+     "it|x",
+     "again.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "parcel",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "But choice two is the one that sounds crazy.",
+   "lines": [
+    [
+     "But|s",
+     "choice|s"
+    ],
+    [
+     "two|b"
+    ],
+    [
+     "sounds|s"
+    ],
+    [
+     "crazy.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "chapter": "Just keep it",
+   "say": "You ask for a refund. And the store says, here's your money. Keep the item.",
+   "lines": [
+    [
+     "\"Here's|s",
+     "your|s",
+     "money.|s"
+    ],
+    [
+     "Keep|i"
+    ],
+    [
+     "the|x",
+     "item.\"|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "gift",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "It's called a returnless refund. And it's more common than you think.",
+   "lines": [
+    [
+     "It's|s",
+     "called|s"
+    ],
+    [
+     "a|s"
+    ],
+    [
+     "returnless refund.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "In a twenty twenty three survey, fifty nine percent of retailers said they offered it for some items.",
+   "lines": [
+    [
+     "In|s",
+     "2023,|s"
+    ],
+    [
+     "59%|counter"
+    ],
+    [
+     "of|s",
+     "retailers|s",
+     "did|s",
+     "it|s"
+    ],
+    [
+     "for|i",
+     "some|i",
+     "items.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "tshirt",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 6
+    }
+   ],
+   "say": "Let's do the math on a twenty dollar T-shirt.",
+   "lines": [
+    [
+     "Let's|s",
+     "do|s"
+    ],
+    [
+     "the|s",
+     "math|s"
+    ],
+    [
+     "on|s",
+     "a|s"
+    ],
+    [
+     "$20|x",
+     "T-shirt.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Say it costs thirty dollars to ship it back, check it, and repack it.",
+   "lines": [
+    [
+     "Say|s",
+     "it|s",
+     "costs|s"
+    ],
+    [
+     "$30|c"
+    ],
+    [
+     "to|s",
+     "ship,|s",
+     "check|s"
+    ],
+    [
+     "and|i",
+     "repack.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Shirt",
+       "value": 20.0,
+       "label_value": "$20"
+      },
+      {
+       "label": "Return cost",
+       "value": 30.0,
+       "label_value": "$30",
+       "hi": true
+      }
+     ],
+     "atw": 1
+    }
+   ],
+   "say": "The store would spend thirty dollars to rescue a twenty dollar shirt.",
+   "lines": [
+    [
+     "Paying|s",
+     "$30|s"
+    ],
+    [
+     "to|s",
+     "rescue|s"
+    ],
+    [
+     "a|s",
+     "$20 shirt?|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "scale",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "So letting you keep it is the cheaper mistake.",
+   "lines": [
+    [
+     "Letting|s",
+     "you|s"
+    ],
+    [
+     "keep|s",
+     "it|s"
+    ],
+    [
+     "is|s",
+     "the|s"
+    ],
+    [
+     "cheaper mistake.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "sofa",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "It also makes sense for big, heavy things, like furniture.",
+   "lines": [
+    [
+     "Also|s",
+     "for|s"
+    ],
+    [
+     "big,|s",
+     "heavy|b"
+    ],
+    [
+     "things,|s",
+     "like|s"
+    ],
+    [
+     "furniture.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "But don't expect stores to advertise it.",
+   "lines": [
+    [
+     "But|s",
+     "stores|s"
+    ],
+    [
+     "rarely|b"
+    ],
+    [
+     "advertise|x",
+     "it.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "parcels",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Amazon says it does this on a small number of returns, to help keep prices low.",
+   "lines": [
+    [
+     "Amazon|s",
+     "says:|s"
+    ],
+    [
+     "only|s",
+     "on|s"
+    ],
+    [
+     "a|s",
+     "small|b",
+     "number|b"
+    ],
+    [
+     "of|i",
+     "returns.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "magnifier",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "And computers look at your history first. How long you've been a customer. How often you ask for refunds.",
+   "lines": [
+    [
+     "Software|s",
+     "checks|s"
+    ],
+    [
+     "your|s",
+     "history|b"
+    ],
+    [
+     "before|s",
+     "it|s",
+     "says|s"
+    ],
+    [
+     "keep it.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "So that's choice two. But choice three is a whole hidden economy.",
+   "lines": [
+    [
+     "Choice|s",
+     "three|b"
+    ],
+    [
+     "is|s",
+     "a|s",
+     "whole|s"
+    ],
+    [
+     "hidden|x",
+     "economy.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "toaster",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "chapter": "Sold by the truckload",
+   "say": "Picture thousands of returned products. Toasters, shoes, toys, all mixed together.",
+   "lines": [
+    [
+     "Toasters.|s"
+    ],
+    [
+     "Shoes.|s"
+    ],
+    [
+     "Toys.|s"
+    ],
+    [
+     "All mixed together.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "hourglass",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "Sorting every single one would take forever. So many stores don't try.",
+   "lines": [
+    [
+     "Sorting|s",
+     "it|s",
+     "all|s"
+    ],
+    [
+     "takes|s",
+     "forever.|i"
+    ],
+    [
+     "So|s",
+     "many|s",
+     "stores|s"
+    ],
+    [
+     "don't|x",
+     "try.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "pallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "They stack it on pallets, and sell the whole pile to someone else.",
+   "lines": [
+    [
+     "They|s",
+     "stack|s",
+     "it|s"
+    ],
+    [
+     "on|s",
+     "pallets,|b"
+    ],
+    [
+     "and|s",
+     "sell|s"
+    ],
+    [
+     "the|x",
+     "whole|x",
+     "pile.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "This is called liquidation. Turning unwanted stuff into cash, fast.",
+   "lines": [
+    [
+     "It's|s",
+     "called|s"
+    ],
+    [
+     "liquidation.|r"
+    ],
+    [
+     "Unwanted|s",
+     "stuff|s"
+    ],
+    [
+     "into|s",
+     "fast|i",
+     "cash.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "warehouse",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 1,
+     "color": "true"
+    }
+   ],
+   "say": "One company, Liquidity Services, runs online auctions for returned and leftover goods.",
+   "lines": [
+    [
+     "One|s",
+     "company|s"
+    ],
+    [
+     "runs|s"
+    ],
+    [
+     "online|b",
+     "auctions|b"
+    ],
+    [
+     "for|s",
+     "returned|i",
+     "goods.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "moneybag",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 6
+    }
+   ],
+   "say": "In a single year, about one point six billion dollars of goods moved through its marketplaces.",
+   "lines": [
+    [
+     "In|s",
+     "one|s",
+     "year,|s"
+    ],
+    [
+     "its|s",
+     "marketplaces|s",
+     "sold|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$1.6|x",
+     "billion.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "It has about six million registered buyers. That's a lot of bargain hunters.",
+   "lines": [
+    [
+     "About|s"
+    ],
+    [
+     "6|x",
+     "million|x"
+    ],
+    [
+     "registered|s"
+    ],
+    [
+     "buyers.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "And the discounts are huge. Some returned goods sell for just twenty percent of the original price.",
+   "lines": [
+    [
+     "Some|s",
+     "goods|s"
+    ],
+    [
+     "sell|s",
+     "for|s",
+     "just|s"
+    ],
+    [
+     "20%|counter"
+    ],
+    [
+     "of|i",
+     "the|i",
+     "original|i",
+     "price.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "toaster",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "So a hundred dollar toaster could become a twenty dollar toaster.",
+   "lines": [
+    [
+     "A|s",
+     "$100|b",
+     "toaster|s"
+    ],
+    [
+     "becomes|s"
+    ],
+    [
+     "a|s"
+    ],
+    [
+     "$20|x",
+     "toaster.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "truck",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "One liquidator in Connecticut told reporters he buys up to sixty truckloads a month.",
+   "lines": [
+    [
+     "One|s",
+     "liquidator|s"
+    ],
+    [
+     "buys|s",
+     "up|s",
+     "to|s"
+    ],
+    [
+     "60|counter"
+    ],
+    [
+     "truckloads|i",
+     "a|i",
+     "month.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "parcel",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "And he usually buys them without seeing what's inside.",
+   "lines": [
+    [
+     "Usually|s"
+    ],
+    [
+     "without|s"
+    ],
+    [
+     "seeing|b"
+    ],
+    [
+     "what's|x",
+     "inside.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "He said some loads are home runs. And some mostly end up in the trash.",
+   "lines": [
+    [
+     "Some|s",
+     "loads|s"
+    ],
+    [
+     "are|s",
+     "home|i",
+     "runs.|i"
+    ],
+    [
+     "Some|s",
+     "are|s"
+    ],
+    [
+     "trash.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "pallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "Then smaller sellers buy a pallet, open it up, and sell each item online.",
+   "lines": [
+    [
+     "Small|s",
+     "sellers|s"
+    ],
+    [
+     "buy|s",
+     "a|s",
+     "pallet,|b"
+    ],
+    [
+     "open|s",
+     "it,|s"
+    ],
+    [
+     "and|s",
+     "resell|i",
+     "it.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "One reseller told NBC News about buying at up to ninety percent off, then selling at around half price.",
+   "lines": [
+    [
+     "Buy|s",
+     "at|s",
+     "up|s",
+     "to|s"
+    ],
+    [
+     "90%|b",
+     "off.|b"
+    ],
+    [
+     "Sell|s",
+     "at|s",
+     "about|s"
+    ],
+    [
+     "50%|x",
+     "off.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Everybody in the chain makes a little money. Except the store that sold it first.",
+   "lines": [
+    [
+     "Everyone|s",
+     "earns|s"
+    ],
+    [
+     "a|s",
+     "little.|s"
+    ],
+    [
+     "Except|s"
+    ],
+    [
+     "the first store.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "trashcan",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "Now, here's the choice nobody likes to talk about.",
+   "lines": [
+    [
+     "Now|s",
+     "the|s",
+     "choice|s"
+    ],
+    [
+     "nobody|s"
+    ],
+    [
+     "talks|x",
+     "about.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "trashcan",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "chapter": "The ugly ending",
+   "say": "Choice four. Throw it away.",
+   "lines": [
+    [
+     "Choice|s",
+     "four.|b"
+    ],
+    [
+     "Throw|x",
+     "it|x"
+    ],
+    [
+     "away.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "scale",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "If fixing and repacking costs more than the item can sell for, the trash can wins.",
+   "lines": [
+    [
+     "Fixing|s",
+     "it|s",
+     "costs|s"
+    ],
+    [
+     "more|s",
+     "than|s",
+     "it's|s"
+    ],
+    [
+     "worth?|b"
+    ],
+    [
+     "The trash wins.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "One returns company estimated that about nine and a half billion pounds went to landfill in twenty twenty two.",
+   "lines": [
+    [
+     "To|s",
+     "landfill|s",
+     "in|s",
+     "2022:|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "9.5|x",
+     "billion|x"
+    ],
+    [
+     "pounds.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "landfill",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": 4,
+     "atw": 1,
+     "color": "true"
+    }
+   ],
+   "say": "That's just an estimate. But it's a mountain of wasted stuff, and wasted money.",
+   "lines": [
+    [
+     "Just|s",
+     "an|s",
+     "estimate.|s"
+    ],
+    [
+     "But|s",
+     "it's|s",
+     "a|s"
+    ],
+    [
+     "mountain|s",
+     "of|s"
+    ],
+    [
+     "wasted|x",
+     "money.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "gift",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "And most returns aren't even broken. One liquidation boss suggested seventy to eighty percent are people who simply changed their minds.",
+   "lines": [
+    [
+     "70|s",
+     "to|s",
+     "80%|s"
+    ],
+    [
+     "of|s",
+     "returns,|s",
+     "says|s",
+     "one|s",
+     "boss:|s"
+    ],
+    [
+     "people|s",
+     "just|s"
+    ],
+    [
+     "changed their minds.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "So all this shipping, sorting, and dumping costs money. Who pays the bill?",
+   "lines": [
+    [
+     "Shipping.|s",
+     "Sorting.|s"
+    ],
+    [
+     "Dumping.|s"
+    ],
+    [
+     "Who|b",
+     "pays|b"
+    ],
+    [
+     "the|x",
+     "bill?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cart",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "chapter": "Who really pays",
+   "say": "At first, the store does. But stores aren't charities. They put costs into prices.",
+   "lines": [
+    [
+     "First,|s",
+     "the|s",
+     "store.|s"
+    ],
+    [
+     "But|s",
+     "then|s"
+    ],
+    [
+     "costs|s",
+     "go|s",
+     "into|s"
+    ],
+    [
+     "prices.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "wallet",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "Which means people who never return anything help pay for people who return a lot.",
+   "lines": [
+    [
+     "People|s",
+     "who|s"
+    ],
+    [
+     "never|b",
+     "return|s"
+    ],
+    [
+     "help|s",
+     "pay|s",
+     "for|s"
+    ],
+    [
+     "those|i",
+     "who|i",
+     "do.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "sneakers",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "And some people return a lot. In one survey, sixty three percent of online shoppers admitted to a habit called bracketing.",
+   "lines": [
+    [
+     "A|s",
+     "habit|s",
+     "called|s"
+    ],
+    [
+     "bracketing:|i"
+    ],
+    [
+     "63%|counter"
+    ],
+    [
+     "of|s",
+     "online|s",
+     "shoppers.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "That's when you buy three sizes, planning to keep only one.",
+   "lines": [
+    [
+     "Buy|s"
+    ],
+    [
+     "three|x",
+     "sizes.|x"
+    ],
+    [
+     "Keep|s"
+    ],
+    [
+     "only|i",
+     "one.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "lock",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "Then there's cheating. Stores say about nine percent of returns are fraud.",
+   "lines": [
+    [
+     "Then|s",
+     "there's|s"
+    ],
+    [
+     "cheating.|b"
+    ],
+    [
+     "About|s"
+    ],
+    [
+     "9%|counter"
+    ],
+    [
+     "of|s",
+     "returns.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "rock",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 7
+    }
+   ],
+   "say": "Some people even send back an empty box. Or a box of rocks.",
+   "lines": [
+    [
+     "Some|s",
+     "send|s"
+    ],
+    [
+     "an|s",
+     "empty|s",
+     "box.|s"
+    ],
+    [
+     "Or|s",
+     "a|s",
+     "box|s"
+    ],
+    [
+     "of|x",
+     "rocks.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "So free is slowly disappearing. By twenty twenty five, seventy two percent of retailers charged for at least one type of return.",
+   "lines": [
+    [
+     "In|s",
+     "2025,|s"
+    ],
+    [
+     "72%|counter"
+    ],
+    [
+     "charged|s",
+     "for|s",
+     "at|s",
+     "least|s"
+    ],
+    [
+     "one|i",
+     "return|i",
+     "option.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Often, returning by mail costs money, but returning in the store is free. That's not an accident.",
+   "lines": [
+    [
+     "By|s",
+     "mail:|s"
+    ],
+    [
+     "a|s",
+     "fee.|b"
+    ],
+    [
+     "In|s",
+     "store:|s"
+    ],
+    [
+     "free.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cart",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "It's cheaper for them. And once you're inside, you might buy something else.",
+   "lines": [
+    [
+     "It's|s",
+     "cheaper.|s"
+    ],
+    [
+     "And|s",
+     "once|s",
+     "inside,|s"
+    ],
+    [
+     "you|s",
+     "might|s"
+    ],
+    [
+     "buy|x",
+     "again.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "parcels",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "But wait. Here's a final twist. The people who return the most aren't always bad customers.",
+   "lines": [
+    [
+     "Final|s",
+     "twist:|s"
+    ],
+    [
+     "big|s",
+     "returners|s"
+    ],
+    [
+     "aren't|s",
+     "always|s"
+    ],
+    [
+     "bad|x",
+     "customers.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "sneakers",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "A boss at the shoe store Zappos once said its best customers had the highest return rates.",
+   "lines": [
+    [
+     "At|s",
+     "Zappos,|b"
+    ],
+    [
+     "the|s",
+     "best|s",
+     "customers|s"
+    ],
+    [
+     "had|s",
+     "the|s"
+    ],
+    [
+     "highest return rates.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "They sent back the most. But they also spent the most, and made the company the most profit.",
+   "lines": [
+    [
+     "They|s",
+     "returned|s"
+    ],
+    [
+     "the|s",
+     "most.|s"
+    ],
+    [
+     "And|s",
+     "spent|b"
+    ],
+    [
+     "the|x",
+     "most.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "brokenpiggy",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "So stores don't want to stop returns. They want to stop the ones that lose money.",
+   "lines": [
+    [
+     "Don't|s",
+     "stop|s"
+    ],
+    [
+     "all|s",
+     "returns.|s"
+    ],
+    [
+     "Just|s",
+     "the|s",
+     "ones|s"
+    ],
+    [
+     "that|s",
+     "lose money.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "chapter": "Recap",
+   "say": "Let's recap the secret life of a return.",
+   "lines": [
+    [
+     "Let's|s",
+     "recap|s"
+    ],
+    [
+     "the|s",
+     "secret|i",
+     "life|i"
+    ],
+    [
+     "of|s",
+     "a|s"
+    ],
+    [
+     "return.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cart",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "One. Easy returns exist because they make us buy more.",
+   "lines": [
+    [
+     "One.|b"
+    ],
+    [
+     "Easy|s",
+     "returns|s"
+    ],
+    [
+     "make|s",
+     "us|s"
+    ],
+    [
+     "buy|x",
+     "more.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Two. Every return costs money, and cheap items may not be worth saving.",
+   "lines": [
+    [
+     "Two.|b"
+    ],
+    [
+     "Every|s",
+     "return|s"
+    ],
+    [
+     "costs|s"
+    ],
+    [
+     "real money.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "pallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "Three. So stores resell it, let you keep it, sell it by the pallet, or throw it away.",
+   "lines": [
+    [
+     "Three.|b"
+    ],
+    [
+     "Resell|s",
+     "it.|s",
+     "Gift|s",
+     "it.|s"
+    ],
+    [
+     "Pallet|s",
+     "it.|s"
+    ],
+    [
+     "Trash|x",
+     "it.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "And four. Free returns aren't free. The cost is hiding in the price.",
+   "lines": [
+    [
+     "Four.|b"
+    ],
+    [
+     "Free|s",
+     "isn't|s",
+     "free.|s"
+    ],
+    [
+     "It's|s",
+     "hiding|s"
+    ],
+    [
+     "in the price.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "mug",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "chapter": "The money lesson",
+   "say": "So how do you use this? Remember the mug. Once it's in your house, it's hard to let go.",
+   "lines": [
+    [
+     "Remember|s"
+    ],
+    [
+     "the|s",
+     "mug.|b"
+    ],
+    [
+     "Once|s",
+     "it's|s",
+     "home,|s"
+    ],
+    [
+     "it's|x",
+     "hard|x",
+     "to|x",
+     "let|x",
+     "go.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "hourglass",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "So make the decision before you buy, not after the box arrives.",
+   "lines": [
+    [
+     "Decide|s"
+    ],
+    [
+     "before|b"
+    ],
+    [
+     "you|s",
+     "buy.|s"
+    ],
+    [
+     "Not|s",
+     "after.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Ask one question. Would I still buy this if I could never return it?",
+   "lines": [
+    [
+     "Would|s",
+     "I|s",
+     "buy|s",
+     "this|s"
+    ],
+    [
+     "if|s",
+     "I|s",
+     "could|s"
+    ],
+    [
+     "never return it?|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cart",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "If the answer is no, leave it in the cart for a day.",
+   "lines": [
+    [
+     "If|s",
+     "it's|s"
+    ],
+    [
+     "no,|b"
+    ],
+    [
+     "leave|s",
+     "it|s"
+    ],
+    [
+     "for|x",
+     "a|x",
+     "day.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "parcel",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "And if you do need to send something back, do it this week. Stuff in the closet is money you forgot.",
+   "lines": [
+    [
+     "Need|s",
+     "to|s",
+     "return|s",
+     "it?|s"
+    ],
+    [
+     "Do|s",
+     "it|s"
+    ],
+    [
+     "this|x",
+     "week.|x"
+    ],
+    [
+     "Don't|i",
+     "forget|i",
+     "the|i",
+     "money.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "magnifier",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "Check the fee and the deadline first. Going to the store is often the free option.",
+   "lines": [
+    [
+     "Check|s",
+     "the|s",
+     "fee.|b"
+    ],
+    [
+     "Check|s",
+     "the|s"
+    ],
+    [
+     "deadline.|b"
+    ],
+    [
+     "Try|s",
+     "the|i",
+     "store.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Because the cheapest return is the one you never have to make.",
+   "lines": [
+    [
+     "The|s",
+     "cheapest|s",
+     "return|s"
+    ],
+    [
+     "is|s",
+     "the|s",
+     "one|s"
+    ],
+    [
+     "you|s"
+    ],
+    [
+     "never make.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "piggy",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "And the money that stays in your pocket doesn't need a refund.",
+   "lines": [
+    [
+     "Money|s",
+     "you|s"
+    ],
+    [
+     "keep|b"
+    ],
+    [
+     "needs|s"
+    ],
+    [
+     "no|x",
+     "refund.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [
+    {
+     "type": "follow",
+     "x": 960,
+     "y": 900,
+     "lag": 0.4,
+     "atw": 0
+    }
+   ],
+   "say": "Subscribe for a new money story every day.",
+   "lines": [
+    [
+     "Subscribe|s",
+     "for|s",
+     "a|s"
+    ],
+    [
+     "new|i",
+     "money|i",
+     "story|i"
+    ],
+    [
+     "every|x",
+     "day.|x"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "National Retail Federation and Happy Returns, \"Consumers Expected to Return Nearly $850 Billion in Merchandise in 2025\" (October 2025): 15.8% of annual sales, $849.9 billion; 19.3% of online sales; 82% of shoppers say free returns are a major consideration; 9% of returns are fraudulent. \"More than $2 billion a day\" is our own calculation",
+  "National Retail Federation and ReturnPro preliminary holiday findings, reported by Yahoo Finance (December 2026): retailers estimate 18.6% of 2026 holiday sales will be returned; processing costs average 15% of a product's sales price",
+  "Janakiraman, Syrdal and Freling, \"The Effect of Return Policy Leniency on Consumer Purchase and Return Decisions\", Journal of Retailing (2016), and UT Dallas news release: lenient policies raise purchases more than returns",
+  "Kahneman, Knetsch and Thaler (1990), \"Experimental Tests of the Endowment Effect\": mug owners asked for about twice what buyers would pay",
+  "Maine Secretary of State, Maine Atlas, \"Bean Boots and L.L.Bean\", and L.L.Bean company history: 90 of the first 100 pairs were returned and refunded",
+  "NPR and Bloomberg (9 February 2018): L.L.Bean replaced its lifetime return policy with a one-year limit; about 15% of returns abused the guarantee, according to the company",
+  "Fortune (June 2023): processing a return can take two to three times as long as the original shipment; about 9.5 billion pounds of returns went to landfill in 2022, estimate by Optoro",
+  "CBS News (December 2023): goTRG survey, 59% of retailers offer \"keep it\" refunds; 27% of those treat items up to $20 as eligible; the cost can reach the full value of the item or more; Amazon statement",
+  "Liquidity Services Form 10-K, fiscal 2025: $1.6 billion of goods sold through its marketplaces; 6.0 million registered buyers; estimates over $100 billion of returned merchandise goes through secondary markets each year",
+  "NBC News (January 2024): returned goods sometimes resold for 20% of original price; warehouse over 100,000 square feet receiving tens of thousands of items a day; 70% to 80% of returns are changed minds; pallet reseller example",
+  "Marketplace (January 2023): Connecticut liquidator buying up to 60 truckloads a month, usually unseen; Marketplace (December 2025): 72% of retailers charge for at least one return method, up from 66%; in-store returns are cheaper and can lead to more purchases",
+  "Statista (2022): 63% of US online shoppers said they had bought several items planning to return some",
+  "Fast Company, \"Zappos' Best Customers Are Also the Ones Who Return the Most Orders\": Craig Adkins of Zappos"
+ ],
+ "id": "2026-12-26-long-returned-items",
+ "format": "long",
+ "publish_date": "2026-12-26",
+ "label": "Ep. 025",
+ "thumbnail": {
+  "bg": "black",
+  "pos": "left",
+  "lines": [
+   [
+    "Your|s"
+   ],
+   [
+    "returns|i"
+   ],
+   [
+    "go where?|r"
+   ]
+  ],
+  "els": [
+   {
+    "type": "img",
+    "img": "parcel",
+    "x": 1400,
+    "y": 540,
+    "w": 804,
+    "rot": 4
+   },
+   {
+    "type": "circle",
+    "x": 1400,
+    "y": 540,
+    "w": 1006,
+    "h": 724
+   }
+  ]
+ }
+}

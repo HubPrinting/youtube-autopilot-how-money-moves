@@ -1,0 +1,72 @@
+id: 2026-12-26-short-shopping-cart
+format: short
+publish_date: 2026-12-26
+label: Ep. 026
+title: Why Shoppers Hated the First Shopping Cart 🛒
+tags: shopping cart history, who invented the shopping cart, sylvan goldman, shopping cart invention, supermarket tricks, grocery store psychology, social proof, why we buy more, marketing psychology, consumer psychology, money facts, business history, business explained, money explained, how money works, shorts
+description:
+  When the shopping cart arrived in an Oklahoma City grocery store in June 1937, shoppers refused to use it. Men thought it made them look weak, and women said it was like pushing another baby carriage.
+
+  Store owner Sylvan Goldman had noticed that people stopped buying when their baskets got heavy. So he hired people to walk around his stores pushing carts, and real shoppers copied them. By 1940 there was reportedly a seven-year waiting list for carts.
+
+  #shorts #business #money #psychology #moneyfacts
+source: Smithsonian Magazine, "An Industrious Grocer in the 1930s Wanted to Make It Easier for Customers to Buy More": introduced 4 June 1937 at Humpty Dumpty in Oklahoma City; prototype made from two folding chairs with wheels and a basket; hired models pushed carts; reported seven-year wait list by 1940; food producers began offering larger containers; 20 to 25 million carts in US stores today
+source: HISTORY, "Shopping cart inventor Sylvan Goldman": men found the cart emasculating, women compared it to a baby carriage; hired actors used the carts in his stores; carts in use across all his stores within weeks
+image cart: empty metal supermarket shopping cart, product photo | seed=12
+image basket: wicker shopping basket full of groceries, product photo | seed=7
+image chair: simple wooden folding chair, product photo | seed=19
+image stroller: vintage baby carriage with big wheels, product photo | seed=23
+image groceries: brown paper bag full of fresh groceries, food product photo | seed=31
+image coins: small pile of shiny gold coins, product photo | seed=21
+
+== paper top
+say: When the shopping cart was invented, shoppers refused to use it.
+show: The first / **shopping cart?** / Shoppers / !!refused.!!
+@img cart atw=start y=1370 w=560
+
+== black center
+say: So the store owner played a sneaky trick on them.
+show: So the owner / played a / [sneaky trick.]
+
+== white top
+say: It's nineteen thirty seven, in Oklahoma City. Sylvan Goldman sees a problem.
+show: Oklahoma City, / !!1937.!! / A grocer / sees a *problem.*
+@img groceries atw=2 y=1400 w=440
+
+== paper top
+say: When a basket gets heavy, people stop buying.
+show: Basket gets / **heavy?** / People / !!stop buying.!!
+@img basket atw=2 y=1400 w=500
+
+== black top
+say: So he takes a folding chair, and adds wheels and a basket.
+show: A folding **chair** / + *wheels* / + a **basket.**
+@img chair atw=2 y=1380 w=440
+
+== white top
+say: But men thought it looked weak. And women said it felt like a baby carriage.
+show: Men: / *looks weak.* / Women: / a [baby carriage.]
+@img stroller atw=5 y=1400 w=480
+
+== red center
+say: So Goldman hired people to walk around, pretending to shop with carts.
+show: So he hired / !!fake shoppers!! / *with carts.*
+
+== paper top
+say: Real shoppers saw them, and copied them.
+show: Real shoppers / saw them. / And [copied them.]
+@img cart atw=2 y=1400 w=500 rot=6
+
+== black center
+say: By nineteen forty, the waiting list for carts was reportedly seven years long.
+show: By 1940, / the waiting list: / #7# / **years.**
+
+== white top
+say: We copy other people. And a cart makes it easy to buy more.
+show: We **copy** others. / And a cart / makes it easy to / !!buy more.!!
+@img coins atw=4 y=1400 w=440
+
+== paper center
+say: Follow for more money secrets.
+show: Follow for more / *money* / !!secrets.!!
+@follow

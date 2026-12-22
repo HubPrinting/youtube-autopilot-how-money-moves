@@ -1,0 +1,571 @@
+id: 2026-12-26-long-returned-items
+format: long
+publish_date: 2026-12-26
+label: Ep. 025
+title: What Really Happens to the Stuff You Return
+tags: what happens to returned items, product returns, where do returns go, free returns, retail returns, amazon returns, return pallets, liquidation pallets, returnless refunds, keep it refund, reverse logistics, llbean return policy, hidden business models, business explained, how companies make money, money explained, everyday economics, money lesson, consumer psychology
+description:
+  What happens to the things you send back to a store? American shoppers were expected to return about $850 billion of products in 2025, and a lot of it never goes back on the same shelf. Some is sold by the pallet for a fraction of the price, some is thrown away, and sometimes the store simply tells you to keep it.
+
+  You'll learn why stores offer free returns at all, how one pair of boots built a famous guarantee, who buys truckloads of returned goods, who really pays for "free" returns, and a simple money habit that saves you cash every time you shop.
+
+  #returns #shopping #business #money #businessexplained
+source: National Retail Federation and Happy Returns, "Consumers Expected to Return Nearly $850 Billion in Merchandise in 2025" (October 2025): 15.8% of annual sales, $849.9 billion; 19.3% of online sales; 82% of shoppers say free returns are a major consideration; 9% of returns are fraudulent. "More than $2 billion a day" is our own calculation
+source: National Retail Federation and ReturnPro preliminary holiday findings, reported by Yahoo Finance (December 2026): retailers estimate 18.6% of 2026 holiday sales will be returned; processing costs average 15% of a product's sales price
+source: Janakiraman, Syrdal and Freling, "The Effect of Return Policy Leniency on Consumer Purchase and Return Decisions", Journal of Retailing (2016), and UT Dallas news release: lenient policies raise purchases more than returns
+source: Kahneman, Knetsch and Thaler (1990), "Experimental Tests of the Endowment Effect": mug owners asked for about twice what buyers would pay
+source: Maine Secretary of State, Maine Atlas, "Bean Boots and L.L.Bean", and L.L.Bean company history: 90 of the first 100 pairs were returned and refunded
+source: NPR and Bloomberg (9 February 2018): L.L.Bean replaced its lifetime return policy with a one-year limit; about 15% of returns abused the guarantee, according to the company
+source: Fortune (June 2023): processing a return can take two to three times as long as the original shipment; about 9.5 billion pounds of returns went to landfill in 2022, estimate by Optoro
+source: CBS News (December 2023): goTRG survey, 59% of retailers offer "keep it" refunds; 27% of those treat items up to $20 as eligible; the cost can reach the full value of the item or more; Amazon statement
+source: Liquidity Services Form 10-K, fiscal 2025: $1.6 billion of goods sold through its marketplaces; 6.0 million registered buyers; estimates over $100 billion of returned merchandise goes through secondary markets each year
+source: NBC News (January 2024): returned goods sometimes resold for 20% of original price; warehouse over 100,000 square feet receiving tens of thousands of items a day; 70% to 80% of returns are changed minds; pallet reseller example
+source: Marketplace (January 2023): Connecticut liquidator buying up to 60 truckloads a month, usually unseen; Marketplace (December 2025): 72% of retailers charge for at least one return method, up from 66%; in-store returns are cheaper and can lead to more purchases
+source: Statista (2022): 63% of US online shoppers said they had bought several items planning to return some
+source: Fast Company, "Zappos' Best Customers Are Also the Ones Who Return the Most Orders": Craig Adkins of Zappos
+image parcel: plain brown cardboard box sealed with tape, no text, product photo | seed=11
+image parcels: stack of plain brown cardboard boxes, no text, product photo | seed=24
+image pallet: wooden pallet stacked with plain cardboard boxes, no text, product photo | seed=37
+image truck: plain white delivery truck with no text, product photo | seed=14
+image warehouse: empty warehouse with tall shelves, no signs, photograph | seed=47 | photo | wide
+image landfill: large pile of mixed trash under a grey sky, photograph | seed=35 | photo | wide
+image street: quiet old small town main street with trees, vintage photograph | seed=22 | photo | wide
+image boots: pair of brown leather and rubber hunting boots, product photo | seed=9
+image sneakers: pair of plain white sneakers, product photo | seed=18
+image sweater: folded red knitted sweater, product photo | seed=27
+image tshirt: plain blue folded t-shirt, product photo | seed=41
+image mug: plain blue ceramic coffee mug, product photo | seed=6
+image toaster: shiny chrome toaster, product photo | seed=33
+image gift: red wrapped gift box with gold ribbon bow, product photo | seed=12
+image sofa: grey fabric sofa, product photo | seed=15
+image trashcan: metal trash can with lid, product photo | seed=20
+image cart: empty metal supermarket shopping cart, product photo | seed=12
+image needle: spool of thread with sewing needle, product photo | seed=30
+image scale: old brass balance scale, product photo | seed=36
+image magnifier: brass magnifying glass, product photo | seed=7
+image hourglass: wooden hourglass with sand, product photo | seed=18
+image lock: heavy brass padlock, product photo | seed=33
+image rock: single grey rock, product photo | seed=16
+image moneybag: brown canvas money bag tied with rope, product photo | seed=28
+image coins: small pile of shiny gold coins, product photo | seed=21
+image cash: thick stack of US dollar bills with paper band, product photo | seed=4
+image piggy: pink ceramic piggy bank, product photo | seed=8
+image brokenpiggy: broken pink ceramic piggy bank in pieces, product photo | seed=17
+image wallet: brown leather wallet, closed, product photo | seed=26
+image plant: small green plant growing out of a pile of coins, product photo | seed=16
+thumbnail: black left | Your / *returns* / [go where?] | @img parcel | @circle
+
+== paper left
+chapter: Intro
+say: That sweater you sent back? It may never go back on a store shelf.
+show: That sweater / you **sent back?** / It may never / !!see a shelf.!!
+@img sweater atw=start
+
+== black center
+say: In twenty twenty five, American stores expected about eight hundred and fifty billion dollars of returns.
+show: Expected US returns / in 2025: / about / !!$850 billion.!!
+
+== white right
+say: That's more than two billion dollars of stuff. Every single day.
+show: More than / #$2 billion# / of stuff. / *Every day.*
+@img parcels atw=2
+
+== paper left
+say: And here's the strange part. Sometimes, the store would rather let you keep it for free.
+show: Sometimes / the store would rather / let you / [keep it.]
+@img gift atw=2
+
+== black center
+say: Why would any business do that?
+show: Why would / *any business* / !!do that?!!
+
+== white left
+say: Today, we follow a returned product on its secret trip.
+show: Today, / we follow / a return on its / [secret trip.]
+@img truck atw=3
+
+== paper right
+say: We'll meet the people who buy other people's returns by the truckload.
+show: People who buy / **returns** / by the / !!truckload.!!
+@img pallet atw=3
+
+== black center
+say: And we'll find out who really pays for a free return. Spoiler. It's probably you.
+show: Who really pays / for a / **free return?** / [Probably you.]
+
+== white left
+chapter: Why returns are free
+say: Let's start with a simple question. Why do stores let you return things at all?
+show: Why let you / **return** things / !!at all?!!
+@img parcel atw=3
+
+== paper right
+say: Because a return policy isn't really about returns. It's about getting you to buy.
+show: A return policy / isn't about returns. / It's about / [getting you to buy.]
+@img cart atw=6
+
+== black left
+say: In one big survey, eighty two percent of shoppers said free returns matter a lot when they choose what to buy.
+show: Free returns / matter a lot to / #82%# / *of shoppers.*
+@img wallet atw=6
+
+== white center
+say: Free returns take away the fear. If I hate it, I'll just send it back.
+show: Free returns / remove the / !!fear.!! / *"I'll just send it back."*
+
+== paper left
+say: Researchers looked at more than twenty studies on this. Easier returns led to more returns, yes.
+show: 20+ studies: / easier returns / mean / **more returns.**
+@img magnifier atw=0
+
+== black right
+say: But they led to even more buying. The extra sales grew more than the returns did.
+show: But even more / !!buying.!! / Sales rose / *more than returns.*
+@img coins atw=3
+
+== white left
+say: And there's a second trick. It lives inside your head.
+show: And a second trick. / It lives / [inside your head.]
+@img lock atw=4
+
+== paper right
+say: In a famous experiment, students were given a simple coffee mug.
+show: A famous / experiment. / Students got / a **coffee mug.**
+@img mug atw=6
+
+== black center
+say: Then they were asked, how much would you sell it for?
+show: How much / would you / !!sell it for?!!
+
+== white left
+say: They wanted about twice as much as other people were willing to pay for the same mug.
+show: Owners wanted / about / !!2x!! / *what buyers would pay.*
+@img mug atw=3
+
+== paper left
+say: Once something is yours, it feels more valuable. So once it's in your home, it's harder to send back.
+show: Once it's **yours,** / it feels / worth more. / [So you keep it.]
+@img sweater atw=2
+
+== black center
+say: So the free return gets the box to your door. And your brain does the rest.
+show: Free returns / get it to your door. / *Your brain* / !!does the rest.!!
+
+== white right
+chapter: The boots that came back
+say: One man understood this more than a hundred years ago. His name was Leon Leonwood Bean.
+show: 100+ years ago, / one man / understood this: / **L.L. Bean.**
+@img boots atw=7
+
+== paper left
+say: In a small town in Maine, he started selling a new hunting boot by mail.
+show: In small-town / **Maine,** / he sold boots / *by mail.*
+@photo street atw=1 color=true
+
+== black left
+say: He made a bold promise. If you're not happy, you get your money back.
+show: His promise: / not happy? / Your / !!money back.!!
+@img cash atw=4
+
+== red center
+say: Then came the disaster.
+show: Then / *came the* / !!disaster.!!
+
+== paper right
+say: Of the first one hundred pairs he sold, ninety came back. The stitching had torn.
+show: First 100 pairs. / #90# / **came back.**
+@img needle atw=3
+
+== black left
+say: Most people would have hidden. Bean paid everyone back, and then fixed the boot.
+show: He **paid** / everyone back. / Then / [fixed the boot.]
+@img boots atw=5
+
+== white right
+say: That promise helped turn a tiny boot business into a famous American brand.
+show: That promise / helped build / a !!famous!! / *American brand.*
+@img plant atw=4
+
+== paper center
+say: For decades, the company would take things back with almost no time limit.
+show: For decades: / returns with / almost / !!no time limit.!!
+
+== black left
+say: But some people treated that promise like a free wardrobe.
+show: Some people / used it like / a [free wardrobe.]
+@img tshirt atw=5
+
+== white right
+say: By twenty eighteen, the company said about fifteen percent of returns were abusing the guarantee.
+show: By 2018, / about / #15%# / of returns were *abuse.*
+@img scale atw=3
+
+== paper left
+say: So the lifetime promise ended. Now you get one year, with proof of purchase.
+show: The lifetime / promise ended. / The new limit: / !!one year.!!
+@img hourglass atw=6
+
+== black center
+say: One generous idea built the brand. And then it became too expensive to keep.
+show: One generous idea / built the brand. / Then it got / [too expensive.]
+
+== white center
+say: To see why, let's look at what a return really costs.
+show: So what does / a return / !!really cost?!!
+
+== paper left
+chapter: The long trip back
+say: Imagine you send back a pair of sneakers. They don't fit.
+show: Imagine: / you send back / **sneakers.** / *Wrong size.*
+@img sneakers atw=4
+
+== black right
+say: First, someone has to pay to ship the box back.
+show: First: / someone pays / to / [ship it back.]
+@img truck atw=1
+
+== white left
+say: Then a worker opens it, checks it, cleans it, and packs it again.
+show: Open it. / **Check it.** / Clean it. / !!Pack it again.!!
+@img magnifier atw=2
+
+== paper right
+say: Handling a return can take two to three times as long as sending the item out.
+show: A return can take / !!2-3 times!! / as long as / *sending it out.*
+@img hourglass atw=4
+
+== black center
+say: Stores say processing costs average about fifteen percent of the price.
+show: Average cost: / about / #15%# / *of the price.*
+
+== white left
+say: But that's just the average. On a cheap item, it can cost more than the item is worth.
+show: On **cheap** items, / it can cost / more than / [the item itself.]
+@img tshirt atw=1
+
+== paper left
+say: And while the box is traveling, the clock is ticking.
+show: While it travels, / the clock / is / !!ticking.!!
+@img hourglass atw=4
+
+== black right
+say: A winter coat that comes back in March is suddenly a discount coat.
+show: A winter coat / back in **March** / is now a / [discount coat.]
+@img sweater atw=1
+
+== white center
+say: Now add the holidays. For the twenty twenty six season, stores expect almost nineteen percent of holiday sales to come back.
+show: Holiday sales / expected back / in 2026: / !!almost 19%.!!
+
+== paper left
+say: That's close to one dollar in every five.
+show: Close to / **$1** / in every / !!$5.!!
+@img gift atw=3
+
+== black center
+say: So the store has a mountain of stuff, and every item is losing value. It has four choices.
+show: A mountain / of stuff, / losing value. / [Four choices.]
+
+== white right
+say: Choice one. If it's perfect, put it back on sale. That's the dream.
+show: **One.** / It's perfect? / !!Sell it again.!!
+@img sneakers atw=1
+
+== paper left
+say: But choice two is the one that sounds crazy.
+show: But choice / **two** / sounds / !!crazy.!!
+@img parcel atw=2
+
+== black center
+chapter: Just keep it
+say: You ask for a refund. And the store says, here's your money. Keep the item.
+show: "Here's your money. / *Keep* / !!the item."!!
+
+== white left
+say: It's called a returnless refund. And it's more common than you think.
+show: It's called / a / [returnless refund.]
+@img gift atw=3
+
+== paper right
+say: In a twenty twenty three survey, fifty nine percent of retailers said they offered it for some items.
+show: In 2023, / #59%# / of retailers did it / *for some items.*
+@img coins atw=2
+
+== black left
+say: Let's do the math on a twenty dollar T-shirt.
+show: Let's do / the math / on a / !!$20 T-shirt.!!
+@img tshirt atw=6
+
+== white center
+say: Say it costs thirty dollars to ship it back, check it, and repack it.
+show: Say it costs / {$30} / to ship, check / *and repack.*
+
+== paper left
+say: The store would spend thirty dollars to rescue a twenty dollar shirt.
+show: Paying $30 / to rescue / a [$20 shirt?]
+@bars Shirt=20=$20 Return_cost=30=$30=hi atw=1
+
+== black right
+say: So letting you keep it is the cheaper mistake.
+show: Letting you / keep it / is the / [cheaper mistake.]
+@img scale atw=3
+
+== white left
+say: It also makes sense for big, heavy things, like furniture.
+show: Also for / big, **heavy** / things, like / *furniture.*
+@img sofa atw=2
+
+== paper center
+say: But don't expect stores to advertise it.
+show: But stores / **rarely** / !!advertise it.!!
+
+== black left
+say: Amazon says it does this on a small number of returns, to help keep prices low.
+show: Amazon says: / only on / a **small number** / *of returns.*
+@img parcels atw=3
+
+== white right
+say: And computers look at your history first. How long you've been a customer. How often you ask for refunds.
+show: Software checks / your **history** / before it says / [keep it.]
+@img magnifier atw=2
+
+== paper center
+say: So that's choice two. But choice three is a whole hidden economy.
+show: Choice **three** / is a whole / !!hidden economy.!!
+
+== black left
+chapter: Sold by the truckload
+say: Picture thousands of returned products. Toasters, shoes, toys, all mixed together.
+show: Toasters. / Shoes. / Toys. / [All mixed together.]
+@img toaster atw=0
+
+== white right
+say: Sorting every single one would take forever. So many stores don't try.
+show: Sorting it all / takes *forever.* / So many stores / !!don't try.!!
+@img hourglass atw=4
+
+== paper left
+say: They stack it on pallets, and sell the whole pile to someone else.
+show: They stack it / on **pallets,** / and sell / !!the whole pile.!!
+@img pallet atw=4
+
+== black center
+say: This is called liquidation. Turning unwanted stuff into cash, fast.
+show: It's called / [liquidation.] / Unwanted stuff / into *fast cash.*
+
+== white left
+say: One company, Liquidity Services, runs online auctions for returned and leftover goods.
+show: One company / runs / **online auctions** / for *returned goods.*
+@photo warehouse atw=1 color=true
+
+== paper right
+say: In a single year, about one point six billion dollars of goods moved through its marketplaces.
+show: In one year, / its marketplaces sold / about / !!$1.6 billion.!!
+@img moneybag atw=6
+
+== black left
+say: It has about six million registered buyers. That's a lot of bargain hunters.
+show: About / !!6 million!! / registered / *buyers.*
+@img cash atw=1
+
+== white center
+say: And the discounts are huge. Some returned goods sell for just twenty percent of the original price.
+show: Some goods / sell for just / #20%# / *of the original price.*
+
+== paper left
+say: So a hundred dollar toaster could become a twenty dollar toaster.
+show: A **$100** toaster / becomes / a / !!$20 toaster.!!
+@img toaster atw=2
+
+== black right
+say: One liquidator in Connecticut told reporters he buys up to sixty truckloads a month.
+show: One liquidator / buys up to / #60# / *truckloads a month.*
+@img truck atw=4
+
+== white left
+say: And he usually buys them without seeing what's inside.
+show: Usually / without / **seeing** / !!what's inside.!!
+@img parcel atw=3
+
+== paper center
+say: He said some loads are home runs. And some mostly end up in the trash.
+show: Some loads / are *home runs.* / Some are / [trash.]
+
+== black left
+say: Then smaller sellers buy a pallet, open it up, and sell each item online.
+show: Small sellers / buy a **pallet,** / open it, / and *resell it.*
+@img pallet atw=4
+
+== white right
+say: One reseller told NBC News about buying at up to ninety percent off, then selling at around half price.
+show: Buy at up to / **90% off.** / Sell at about / !!50% off.!!
+@img coins atw=4
+
+== paper center
+say: Everybody in the chain makes a little money. Except the store that sold it first.
+show: Everyone earns / a little. / Except / [the first store.]
+
+== black left
+say: Now, here's the choice nobody likes to talk about.
+show: Now the choice / nobody / !!talks about.!!
+@img trashcan atw=3
+
+== white right
+chapter: The ugly ending
+say: Choice four. Throw it away.
+show: Choice **four.** / !!Throw it!! / *away.*
+@img trashcan atw=2
+
+== paper left
+say: If fixing and repacking costs more than the item can sell for, the trash can wins.
+show: Fixing it costs / more than it's / **worth?** / [The trash wins.]
+@img scale atw=2
+
+== black center
+say: One returns company estimated that about nine and a half billion pounds went to landfill in twenty twenty two.
+show: To landfill in 2022: / about / !!9.5 billion!! / *pounds.*
+
+== white left
+say: That's just an estimate. But it's a mountain of wasted stuff, and wasted money.
+show: Just an estimate. / But it's a / mountain of / !!wasted money.!!
+@photo landfill atw=1 color=true
+
+== paper right
+say: And most returns aren't even broken. One liquidation boss suggested seventy to eighty percent are people who simply changed their minds.
+show: 70 to 80% / of returns, says one boss: / people just / [changed their minds.]
+@img gift atw=3
+
+== black center
+say: So all this shipping, sorting, and dumping costs money. Who pays the bill?
+show: Shipping. Sorting. / Dumping. / **Who pays** / !!the bill?!!
+
+== white left
+chapter: Who really pays
+say: At first, the store does. But stores aren't charities. They put costs into prices.
+show: First, the store. / But then / costs go into / [prices.]
+@img cart atw=3
+
+== paper right
+say: Which means people who never return anything help pay for people who return a lot.
+show: People who / **never** return / help pay for / *those who do.*
+@img wallet atw=3
+
+== black left
+say: And some people return a lot. In one survey, sixty three percent of online shoppers admitted to a habit called bracketing.
+show: A habit called / *bracketing:* / #63%# / of online shoppers.
+@img sneakers atw=3
+
+== white center
+say: That's when you buy three sizes, planning to keep only one.
+show: Buy / !!three sizes.!! / Keep / *only one.*
+
+== paper left
+say: Then there's cheating. Stores say about nine percent of returns are fraud.
+show: Then there's / **cheating.** / About / #9%# / of returns.
+@img lock atw=2
+
+== black right
+say: Some people even send back an empty box. Or a box of rocks.
+show: Some send / an empty box. / Or a box / !!of rocks.!!
+@img rock atw=7
+
+== white left
+say: So free is slowly disappearing. By twenty twenty five, seventy two percent of retailers charged for at least one type of return.
+show: In 2025, / #72%# / charged for at least / *one return option.*
+@img coins atw=2
+
+== paper center
+say: Often, returning by mail costs money, but returning in the store is free. That's not an accident.
+show: By mail: / a **fee.** / In store: / [free.]
+
+== black left
+say: It's cheaper for them. And once you're inside, you might buy something else.
+show: It's cheaper. / And once inside, / you might / !!buy again.!!
+@img cart atw=4
+
+== white right
+say: But wait. Here's a final twist. The people who return the most aren't always bad customers.
+show: Final twist: / big returners / aren't always / !!bad customers.!!
+@img parcels atw=2
+
+== paper left
+say: A boss at the shoe store Zappos once said its best customers had the highest return rates.
+show: At **Zappos,** / the best customers / had the / [highest return rates.]
+@img sneakers atw=1
+
+== black center
+say: They sent back the most. But they also spent the most, and made the company the most profit.
+show: They returned / the most. / And **spent** / !!the most.!!
+
+== white left
+say: So stores don't want to stop returns. They want to stop the ones that lose money.
+show: Don't stop / all returns. / Just the ones / that [lose money.]
+@img brokenpiggy atw=6
+
+== paper center
+chapter: Recap
+say: Let's recap the secret life of a return.
+show: Let's recap / the *secret life* / of a / !!return.!!
+
+== black left
+say: One. Easy returns exist because they make us buy more.
+show: **One.** / Easy returns / make us / !!buy more.!!
+@img cart atw=2
+
+== white right
+say: Two. Every return costs money, and cheap items may not be worth saving.
+show: **Two.** / Every return / costs / [real money.]
+@img coins atw=3
+
+== paper left
+say: Three. So stores resell it, let you keep it, sell it by the pallet, or throw it away.
+show: **Three.** / Resell it. Gift it. / Pallet it. / !!Trash it.!!
+@img pallet atw=5
+
+== black center
+say: And four. Free returns aren't free. The cost is hiding in the price.
+show: **Four.** / Free isn't free. / It's hiding / [in the price.]
+
+== white left
+chapter: The money lesson
+say: So how do you use this? Remember the mug. Once it's in your house, it's hard to let go.
+show: Remember / the **mug.** / Once it's home, / !!it's hard to let go.!!
+@img mug atw=2
+
+== paper right
+say: So make the decision before you buy, not after the box arrives.
+show: Decide / **before** / you buy. / Not *after.*
+@img hourglass atw=1
+
+== black center
+say: Ask one question. Would I still buy this if I could never return it?
+show: Would I buy this / if I could / [never return it?]
+
+== white left
+say: If the answer is no, leave it in the cart for a day.
+show: If it's / **no,** / leave it / !!for a day.!!
+@img cart atw=3
+
+== paper left
+say: And if you do need to send something back, do it this week. Stuff in the closet is money you forgot.
+show: Need to return it? / Do it / !!this week.!! / *Don't forget the money.*
+@img parcel atw=1
+
+== black right
+say: Check the fee and the deadline first. Going to the store is often the free option.
+show: Check the **fee.** / Check the / **deadline.** / Try *the store.*
+@img magnifier atw=2
+
+== white center
+say: Because the cheapest return is the one you never have to make.
+show: The cheapest return / is the one / you / [never make.]
+
+== paper left
+say: And the money that stays in your pocket doesn't need a refund.
+show: Money you / **keep** / needs / !!no refund.!!
+@img piggy atw=2
+
+== black center
+say: Subscribe for a new money story every day.
+show: Subscribe for a / *new money story* / !!every day.!!
+@follow

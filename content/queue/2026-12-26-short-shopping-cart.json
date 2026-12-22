@@ -1,0 +1,381 @@
+{
+ "youtube": {
+  "title": "Why Shoppers Hated the First Shopping Cart 🛒",
+  "tags": [
+   "shopping cart history",
+   "who invented the shopping cart",
+   "sylvan goldman",
+   "shopping cart invention",
+   "supermarket tricks",
+   "grocery store psychology",
+   "social proof",
+   "why we buy more",
+   "marketing psychology",
+   "consumer psychology",
+   "money facts",
+   "business history",
+   "business explained",
+   "money explained",
+   "how money works",
+   "shorts"
+  ],
+  "description": "When the shopping cart arrived in an Oklahoma City grocery store in June 1937, shoppers refused to use it. Men thought it made them look weak, and women said it was like pushing another baby carriage.\n\nStore owner Sylvan Goldman had noticed that people stopped buying when their baskets got heavy. So he hired people to walk around his stores pushing carts, and real shoppers copied them. By 1940 there was reportedly a seven-year waiting list for carts.\n\n#shorts #business #money #psychology #moneyfacts"
+ },
+ "images": {
+  "cart": {
+   "prompt": "empty metal supermarket shopping cart, product photo",
+   "seed": 12
+  },
+  "basket": {
+   "prompt": "wicker shopping basket full of groceries, product photo",
+   "seed": 7
+  },
+  "chair": {
+   "prompt": "simple wooden folding chair, product photo",
+   "seed": 19
+  },
+  "stroller": {
+   "prompt": "vintage baby carriage with big wheels, product photo",
+   "seed": 23
+  },
+  "groceries": {
+   "prompt": "brown paper bag full of fresh groceries, food product photo",
+   "seed": 31
+  },
+  "coins": {
+   "prompt": "small pile of shiny gold coins, product photo",
+   "seed": 21
+  }
+ },
+ "scenes": [
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "cart",
+     "x": 540,
+     "y": 1370,
+     "w": 560,
+     "rot": 4,
+     "atw": "start"
+    }
+   ],
+   "say": "When the shopping cart was invented, shoppers refused to use it.",
+   "lines": [
+    [
+     "The|s",
+     "first|s"
+    ],
+    [
+     "shopping|b",
+     "cart?|b"
+    ],
+    [
+     "Shoppers|s"
+    ],
+    [
+     "refused.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "So the store owner played a sneaky trick on them.",
+   "lines": [
+    [
+     "So|s",
+     "the|s",
+     "owner|s"
+    ],
+    [
+     "played|s",
+     "a|s"
+    ],
+    [
+     "sneaky trick.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "groceries",
+     "x": 540,
+     "y": 1400,
+     "w": 440,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "It's nineteen thirty seven, in Oklahoma City. Sylvan Goldman sees a problem.",
+   "lines": [
+    [
+     "Oklahoma|s",
+     "City,|s"
+    ],
+    [
+     "1937.|x"
+    ],
+    [
+     "A|s",
+     "grocer|s"
+    ],
+    [
+     "sees|s",
+     "a|s",
+     "problem.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "basket",
+     "x": 540,
+     "y": 1400,
+     "w": 500,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "When a basket gets heavy, people stop buying.",
+   "lines": [
+    [
+     "Basket|s",
+     "gets|s"
+    ],
+    [
+     "heavy?|b"
+    ],
+    [
+     "People|s"
+    ],
+    [
+     "stop|x",
+     "buying.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "chair",
+     "x": 540,
+     "y": 1380,
+     "w": 440,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "So he takes a folding chair, and adds wheels and a basket.",
+   "lines": [
+    [
+     "A|s",
+     "folding|s",
+     "chair|b"
+    ],
+    [
+     "+|s",
+     "wheels|i"
+    ],
+    [
+     "+|s",
+     "a|s",
+     "basket.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "stroller",
+     "x": 540,
+     "y": 1400,
+     "w": 480,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "But men thought it looked weak. And women said it felt like a baby carriage.",
+   "lines": [
+    [
+     "Men:|s"
+    ],
+    [
+     "looks|i",
+     "weak.|i"
+    ],
+    [
+     "Women:|s"
+    ],
+    [
+     "a|s",
+     "baby carriage.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "So Goldman hired people to walk around, pretending to shop with carts.",
+   "lines": [
+    [
+     "So|s",
+     "he|s",
+     "hired|s"
+    ],
+    [
+     "fake|x",
+     "shoppers|x"
+    ],
+    [
+     "with|i",
+     "carts.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "cart",
+     "x": 540,
+     "y": 1400,
+     "w": 500,
+     "rot": 6,
+     "atw": 2
+    }
+   ],
+   "say": "Real shoppers saw them, and copied them.",
+   "lines": [
+    [
+     "Real|s",
+     "shoppers|s"
+    ],
+    [
+     "saw|s",
+     "them.|s"
+    ],
+    [
+     "And|s",
+     "copied them.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "By nineteen forty, the waiting list for carts was reportedly seven years long.",
+   "lines": [
+    [
+     "By|s",
+     "1940,|s"
+    ],
+    [
+     "the|s",
+     "waiting|s",
+     "list:|s"
+    ],
+    [
+     "7|counter"
+    ],
+    [
+     "years.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 540,
+     "y": 1400,
+     "w": 440,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "We copy other people. And a cart makes it easy to buy more.",
+   "lines": [
+    [
+     "We|s",
+     "copy|b",
+     "others.|s"
+    ],
+    [
+     "And|s",
+     "a|s",
+     "cart|s"
+    ],
+    [
+     "makes|s",
+     "it|s",
+     "easy|s",
+     "to|s"
+    ],
+    [
+     "buy|x",
+     "more.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [
+    {
+     "type": "follow",
+     "x": 540,
+     "y": 1350,
+     "lag": 0.4,
+     "atw": 0
+    }
+   ],
+   "say": "Follow for more money secrets.",
+   "lines": [
+    [
+     "Follow|s",
+     "for|s",
+     "more|s"
+    ],
+    [
+     "money|i"
+    ],
+    [
+     "secrets.|x"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "Smithsonian Magazine, \"An Industrious Grocer in the 1930s Wanted to Make It Easier for Customers to Buy More\": introduced 4 June 1937 at Humpty Dumpty in Oklahoma City; prototype made from two folding chairs with wheels and a basket; hired models pushed carts; reported seven-year wait list by 1940; food producers began offering larger containers; 20 to 25 million carts in US stores today",
+  "HISTORY, \"Shopping cart inventor Sylvan Goldman\": men found the cart emasculating, women compared it to a baby carriage; hired actors used the carts in his stores; carts in use across all his stores within weeks"
+ ],
+ "id": "2026-12-26-short-shopping-cart",
+ "format": "short",
+ "publish_date": "2026-12-26",
+ "label": "Ep. 026"
+}
