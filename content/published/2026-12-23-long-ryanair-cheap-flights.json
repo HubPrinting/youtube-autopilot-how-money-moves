@@ -1,0 +1,3404 @@
+{
+  "youtube": {
+    "title": "How Ryanair Makes Money on Super Cheap Flights",
+    "tags": [
+      "ryanair",
+      "how ryanair makes money",
+      "ryanair business model",
+      "budget airline business model",
+      "how budget airlines make money",
+      "low cost airline",
+      "cheap flights",
+      "airline ancillary revenue",
+      "airline fees",
+      "baggage fees",
+      "airline profit per passenger",
+      "hidden business models",
+      "business explained",
+      "how companies make money",
+      "money explained",
+      "everyday economics",
+      "money lesson",
+      "travel money tips"
+    ],
+    "description": "How can Ryanair sell flights so cheaply and still make billions? In the year to March 2026, its average ticket was only about 51 euros, which was less than the roughly 63 euros it cost to fly each passenger. The difference came from extras: bags, seats, priority boarding, snacks, car hire and more, worth about 24 euros per passenger.\n\nYou'll learn how the cheap ticket works as bait, why one type of plane and full flights keep costs low, where the real profit comes from, and a simple rule to stop small add-ons from doubling the price of your trip.\n\n#ryanair #business #money #businessexplained #travel"
+  },
+  "images": {
+    "plane": {
+      "prompt": "white toy model passenger jet with no markings, product photo",
+      "seed": 11
+    },
+    "plane2": {
+      "prompt": "small white model airplane taking off at an angle, no markings, product photo",
+      "seed": 24
+    },
+    "suitcase": {
+      "prompt": "blue hard shell rolling suitcase, product photo",
+      "seed": 7
+    },
+    "backpack": {
+      "prompt": "small grey travel backpack, product photo",
+      "seed": 15
+    },
+    "seat": {
+      "prompt": "single blue airplane passenger seat, product photo",
+      "seed": 19
+    },
+    "sandwich": {
+      "prompt": "wrapped ham and cheese sandwich, food product photo",
+      "seed": 17
+    },
+    "coffee": {
+      "prompt": "paper cup of hot coffee with lid, no text, product photo",
+      "seed": 9
+    },
+    "chips": {
+      "prompt": "bowl of golden potato chips, food product photo",
+      "seed": 12
+    },
+    "water": {
+      "prompt": "plain clear plastic water bottle with no label, product photo",
+      "seed": 33
+    },
+    "car": {
+      "prompt": "small shiny red toy car, product photo",
+      "seed": 6
+    },
+    "bed": {
+      "prompt": "neatly made hotel bed with white pillows, product photo",
+      "seed": 26
+    },
+    "umbrella": {
+      "prompt": "open red umbrella, product photo",
+      "seed": 30
+    },
+    "euro": {
+      "prompt": "small pile of shiny euro coins, macro product photo",
+      "seed": 22
+    },
+    "coins": {
+      "prompt": "small pile of shiny gold coins, product photo",
+      "seed": 21
+    },
+    "cash": {
+      "prompt": "thick stack of euro banknotes with paper band, product photo",
+      "seed": 4
+    },
+    "piggy": {
+      "prompt": "pink ceramic piggy bank, product photo",
+      "seed": 8
+    },
+    "moneybag": {
+      "prompt": "brown canvas money bag tied with rope, product photo",
+      "seed": 28
+    },
+    "goldbars": {
+      "prompt": "stack of shiny gold bars, product photo",
+      "seed": 44
+    },
+    "scale": {
+      "prompt": "old brass balance scale, product photo",
+      "seed": 36
+    },
+    "magnifier": {
+      "prompt": "brass magnifying glass, product photo",
+      "seed": 7
+    },
+    "hourglass": {
+      "prompt": "wooden hourglass with sand, product photo",
+      "seed": 18
+    },
+    "stopwatch": {
+      "prompt": "silver stopwatch, product photo",
+      "seed": 5
+    },
+    "wrench": {
+      "prompt": "shiny steel wrench, product photo",
+      "seed": 13
+    },
+    "fuel": {
+      "prompt": "red metal jerry can fuel container, product photo",
+      "seed": 14
+    },
+    "fishhook": {
+      "prompt": "shiny steel fishing hook, macro product photo",
+      "seed": 42
+    },
+    "cheese": {
+      "prompt": "wedge of yellow cheese in a mousetrap, product photo",
+      "seed": 37
+    },
+    "globe": {
+      "prompt": "vintage world globe on wooden stand, product photo",
+      "seed": 3
+    },
+    "key": {
+      "prompt": "vintage brass key, macro product photo",
+      "seed": 5
+    },
+    "wallet": {
+      "prompt": "brown leather wallet, closed, product photo",
+      "seed": 26
+    },
+    "plant": {
+      "prompt": "small green plant growing out of a pile of coins, product photo",
+      "seed": 16
+    },
+    "runway": {
+      "prompt": "empty airport runway at sunrise, photograph",
+      "seed": 29,
+      "cutout": false,
+      "wide": true
+    },
+    "terminal": {
+      "prompt": "empty modern airport terminal hall with large windows, no signs, photograph",
+      "seed": 47,
+      "cutout": false,
+      "wide": true
+    },
+    "sky": {
+      "prompt": "white passenger jet flying above fluffy clouds, no markings, photograph",
+      "seed": 52,
+      "cutout": false,
+      "wide": true
+    }
+  },
+  "scenes": [
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "plane",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": "start"
+        }
+      ],
+      "chapter": "Intro",
+      "say": "Ryanair sells some of the cheapest flights in Europe. And on the ticket alone, it usually loses money.",
+      "lines": [
+        [
+          "The|s",
+          "cheapest|s",
+          "flights|s"
+        ],
+        [
+          "in|s",
+          "Europe.|s"
+        ],
+        [
+          "And|s",
+          "the|s",
+          "ticket|s"
+        ],
+        [
+          "loses|x",
+          "money.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "In its last full year, the average ticket was about fifty one euros.",
+      "lines": [
+        [
+          "The|s",
+          "average|s",
+          "ticket:|s"
+        ],
+        [
+          "about|s"
+        ],
+        [
+          "€51|counter"
+        ],
+        [
+          "a|i",
+          "seat.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "But flying each passenger cost about sixty three euros.",
+      "lines": [
+        [
+          "But|s",
+          "flying|s",
+          "you|s"
+        ],
+        [
+          "cost|s",
+          "about|s"
+        ],
+        [
+          "€63.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "moneybag",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 6
+        }
+      ],
+      "say": "So every ticket starts in the red. And yet the airline made more than two billion euros in profit.",
+      "lines": [
+        [
+          "Every|s",
+          "ticket|s"
+        ],
+        [
+          "starts|s",
+          "in|i",
+          "the|i",
+          "red.|i"
+        ],
+        [
+          "Yet|s",
+          "profit|s",
+          "was|s"
+        ],
+        [
+          "over €2 billion.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "fishhook",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 7
+        }
+      ],
+      "say": "How is that possible? Here's the secret. The cheap ticket is not the product. It's the hook.",
+      "lines": [
+        [
+          "The|s",
+          "cheap|s",
+          "ticket|s"
+        ],
+        [
+          "is|s",
+          "not|i"
+        ],
+        [
+          "the|s",
+          "product.|s"
+        ],
+        [
+          "It's|s",
+          "the|x",
+          "hook.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "The real money comes after you click buy. Bags, seats, snacks, and a dozen little extras.",
+      "lines": [
+        [
+          "The|s",
+          "real|s",
+          "money|s"
+        ],
+        [
+          "comes|s",
+          "after|b"
+        ],
+        [
+          "you|s",
+          "click|s",
+          "buy.|s"
+        ],
+        [
+          "The extras.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "plane2",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 4
+        }
+      ],
+      "say": "Today, we'll take one cheap flight apart and see exactly how it pays.",
+      "lines": [
+        [
+          "We'll|s",
+          "take|s"
+        ],
+        [
+          "one|b",
+          "flight|b"
+        ],
+        [
+          "apart|s",
+          "and|s",
+          "see|s"
+        ],
+        [
+          "how|i",
+          "it|i",
+          "pays.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "piggy",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 2
+        }
+      ],
+      "say": "And at the end, there's a simple rule that can save you real money on every trip.",
+      "lines": [
+        [
+          "And|s",
+          "a|s",
+          "simple|s"
+        ],
+        [
+          "rule|x"
+        ],
+        [
+          "that|s",
+          "saves|s",
+          "you|s"
+        ],
+        [
+          "on|i",
+          "every|i",
+          "trip.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "globe",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 4
+        }
+      ],
+      "chapter": "The tiny ticket",
+      "say": "First, how big is this airline? Bigger than most people think.",
+      "lines": [
+        [
+          "How|s",
+          "big|s",
+          "is|s"
+        ],
+        [
+          "this|s",
+          "airline?|s"
+        ],
+        [
+          "Bigger|i"
+        ],
+        [
+          "than|s",
+          "you|s",
+          "think.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "center",
+      "els": [],
+      "say": "In the year to March twenty twenty six, Ryanair flew about two hundred and eight million passengers.",
+      "lines": [
+        [
+          "In|s",
+          "one|s",
+          "year,|s"
+        ],
+        [
+          "it|s",
+          "flew|s",
+          "about|s"
+        ],
+        [
+          "208|counter"
+        ],
+        [
+          "million|i",
+          "people.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "right",
+      "els": [
+        {
+          "type": "photo",
+          "img": "sky",
+          "x": 520,
+          "y": 540,
+          "w": 735,
+          "rot": -4,
+          "atw": 2,
+          "color": "true"
+        }
+      ],
+      "say": "That's about three thousand eight hundred flights every single day.",
+      "lines": [
+        [
+          "About|s"
+        ],
+        [
+          "3,800|b"
+        ],
+        [
+          "flights|s"
+        ],
+        [
+          "every|x",
+          "day.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "photo",
+          "img": "runway",
+          "x": 1400,
+          "y": 540,
+          "w": 735,
+          "rot": 4,
+          "atw": 2,
+          "color": "true"
+        }
+      ],
+      "say": "It flies to more than two hundred and twenty airports, in thirty six countries.",
+      "lines": [
+        [
+          "More|s",
+          "than|s"
+        ],
+        [
+          "220|b",
+          "airports,|b"
+        ],
+        [
+          "in|s"
+        ],
+        [
+          "36|i",
+          "countries.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "euro",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 7
+        }
+      ],
+      "say": "Ryanair is an Irish airline, so it reports its money in euros. We'll keep it in euros too.",
+      "lines": [
+        [
+          "It's|s",
+          "an|s",
+          "Irish|b",
+          "airline,|s"
+        ],
+        [
+          "so|s",
+          "we'll|s",
+          "talk|s"
+        ],
+        [
+          "in|s"
+        ],
+        [
+          "euros.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "Now, the money from tickets was about ten and a half billion euros.",
+      "lines": [
+        [
+          "Ticket|s",
+          "money:|s"
+        ],
+        [
+          "about|s"
+        ],
+        [
+          "€10.5 billion.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "seat",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 6
+        }
+      ],
+      "say": "Divide that by all those passengers, and you get about fifty one euros a seat.",
+      "lines": [
+        [
+          "Divide|s",
+          "it|s",
+          "up,|s"
+        ],
+        [
+          "and|s",
+          "that's|s"
+        ],
+        [
+          "about|s",
+          "€51|b"
+        ],
+        [
+          "a|i",
+          "seat.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "hourglass",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 1
+        }
+      ],
+      "say": "And that's the average. Many seats sell for much less, especially if you book early or fly at odd times.",
+      "lines": [
+        [
+          "That's|s",
+          "the|s"
+        ],
+        [
+          "average.|b"
+        ],
+        [
+          "Many|s",
+          "seats|s"
+        ],
+        [
+          "sell|s",
+          "for|s",
+          "much|i",
+          "less.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "scale",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 3
+        }
+      ],
+      "say": "Now look at the other side. The cost of running the whole airline was about thirteen billion euros.",
+      "lines": [
+        [
+          "Running|s",
+          "the|s",
+          "airline|s"
+        ],
+        [
+          "cost|s",
+          "about|s"
+        ],
+        [
+          "€13|x",
+          "billion.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "That's fuel, pilots, crew, airport fees, planes, and repairs.",
+      "lines": [
+        [
+          "Fuel.|s",
+          "Pilots.|s",
+          "Crew.|s"
+        ],
+        [
+          "Airport|b",
+          "fees.|b"
+        ],
+        [
+          "Planes.|s"
+        ],
+        [
+          "Repairs.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "wallet",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 4
+        }
+      ],
+      "say": "Spread that over every passenger, and it costs about sixty three euros to fly one person.",
+      "lines": [
+        [
+          "Per|s",
+          "passenger,|s"
+        ],
+        [
+          "that's|s",
+          "about|s"
+        ],
+        [
+          "€63.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "Fifty one in. Sixty three out. On the ticket alone, the math doesn't work.",
+      "lines": [
+        [
+          "€51|b",
+          "in.|s"
+        ],
+        [
+          "€63|b",
+          "out.|s"
+        ],
+        [
+          "The|s",
+          "math|s"
+        ],
+        [
+          "doesn't|x",
+          "work.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "magnifier",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 2
+        }
+      ],
+      "say": "But that's not the crazy part. The crazy part is what happens next.",
+      "lines": [
+        [
+          "But|s",
+          "that's|s"
+        ],
+        [
+          "not|i"
+        ],
+        [
+          "the|s",
+          "crazy|s"
+        ],
+        [
+          "part.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "key",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 3
+        }
+      ],
+      "chapter": "The extras machine",
+      "say": "Ryanair calls them ancillaries. That's just a fancy word for extras.",
+      "lines": [
+        [
+          "Ryanair|s",
+          "calls|s",
+          "them|s"
+        ],
+        [
+          "ancillaries.|b"
+        ],
+        [
+          "That|s",
+          "just|s",
+          "means|s"
+        ],
+        [
+          "extras.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "backpack",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 7
+        }
+      ],
+      "say": "The cheap fare gets you a seat and one small bag that fits under the seat in front.",
+      "lines": [
+        [
+          "The|s",
+          "cheap|s",
+          "fare|s"
+        ],
+        [
+          "gets|s",
+          "you|s",
+          "a|s",
+          "seat|s"
+        ],
+        [
+          "and|s",
+          "one|b",
+          "small|b",
+          "bag|b"
+        ],
+        [
+          "under|s",
+          "the|s",
+          "seat.|s"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "suitcase",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 3
+        }
+      ],
+      "say": "Want a bigger bag in the cabin? That's extra.",
+      "lines": [
+        [
+          "A|s",
+          "bigger|s"
+        ],
+        [
+          "cabin|s",
+          "bag?|s"
+        ],
+        [
+          "That's|s"
+        ],
+        [
+          "extra.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "center",
+      "els": [],
+      "say": "Want to check a suitcase? Extra.",
+      "lines": [
+        [
+          "Check|s",
+          "a|s"
+        ],
+        [
+          "suitcase?|i"
+        ],
+        [
+          "Extra.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "seat",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 5
+        }
+      ],
+      "say": "Want to pick your seat, or sit next to your friend? Extra.",
+      "lines": [
+        [
+          "Pick|s",
+          "your|s",
+          "seat?|s"
+        ],
+        [
+          "Sit|s",
+          "with|s"
+        ],
+        [
+          "your|s",
+          "friend?|b"
+        ],
+        [
+          "Extra.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "Want to board first? Extra. That's called priority boarding.",
+      "lines": [
+        [
+          "Board|s",
+          "first?|b"
+        ],
+        [
+          "Extra.|s"
+        ],
+        [
+          "It's|s",
+          "called|s"
+        ],
+        [
+          "priority|i",
+          "boarding.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "sandwich",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 2
+        }
+      ],
+      "say": "And on board, the snacks, the coffee, and even the water are for sale.",
+      "lines": [
+        [
+          "On|s",
+          "board,|s"
+        ],
+        [
+          "snacks,|s",
+          "coffee,|s"
+        ],
+        [
+          "even|s"
+        ],
+        [
+          "water|x",
+          "are|s",
+          "for|s",
+          "sale.|s"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "car",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 0
+        }
+      ],
+      "say": "Then there's the stuff around the trip. Car hire. Hotel rooms. Travel insurance. Airport transfers.",
+      "lines": [
+        [
+          "Car|b",
+          "hire.|b"
+        ],
+        [
+          "Hotel|b",
+          "rooms.|b"
+        ],
+        [
+          "Travel|s",
+          "insurance.|s"
+        ],
+        [
+          "Transfers.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "bed",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 2
+        }
+      ],
+      "say": "Ryanair sells all of it, and takes a cut.",
+      "lines": [
+        [
+          "Ryanair|s",
+          "sells|s"
+        ],
+        [
+          "all|i",
+          "of|i",
+          "it,|i"
+        ],
+        [
+          "and|s",
+          "takes|s"
+        ],
+        [
+          "a cut.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "center",
+      "els": [],
+      "say": "Each extra feels small. Ten euros here. Twenty euros there.",
+      "lines": [
+        [
+          "Each|s",
+          "one|s"
+        ],
+        [
+          "feels|s",
+          "small.|b"
+        ],
+        [
+          "Ten|s",
+          "here.|s"
+        ],
+        [
+          "Twenty|i",
+          "there.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "But add them up across two hundred million people, and it becomes a giant pile of money.",
+      "lines": [
+        [
+          "Across|s",
+          "200|s",
+          "million|s"
+        ],
+        [
+          "people,|s",
+          "it|s",
+          "becomes|s"
+        ],
+        [
+          "a|s"
+        ],
+        [
+          "giant|x",
+          "pile.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "cash",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 3
+        }
+      ],
+      "say": "In that year, extras brought in almost five billion euros.",
+      "lines": [
+        [
+          "Extras|s",
+          "brought|s",
+          "in|s"
+        ],
+        [
+          "almost|s"
+        ],
+        [
+          "€5|counter"
+        ],
+        [
+          "billion.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "coins",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 2
+        }
+      ],
+      "say": "That's about twenty four euros for every single passenger.",
+      "lines": [
+        [
+          "That's|s",
+          "about|s"
+        ],
+        [
+          "€24|x"
+        ],
+        [
+          "for|s",
+          "every|s"
+        ],
+        [
+          "passenger.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "scale",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 1
+        }
+      ],
+      "say": "So now do the math again. Fifty one euros of ticket, plus twenty four euros of extras.",
+      "lines": [
+        [
+          "€51|b",
+          "ticket|s"
+        ],
+        [
+          "plus|s"
+        ],
+        [
+          "€24|b",
+          "extras|s"
+        ],
+        [
+          "equals...|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "That's about seventy five euros per passenger. And the cost was about sixty three.",
+      "lines": [
+        [
+          "About|s"
+        ],
+        [
+          "€75|x"
+        ],
+        [
+          "in.|s"
+        ],
+        [
+          "Only|s",
+          "€63|i",
+          "out.|s"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "fishhook",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 6
+        }
+      ],
+      "say": "The ticket gets you in the door. The extras turn a loss into a profit.",
+      "lines": [
+        [
+          "The|s",
+          "ticket|s"
+        ],
+        [
+          "gets|s",
+          "you|s",
+          "in.|s"
+        ],
+        [
+          "The|s",
+          "extras|s"
+        ],
+        [
+          "make the profit.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "cheese",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 1
+        }
+      ],
+      "say": "It's the same trick as cheap printers and expensive ink. Or a free game with paid upgrades.",
+      "lines": [
+        [
+          "Cheap|s",
+          "printer,|b"
+        ],
+        [
+          "pricey|s",
+          "ink.|s"
+        ],
+        [
+          "Free|s",
+          "game,|s"
+        ],
+        [
+          "paid|i",
+          "upgrades.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "chapter": "One plane, no frills",
+      "say": "But extras alone can't do it. Ryanair also fights hard to keep its costs tiny.",
+      "lines": [
+        [
+          "Extras|s",
+          "alone|i"
+        ],
+        [
+          "can't|s",
+          "do|s",
+          "it.|s"
+        ],
+        [
+          "Costs|s",
+          "must|s",
+          "be|s"
+        ],
+        [
+          "tiny.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "plane",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 4
+        }
+      ],
+      "say": "Trick number one. Almost every plane in the fleet is the same type, the Boeing seven three seven.",
+      "lines": [
+        [
+          "Almost|s",
+          "every|s",
+          "plane|s"
+        ],
+        [
+          "is|s",
+          "the|s",
+          "same|b",
+          "type.|b"
+        ],
+        [
+          "The|s"
+        ],
+        [
+          "Boeing|i",
+          "737.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "key",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 4
+        }
+      ],
+      "say": "Why does that matter? Because one type of plane means one type of training.",
+      "lines": [
+        [
+          "One|s",
+          "plane|s",
+          "type|s"
+        ],
+        [
+          "means|s"
+        ],
+        [
+          "one|i",
+          "type|i"
+        ],
+        [
+          "of|s",
+          "training.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "wrench",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 5
+        }
+      ],
+      "say": "Any pilot can fly any plane. Any mechanic can fix any plane. The spare parts all fit.",
+      "lines": [
+        [
+          "Any|s",
+          "pilot,|s"
+        ],
+        [
+          "any|b",
+          "plane.|b"
+        ],
+        [
+          "The|s",
+          "spare|s",
+          "parts|s"
+        ],
+        [
+          "all|i",
+          "fit.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "center",
+      "els": [],
+      "say": "And when you buy hundreds of the same plane, you can push for a better price.",
+      "lines": [
+        [
+          "Buy|s",
+          "hundreds|b"
+        ],
+        [
+          "of|s",
+          "the|s",
+          "same|s",
+          "plane,|s"
+        ],
+        [
+          "and|s",
+          "push|s",
+          "for|s"
+        ],
+        [
+          "a|s",
+          "better price.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "plane2",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 2
+        }
+      ],
+      "say": "The fleet now has about six hundred and fifty planes.",
+      "lines": [
+        [
+          "The|s",
+          "fleet|s",
+          "has|s"
+        ],
+        [
+          "about|s"
+        ],
+        [
+          "650|counter"
+        ],
+        [
+          "planes.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "photo",
+          "img": "sky",
+          "x": 1400,
+          "y": 540,
+          "w": 735,
+          "rot": -4,
+          "atw": 6,
+          "color": "true"
+        }
+      ],
+      "say": "Trick number two. Planes only make money when they're in the air.",
+      "lines": [
+        [
+          "Planes|s",
+          "only|s"
+        ],
+        [
+          "make|s",
+          "money|s"
+        ],
+        [
+          "in|i"
+        ],
+        [
+          "the|s",
+          "air.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "photo",
+          "img": "terminal",
+          "x": 1400,
+          "y": 540,
+          "w": 735,
+          "rot": 4,
+          "atw": 4,
+          "color": "true"
+        }
+      ],
+      "say": "A plane sitting at the gate is like a shop with the door locked.",
+      "lines": [
+        [
+          "A|s",
+          "plane|s",
+          "at|s"
+        ],
+        [
+          "the|s",
+          "gate|s"
+        ],
+        [
+          "is|s",
+          "a|s",
+          "shop|s"
+        ],
+        [
+          "with|s",
+          "the|s",
+          "door locked.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "So Ryanair has aimed to land, unload, clean, reload, and take off again in about twenty five minutes.",
+      "lines": [
+        [
+          "Land.|s",
+          "Unload.|s"
+        ],
+        [
+          "Reload.|s",
+          "Take|s",
+          "off.|s"
+        ],
+        [
+          "In|s",
+          "about|s"
+        ],
+        [
+          "25|x",
+          "minutes.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "stopwatch",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 6
+        }
+      ],
+      "say": "Faster turns mean more flights per plane per day, from the same expensive plane.",
+      "lines": [
+        [
+          "Faster|s",
+          "turns|s"
+        ],
+        [
+          "mean|s"
+        ],
+        [
+          "more|b",
+          "flights|b"
+        ],
+        [
+          "per|s",
+          "plane.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "photo",
+          "img": "runway",
+          "x": 520,
+          "y": 540,
+          "w": 735,
+          "rot": 4,
+          "atw": 2,
+          "color": "true"
+        }
+      ],
+      "say": "Trick number three. It often flies to smaller or cheaper airports, and pushes hard for lower airport fees.",
+      "lines": [
+        [
+          "It|s",
+          "picks|s"
+        ],
+        [
+          "cheaper|b",
+          "airports,|b"
+        ],
+        [
+          "and|s",
+          "pushes|s",
+          "for|s"
+        ],
+        [
+          "lower|i",
+          "fees.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "coffee",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 1
+        }
+      ],
+      "say": "Airports want passengers who will shop and eat there. So many will give a good deal to get them.",
+      "lines": [
+        [
+          "Airports|s",
+          "want|s"
+        ],
+        [
+          "shoppers.|b"
+        ],
+        [
+          "So|s",
+          "many|s",
+          "give|s"
+        ],
+        [
+          "a|s",
+          "good|x",
+          "deal.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "Trick number four. No free meals, no fancy seats, and no extra comfort unless you pay. Every frill is gone.",
+      "lines": [
+        [
+          "No|s",
+          "free|s",
+          "meals.|s"
+        ],
+        [
+          "No|s",
+          "fancy|s",
+          "seats.|s"
+        ],
+        [
+          "Every|s"
+        ],
+        [
+          "frill is gone.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "fuel",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 5
+        }
+      ],
+      "say": "Here's a tiny example. Fewer extras on board means less weight, and less weight means less fuel.",
+      "lines": [
+        [
+          "Less|s",
+          "on|s",
+          "board|s"
+        ],
+        [
+          "means|s"
+        ],
+        [
+          "less|i",
+          "weight,|i"
+        ],
+        [
+          "and|s",
+          "less|x",
+          "fuel.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "fuel",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 2
+        }
+      ],
+      "say": "And fuel is the biggest cost of all. More than five billion euros a year.",
+      "lines": [
+        [
+          "Fuel|s",
+          "is|s",
+          "the|s"
+        ],
+        [
+          "biggest|b",
+          "cost.|b"
+        ],
+        [
+          "Over|s"
+        ],
+        [
+          "€5 billion.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "fuel",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 6,
+          "atw": 1
+        }
+      ],
+      "say": "That's about twenty six euros of fuel for every passenger. Even more than they pay in extras.",
+      "lines": [
+        [
+          "About|s"
+        ],
+        [
+          "€26|x"
+        ],
+        [
+          "of|s",
+          "fuel|s"
+        ],
+        [
+          "per|i",
+          "passenger.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "center",
+      "els": [],
+      "say": "So now you know how they cut costs. But there's one more trick, and it's the clever one.",
+      "lines": [
+        [
+          "They|s",
+          "cut|s",
+          "costs.|s"
+        ],
+        [
+          "But|s",
+          "one|s",
+          "more|s",
+          "trick|s"
+        ],
+        [
+          "is|s",
+          "the|s"
+        ],
+        [
+          "clever|x",
+          "one.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "seat",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 6
+        }
+      ],
+      "chapter": "The full plane",
+      "say": "Most airlines try to get the highest price for every seat.",
+      "lines": [
+        [
+          "Most|s",
+          "airlines|s"
+        ],
+        [
+          "want|s",
+          "the|s"
+        ],
+        [
+          "highest|i",
+          "price|i"
+        ],
+        [
+          "for|s",
+          "every|s",
+          "seat.|b"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "Ryanair flips that around. It calls the plan load active, yield passive.",
+      "lines": [
+        [
+          "Ryanair|s",
+          "flips|s",
+          "it.|s"
+        ],
+        [
+          "The|s",
+          "plan:|s"
+        ],
+        [
+          "load|b",
+          "active,|b"
+        ],
+        [
+          "yield|i",
+          "passive.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "plane",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 4
+        }
+      ],
+      "say": "In plain English, fill the plane first. Worry about the price second.",
+      "lines": [
+        [
+          "In|s",
+          "plain|s",
+          "English:|s"
+        ],
+        [
+          "fill|b",
+          "the|b",
+          "plane|b"
+        ],
+        [
+          "first.|s"
+        ],
+        [
+          "Price|i",
+          "second.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "euro",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 4
+        }
+      ],
+      "say": "If a flight is half empty, the price drops. And drops. Until people book.",
+      "lines": [
+        [
+          "Half|s",
+          "empty?|s"
+        ],
+        [
+          "The|s",
+          "price|s",
+          "drops.|b"
+        ],
+        [
+          "Until|s"
+        ],
+        [
+          "people|x",
+          "book.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "seat",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -6,
+          "atw": 6
+        }
+      ],
+      "say": "Why would you ever sell a seat that cheap? Because an empty seat earns zero.",
+      "lines": [
+        [
+          "Why|s",
+          "sell|s"
+        ],
+        [
+          "that|s",
+          "cheap?|s"
+        ],
+        [
+          "An|s",
+          "empty|s",
+          "seat|s"
+        ],
+        [
+          "earns|s",
+          "zero.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "center",
+      "els": [],
+      "say": "But a full seat brings a person. And a person buys extras.",
+      "lines": [
+        [
+          "A|s",
+          "full|s",
+          "seat|s"
+        ],
+        [
+          "brings|s",
+          "a|s",
+          "person.|b"
+        ],
+        [
+          "And|s",
+          "a|s",
+          "person|s"
+        ],
+        [
+          "buys|x",
+          "extras.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "suitcase",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 6
+        }
+      ],
+      "say": "Even a tiny ticket can still lead to a bag, a seat, a coffee, and a rental car.",
+      "lines": [
+        [
+          "A|s",
+          "tiny|s",
+          "ticket|s"
+        ],
+        [
+          "can|s",
+          "still|s",
+          "mean|s"
+        ],
+        [
+          "a|s",
+          "bag,|s",
+          "a|s",
+          "seat,|s"
+        ],
+        [
+          "a|i",
+          "coffee,|i",
+          "a|i",
+          "car.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "plane2",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 2
+        }
+      ],
+      "say": "And it works. Ryanair's planes were about ninety four percent full.",
+      "lines": [
+        [
+          "Planes|s",
+          "were|s"
+        ],
+        [
+          "about|s"
+        ],
+        [
+          "94%|counter"
+        ],
+        [
+          "full.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "seat",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 6
+        }
+      ],
+      "say": "On a typical flight, that means only a handful of empty seats.",
+      "lines": [
+        [
+          "On|s",
+          "a|s",
+          "typical|s",
+          "flight,|s"
+        ],
+        [
+          "only|s"
+        ],
+        [
+          "a|b",
+          "handful|b"
+        ],
+        [
+          "of|s",
+          "empty|s",
+          "seats.|s"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "But wait. If tickets are so cheap, why do some flights cost so much?",
+      "lines": [
+        [
+          "Wait.|s"
+        ],
+        [
+          "If|s",
+          "tickets|s",
+          "are|s",
+          "cheap,|s"
+        ],
+        [
+          "why|s",
+          "are|s",
+          "some|s"
+        ],
+        [
+          "so expensive?|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "Because the price moves. Book early on a quiet day, and it's cheap.",
+      "lines": [
+        [
+          "The|s",
+          "price|s",
+          "moves.|b"
+        ],
+        [
+          "Book|s",
+          "early,|s"
+        ],
+        [
+          "on|s",
+          "a|s",
+          "quiet|s",
+          "day,|s"
+        ],
+        [
+          "and|s",
+          "it's|s",
+          "cheap.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "umbrella",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 4
+        }
+      ],
+      "say": "Book late for a holiday weekend, when the plane is filling up, and the price climbs fast.",
+      "lines": [
+        [
+          "Book|s",
+          "late|s"
+        ],
+        [
+          "for|s",
+          "a|s"
+        ],
+        [
+          "holiday,|x"
+        ],
+        [
+          "and|s",
+          "it|s",
+          "climbs.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "cash",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 6
+        }
+      ],
+      "say": "The cheap seats bring in the crowd. The last seats bring in the cash.",
+      "lines": [
+        [
+          "Cheap|s",
+          "seats|s",
+          "bring|s"
+        ],
+        [
+          "the|b",
+          "crowd.|b"
+        ],
+        [
+          "The|s",
+          "last|s",
+          "seats|s"
+        ],
+        [
+          "bring|s",
+          "the cash.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "chapter": "The real profit",
+      "say": "So let's put the whole machine together, one passenger at a time.",
+      "lines": [
+        [
+          "Let's|s",
+          "put|s"
+        ],
+        [
+          "the|s",
+          "whole|s"
+        ],
+        [
+          "machine|i"
+        ],
+        [
+          "together.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "seat",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 2
+        }
+      ],
+      "say": "The ticket brings in about fifty one euros.",
+      "lines": [
+        [
+          "The|s",
+          "ticket:|s"
+        ],
+        [
+          "about|s"
+        ],
+        [
+          "€51|counter"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "suitcase",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 2
+        }
+      ],
+      "say": "The extras add about twenty four.",
+      "lines": [
+        [
+          "The|s",
+          "extras|s"
+        ],
+        [
+          "add|s",
+          "about|s"
+        ],
+        [
+          "€24.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "fuel",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 0
+        }
+      ],
+      "say": "Fuel, staff, airports, planes, and repairs take about sixty three.",
+      "lines": [
+        [
+          "Fuel,|s",
+          "staff,|s"
+        ],
+        [
+          "airports,|s",
+          "planes:|s"
+        ],
+        [
+          "about|s"
+        ],
+        [
+          "€63.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "center",
+      "els": [],
+      "say": "After everything, including tax, about eleven euros is left over for each passenger.",
+      "lines": [
+        [
+          "After|s",
+          "everything,|s"
+        ],
+        [
+          "about|s"
+        ],
+        [
+          "€11|x"
+        ],
+        [
+          "is|s",
+          "left|i",
+          "over.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "coins",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 1
+        }
+      ],
+      "say": "Eleven euros might not sound like much. But multiply it by two hundred and eight million passengers.",
+      "lines": [
+        [
+          "Times|s"
+        ],
+        [
+          "208|b",
+          "million|b"
+        ],
+        [
+          "passengers|s"
+        ],
+        [
+          "equals...|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "goldbars",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 1
+        }
+      ],
+      "say": "That's more than two billion euros of profit in a single year.",
+      "lines": [
+        [
+          "More|s",
+          "than|s"
+        ],
+        [
+          "€2|counter"
+        ],
+        [
+          "billion|s"
+        ],
+        [
+          "in|i",
+          "profit.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "scale",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 4
+        }
+      ],
+      "say": "Now here's the key. Without the extras, that eleven euro profit would be a big loss.",
+      "lines": [
+        [
+          "Without|s",
+          "extras,|s"
+        ],
+        [
+          "that|s",
+          "profit|s"
+        ],
+        [
+          "becomes|s"
+        ],
+        [
+          "a|s",
+          "big|x",
+          "loss.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "So the extras aren't a bonus. They are the business.",
+      "lines": [
+        [
+          "The|s",
+          "extras|s"
+        ],
+        [
+          "aren't|s",
+          "a|s",
+          "bonus.|s"
+        ],
+        [
+          "They|s",
+          "are|s"
+        ],
+        [
+          "the business.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "wrench",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 2
+        }
+      ],
+      "say": "But the low costs matter just as much. Higher costs, and those extras would not be enough.",
+      "lines": [
+        [
+          "Low|s",
+          "costs|s"
+        ],
+        [
+          "matter|s",
+          "just|b",
+          "as|b",
+          "much.|b"
+        ],
+        [
+          "Without|s",
+          "them,|s"
+        ],
+        [
+          "extras|s",
+          "aren't|i",
+          "enough.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "moneybag",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 2
+        }
+      ],
+      "say": "It's two simple ideas working together. Spend less than anyone. Then sell more after the sale.",
+      "lines": [
+        [
+          "Spend|b",
+          "less.|b"
+        ],
+        [
+          "Then|s"
+        ],
+        [
+          "sell|s",
+          "more|s"
+        ],
+        [
+          "after|x",
+          "the|x",
+          "sale.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "plane",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 5
+        }
+      ],
+      "say": "That's why Ryanair can sell some seats for the price of a pizza, and still make billions.",
+      "lines": [
+        [
+          "Seats|s",
+          "for|s",
+          "the|s"
+        ],
+        [
+          "price|s",
+          "of|s",
+          "a|s",
+          "pizza,|s"
+        ],
+        [
+          "and|s",
+          "still|s"
+        ],
+        [
+          "make|x",
+          "billions.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "And there's one more hidden bonus. You pay for your flight weeks before you take it.",
+      "lines": [
+        [
+          "One|s",
+          "more|s",
+          "bonus.|s"
+        ],
+        [
+          "You|s",
+          "pay|s"
+        ],
+        [
+          "weeks|i"
+        ],
+        [
+          "before you fly.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "wallet",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 2
+        }
+      ],
+      "say": "So the airline gets to hold your money before it spends a cent flying you.",
+      "lines": [
+        [
+          "The|s",
+          "airline|s"
+        ],
+        [
+          "holds|b",
+          "your|b",
+          "money|b"
+        ],
+        [
+          "before|s",
+          "it|s"
+        ],
+        [
+          "flies|i",
+          "you.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "chapter": "Recap",
+      "say": "Let's recap the whole trick.",
+      "lines": [
+        [
+          "Let's|s",
+          "recap|s"
+        ],
+        [
+          "the|s"
+        ],
+        [
+          "whole|x",
+          "trick.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "fishhook",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 5
+        }
+      ],
+      "say": "One. The cheap ticket is the hook. On average, it doesn't cover the cost of flying you.",
+      "lines": [
+        [
+          "One.|b"
+        ],
+        [
+          "The|s",
+          "cheap|s",
+          "ticket|s"
+        ],
+        [
+          "is|s"
+        ],
+        [
+          "the|x",
+          "hook.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "suitcase",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 4
+        }
+      ],
+      "say": "Two. The extras, like bags, seats, snacks, and car hire, add about twenty four euros a passenger.",
+      "lines": [
+        [
+          "Two.|b"
+        ],
+        [
+          "Extras|s",
+          "add|s",
+          "about|s"
+        ],
+        [
+          "€24|r"
+        ],
+        [
+          "a|i",
+          "passenger.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "stopwatch",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 3
+        }
+      ],
+      "say": "Three. One type of plane, quick turnarounds, and cheap airports keep costs very low.",
+      "lines": [
+        [
+          "Three.|b"
+        ],
+        [
+          "One|s",
+          "plane|s",
+          "type.|s"
+        ],
+        [
+          "Quick|s",
+          "turns.|s"
+        ],
+        [
+          "Cheap|i",
+          "airports.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "Four. Full planes matter more than high prices, because every person on board can buy extras.",
+      "lines": [
+        [
+          "Four.|b"
+        ],
+        [
+          "Full|s",
+          "planes|s"
+        ],
+        [
+          "beat|s"
+        ],
+        [
+          "high|x",
+          "prices.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "goldbars",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 4
+        }
+      ],
+      "say": "Put it together, and a loss on every ticket becomes billions in profit.",
+      "lines": [
+        [
+          "A|s",
+          "loss|s",
+          "on|s"
+        ],
+        [
+          "every|s",
+          "ticket|s"
+        ],
+        [
+          "becomes|s"
+        ],
+        [
+          "billions.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "chapter": "The money lesson",
+      "say": "So what does this mean for your wallet?",
+      "lines": [
+        [
+          "What|s",
+          "does|s",
+          "this|s"
+        ],
+        [
+          "mean|s",
+          "for|s"
+        ],
+        [
+          "your|s"
+        ],
+        [
+          "wallet?|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "magnifier",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 1
+        }
+      ],
+      "say": "Here's the lesson. The price you see is often not the price you pay.",
+      "lines": [
+        [
+          "The|s",
+          "price|s",
+          "you|b",
+          "see|b"
+        ],
+        [
+          "is|s",
+          "often|s"
+        ],
+        [
+          "not|s",
+          "the|s",
+          "price|s"
+        ],
+        [
+          "you pay.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "key",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 4
+        }
+      ],
+      "say": "Before you book any cheap deal, flights, hotels, concerts, or phone plans, ask one question.",
+      "lines": [
+        [
+          "Before|s",
+          "any|s"
+        ],
+        [
+          "cheap|i",
+          "deal,|i"
+        ],
+        [
+          "ask|s"
+        ],
+        [
+          "one|x",
+          "question.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "What will the total be, with everything I actually need?",
+      "lines": [
+        [
+          "What's|s",
+          "the|s"
+        ],
+        [
+          "total,|b"
+        ],
+        [
+          "with|s",
+          "everything|s"
+        ],
+        [
+          "I|s",
+          "actually|i",
+          "need?|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "chips",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 7
+        }
+      ],
+      "say": "Add the bag. Add the seat. Add the snack you'll buy because you skipped breakfast.",
+      "lines": [
+        [
+          "Add|s",
+          "the|s",
+          "bag.|b"
+        ],
+        [
+          "Add|s",
+          "the|s",
+          "seat.|b"
+        ],
+        [
+          "Add|s",
+          "the|s"
+        ],
+        [
+          "snack.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "scale",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 5
+        }
+      ],
+      "say": "Sometimes the cheap ticket is still the best deal. Sometimes the normal airline is cheaper once you add it all up.",
+      "lines": [
+        [
+          "Sometimes|s",
+          "cheap|s"
+        ],
+        [
+          "is|i",
+          "the|s",
+          "best|s",
+          "deal.|s"
+        ],
+        [
+          "Sometimes|s"
+        ],
+        [
+          "it|x",
+          "isn't.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "backpack",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 3
+        }
+      ],
+      "say": "And here's how to win the game. Travel light, with just the small free bag.",
+      "lines": [
+        [
+          "How|s",
+          "to|s",
+          "win:|s"
+        ],
+        [
+          "travel|s",
+          "light,|b"
+        ],
+        [
+          "with|s",
+          "the|s"
+        ],
+        [
+          "free|i",
+          "small|i",
+          "bag.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "Pack your own snacks. Bring an empty bottle and fill it after security.",
+      "lines": [
+        [
+          "Pack|s",
+          "your|s"
+        ],
+        [
+          "own|b",
+          "snacks.|b"
+        ],
+        [
+          "Bring|s",
+          "an|s"
+        ],
+        [
+          "empty bottle.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "seat",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": 4,
+          "atw": 6
+        }
+      ],
+      "say": "Skip the seat you don't need. On a short flight, any seat gets you there.",
+      "lines": [
+        [
+          "Skip|s",
+          "the|s",
+          "seat|s"
+        ],
+        [
+          "you|s",
+          "don't|s",
+          "need.|s"
+        ],
+        [
+          "Any|s",
+          "seat|s"
+        ],
+        [
+          "gets|x",
+          "you|x",
+          "there.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "left",
+      "els": [
+        {
+          "type": "img",
+          "img": "piggy",
+          "x": 1400,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 7
+        }
+      ],
+      "say": "Do that on four trips a year, and you could keep a hundred euros or more in your pocket.",
+      "lines": [
+        [
+          "Four|s",
+          "trips|s"
+        ],
+        [
+          "a|s",
+          "year,|s"
+        ],
+        [
+          "and|s",
+          "you|s",
+          "could|s"
+        ],
+        [
+          "keep|s",
+          "€100|b",
+          "or|b",
+          "more.|b"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [],
+      "say": "That's the whole game. The airline profits from the extras. You profit by skipping them.",
+      "lines": [
+        [
+          "They|s",
+          "profit|s"
+        ],
+        [
+          "from|s",
+          "extras.|s"
+        ],
+        [
+          "You|i",
+          "profit|s"
+        ],
+        [
+          "by|s",
+          "skipping|x",
+          "them.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "right",
+      "els": [
+        {
+          "type": "img",
+          "img": "plant",
+          "x": 520,
+          "y": 540,
+          "w": 700,
+          "rot": -4,
+          "atw": 6
+        }
+      ],
+      "say": "And remember the bigger idea. When something looks too cheap, ask where the real money is made.",
+      "lines": [
+        [
+          "When|s",
+          "it|s",
+          "looks|s"
+        ],
+        [
+          "too|b",
+          "cheap,|b"
+        ],
+        [
+          "ask|s",
+          "where|s"
+        ],
+        [
+          "the|i",
+          "money|i",
+          "is|i",
+          "made.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "Because the smartest businesses don't make money on the thing you came for. They make it on everything you add.",
+      "lines": [
+        [
+          "They|s",
+          "make|s",
+          "money|s"
+        ],
+        [
+          "on|s",
+          "everything|s"
+        ],
+        [
+          "you|s"
+        ],
+        [
+          "add.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "center",
+      "els": [
+        {
+          "type": "follow",
+          "x": 960,
+          "y": 900,
+          "lag": 0.4,
+          "atw": 0
+        }
+      ],
+      "say": "Subscribe for a new money story every day.",
+      "lines": [
+        [
+          "Subscribe|s",
+          "for|s",
+          "a|s",
+          "new|s"
+        ],
+        [
+          "money|i",
+          "story|i"
+        ],
+        [
+          "every|x",
+          "day.|x"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    "Ryanair Holdings plc, FY26 Results (18 May 2026), year ended 31 March 2026: 208.4m passengers; 94% load factor; revenue €15.54bn; scheduled revenue €10.56bn with average fare about €51; ancillary revenue €4.99bn (€24 per passenger); operating costs before exceptional items €13.09bn; fuel and oil €5.42bn; staff costs €1.86bn; airport and handling charges €1.76bn; profit after tax (pre-exceptional) €2.26bn; fleet of 647 aircraft; about 3,800 daily flights from 95 bases to over 220 airports in 36 countries; \"load-active/yield-passive\" strategy",
+    "Ryanair Holdings plc FY26 Results, notes: ancillary revenue includes priority boarding, reserved seats, car hire, travel insurance, airport transfers, room reservations, excess baggage charges, inflight sales and internet-related services",
+    "Ryanair Annual Report 2014: average scheduled turnaround time of about 25 minutes; single aircraft type (Boeing 737) used to control costs",
+    "Per-passenger figures (cost about €63, total revenue about €75, profit about €11, fuel about €26) are our own division of the FY26 totals by 208.4m passengers"
+  ],
+  "id": "2026-12-23-long-ryanair-cheap-flights",
+  "format": "long",
+  "publish_date": "2026-12-23",
+  "label": "Ep. 019",
+  "thumbnail": {
+    "bg": "black",
+    "pos": "left",
+    "lines": [
+      [
+        "The|s",
+        "ticket|s"
+      ],
+      [
+        "loses|i"
+      ],
+      [
+        "money|r"
+      ]
+    ],
+    "els": [
+      {
+        "type": "img",
+        "img": "plane",
+        "x": 1400,
+        "y": 540,
+        "w": 804,
+        "rot": -4
+      },
+      {
+        "type": "circle",
+        "x": 1400,
+        "y": 540,
+        "w": 1006,
+        "h": 724
+      }
+    ]
+  },
+  "_chapters": [
+    {
+      "t": 0.0,
+      "title": "Intro"
+    },
+    {
+      "t": 34.432,
+      "title": "The tiny ticket"
+    },
+    {
+      "t": 88.445,
+      "title": "The extras machine"
+    },
+    {
+      "t": 147.887,
+      "title": "One plane, no frills"
+    },
+    {
+      "t": 223.435,
+      "title": "The full plane"
+    },
+    {
+      "t": 269.171,
+      "title": "The real profit"
+    },
+    {
+      "t": 321.967,
+      "title": "Recap"
+    },
+    {
+      "t": 345.915,
+      "title": "The money lesson"
+    }
+  ],
+  "published": {
+    "video_id": "sqVxiXvEep0",
+    "url": "https://youtu.be/sqVxiXvEep0",
+    "privacy": "public",
+    "at": "2026-12-23T22:01:43+00:00"
+  }
+}
