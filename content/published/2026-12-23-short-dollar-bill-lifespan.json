@@ -1,0 +1,379 @@
+{
+  "youtube": {
+    "title": "Why a $100 Bill Lives 3x Longer Than a $1 💵",
+    "tags": [
+      "dollar bill lifespan",
+      "how long does a dollar bill last",
+      "100 dollar bill",
+      "1 dollar bill",
+      "us paper money",
+      "federal reserve",
+      "cash facts",
+      "money facts",
+      "how money works",
+      "currency",
+      "economics explained",
+      "money explained",
+      "business explained",
+      "shorts"
+    ],
+    "description": "A US $100 bill lasts about 24 years, but a $1 bill lasts only about 7, according to the Federal Reserve.\n\nThe reason is how we use them. Small bills change hands all day in shops, tips and vending machines, so they wear out fast and get shredded. Big bills mostly sit still in safes and drawers. That's also why there are now more $100 bills in circulation than $1 bills.\n\n#shorts #money #cash #economics #moneyfacts"
+  },
+  "images": {
+    "hundred": {
+      "prompt": "crisp US hundred dollar bill lying flat, product photo",
+      "seed": 4
+    },
+    "one": {
+      "prompt": "single crumpled green US one dollar bill, product photo",
+      "seed": 31
+    },
+    "cash": {
+      "prompt": "thick stack of US hundred dollar bills with paper band, product photo",
+      "seed": 12
+    },
+    "jar": {
+      "prompt": "glass tip jar with a few crumpled green bills inside, product photo",
+      "seed": 9
+    },
+    "safe": {
+      "prompt": "small black steel safe with the door slightly open, product photo",
+      "seed": 22
+    },
+    "hourglass": {
+      "prompt": "wooden hourglass with sand, product photo",
+      "seed": 18
+    }
+  },
+  "scenes": [
+    {
+      "bg": "paper",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "hundred",
+          "x": 540,
+          "y": 1350,
+          "w": 560,
+          "rot": -4,
+          "atw": "start"
+        }
+      ],
+      "say": "A hundred dollar bill lives more than three times longer than a one dollar bill.",
+      "lines": [
+        [
+          "A|s",
+          "$100|b",
+          "bill|b"
+        ],
+        [
+          "lives|s"
+        ],
+        [
+          "3x|x",
+          "longer|x"
+        ],
+        [
+          "than|s",
+          "a|s",
+          "$1|i",
+          "bill.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "Same paper. Same ink. So why does the little one die so fast?",
+      "lines": [
+        [
+          "Same|s",
+          "paper.|s"
+        ],
+        [
+          "Same|s",
+          "ink.|s"
+        ],
+        [
+          "So|s",
+          "why|s",
+          "does|s"
+        ],
+        [
+          "the $1 die fast?|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "one",
+          "x": 540,
+          "y": 1380,
+          "w": 480,
+          "rot": -4,
+          "atw": 0
+        }
+      ],
+      "say": "The Federal Reserve says a one dollar bill lasts about seven years.",
+      "lines": [
+        [
+          "A|s",
+          "$1|s",
+          "bill|s"
+        ],
+        [
+          "lasts|s",
+          "about|s"
+        ],
+        [
+          "7|counter"
+        ],
+        [
+          "years.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "hourglass",
+          "x": 540,
+          "y": 1380,
+          "w": 380,
+          "rot": -4,
+          "atw": 4
+        }
+      ],
+      "say": "A hundred lasts about twenty four years.",
+      "lines": [
+        [
+          "A|s",
+          "$100|s"
+        ],
+        [
+          "lasts|s",
+          "about|s"
+        ],
+        [
+          "24|x",
+          "years.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "jar",
+          "x": 540,
+          "y": 1400,
+          "w": 440,
+          "rot": -4,
+          "atw": 3
+        }
+      ],
+      "say": "Here's why. Small bills work all day. Coffee, tips, vending machines.",
+      "lines": [
+        [
+          "Small|s",
+          "bills|s"
+        ],
+        [
+          "work|b",
+          "all|b",
+          "day.|b"
+        ],
+        [
+          "Coffee,|s",
+          "tips,|s"
+        ],
+        [
+          "vending|i",
+          "machines.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "one",
+          "x": 540,
+          "y": 1400,
+          "w": 420,
+          "rot": 8,
+          "atw": 1
+        }
+      ],
+      "say": "Every fold and every pocket wears them out, until the bank shreds them.",
+      "lines": [
+        [
+          "Every|s",
+          "fold|b",
+          "wears|s"
+        ],
+        [
+          "them|s",
+          "out,|s"
+        ],
+        [
+          "until|s",
+          "the|s",
+          "bank|s"
+        ],
+        [
+          "shreds them.|r"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "safe",
+          "x": 540,
+          "y": 1400,
+          "w": 440,
+          "rot": 4,
+          "atw": 4
+        }
+      ],
+      "say": "But big bills mostly sit still, in safes and drawers.",
+      "lines": [
+        [
+          "Big|s",
+          "bills|s",
+          "mostly|s"
+        ],
+        [
+          "sit|x",
+          "still,|x"
+        ],
+        [
+          "in|s",
+          "safes|i"
+        ],
+        [
+          "and|s",
+          "drawers.|s"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "cash",
+          "x": 540,
+          "y": 1420,
+          "w": 520,
+          "rot": 4,
+          "atw": 2
+        }
+      ],
+      "say": "That's why there are now more hundreds out there than ones. About twenty billion of them.",
+      "lines": [
+        [
+          "There|s",
+          "are|s",
+          "now|s"
+        ],
+        [
+          "more|b",
+          "$100s|b"
+        ],
+        [
+          "than|s",
+          "$1s.|s"
+        ],
+        [
+          "About|s",
+          "20 billion.|c"
+        ]
+      ]
+    },
+    {
+      "bg": "red",
+      "pos": "center",
+      "els": [],
+      "say": "Money that moves wears out. Money that rests lasts.",
+      "lines": [
+        [
+          "Money|s",
+          "that|s",
+          "moves|s"
+        ],
+        [
+          "wears|i",
+          "out.|i"
+        ],
+        [
+          "Money|s",
+          "that|s",
+          "rests|s"
+        ],
+        [
+          "lasts.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "center",
+      "els": [
+        {
+          "type": "follow",
+          "x": 540,
+          "y": 1350,
+          "lag": 0.4,
+          "atw": 0
+        }
+      ],
+      "say": "Follow for more money secrets.",
+      "lines": [
+        [
+          "Follow|s",
+          "for|s",
+          "more|s"
+        ],
+        [
+          "money|i"
+        ],
+        [
+          "secrets.|x"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    "Federal Reserve Board FAQ, \"How long is the lifespan of U.S. paper money?\" (estimates as of May 2025): $1 about 7.2 years, $5 about 5.8 years, $20 about 11.1 years, $100 about 24.0 years",
+    "Federal Reserve Board, \"Currency in Circulation: Volume\" (as of December 31, 2025): 15.2 billion $1 notes and 19.9 billion $100 notes"
+  ],
+  "id": "2026-12-23-short-dollar-bill-lifespan",
+  "format": "short",
+  "publish_date": "2026-12-23",
+  "label": "Ep. 020",
+  "published": {
+    "video_id": "F81riZ9-l24",
+    "url": "https://youtu.be/F81riZ9-l24",
+    "privacy": "public",
+    "at": "2026-12-23T15:59:05+00:00"
+  }
+}

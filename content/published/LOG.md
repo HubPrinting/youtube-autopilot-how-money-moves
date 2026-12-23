@@ -19,3 +19,4 @@
 - 2026-12-21T21:57 · long · [Disney's Real Money Machine Isn't Movies](https://youtu.be/ATNnadMZWPo) · public
 - 2026-12-22T15:57 · short · [Why Supermarkets Put Milk at the Back](https://youtu.be/azR2SfNTTJM) · public
 - 2026-12-22T21:51 · long · [Why Gas Stations Barely Make Money on Gas](https://youtu.be/PWrE0yw-fgc) · public
+- 2026-12-23T15:59 · short · [Why a $100 Bill Lives 3x Longer Than a $1 💵](https://youtu.be/F81riZ9-l24) · public
