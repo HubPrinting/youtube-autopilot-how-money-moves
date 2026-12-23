@@ -1,0 +1,555 @@
+id: 2026-12-27-long-self-storage
+format: long
+publish_date: 2026-12-27
+label: Ep. 027
+title: How Storage Units Make Billions From Empty Rooms
+tags: self storage, how self storage makes money, storage units, public storage, self storage business model, storage unit business, storage unit cost, why are storage units so expensive, storage rent increase, teaser pricing, status quo bias, hidden business models, real estate business, business explained, how companies make money, money explained, everyday economics, money lesson, save money
+description:
+  How do storage units make so much money? A storage unit is an empty room with a metal door, yet Public Storage, the largest owner in the United States, kept about 78 cents of every dollar its established locations collected in 2025, before head office costs, depreciation and interest.
+
+  You'll learn how two friends started with $25,000 each, why the first month can cost just $1, why people who move out were paying far more than people who move in, how the lock and the insurance add to the profit, and a simple test to run before you ever rent a unit.
+
+  #selfstorage #business #money #businessexplained #realestate
+source: Public Storage Form 10-K for 2025 (filed February 2026): 3,171 facilities in 40 states, 229 million net rentable square feet; about 9% of US self-storage space, four largest owners about 22%, regional and local operators 78%; about 5,770 employees; 362 more facilities managed for others; total revenues $4.82 billion; net income allocable to shareholders $1.78 billion
+source: Public Storage Form 10-K for 2025, same-store results (2,565 facilities): revenues $3.76 billion; property taxes $378 million; on-site property manager payroll $129 million; marketing $83 million; utilities $50 million; direct margin 78.2% before indirect costs, depreciation and amortization; average occupancy 92.0%; late charges and administrative fees $128.6 million
+source: Public Storage Form 10-K for 2025, pricing: "$1.00 rent for the first month" promotions; rates for long-term tenants (at least five months) typically increased every six to twelve months; average annual contract rent $12.80 per square foot for tenants moving in and $20.30 for tenants moving out; more than half of tenants have stayed longer than a year; nearly three quarters of rental agreements completed online or by phone
+source: Public Storage Form 10-K for 2025, insurance: tenant reinsurance premiums $250.7 million, cost of operations $58.3 million, about 1.5 million certificates; coverage limit $5,000 per unit
+source: Extra Space Storage Form 10-K for 2024: average length of stay for tenants who had vacated was about 17.5 months; existing tenants generally receive rate increases at least annually
+source: Public Storage company history, "Two Friends and an Idea": first location in El Cajon, California, 1972; $25,000 from each founder; full facility with a waiting list in Houston; bright orange doors
+source: SpareFoot self-storage industry statistics (2026): more than 2.1 billion square feet of rentable storage space and about 11% of US households renting (industry estimates). "More than three Manhattans" is our own calculation from Manhattan's land area of about 22.7 square miles (US Census Bureau)
+source: US Census Bureau, Characteristics of New Housing: median new single-family home about 1,525 square feet in 1973 and 2,146 in 2024; average household size about 3 people in the early 1970s and about 2.5 in 2023
+source: Samuelson and Zeckhauser, "Status Quo Bias in Decision Making", Journal of Risk and Uncertainty (1988)
+source: The monthly prices for a 10-by-10-foot unit ($107 and $169) and the total for 17.5 months are our own calculations from the figures above
+image padlock: shiny brass padlock, closed, product photo | seed=9
+image key: vintage brass key, macro product photo | seed=5
+image door: closed orange metal roll-up garage door, product photo | seed=16
+image units: long row of orange metal roll-up garage doors on a low building, no signs, photograph | seed=28 | photo | wide
+image hallway: long empty indoor corridor with orange metal roll-up doors on both sides, no signs, photograph | seed=43 | photo | wide
+image emptyroom: empty concrete room with bare grey walls, photograph | seed=31 | photo | wide
+image highway: empty desert highway in California, vintage 1970s photograph | seed=22 | photo | wide
+image city: aerial view of dense city skyscrapers, photograph | seed=39 | photo | wide
+image sofa: grey fabric sofa, product photo | seed=15
+image boxes: stack of plain brown cardboard boxes, no text, product photo | seed=24
+image lamp: old brass table lamp with a green shade, product photo | seed=12
+image chair: old wooden rocking chair, product photo | seed=19
+image house: small white two-storey house with red roof, product photo | seed=9
+image bighouse: large modern suburban house, product photo | seed=34
+image truck: plain white moving truck with no text, product photo | seed=14
+image coin: single shiny gold coin, macro product photo | seed=17
+image coins: small pile of shiny gold coins, product photo | seed=21
+image cash: thick stack of green dollar bills with paper band, product photo | seed=4
+image piggy: pink ceramic piggy bank, product photo | seed=8
+image moneybag: brown canvas money bag tied with rope, product photo | seed=28
+image umbrella: open red umbrella, product photo | seed=30
+image broom: wooden broom with straw bristles, product photo | seed=7
+image bulb: glowing glass light bulb, product photo | seed=13
+image bed: neatly made bed with white pillows, product photo | seed=26
+image shower: shiny chrome shower head, product photo | seed=11
+image hourglass: wooden hourglass with sand, product photo | seed=18
+image fishhook: shiny steel fishing hook, macro product photo | seed=42
+image scale: old brass balance scale, product photo | seed=36
+image magnifier: brass magnifying glass, product photo | seed=7
+image wallet: brown leather wallet, closed, product photo | seed=26
+image stairs: wooden staircase, product photo | seed=23
+image dustybike: old rusty bicycle, product photo | seed=37
+thumbnail: black left | Empty room. / *Huge* / [profit.] | @img door | @circle
+
+== paper left
+chapter: Intro
+say: This is an empty room with a metal door. And it's one of the best businesses in America.
+show: An **empty room** / with a metal door. / One of the / !!best businesses.!!
+@img door atw=start
+
+== black center
+say: No bed. No kitchen. No windows. Nobody even lives there.
+show: No bed. / No kitchen. / No windows. / *Nobody lives there.*
+
+== white left
+say: Yet the biggest company in this business took in almost five billion dollars in one year.
+show: Yet the biggest / company took in / almost / [$5 billion.]
+@img cash atw=2
+
+== paper center
+say: And at its established locations, about seventy eight cents of every dollar was left after the cost of running the buildings.
+show: Of every **dollar,** / about / #78¢# / was *left over.*
+
+== black left
+say: So what is it really selling? Here's a hint. It isn't space.
+show: What is it / *really* selling? / It !!isn't!! / **space.**
+@img boxes atw=2
+
+== white center
+say: The secret is hidden in one strange number. People moving out were paying far more than people moving in.
+show: Moving **in?** / Pay less. / Moving **out?** / [You paid more.]
+
+== paper left
+say: Today, we'll open that metal door and follow the money. The one dollar trick. The slow climb. And the lock.
+show: The **$1** trick. / The slow *climb.* / And the / !!lock.!!
+@img padlock atw=6
+
+== black left
+say: And at the end, one quick test that could save you thousands.
+show: And one / **quick test** / that could save you / !!thousands.!!
+@img piggy atw=2
+
+== white center
+chapter: Two friends and an orange door
+say: Our story starts in the early nineteen seventies, with two friends in California.
+show: The early / !!1970s.!! / Two friends in / *California.*
+
+== paper right
+say: One of them noticed a small storage building in Houston, Texas. Every single room was rented.
+show: A small storage / building in **Houston.** / Every room / was [rented.]
+@photo units atw=2 color=true
+
+== black left
+say: And there was a waiting list. For an empty box.
+show: And a / !!waiting list.!! / For an / *empty box.*
+@img boxes atw=5
+
+== white left
+say: So each friend put in twenty five thousand dollars.
+show: So each friend / put in / {$25,000.}
+@img moneybag atw=5
+
+== paper left
+say: In nineteen seventy two, they opened their first location in El Cajon, near San Diego.
+show: In !!1972,!! / they opened in / **El Cajon,** / *California.*
+@photo highway atw=5
+
+== black right
+say: They painted the doors bright orange, so drivers on the highway couldn't miss them.
+show: Bright / !!orange!! / doors, so drivers / *couldn't miss them.*
+@img door atw=1
+
+== white center
+say: That business became Public Storage. And today it's the largest owner of storage units in the country.
+show: It became / **Public Storage.** / Now it's / [the largest.]
+
+== paper left
+say: More than three thousand locations, in forty states.
+show: More than / **3,000** / locations, in / *40 states.*
+@photo units atw=2 color=true
+
+== black center
+say: But here's what's surprising. Even the giant owns only about nine percent of the storage space in America.
+show: But the giant / owns only / about / #9%# / *of the space.*
+
+== white left
+say: The four biggest owners together hold about twenty two percent. The rest belongs to regional and local owners.
+show: The top four / hold about **22%.** / The rest? / *Smaller owners.*
+@img key atw=6
+
+== paper right
+say: So this isn't only a story about one company. It's a whole hidden industry.
+show: Not just / one company. / A whole / !!hidden industry.!!
+@img magnifier atw=6
+
+== black center
+say: And it's huge. By industry estimates, America has more than two billion square feet of storage.
+show: America has / over / [2 billion] / *square feet of storage.*
+
+== white left
+say: That's enough to cover the island of Manhattan more than three times.
+show: Enough to cover / **Manhattan** / more than / !!3 times.!!
+@photo city atw=3 color=true
+
+== paper left
+chapter: Why we need a room for stuff
+say: Who fills all that space? About one in nine American households rents a storage unit.
+show: About / !!1 in 9!! / American households / *rents a unit.*
+@img house atw=4
+
+== black center
+say: Now here's the weird part. Homes didn't shrink. They grew.
+show: The weird part: / homes didn't / **shrink.** / They !!grew.!!
+
+== white left
+say: In nineteen seventy three, a typical new house had about fifteen hundred square feet.
+show: In **1973,** / a new house: / about / !!1,500!! / *square feet.*
+@img house atw=3
+
+== paper left
+say: By twenty twenty four, it was more than twenty one hundred.
+show: By **2024,** / more than / !!2,100.!!
+@img bighouse atw=1
+
+== black right
+say: And families got smaller. So each person has more room than before. And we still want another one.
+show: **Fewer** people. / *Bigger* homes. / And still we want / !!another one.!!
+@img chair atw=2
+
+== white center
+say: Why? Because most people don't rent storage for fun. They rent it because life just changed.
+show: People rent / storage when / *life just* / [changed.]
+
+== paper left
+say: They're moving. Or getting married. Or splitting up. Or a parent has died, and the house is full of memories.
+show: A **move.** / A **wedding.** / A *breakup.* / A *goodbye.*
+@img truck atw=1
+
+== black left
+say: On a day like that, you don't want to decide what to do with grandma's lamp.
+show: You don't want / to decide about / *grandma's* / !!lamp.!!
+@img lamp atw=7
+
+== white center
+say: You just want the decision to go away. And that is the real product.
+show: You want / the **decision** / to / !!go away.!!
+
+== red center
+say: A storage unit doesn't sell space. It sells not having to decide.
+show: It doesn't sell / *space.* / It sells / !!not deciding.!!
+
+== paper left
+say: And that feeling is worth a lot of money. Especially if you keep paying for it every month.
+show: A feeling / you pay for / *every* / !!month.!!
+@img hourglass atw=3
+
+== black center
+chapter: The one dollar trick
+say: So how do they get you in the door? With a price that looks like a mistake.
+show: How do they / get you in? / With a price / *that looks wrong.*
+
+== white left
+say: One dollar. For the whole first month.
+show: !!$1.!! / For the whole / *first month.*
+@img coin atw=0
+
+== paper left
+say: Public Storage names that exact offer in its annual report. It's a classic hook.
+show: It's right there / in the / **annual report.** / A classic / !!hook.!!
+@img fishhook atw=9
+
+== black right
+say: Moving in is simple too. Nearly three quarters of its new rentals are now done online or by phone.
+show: Nearly / **three quarters** / rent online / *or by phone.*
+@photo hallway atw=2 color=true
+
+== white center
+say: And there's no long contract. You pay month to month. You can leave whenever you want.
+show: No long contract. / Just / **month to month.** / *Leave anytime.*
+
+== paper left
+say: That sounds great for you. And it is. But it works both ways.
+show: Great for you. / But it works / !!both ways.!!
+@img scale atw=4
+
+== black center
+say: Because month to month also means the price can change. It isn't locked in for a year.
+show: Month to month / also means / the price / [can change.]
+
+== white left
+say: And the company says exactly when it does. If you've been there at least five months, you're a long term tenant.
+show: After / !!5 months,!! / you're a / *long-term tenant.*
+@img hourglass atw=1
+
+== paper left
+say: And long term tenants typically get a rent increase every six to twelve months.
+show: Then a / **rent increase** / every / !!6 to 12!! / *months.*
+@img stairs atw=2
+
+== black center
+say: But that's not the crazy part. The crazy part is how big the gap gets.
+show: But how big / does the / *gap* / !!get?!!
+
+== white left
+chapter: The slow climb
+say: In twenty twenty five, people moving in agreed to pay about twelve dollars and eighty cents per square foot, per year.
+show: Moving **in:** / about / {$12.80} / *per square foot, a year.*
+@img truck atw=1
+
+== paper left
+say: People moving out had been paying about twenty dollars and thirty cents.
+show: Moving **out:** / about / !!$20.30.!!
+@bars Moving_in=12.8=$12.80 Moving_out=20.3=$20.30=hi atw=1
+
+== black center
+say: Same company. Same kind of room. Almost sixty percent more.
+show: Same company. / Same kind of room. / Almost / [60% more.]
+
+== white left
+say: Let's make that real. Picture a room ten feet by ten feet. About the size of a small bedroom.
+show: Picture a room: / **10 feet** / by **10 feet.** / *A small bedroom.*
+@photo emptyroom atw=2 color=true
+
+== paper left
+say: At the move in price, that's about a hundred and seven dollars a month.
+show: Move-in price: / about / !!$107!! / *a month.*
+@img coins atw=3
+
+== black left
+say: At the move out price, it's about a hundred and sixty nine.
+show: Move-out price: / about / !!$169!! / *a month.*
+@img cash atw=3
+
+== white center
+say: To be fair, those are averages, and they're different people. New prices have also been falling.
+show: To be fair: / these are / **averages.** / New prices / *also fell.*
+
+== paper right
+say: But look at what that did. New customers paid less, and the buildings were a little emptier.
+show: New customers / **paid less.** / Buildings were / *a bit emptier.*
+@photo hallway atw=5 color=true
+
+== black center
+say: Normally, that means less money coming in. But sales at those locations stayed almost exactly flat.
+show: So sales fell? / **No.** / They stayed / !!flat.!!
+
+== white left
+say: Why? The company's own answer is the increases for the people who stayed.
+show: Why? / **Rent increases** / for the people / [who stayed.]
+@img padlock atw=6
+
+== paper center
+say: So why don't they just leave? They can go any time. The door is right there.
+show: So why / don't they / just / !!leave?!!
+
+== black left
+chapter: Why nobody leaves
+say: Imagine your rent goes up by fifteen dollars. You're annoyed. You think about leaving.
+show: Rent goes up / **$15.** / You're annoyed. / You think about / *leaving.*
+@img wallet atw=3
+
+== white right
+say: But then you'd have to rent a truck. Find a free weekend. Ask a friend with a strong back.
+show: But then: / a **truck.** / A free **weekend.** / *A strong friend.*
+@img truck atw=3
+
+== paper left
+say: And carry a heavy sofa out of one metal box, and into another.
+show: And carry / a heavy / !!sofa!! / *all over again.*
+@img sofa atw=4
+
+== black center
+say: Or worse. You'd have to open the boxes, and finally decide.
+show: Or worse. / Open the boxes / and finally / [decide.]
+
+== white center
+say: So you do the math. It's only fifteen dollars. And you pay.
+show: So you think: / *it's only $15.* / And you / !!pay.!!
+
+== paper left
+say: Economists have a name for this. They call it status quo bias. We tend to stick with whatever we already have.
+show: It's called / **status quo bias.** / We stick with / *what we have.*
+@img chair atw=5
+
+== black center
+say: Moving out takes effort today. Staying costs a little each month. And today's effort feels bigger.
+show: Leaving hurts / **today.** / Staying hurts / *a little, forever.*
+
+== white left
+say: So people stay. At Public Storage, more than half of the tenants have been there for over a year.
+show: More than / !!half!! / have stayed / *over a year.*
+@img hourglass atw=2
+
+== paper left
+say: At another giant, Extra Space Storage, tenants who moved out had stayed about seventeen and a half months on average.
+show: At **Extra Space,** / the average stay / was about / !!17.5 months.!!
+@photo units atw=4 color=true
+
+== black right
+say: Think about that. The plan was probably just for a little while. It became a year and a half.
+show: The plan: / *a little while.* / The reality: / !!a year and a half.!!
+@img boxes atw=3
+
+== white center
+say: And that long stay is what makes the one dollar month worth it.
+show: The long stay / pays for / the / [$1 month.]
+
+== paper left
+chapter: The cheapest building to run
+say: Now let's look at the other side of the business. The costs. Because there almost aren't any.
+show: Now the / **costs.** / There almost / !!aren't any.!!
+@img magnifier atw=2
+
+== black left
+say: Think about an apartment. Tenants need hot water. Showers. Kitchens. Heating. Things break at midnight.
+show: An apartment / needs **water.** / Heat. Kitchens. / *Midnight repairs.*
+@img shower atw=3
+
+== white right
+say: A hotel is even harder. Somebody has to change the sheets every day.
+show: A **hotel?** / Clean sheets, / *every* / !!day.!!
+@img bed atw=2
+
+== paper left
+say: But a sofa never complains. It doesn't shower. It doesn't call about the noise.
+show: But a / !!sofa!! / never / *complains.*
+@img sofa atw=2
+
+== black left
+say: When somebody leaves, you sweep the floor, and it's ready to rent again.
+show: Someone leaves? / **Sweep** the floor. / Rent it / !!again.!!
+@img broom atw=2
+
+== white center
+say: So let's follow one hundred dollars of rent and fees at those established locations.
+show: Let's follow / **$100** / of / *rent and fees.*
+
+== paper left
+say: The biggest bill is property tax. About ten dollars.
+show: Property tax: / about / !!$10.!!
+@img house atw=0
+
+== black left
+say: The people who work on site? About three dollars and forty cents.
+show: On-site staff: / about / !!$3.40.!!
+@img key atw=1
+
+== white left
+say: Advertising, about two dollars. Lights and other utilities, a little over one dollar.
+show: Ads: about **$2.** / Utilities: / just over / !!$1.!!
+@img bulb atw=3
+
+== paper center
+say: Add repairs and a few other things, and it all comes to about twenty two dollars.
+show: Add repairs / and the rest: / about / [$22.]
+
+== red center
+say: Which leaves seventy eight.
+show: Which leaves / !!$78.!!
+
+== black left
+say: Now, that's not pure profit. The head office, the wear on the buildings, and the interest on loans still come out of it.
+show: It's not / **pure profit.** / Head office, wear / and *loans* come next.
+@img scale atw=2
+
+== white left
+say: But after everything, the whole company still made about one point eight billion dollars for its shareholders in twenty twenty five.
+show: But in the end? / About / [$1.8 billion] / *in profit.*
+@img moneybag atw=5
+
+== paper center
+say: And it ran more than three thousand buildings with fewer than six thousand employees. That's less than two people per building.
+show: Over 3,000 buildings. / That's under / !!2 people!! / *per building.*
+
+== black left
+chapter: The lock and the insurance
+say: But wait. Rent isn't the only thing they sell. Let's go back to the front desk.
+show: But rent / isn't the / *only thing* / **they sell.**
+@img padlock atw=5
+
+== white left
+say: First, you need a lock. They sell locks. You need boxes. They sell those too.
+show: Need a **lock?** / Need **boxes?** / They *sell* / !!those too.!!
+@img boxes atw=5
+
+== paper center
+say: But the real money is in something you can't even see. Insurance.
+show: The real money / is something / you *can't see.* / [Insurance.]
+
+== black left
+say: Tenants can buy a policy that covers up to five thousand dollars of their things.
+show: A policy / that covers / up to / !!$5,000!! / *of your stuff.*
+@img umbrella atw=1
+
+== white left
+say: A Public Storage company stands behind those policies. In twenty twenty five, it collected about two hundred and fifty million dollars.
+show: In 2025, / it collected / about / [$250 million.]
+@img cash atw=5
+
+== paper left
+say: And the cost, mostly claims, was about fifty eight million.
+show: The cost, / *mostly claims:* / about / !!$58 million.!!
+@bars Collected=250.7=$250M=hi Cost=58.3=$58M atw=4
+
+== black center
+say: So a small add on at the front desk left more than one hundred and ninety million dollars.
+show: A small / *add-on* / left over / {$190 million.}
+
+== white left
+say: Then there are late charges and sign up fees. More than one hundred and twenty eight million, at established locations alone.
+show: Late charges / and sign-up fees: / over / !!$128 million.!!
+@img coins atw=0
+
+== paper left
+say: And what if you stop paying? You can lose access. And in the end, your things can be sold to cover the bill.
+show: Stop paying? / You can lose / **access.** / Then / [your stuff.]
+@img dustybike atw=7
+
+== black center
+say: So notice what's really inside that room. Your stuff is the reason you keep paying.
+show: Your stuff / isn't the product. / It's the / !!reason you pay.!!
+
+== white center
+chapter: Recap
+say: Let's recap how an empty room makes billions.
+show: Let's recap / how an *empty room* / makes / !!billions.!!
+
+== paper left
+say: One. It catches you when life changes, and you don't want to decide.
+show: **One.** / It catches you / when life / !!changes.!!
+@img truck atw=4
+
+== black left
+say: Two. The first month is cheap, so the door is easy to open.
+show: **Two.** / The first month / is / !!cheap.!!
+@img coin atw=5
+
+== white right
+say: Three. The rent climbs slowly, and moving out feels like too much work.
+show: **Three.** / The rent / *climbs* / !!slowly.!!
+@img stairs atw=3
+
+== paper left
+say: Four. The building costs very little to run, because sofas don't complain.
+show: **Four.** / It costs / *very little* / !!to run.!!
+@img sofa atw=3
+
+== black center
+say: And five. The small extras, like insurance, are where some of the best profit hides.
+show: **Five.** / The best profit / can hide in / [small extras.]
+
+== white left
+chapter: The money lesson
+say: So is a storage unit always a bad deal? No. For a short move, it can be perfect.
+show: Always bad? / **No.** / For a short move, / it's *perfect.*
+@img truck atw=5
+
+== paper center
+say: The problem is the unit you forget about. So here's the test.
+show: The problem / is the one / you *forget.* / [Here's the test.]
+
+== black left
+say: Before you rent, ask what it would cost to buy everything in that room again. Used, not new.
+show: Ask: / what would it / cost to **buy** / it all again, / *used?*
+@img lamp atw=6
+
+== white left
+say: Then add up the rent. At a hundred and fifty dollars a month, seventeen and a half months costs over twenty six hundred dollars.
+show: **$150** a month / x 17.5 months / is over / !!$2,600.!!
+@img cash atw=0
+
+== paper left
+say: If the rent is bigger than the stuff is worth, you're not saving your things. You're buying them twice.
+show: Rent bigger / than its **value?** / You're buying it / !!twice.!!
+@img sofa atw=3
+
+== black center
+say: If you still need the unit, pick your move out date on the day you move in.
+show: Still need it? / Pick your / **move-out date** / [on day one.]
+
+== white left
+say: Write down the normal price, not the first month price. And ask how often it can go up.
+show: Write down / the **normal** price. / Ask when / it *goes up.*
+@img magnifier atw=3
+
+== paper left
+say: And check what new customers are paying. If it's a lot less than you, ask for a lower rate.
+show: Check the / **new customer** / price. / Then / !!ask for less.!!
+@img wallet atw=5
+
+== black center
+say: This works for more than storage. Any small monthly bill can hide a decision you never made.
+show: Any small / *monthly bill* / can hide / [a decision.]
+
+== white left
+say: So make the decision once. And keep the money every month after that.
+show: Decide / !!once.!! / Keep the money / *every month.*
+@img piggy atw=2
+
+== paper center
+say: Subscribe for a new money story every day.
+show: Subscribe for a / *new money story* / !!every day.!!
+@follow

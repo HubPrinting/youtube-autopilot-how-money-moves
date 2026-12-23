@@ -1,0 +1,67 @@
+id: 2026-12-27-short-hotel-minibar
+format: short
+publish_date: 2026-12-27
+label: Ep. 028
+title: Why Hotels Are Killing the Minibar 🍫
+tags: hotel minibar, why is the minibar so expensive, why hotels removed minibars, how hotels make money, hotel secrets, hotel business model, labor costs, minibar prices, travel money tips, hidden costs, money facts, business explained, money explained, everyday economics, shorts
+description:
+  Why did hotels start removing the minibar, even with its famously high prices? Because the snacks are cheap, but the work of checking and refilling every fridge is not.
+
+  In 1974, a Hilton in Hong Kong put small liquor bottles in its room fridges, and drink sales reportedly jumped 500%. But at one big New York hotel, looking after just 150 minibars reportedly took eight full-time workers. Add spoiled food and theft, and many minibars cost more to run than they earned.
+
+  #shorts #hotel #money #business #travel
+source: CNBC / NBC Los Angeles, "Why Americans fell out of love with the hotel minibar": Hong Kong Hilton 1974, drink sales up 500%; New York Marriott Marquis removed nearly all minibars in 2004, eight full-time employees for 150 minibars (Food Arts magazine); about 33% of guests use a minibar and the average daily transaction is $12 (Bartech Systems estimate); restocking, spoilage and theft made it cost more to run than it earned
+source: Skift (April 2013) and UPI (May 2014): major hotel chains removing minibars because stocking them is more trouble than it is worth
+image fridge: small black mini fridge, closed door, product photo | seed=14
+image chocolate: chocolate bar broken into pieces, food product photo | seed=21
+image bottles: three tiny glass liquor bottles with no labels, product photo | seed=33
+image cart: hotel housekeeping cart with folded white towels, product photo | seed=18
+image coins: small pile of shiny gold coins, product photo | seed=21
+image nuts: small glass jar of mixed nuts, no label, food product photo | seed=27
+
+== paper top
+say: Hotel minibars charge crazy prices, and many still lose money.
+show: Hotel minibars: / *crazy prices,* / and many still / !!lose money.!!
+@img fridge atw=start y=1380 w=520
+
+== black center
+say: So who's eating all the profit? It's not the guests.
+show: So who's / **eating** / all [the profit?]
+
+== white top
+say: In nineteen seventy four, a Hilton in Hong Kong put tiny bottles in its room fridges.
+show: Hong Kong, / !!1974.!! / Tiny bottles / in *room fridges.*
+@img bottles atw=3 y=1400 w=500
+
+== paper top
+say: Drink sales reportedly jumped five hundred percent. So hotels everywhere copied it.
+show: Drink sales / jumped / #500%# / Hotels *copied it.*
+@img coins atw=2 y=1420 w=440
+
+== black top
+say: But here's the problem. Someone has to check every fridge, every day.
+show: But someone / has to check / **every fridge,** / !!every day.!!
+@img cart atw=5 y=1410 w=500
+
+== white center
+say: At one New York hotel, a hundred and fifty minibars needed eight full time workers.
+show: **150** minibars / needed / !!8 workers.!! / *Full time.*
+
+== paper top
+say: And only about one in three guests even uses it.
+show: Only about / !!1 in 3!! / guests / *even uses it.*
+@img nuts atw=2 y=1400 w=420
+
+== black top
+say: Add stolen snacks and expired chocolate, and the money melts away.
+show: **Stolen** snacks. / *Expired* chocolate. / The money / [melts away.]
+@img chocolate atw=3 y=1410 w=500
+
+== red center
+say: The snack was never expensive. The refill was.
+show: The snack / wasn't expensive. / The !!refill!! / *was.*
+
+== paper center
+say: Follow for more money secrets.
+show: Follow for more / *money* / !!secrets.!!
+@follow

@@ -1,0 +1,3475 @@
+{
+ "youtube": {
+  "title": "How Storage Units Make Billions From Empty Rooms",
+  "tags": [
+   "self storage",
+   "how self storage makes money",
+   "storage units",
+   "public storage",
+   "self storage business model",
+   "storage unit business",
+   "storage unit cost",
+   "why are storage units so expensive",
+   "storage rent increase",
+   "teaser pricing",
+   "status quo bias",
+   "hidden business models",
+   "real estate business",
+   "business explained",
+   "how companies make money",
+   "money explained",
+   "everyday economics",
+   "money lesson",
+   "save money"
+  ],
+  "description": "How do storage units make so much money? A storage unit is an empty room with a metal door, yet Public Storage, the largest owner in the United States, kept about 78 cents of every dollar its established locations collected in 2025, before head office costs, depreciation and interest.\n\nYou'll learn how two friends started with $25,000 each, why the first month can cost just $1, why people who move out were paying far more than people who move in, how the lock and the insurance add to the profit, and a simple test to run before you ever rent a unit.\n\n#selfstorage #business #money #businessexplained #realestate"
+ },
+ "images": {
+  "padlock": {
+   "prompt": "shiny brass padlock, closed, product photo",
+   "seed": 9
+  },
+  "key": {
+   "prompt": "vintage brass key, macro product photo",
+   "seed": 5
+  },
+  "door": {
+   "prompt": "closed orange metal roll-up garage door, product photo",
+   "seed": 16
+  },
+  "units": {
+   "prompt": "long row of orange metal roll-up garage doors on a low building, no signs, photograph",
+   "seed": 28,
+   "cutout": false,
+   "wide": true
+  },
+  "hallway": {
+   "prompt": "long empty indoor corridor with orange metal roll-up doors on both sides, no signs, photograph",
+   "seed": 43,
+   "cutout": false,
+   "wide": true
+  },
+  "emptyroom": {
+   "prompt": "empty concrete room with bare grey walls, photograph",
+   "seed": 31,
+   "cutout": false,
+   "wide": true
+  },
+  "highway": {
+   "prompt": "empty desert highway in California, vintage 1970s photograph",
+   "seed": 22,
+   "cutout": false,
+   "wide": true
+  },
+  "city": {
+   "prompt": "aerial view of dense city skyscrapers, photograph",
+   "seed": 39,
+   "cutout": false,
+   "wide": true
+  },
+  "sofa": {
+   "prompt": "grey fabric sofa, product photo",
+   "seed": 15
+  },
+  "boxes": {
+   "prompt": "stack of plain brown cardboard boxes, no text, product photo",
+   "seed": 24
+  },
+  "lamp": {
+   "prompt": "old brass table lamp with a green shade, product photo",
+   "seed": 12
+  },
+  "chair": {
+   "prompt": "old wooden rocking chair, product photo",
+   "seed": 19
+  },
+  "house": {
+   "prompt": "small white two-storey house with red roof, product photo",
+   "seed": 9
+  },
+  "bighouse": {
+   "prompt": "large modern suburban house, product photo",
+   "seed": 34
+  },
+  "truck": {
+   "prompt": "plain white moving truck with no text, product photo",
+   "seed": 14
+  },
+  "coin": {
+   "prompt": "single shiny gold coin, macro product photo",
+   "seed": 17
+  },
+  "coins": {
+   "prompt": "small pile of shiny gold coins, product photo",
+   "seed": 21
+  },
+  "cash": {
+   "prompt": "thick stack of green dollar bills with paper band, product photo",
+   "seed": 4
+  },
+  "piggy": {
+   "prompt": "pink ceramic piggy bank, product photo",
+   "seed": 8
+  },
+  "moneybag": {
+   "prompt": "brown canvas money bag tied with rope, product photo",
+   "seed": 28
+  },
+  "umbrella": {
+   "prompt": "open red umbrella, product photo",
+   "seed": 30
+  },
+  "broom": {
+   "prompt": "wooden broom with straw bristles, product photo",
+   "seed": 7
+  },
+  "bulb": {
+   "prompt": "glowing glass light bulb, product photo",
+   "seed": 13
+  },
+  "bed": {
+   "prompt": "neatly made bed with white pillows, product photo",
+   "seed": 26
+  },
+  "shower": {
+   "prompt": "shiny chrome shower head, product photo",
+   "seed": 11
+  },
+  "hourglass": {
+   "prompt": "wooden hourglass with sand, product photo",
+   "seed": 18
+  },
+  "fishhook": {
+   "prompt": "shiny steel fishing hook, macro product photo",
+   "seed": 42
+  },
+  "scale": {
+   "prompt": "old brass balance scale, product photo",
+   "seed": 36
+  },
+  "magnifier": {
+   "prompt": "brass magnifying glass, product photo",
+   "seed": 7
+  },
+  "wallet": {
+   "prompt": "brown leather wallet, closed, product photo",
+   "seed": 26
+  },
+  "stairs": {
+   "prompt": "wooden staircase, product photo",
+   "seed": 23
+  },
+  "dustybike": {
+   "prompt": "old rusty bicycle, product photo",
+   "seed": 37
+  }
+ },
+ "scenes": [
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "door",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": "start"
+    }
+   ],
+   "chapter": "Intro",
+   "say": "This is an empty room with a metal door. And it's one of the best businesses in America.",
+   "lines": [
+    [
+     "An|s",
+     "empty|b",
+     "room|b"
+    ],
+    [
+     "with|s",
+     "a|s",
+     "metal|s",
+     "door.|s"
+    ],
+    [
+     "One|s",
+     "of|s",
+     "the|s"
+    ],
+    [
+     "best|x",
+     "businesses.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "No bed. No kitchen. No windows. Nobody even lives there.",
+   "lines": [
+    [
+     "No|s",
+     "bed.|s"
+    ],
+    [
+     "No|s",
+     "kitchen.|s"
+    ],
+    [
+     "No|s",
+     "windows.|s"
+    ],
+    [
+     "Nobody|i",
+     "lives|i",
+     "there.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "Yet the biggest company in this business took in almost five billion dollars in one year.",
+   "lines": [
+    [
+     "Yet|s",
+     "the|s",
+     "biggest|s"
+    ],
+    [
+     "company|s",
+     "took|s",
+     "in|s"
+    ],
+    [
+     "almost|s"
+    ],
+    [
+     "$5 billion.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "And at its established locations, about seventy eight cents of every dollar was left after the cost of running the buildings.",
+   "lines": [
+    [
+     "Of|s",
+     "every|s",
+     "dollar,|b"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "78¢|counter"
+    ],
+    [
+     "was|s",
+     "left|i",
+     "over.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "boxes",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "So what is it really selling? Here's a hint. It isn't space.",
+   "lines": [
+    [
+     "What|s",
+     "is|s",
+     "it|s"
+    ],
+    [
+     "really|i",
+     "selling?|s"
+    ],
+    [
+     "It|s",
+     "isn't|x"
+    ],
+    [
+     "space.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "The secret is hidden in one strange number. People moving out were paying far more than people moving in.",
+   "lines": [
+    [
+     "Moving|s",
+     "in?|b"
+    ],
+    [
+     "Pay|s",
+     "less.|s"
+    ],
+    [
+     "Moving|s",
+     "out?|b"
+    ],
+    [
+     "You paid more.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "padlock",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "Today, we'll open that metal door and follow the money. The one dollar trick. The slow climb. And the lock.",
+   "lines": [
+    [
+     "The|s",
+     "$1|b",
+     "trick.|s"
+    ],
+    [
+     "The|s",
+     "slow|s",
+     "climb.|i"
+    ],
+    [
+     "And|s",
+     "the|s"
+    ],
+    [
+     "lock.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "piggy",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "And at the end, one quick test that could save you thousands.",
+   "lines": [
+    [
+     "And|s",
+     "one|s"
+    ],
+    [
+     "quick|b",
+     "test|b"
+    ],
+    [
+     "that|s",
+     "could|s",
+     "save|s",
+     "you|s"
+    ],
+    [
+     "thousands.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "chapter": "Two friends and an orange door",
+   "say": "Our story starts in the early nineteen seventies, with two friends in California.",
+   "lines": [
+    [
+     "The|s",
+     "early|s"
+    ],
+    [
+     "1970s.|x"
+    ],
+    [
+     "Two|s",
+     "friends|s",
+     "in|s"
+    ],
+    [
+     "California.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "photo",
+     "img": "units",
+     "x": 520,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 2,
+     "color": "true"
+    }
+   ],
+   "say": "One of them noticed a small storage building in Houston, Texas. Every single room was rented.",
+   "lines": [
+    [
+     "A|s",
+     "small|s",
+     "storage|s"
+    ],
+    [
+     "building|s",
+     "in|s",
+     "Houston.|b"
+    ],
+    [
+     "Every|s",
+     "room|s"
+    ],
+    [
+     "was|s",
+     "rented.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "boxes",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "And there was a waiting list. For an empty box.",
+   "lines": [
+    [
+     "And|s",
+     "a|s"
+    ],
+    [
+     "waiting|x",
+     "list.|x"
+    ],
+    [
+     "For|s",
+     "an|s"
+    ],
+    [
+     "empty|i",
+     "box.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "moneybag",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "So each friend put in twenty five thousand dollars.",
+   "lines": [
+    [
+     "So|s",
+     "each|s",
+     "friend|s"
+    ],
+    [
+     "put|s",
+     "in|s"
+    ],
+    [
+     "$25,000.|c"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "highway",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "In nineteen seventy two, they opened their first location in El Cajon, near San Diego.",
+   "lines": [
+    [
+     "In|s",
+     "1972,|x"
+    ],
+    [
+     "they|s",
+     "opened|s",
+     "in|s"
+    ],
+    [
+     "El|b",
+     "Cajon,|b"
+    ],
+    [
+     "California.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "door",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "They painted the doors bright orange, so drivers on the highway couldn't miss them.",
+   "lines": [
+    [
+     "Bright|s"
+    ],
+    [
+     "orange|x"
+    ],
+    [
+     "doors,|s",
+     "so|s",
+     "drivers|s"
+    ],
+    [
+     "couldn't|i",
+     "miss|i",
+     "them.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "That business became Public Storage. And today it's the largest owner of storage units in the country.",
+   "lines": [
+    [
+     "It|s",
+     "became|s"
+    ],
+    [
+     "Public|b",
+     "Storage.|b"
+    ],
+    [
+     "Now|s",
+     "it's|s"
+    ],
+    [
+     "the largest.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "units",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 2,
+     "color": "true"
+    }
+   ],
+   "say": "More than three thousand locations, in forty states.",
+   "lines": [
+    [
+     "More|s",
+     "than|s"
+    ],
+    [
+     "3,000|b"
+    ],
+    [
+     "locations,|s",
+     "in|s"
+    ],
+    [
+     "40|i",
+     "states.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "But here's what's surprising. Even the giant owns only about nine percent of the storage space in America.",
+   "lines": [
+    [
+     "But|s",
+     "the|s",
+     "giant|s"
+    ],
+    [
+     "owns|s",
+     "only|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "9%|counter"
+    ],
+    [
+     "of|i",
+     "the|i",
+     "space.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "key",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "The four biggest owners together hold about twenty two percent. The rest belongs to regional and local owners.",
+   "lines": [
+    [
+     "The|s",
+     "top|s",
+     "four|s"
+    ],
+    [
+     "hold|s",
+     "about|s",
+     "22%.|b"
+    ],
+    [
+     "The|s",
+     "rest?|s"
+    ],
+    [
+     "Smaller|i",
+     "owners.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "magnifier",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "So this isn't only a story about one company. It's a whole hidden industry.",
+   "lines": [
+    [
+     "Not|s",
+     "just|s"
+    ],
+    [
+     "one|s",
+     "company.|s"
+    ],
+    [
+     "A|s",
+     "whole|s"
+    ],
+    [
+     "hidden|x",
+     "industry.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "And it's huge. By industry estimates, America has more than two billion square feet of storage.",
+   "lines": [
+    [
+     "America|s",
+     "has|s"
+    ],
+    [
+     "over|s"
+    ],
+    [
+     "2 billion|r"
+    ],
+    [
+     "square|i",
+     "feet|i",
+     "of|i",
+     "storage.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "city",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": 4,
+     "atw": 3,
+     "color": "true"
+    }
+   ],
+   "say": "That's enough to cover the island of Manhattan more than three times.",
+   "lines": [
+    [
+     "Enough|s",
+     "to|s",
+     "cover|s"
+    ],
+    [
+     "Manhattan|b"
+    ],
+    [
+     "more|s",
+     "than|s"
+    ],
+    [
+     "3|x",
+     "times.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "house",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "chapter": "Why we need a room for stuff",
+   "say": "Who fills all that space? About one in nine American households rents a storage unit.",
+   "lines": [
+    [
+     "About|s"
+    ],
+    [
+     "1|x",
+     "in|x",
+     "9|x"
+    ],
+    [
+     "American|s",
+     "households|s"
+    ],
+    [
+     "rents|i",
+     "a|i",
+     "unit.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Now here's the weird part. Homes didn't shrink. They grew.",
+   "lines": [
+    [
+     "The|s",
+     "weird|s",
+     "part:|s"
+    ],
+    [
+     "homes|s",
+     "didn't|s"
+    ],
+    [
+     "shrink.|b"
+    ],
+    [
+     "They|s",
+     "grew.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "house",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "In nineteen seventy three, a typical new house had about fifteen hundred square feet.",
+   "lines": [
+    [
+     "In|s",
+     "1973,|b"
+    ],
+    [
+     "a|s",
+     "new|s",
+     "house:|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "1,500|x"
+    ],
+    [
+     "square|i",
+     "feet.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "bighouse",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "By twenty twenty four, it was more than twenty one hundred.",
+   "lines": [
+    [
+     "By|s",
+     "2024,|b"
+    ],
+    [
+     "more|s",
+     "than|s"
+    ],
+    [
+     "2,100.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "chair",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "And families got smaller. So each person has more room than before. And we still want another one.",
+   "lines": [
+    [
+     "Fewer|b",
+     "people.|s"
+    ],
+    [
+     "Bigger|i",
+     "homes.|s"
+    ],
+    [
+     "And|s",
+     "still|s",
+     "we|s",
+     "want|s"
+    ],
+    [
+     "another|x",
+     "one.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Why? Because most people don't rent storage for fun. They rent it because life just changed.",
+   "lines": [
+    [
+     "People|s",
+     "rent|s"
+    ],
+    [
+     "storage|s",
+     "when|s"
+    ],
+    [
+     "life|i",
+     "just|i"
+    ],
+    [
+     "changed.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "truck",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "They're moving. Or getting married. Or splitting up. Or a parent has died, and the house is full of memories.",
+   "lines": [
+    [
+     "A|s",
+     "move.|b"
+    ],
+    [
+     "A|s",
+     "wedding.|b"
+    ],
+    [
+     "A|s",
+     "breakup.|i"
+    ],
+    [
+     "A|s",
+     "goodbye.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "lamp",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 7
+    }
+   ],
+   "say": "On a day like that, you don't want to decide what to do with grandma's lamp.",
+   "lines": [
+    [
+     "You|s",
+     "don't|s",
+     "want|s"
+    ],
+    [
+     "to|s",
+     "decide|s",
+     "about|s"
+    ],
+    [
+     "grandma's|i"
+    ],
+    [
+     "lamp.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "You just want the decision to go away. And that is the real product.",
+   "lines": [
+    [
+     "You|s",
+     "want|s"
+    ],
+    [
+     "the|s",
+     "decision|b"
+    ],
+    [
+     "to|s"
+    ],
+    [
+     "go|x",
+     "away.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "A storage unit doesn't sell space. It sells not having to decide.",
+   "lines": [
+    [
+     "It|s",
+     "doesn't|s",
+     "sell|s"
+    ],
+    [
+     "space.|i"
+    ],
+    [
+     "It|s",
+     "sells|s"
+    ],
+    [
+     "not|x",
+     "deciding.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "hourglass",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "And that feeling is worth a lot of money. Especially if you keep paying for it every month.",
+   "lines": [
+    [
+     "A|s",
+     "feeling|s"
+    ],
+    [
+     "you|s",
+     "pay|s",
+     "for|s"
+    ],
+    [
+     "every|i"
+    ],
+    [
+     "month.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "chapter": "The one dollar trick",
+   "say": "So how do they get you in the door? With a price that looks like a mistake.",
+   "lines": [
+    [
+     "How|s",
+     "do|s",
+     "they|s"
+    ],
+    [
+     "get|s",
+     "you|s",
+     "in?|s"
+    ],
+    [
+     "With|s",
+     "a|s",
+     "price|s"
+    ],
+    [
+     "that|i",
+     "looks|i",
+     "wrong.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coin",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 0
+    }
+   ],
+   "say": "One dollar. For the whole first month.",
+   "lines": [
+    [
+     "$1.|x"
+    ],
+    [
+     "For|s",
+     "the|s",
+     "whole|s"
+    ],
+    [
+     "first|i",
+     "month.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "fishhook",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 9
+    }
+   ],
+   "say": "Public Storage names that exact offer in its annual report. It's a classic hook.",
+   "lines": [
+    [
+     "It's|s",
+     "right|s",
+     "there|s"
+    ],
+    [
+     "in|s",
+     "the|s"
+    ],
+    [
+     "annual|b",
+     "report.|b"
+    ],
+    [
+     "A|s",
+     "classic|s"
+    ],
+    [
+     "hook.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "right",
+   "els": [
+    {
+     "type": "photo",
+     "img": "hallway",
+     "x": 520,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 2,
+     "color": "true"
+    }
+   ],
+   "say": "Moving in is simple too. Nearly three quarters of its new rentals are now done online or by phone.",
+   "lines": [
+    [
+     "Nearly|s"
+    ],
+    [
+     "three|b",
+     "quarters|b"
+    ],
+    [
+     "rent|s",
+     "online|s"
+    ],
+    [
+     "or|i",
+     "by|i",
+     "phone.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "And there's no long contract. You pay month to month. You can leave whenever you want.",
+   "lines": [
+    [
+     "No|s",
+     "long|s",
+     "contract.|s"
+    ],
+    [
+     "Just|s"
+    ],
+    [
+     "month|b",
+     "to|b",
+     "month.|b"
+    ],
+    [
+     "Leave|i",
+     "anytime.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "scale",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "That sounds great for you. And it is. But it works both ways.",
+   "lines": [
+    [
+     "Great|s",
+     "for|s",
+     "you.|s"
+    ],
+    [
+     "But|s",
+     "it|s",
+     "works|s"
+    ],
+    [
+     "both|x",
+     "ways.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Because month to month also means the price can change. It isn't locked in for a year.",
+   "lines": [
+    [
+     "Month|s",
+     "to|s",
+     "month|s"
+    ],
+    [
+     "also|s",
+     "means|s"
+    ],
+    [
+     "the|s",
+     "price|s"
+    ],
+    [
+     "can change.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "hourglass",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "And the company says exactly when it does. If you've been there at least five months, you're a long term tenant.",
+   "lines": [
+    [
+     "After|s"
+    ],
+    [
+     "5|x",
+     "months,|x"
+    ],
+    [
+     "you're|s",
+     "a|s"
+    ],
+    [
+     "long-term|i",
+     "tenant.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "stairs",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "And long term tenants typically get a rent increase every six to twelve months.",
+   "lines": [
+    [
+     "Then|s",
+     "a|s"
+    ],
+    [
+     "rent|b",
+     "increase|b"
+    ],
+    [
+     "every|s"
+    ],
+    [
+     "6|x",
+     "to|x",
+     "12|x"
+    ],
+    [
+     "months.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "But that's not the crazy part. The crazy part is how big the gap gets.",
+   "lines": [
+    [
+     "But|s",
+     "how|s",
+     "big|s"
+    ],
+    [
+     "does|s",
+     "the|s"
+    ],
+    [
+     "gap|i"
+    ],
+    [
+     "get?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "truck",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "chapter": "The slow climb",
+   "say": "In twenty twenty five, people moving in agreed to pay about twelve dollars and eighty cents per square foot, per year.",
+   "lines": [
+    [
+     "Moving|s",
+     "in:|b"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$12.80|c"
+    ],
+    [
+     "per|i",
+     "square|i",
+     "foot,|i",
+     "a|i",
+     "year.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Moving in",
+       "value": 12.8,
+       "label_value": "$12.80"
+      },
+      {
+       "label": "Moving out",
+       "value": 20.3,
+       "label_value": "$20.30",
+       "hi": true
+      }
+     ],
+     "atw": 1
+    }
+   ],
+   "say": "People moving out had been paying about twenty dollars and thirty cents.",
+   "lines": [
+    [
+     "Moving|s",
+     "out:|b"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$20.30.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Same company. Same kind of room. Almost sixty percent more.",
+   "lines": [
+    [
+     "Same|s",
+     "company.|s"
+    ],
+    [
+     "Same|s",
+     "kind|s",
+     "of|s",
+     "room.|s"
+    ],
+    [
+     "Almost|s"
+    ],
+    [
+     "60% more.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "emptyroom",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 2,
+     "color": "true"
+    }
+   ],
+   "say": "Let's make that real. Picture a room ten feet by ten feet. About the size of a small bedroom.",
+   "lines": [
+    [
+     "Picture|s",
+     "a|s",
+     "room:|s"
+    ],
+    [
+     "10|b",
+     "feet|b"
+    ],
+    [
+     "by|s",
+     "10|b",
+     "feet.|b"
+    ],
+    [
+     "A|i",
+     "small|i",
+     "bedroom.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "At the move in price, that's about a hundred and seven dollars a month.",
+   "lines": [
+    [
+     "Move-in|s",
+     "price:|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$107|x"
+    ],
+    [
+     "a|i",
+     "month.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "At the move out price, it's about a hundred and sixty nine.",
+   "lines": [
+    [
+     "Move-out|s",
+     "price:|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$169|x"
+    ],
+    [
+     "a|i",
+     "month.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "To be fair, those are averages, and they're different people. New prices have also been falling.",
+   "lines": [
+    [
+     "To|s",
+     "be|s",
+     "fair:|s"
+    ],
+    [
+     "these|s",
+     "are|s"
+    ],
+    [
+     "averages.|b"
+    ],
+    [
+     "New|s",
+     "prices|s"
+    ],
+    [
+     "also|i",
+     "fell.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "photo",
+     "img": "hallway",
+     "x": 520,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 5,
+     "color": "true"
+    }
+   ],
+   "say": "But look at what that did. New customers paid less, and the buildings were a little emptier.",
+   "lines": [
+    [
+     "New|s",
+     "customers|s"
+    ],
+    [
+     "paid|b",
+     "less.|b"
+    ],
+    [
+     "Buildings|s",
+     "were|s"
+    ],
+    [
+     "a|i",
+     "bit|i",
+     "emptier.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Normally, that means less money coming in. But sales at those locations stayed almost exactly flat.",
+   "lines": [
+    [
+     "So|s",
+     "sales|s",
+     "fell?|s"
+    ],
+    [
+     "No.|b"
+    ],
+    [
+     "They|s",
+     "stayed|s"
+    ],
+    [
+     "flat.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "padlock",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "Why? The company's own answer is the increases for the people who stayed.",
+   "lines": [
+    [
+     "Why?|s"
+    ],
+    [
+     "Rent|b",
+     "increases|b"
+    ],
+    [
+     "for|s",
+     "the|s",
+     "people|s"
+    ],
+    [
+     "who stayed.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "So why don't they just leave? They can go any time. The door is right there.",
+   "lines": [
+    [
+     "So|s",
+     "why|s"
+    ],
+    [
+     "don't|s",
+     "they|s"
+    ],
+    [
+     "just|s"
+    ],
+    [
+     "leave?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "wallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "chapter": "Why nobody leaves",
+   "say": "Imagine your rent goes up by fifteen dollars. You're annoyed. You think about leaving.",
+   "lines": [
+    [
+     "Rent|s",
+     "goes|s",
+     "up|s"
+    ],
+    [
+     "$15.|b"
+    ],
+    [
+     "You're|s",
+     "annoyed.|s"
+    ],
+    [
+     "You|s",
+     "think|s",
+     "about|s"
+    ],
+    [
+     "leaving.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "truck",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "But then you'd have to rent a truck. Find a free weekend. Ask a friend with a strong back.",
+   "lines": [
+    [
+     "But|s",
+     "then:|s"
+    ],
+    [
+     "a|s",
+     "truck.|b"
+    ],
+    [
+     "A|s",
+     "free|s",
+     "weekend.|b"
+    ],
+    [
+     "A|i",
+     "strong|i",
+     "friend.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "sofa",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "And carry a heavy sofa out of one metal box, and into another.",
+   "lines": [
+    [
+     "And|s",
+     "carry|s"
+    ],
+    [
+     "a|s",
+     "heavy|s"
+    ],
+    [
+     "sofa|x"
+    ],
+    [
+     "all|i",
+     "over|i",
+     "again.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Or worse. You'd have to open the boxes, and finally decide.",
+   "lines": [
+    [
+     "Or|s",
+     "worse.|s"
+    ],
+    [
+     "Open|s",
+     "the|s",
+     "boxes|s"
+    ],
+    [
+     "and|s",
+     "finally|s"
+    ],
+    [
+     "decide.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "So you do the math. It's only fifteen dollars. And you pay.",
+   "lines": [
+    [
+     "So|s",
+     "you|s",
+     "think:|s"
+    ],
+    [
+     "it's|i",
+     "only|i",
+     "$15.|i"
+    ],
+    [
+     "And|s",
+     "you|s"
+    ],
+    [
+     "pay.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "chair",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "Economists have a name for this. They call it status quo bias. We tend to stick with whatever we already have.",
+   "lines": [
+    [
+     "It's|s",
+     "called|s"
+    ],
+    [
+     "status|b",
+     "quo|b",
+     "bias.|b"
+    ],
+    [
+     "We|s",
+     "stick|s",
+     "with|s"
+    ],
+    [
+     "what|i",
+     "we|i",
+     "have.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Moving out takes effort today. Staying costs a little each month. And today's effort feels bigger.",
+   "lines": [
+    [
+     "Leaving|s",
+     "hurts|s"
+    ],
+    [
+     "today.|b"
+    ],
+    [
+     "Staying|s",
+     "hurts|s"
+    ],
+    [
+     "a|i",
+     "little,|i",
+     "forever.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "hourglass",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "So people stay. At Public Storage, more than half of the tenants have been there for over a year.",
+   "lines": [
+    [
+     "More|s",
+     "than|s"
+    ],
+    [
+     "half|x"
+    ],
+    [
+     "have|s",
+     "stayed|s"
+    ],
+    [
+     "over|i",
+     "a|i",
+     "year.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "units",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 4,
+     "color": "true"
+    }
+   ],
+   "say": "At another giant, Extra Space Storage, tenants who moved out had stayed about seventeen and a half months on average.",
+   "lines": [
+    [
+     "At|s",
+     "Extra|b",
+     "Space,|b"
+    ],
+    [
+     "the|s",
+     "average|s",
+     "stay|s"
+    ],
+    [
+     "was|s",
+     "about|s"
+    ],
+    [
+     "17.5|x",
+     "months.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "boxes",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Think about that. The plan was probably just for a little while. It became a year and a half.",
+   "lines": [
+    [
+     "The|s",
+     "plan:|s"
+    ],
+    [
+     "a|i",
+     "little|i",
+     "while.|i"
+    ],
+    [
+     "The|s",
+     "reality:|s"
+    ],
+    [
+     "a|x",
+     "year|x",
+     "and|x",
+     "a|x",
+     "half.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "And that long stay is what makes the one dollar month worth it.",
+   "lines": [
+    [
+     "The|s",
+     "long|s",
+     "stay|s"
+    ],
+    [
+     "pays|s",
+     "for|s"
+    ],
+    [
+     "the|s"
+    ],
+    [
+     "$1 month.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "magnifier",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "chapter": "The cheapest building to run",
+   "say": "Now let's look at the other side of the business. The costs. Because there almost aren't any.",
+   "lines": [
+    [
+     "Now|s",
+     "the|s"
+    ],
+    [
+     "costs.|b"
+    ],
+    [
+     "There|s",
+     "almost|s"
+    ],
+    [
+     "aren't|x",
+     "any.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "shower",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "Think about an apartment. Tenants need hot water. Showers. Kitchens. Heating. Things break at midnight.",
+   "lines": [
+    [
+     "An|s",
+     "apartment|s"
+    ],
+    [
+     "needs|s",
+     "water.|b"
+    ],
+    [
+     "Heat.|s",
+     "Kitchens.|s"
+    ],
+    [
+     "Midnight|i",
+     "repairs.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "bed",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "A hotel is even harder. Somebody has to change the sheets every day.",
+   "lines": [
+    [
+     "A|s",
+     "hotel?|b"
+    ],
+    [
+     "Clean|s",
+     "sheets,|s"
+    ],
+    [
+     "every|i"
+    ],
+    [
+     "day.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "sofa",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "But a sofa never complains. It doesn't shower. It doesn't call about the noise.",
+   "lines": [
+    [
+     "But|s",
+     "a|s"
+    ],
+    [
+     "sofa|x"
+    ],
+    [
+     "never|s"
+    ],
+    [
+     "complains.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "broom",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "When somebody leaves, you sweep the floor, and it's ready to rent again.",
+   "lines": [
+    [
+     "Someone|s",
+     "leaves?|s"
+    ],
+    [
+     "Sweep|b",
+     "the|s",
+     "floor.|s"
+    ],
+    [
+     "Rent|s",
+     "it|s"
+    ],
+    [
+     "again.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "So let's follow one hundred dollars of rent and fees at those established locations.",
+   "lines": [
+    [
+     "Let's|s",
+     "follow|s"
+    ],
+    [
+     "$100|b"
+    ],
+    [
+     "of|s"
+    ],
+    [
+     "rent|i",
+     "and|i",
+     "fees.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "house",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "The biggest bill is property tax. About ten dollars.",
+   "lines": [
+    [
+     "Property|s",
+     "tax:|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$10.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "key",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "The people who work on site? About three dollars and forty cents.",
+   "lines": [
+    [
+     "On-site|s",
+     "staff:|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$3.40.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "bulb",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "Advertising, about two dollars. Lights and other utilities, a little over one dollar.",
+   "lines": [
+    [
+     "Ads:|s",
+     "about|s",
+     "$2.|b"
+    ],
+    [
+     "Utilities:|s"
+    ],
+    [
+     "just|s",
+     "over|s"
+    ],
+    [
+     "$1.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Add repairs and a few other things, and it all comes to about twenty two dollars.",
+   "lines": [
+    [
+     "Add|s",
+     "repairs|s"
+    ],
+    [
+     "and|s",
+     "the|s",
+     "rest:|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$22.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "Which leaves seventy eight.",
+   "lines": [
+    [
+     "Which|s",
+     "leaves|s"
+    ],
+    [
+     "$78.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "scale",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "Now, that's not pure profit. The head office, the wear on the buildings, and the interest on loans still come out of it.",
+   "lines": [
+    [
+     "It's|s",
+     "not|s"
+    ],
+    [
+     "pure|b",
+     "profit.|b"
+    ],
+    [
+     "Head|s",
+     "office,|s",
+     "wear|s"
+    ],
+    [
+     "and|s",
+     "loans|i",
+     "come|s",
+     "next.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "moneybag",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "But after everything, the whole company still made about one point eight billion dollars for its shareholders in twenty twenty five.",
+   "lines": [
+    [
+     "But|s",
+     "in|s",
+     "the|s",
+     "end?|s"
+    ],
+    [
+     "About|s"
+    ],
+    [
+     "$1.8 billion|r"
+    ],
+    [
+     "in|i",
+     "profit.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "And it ran more than three thousand buildings with fewer than six thousand employees. That's less than two people per building.",
+   "lines": [
+    [
+     "Over|s",
+     "3,000|s",
+     "buildings.|s"
+    ],
+    [
+     "That's|s",
+     "under|s"
+    ],
+    [
+     "2|x",
+     "people|x"
+    ],
+    [
+     "per|i",
+     "building.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "padlock",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "chapter": "The lock and the insurance",
+   "say": "But wait. Rent isn't the only thing they sell. Let's go back to the front desk.",
+   "lines": [
+    [
+     "But|s",
+     "rent|s"
+    ],
+    [
+     "isn't|s",
+     "the|s"
+    ],
+    [
+     "only|i",
+     "thing|i"
+    ],
+    [
+     "they|b",
+     "sell.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "boxes",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "First, you need a lock. They sell locks. You need boxes. They sell those too.",
+   "lines": [
+    [
+     "Need|s",
+     "a|s",
+     "lock?|b"
+    ],
+    [
+     "Need|s",
+     "boxes?|b"
+    ],
+    [
+     "They|s",
+     "sell|i"
+    ],
+    [
+     "those|x",
+     "too.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "But the real money is in something you can't even see. Insurance.",
+   "lines": [
+    [
+     "The|s",
+     "real|s",
+     "money|s"
+    ],
+    [
+     "is|s",
+     "something|s"
+    ],
+    [
+     "you|s",
+     "can't|i",
+     "see.|i"
+    ],
+    [
+     "Insurance.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "umbrella",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "Tenants can buy a policy that covers up to five thousand dollars of their things.",
+   "lines": [
+    [
+     "A|s",
+     "policy|s"
+    ],
+    [
+     "that|s",
+     "covers|s"
+    ],
+    [
+     "up|s",
+     "to|s"
+    ],
+    [
+     "$5,000|x"
+    ],
+    [
+     "of|i",
+     "your|i",
+     "stuff.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "A Public Storage company stands behind those policies. In twenty twenty five, it collected about two hundred and fifty million dollars.",
+   "lines": [
+    [
+     "In|s",
+     "2025,|s"
+    ],
+    [
+     "it|s",
+     "collected|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$250 million.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Collected",
+       "value": 250.7,
+       "label_value": "$250M",
+       "hi": true
+      },
+      {
+       "label": "Cost",
+       "value": 58.3,
+       "label_value": "$58M"
+      }
+     ],
+     "atw": 4
+    }
+   ],
+   "say": "And the cost, mostly claims, was about fifty eight million.",
+   "lines": [
+    [
+     "The|s",
+     "cost,|s"
+    ],
+    [
+     "mostly|i",
+     "claims:|i"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$58|x",
+     "million.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "So a small add on at the front desk left more than one hundred and ninety million dollars.",
+   "lines": [
+    [
+     "A|s",
+     "small|s"
+    ],
+    [
+     "add-on|i"
+    ],
+    [
+     "left|s",
+     "over|s"
+    ],
+    [
+     "$190 million.|c"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "Then there are late charges and sign up fees. More than one hundred and twenty eight million, at established locations alone.",
+   "lines": [
+    [
+     "Late|s",
+     "charges|s"
+    ],
+    [
+     "and|s",
+     "sign-up|s",
+     "fees:|s"
+    ],
+    [
+     "over|s"
+    ],
+    [
+     "$128|x",
+     "million.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "dustybike",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 7
+    }
+   ],
+   "say": "And what if you stop paying? You can lose access. And in the end, your things can be sold to cover the bill.",
+   "lines": [
+    [
+     "Stop|s",
+     "paying?|s"
+    ],
+    [
+     "You|s",
+     "can|s",
+     "lose|s"
+    ],
+    [
+     "access.|b"
+    ],
+    [
+     "Then|s"
+    ],
+    [
+     "your stuff.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "So notice what's really inside that room. Your stuff is the reason you keep paying.",
+   "lines": [
+    [
+     "Your|s",
+     "stuff|s"
+    ],
+    [
+     "isn't|s",
+     "the|s",
+     "product.|s"
+    ],
+    [
+     "It's|s",
+     "the|s"
+    ],
+    [
+     "reason|x",
+     "you|x",
+     "pay.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "chapter": "Recap",
+   "say": "Let's recap how an empty room makes billions.",
+   "lines": [
+    [
+     "Let's|s",
+     "recap|s"
+    ],
+    [
+     "how|s",
+     "an|s",
+     "empty|i",
+     "room|i"
+    ],
+    [
+     "makes|s"
+    ],
+    [
+     "billions.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "truck",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "One. It catches you when life changes, and you don't want to decide.",
+   "lines": [
+    [
+     "One.|b"
+    ],
+    [
+     "It|s",
+     "catches|s",
+     "you|s"
+    ],
+    [
+     "when|s",
+     "life|s"
+    ],
+    [
+     "changes.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coin",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "Two. The first month is cheap, so the door is easy to open.",
+   "lines": [
+    [
+     "Two.|b"
+    ],
+    [
+     "The|s",
+     "first|s",
+     "month|s"
+    ],
+    [
+     "is|s"
+    ],
+    [
+     "cheap.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "stairs",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "Three. The rent climbs slowly, and moving out feels like too much work.",
+   "lines": [
+    [
+     "Three.|b"
+    ],
+    [
+     "The|s",
+     "rent|s"
+    ],
+    [
+     "climbs|i"
+    ],
+    [
+     "slowly.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "sofa",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "Four. The building costs very little to run, because sofas don't complain.",
+   "lines": [
+    [
+     "Four.|b"
+    ],
+    [
+     "It|s",
+     "costs|s"
+    ],
+    [
+     "very|i",
+     "little|i"
+    ],
+    [
+     "to|x",
+     "run.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "And five. The small extras, like insurance, are where some of the best profit hides.",
+   "lines": [
+    [
+     "Five.|b"
+    ],
+    [
+     "The|s",
+     "best|s",
+     "profit|s"
+    ],
+    [
+     "can|s",
+     "hide|s",
+     "in|s"
+    ],
+    [
+     "small extras.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "truck",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "chapter": "The money lesson",
+   "say": "So is a storage unit always a bad deal? No. For a short move, it can be perfect.",
+   "lines": [
+    [
+     "Always|s",
+     "bad?|s"
+    ],
+    [
+     "No.|b"
+    ],
+    [
+     "For|s",
+     "a|s",
+     "short|s",
+     "move,|s"
+    ],
+    [
+     "it's|s",
+     "perfect.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "The problem is the unit you forget about. So here's the test.",
+   "lines": [
+    [
+     "The|s",
+     "problem|s"
+    ],
+    [
+     "is|s",
+     "the|s",
+     "one|s"
+    ],
+    [
+     "you|s",
+     "forget.|i"
+    ],
+    [
+     "Here's the test.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "lamp",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 6
+    }
+   ],
+   "say": "Before you rent, ask what it would cost to buy everything in that room again. Used, not new.",
+   "lines": [
+    [
+     "Ask:|s"
+    ],
+    [
+     "what|s",
+     "would|s",
+     "it|s"
+    ],
+    [
+     "cost|s",
+     "to|s",
+     "buy|b"
+    ],
+    [
+     "it|s",
+     "all|s",
+     "again,|s"
+    ],
+    [
+     "used?|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 0
+    }
+   ],
+   "say": "Then add up the rent. At a hundred and fifty dollars a month, seventeen and a half months costs over twenty six hundred dollars.",
+   "lines": [
+    [
+     "$150|b",
+     "a|s",
+     "month|s"
+    ],
+    [
+     "x|s",
+     "17.5|s",
+     "months|s"
+    ],
+    [
+     "is|s",
+     "over|s"
+    ],
+    [
+     "$2,600.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "sofa",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "If the rent is bigger than the stuff is worth, you're not saving your things. You're buying them twice.",
+   "lines": [
+    [
+     "Rent|s",
+     "bigger|s"
+    ],
+    [
+     "than|s",
+     "its|s",
+     "value?|b"
+    ],
+    [
+     "You're|s",
+     "buying|s",
+     "it|s"
+    ],
+    [
+     "twice.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "If you still need the unit, pick your move out date on the day you move in.",
+   "lines": [
+    [
+     "Still|s",
+     "need|s",
+     "it?|s"
+    ],
+    [
+     "Pick|s",
+     "your|s"
+    ],
+    [
+     "move-out|b",
+     "date|b"
+    ],
+    [
+     "on day one.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "magnifier",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Write down the normal price, not the first month price. And ask how often it can go up.",
+   "lines": [
+    [
+     "Write|s",
+     "down|s"
+    ],
+    [
+     "the|s",
+     "normal|b",
+     "price.|s"
+    ],
+    [
+     "Ask|s",
+     "when|s"
+    ],
+    [
+     "it|s",
+     "goes|i",
+     "up.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "wallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "And check what new customers are paying. If it's a lot less than you, ask for a lower rate.",
+   "lines": [
+    [
+     "Check|s",
+     "the|s"
+    ],
+    [
+     "new|b",
+     "customer|b"
+    ],
+    [
+     "price.|s"
+    ],
+    [
+     "Then|s"
+    ],
+    [
+     "ask|x",
+     "for|x",
+     "less.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "This works for more than storage. Any small monthly bill can hide a decision you never made.",
+   "lines": [
+    [
+     "Any|s",
+     "small|s"
+    ],
+    [
+     "monthly|i",
+     "bill|i"
+    ],
+    [
+     "can|s",
+     "hide|s"
+    ],
+    [
+     "a decision.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "piggy",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "So make the decision once. And keep the money every month after that.",
+   "lines": [
+    [
+     "Decide|s"
+    ],
+    [
+     "once.|x"
+    ],
+    [
+     "Keep|s",
+     "the|s",
+     "money|s"
+    ],
+    [
+     "every|i",
+     "month.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [
+    {
+     "type": "follow",
+     "x": 960,
+     "y": 900,
+     "lag": 0.4,
+     "atw": 0
+    }
+   ],
+   "say": "Subscribe for a new money story every day.",
+   "lines": [
+    [
+     "Subscribe|s",
+     "for|s",
+     "a|s"
+    ],
+    [
+     "new|i",
+     "money|i",
+     "story|i"
+    ],
+    [
+     "every|x",
+     "day.|x"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "Public Storage Form 10-K for 2025 (filed February 2026): 3,171 facilities in 40 states, 229 million net rentable square feet; about 9% of US self-storage space, four largest owners about 22%, regional and local operators 78%; about 5,770 employees; 362 more facilities managed for others; total revenues $4.82 billion; net income allocable to shareholders $1.78 billion",
+  "Public Storage Form 10-K for 2025, same-store results (2,565 facilities): revenues $3.76 billion; property taxes $378 million; on-site property manager payroll $129 million; marketing $83 million; utilities $50 million; direct margin 78.2% before indirect costs, depreciation and amortization; average occupancy 92.0%; late charges and administrative fees $128.6 million",
+  "Public Storage Form 10-K for 2025, pricing: \"$1.00 rent for the first month\" promotions; rates for long-term tenants (at least five months) typically increased every six to twelve months; average annual contract rent $12.80 per square foot for tenants moving in and $20.30 for tenants moving out; more than half of tenants have stayed longer than a year; nearly three quarters of rental agreements completed online or by phone",
+  "Public Storage Form 10-K for 2025, insurance: tenant reinsurance premiums $250.7 million, cost of operations $58.3 million, about 1.5 million certificates; coverage limit $5,000 per unit",
+  "Extra Space Storage Form 10-K for 2024: average length of stay for tenants who had vacated was about 17.5 months; existing tenants generally receive rate increases at least annually",
+  "Public Storage company history, \"Two Friends and an Idea\": first location in El Cajon, California, 1972; $25,000 from each founder; full facility with a waiting list in Houston; bright orange doors",
+  "SpareFoot self-storage industry statistics (2026): more than 2.1 billion square feet of rentable storage space and about 11% of US households renting (industry estimates). \"More than three Manhattans\" is our own calculation from Manhattan's land area of about 22.7 square miles (US Census Bureau)",
+  "US Census Bureau, Characteristics of New Housing: median new single-family home about 1,525 square feet in 1973 and 2,146 in 2024; average household size about 3 people in the early 1970s and about 2.5 in 2023",
+  "Samuelson and Zeckhauser, \"Status Quo Bias in Decision Making\", Journal of Risk and Uncertainty (1988)",
+  "The monthly prices for a 10-by-10-foot unit ($107 and $169) and the total for 17.5 months are our own calculations from the figures above"
+ ],
+ "id": "2026-12-27-long-self-storage",
+ "format": "long",
+ "publish_date": "2026-12-27",
+ "label": "Ep. 027",
+ "thumbnail": {
+  "bg": "black",
+  "pos": "left",
+  "lines": [
+   [
+    "Empty|s",
+    "room.|s"
+   ],
+   [
+    "Huge|i"
+   ],
+   [
+    "profit.|r"
+   ]
+  ],
+  "els": [
+   {
+    "type": "img",
+    "img": "door",
+    "x": 1400,
+    "y": 540,
+    "w": 804,
+    "rot": 4
+   },
+   {
+    "type": "circle",
+    "x": 1400,
+    "y": 540,
+    "w": 1006,
+    "h": 724
+   }
+  ]
+ }
+}

@@ -1,0 +1,356 @@
+{
+ "youtube": {
+  "title": "Why Hotels Are Killing the Minibar 🍫",
+  "tags": [
+   "hotel minibar",
+   "why is the minibar so expensive",
+   "why hotels removed minibars",
+   "how hotels make money",
+   "hotel secrets",
+   "hotel business model",
+   "labor costs",
+   "minibar prices",
+   "travel money tips",
+   "hidden costs",
+   "money facts",
+   "business explained",
+   "money explained",
+   "everyday economics",
+   "shorts"
+  ],
+  "description": "Why did hotels start removing the minibar, even with its famously high prices? Because the snacks are cheap, but the work of checking and refilling every fridge is not.\n\nIn 1974, a Hilton in Hong Kong put small liquor bottles in its room fridges, and drink sales reportedly jumped 500%. But at one big New York hotel, looking after just 150 minibars reportedly took eight full-time workers. Add spoiled food and theft, and many minibars cost more to run than they earned.\n\n#shorts #hotel #money #business #travel"
+ },
+ "images": {
+  "fridge": {
+   "prompt": "small black mini fridge, closed door, product photo",
+   "seed": 14
+  },
+  "chocolate": {
+   "prompt": "chocolate bar broken into pieces, food product photo",
+   "seed": 21
+  },
+  "bottles": {
+   "prompt": "three tiny glass liquor bottles with no labels, product photo",
+   "seed": 33
+  },
+  "cart": {
+   "prompt": "hotel housekeeping cart with folded white towels, product photo",
+   "seed": 18
+  },
+  "coins": {
+   "prompt": "small pile of shiny gold coins, product photo",
+   "seed": 21
+  },
+  "nuts": {
+   "prompt": "small glass jar of mixed nuts, no label, food product photo",
+   "seed": 27
+  }
+ },
+ "scenes": [
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "fridge",
+     "x": 540,
+     "y": 1380,
+     "w": 520,
+     "rot": 4,
+     "atw": "start"
+    }
+   ],
+   "say": "Hotel minibars charge crazy prices, and many still lose money.",
+   "lines": [
+    [
+     "Hotel|s",
+     "minibars:|s"
+    ],
+    [
+     "crazy|i",
+     "prices,|i"
+    ],
+    [
+     "and|s",
+     "many|s",
+     "still|s"
+    ],
+    [
+     "lose|x",
+     "money.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "So who's eating all the profit? It's not the guests.",
+   "lines": [
+    [
+     "So|s",
+     "who's|s"
+    ],
+    [
+     "eating|b"
+    ],
+    [
+     "all|s",
+     "the profit?|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "bottles",
+     "x": 540,
+     "y": 1400,
+     "w": 500,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "In nineteen seventy four, a Hilton in Hong Kong put tiny bottles in its room fridges.",
+   "lines": [
+    [
+     "Hong|s",
+     "Kong,|s"
+    ],
+    [
+     "1974.|x"
+    ],
+    [
+     "Tiny|s",
+     "bottles|s"
+    ],
+    [
+     "in|s",
+     "room|i",
+     "fridges.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 540,
+     "y": 1420,
+     "w": 440,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "Drink sales reportedly jumped five hundred percent. So hotels everywhere copied it.",
+   "lines": [
+    [
+     "Drink|s",
+     "sales|s"
+    ],
+    [
+     "jumped|s"
+    ],
+    [
+     "500%|counter"
+    ],
+    [
+     "Hotels|s",
+     "copied|i",
+     "it.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "cart",
+     "x": 540,
+     "y": 1410,
+     "w": 500,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "But here's the problem. Someone has to check every fridge, every day.",
+   "lines": [
+    [
+     "But|s",
+     "someone|s"
+    ],
+    [
+     "has|s",
+     "to|s",
+     "check|s"
+    ],
+    [
+     "every|b",
+     "fridge,|b"
+    ],
+    [
+     "every|x",
+     "day.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "At one New York hotel, a hundred and fifty minibars needed eight full time workers.",
+   "lines": [
+    [
+     "150|b",
+     "minibars|s"
+    ],
+    [
+     "needed|s"
+    ],
+    [
+     "8|x",
+     "workers.|x"
+    ],
+    [
+     "Full|i",
+     "time.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "nuts",
+     "x": 540,
+     "y": 1400,
+     "w": 420,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "And only about one in three guests even uses it.",
+   "lines": [
+    [
+     "Only|s",
+     "about|s"
+    ],
+    [
+     "1|x",
+     "in|x",
+     "3|x"
+    ],
+    [
+     "guests|s"
+    ],
+    [
+     "even|i",
+     "uses|i",
+     "it.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "chocolate",
+     "x": 540,
+     "y": 1410,
+     "w": 500,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Add stolen snacks and expired chocolate, and the money melts away.",
+   "lines": [
+    [
+     "Stolen|b",
+     "snacks.|s"
+    ],
+    [
+     "Expired|i",
+     "chocolate.|s"
+    ],
+    [
+     "The|s",
+     "money|s"
+    ],
+    [
+     "melts away.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "The snack was never expensive. The refill was.",
+   "lines": [
+    [
+     "The|s",
+     "snack|s"
+    ],
+    [
+     "wasn't|s",
+     "expensive.|s"
+    ],
+    [
+     "The|s",
+     "refill|x"
+    ],
+    [
+     "was.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [
+    {
+     "type": "follow",
+     "x": 540,
+     "y": 1350,
+     "lag": 0.4,
+     "atw": 0
+    }
+   ],
+   "say": "Follow for more money secrets.",
+   "lines": [
+    [
+     "Follow|s",
+     "for|s",
+     "more|s"
+    ],
+    [
+     "money|i"
+    ],
+    [
+     "secrets.|x"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "CNBC / NBC Los Angeles, \"Why Americans fell out of love with the hotel minibar\": Hong Kong Hilton 1974, drink sales up 500%; New York Marriott Marquis removed nearly all minibars in 2004, eight full-time employees for 150 minibars (Food Arts magazine); about 33% of guests use a minibar and the average daily transaction is $12 (Bartech Systems estimate); restocking, spoilage and theft made it cost more to run than it earned",
+  "Skift (April 2013) and UPI (May 2014): major hotel chains removing minibars because stocking them is more trouble than it is worth"
+ ],
+ "id": "2026-12-27-short-hotel-minibar",
+ "format": "short",
+ "publish_date": "2026-12-27",
+ "label": "Ep. 028"
+}
