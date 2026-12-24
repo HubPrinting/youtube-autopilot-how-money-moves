@@ -1,0 +1,387 @@
+{
+ "youtube": {
+  "title": "Why Stores Love Your Unused Gift Card 🎁",
+  "tags": [
+   "gift cards",
+   "unused gift cards",
+   "how gift cards make money",
+   "gift card breakage",
+   "what is breakage",
+   "gift card secrets",
+   "why stores sell gift cards",
+   "retail psychology",
+   "hidden business models",
+   "money habits",
+   "save money",
+   "money facts",
+   "business explained",
+   "money explained",
+   "everyday economics",
+   "shorts"
+  ],
+  "description": "Why do stores love selling gift cards? Because the store gets the cash today, and the shopper gets the product later, or never.\n\nIn a 2024 Bankrate survey, 43% of US adults had at least one unused gift card, voucher or store credit, worth $244 on average. Stores can count money they never expect to be claimed as revenue, and it has a name: breakage. And nearly 60% of shoppers say they would spend more than the card is worth.\n\n#shorts #giftcards #money #business #moneyfacts"
+ },
+ "images": {
+  "gift": {
+   "prompt": "red gift box with a gold ribbon bow, product photo",
+   "seed": 14
+  },
+  "cash": {
+   "prompt": "thick stack of green dollar bills with paper band, product photo",
+   "seed": 4
+  },
+  "drawer": {
+   "prompt": "small wooden cabinet with one open drawer, product photo",
+   "seed": 22
+  },
+  "piggy": {
+   "prompt": "pink ceramic piggy bank, product photo",
+   "seed": 8
+  },
+  "cart": {
+   "prompt": "empty metal supermarket shopping cart, product photo",
+   "seed": 12
+  },
+  "coins": {
+   "prompt": "small pile of shiny gold coins, product photo",
+   "seed": 21
+  }
+ },
+ "scenes": [
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "gift",
+     "x": 540,
+     "y": 1390,
+     "w": 500,
+     "rot": 4,
+     "atw": "start"
+    }
+   ],
+   "say": "A gift card is a free loan. And you're the bank.",
+   "lines": [
+    [
+     "A|s",
+     "gift|s",
+     "card|s"
+    ],
+    [
+     "is|s",
+     "a|s",
+     "free|i"
+    ],
+    [
+     "loan.|x"
+    ],
+    [
+     "You're|b",
+     "the|s",
+     "bank.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "But stores have an even better reason to love them.",
+   "lines": [
+    [
+     "But|s",
+     "stores|s"
+    ],
+    [
+     "have|s",
+     "an|s",
+     "even|s"
+    ],
+    [
+     "better reason.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 540,
+     "y": 1400,
+     "w": 480,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "The store gets the cash today. You get the product later.",
+   "lines": [
+    [
+     "They|s",
+     "get|s",
+     "cash|b"
+    ],
+    [
+     "today.|x"
+    ],
+    [
+     "You|s",
+     "get|s",
+     "stuff|s"
+    ],
+    [
+     "later.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "drawer",
+     "x": 540,
+     "y": 1400,
+     "w": 460,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "Or never. Many cards end up in a drawer.",
+   "lines": [
+    [
+     "Or|s"
+    ],
+    [
+     "never.|x"
+    ],
+    [
+     "Many|s",
+     "end|s",
+     "up|s"
+    ],
+    [
+     "in|s",
+     "a|s",
+     "drawer.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "In one survey, forty three percent of American adults had unused gift cards or store credit.",
+   "lines": [
+    [
+     "In|s",
+     "one|s",
+     "survey,|s"
+    ],
+    [
+     "43%|counter"
+    ],
+    [
+     "of|s",
+     "US|s",
+     "adults|s",
+     "had|s"
+    ],
+    [
+     "unused|i",
+     "cards|s",
+     "or|s",
+     "credit.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 540,
+     "y": 1410,
+     "w": 460,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "On average, they held two hundred and forty four dollars.",
+   "lines": [
+    [
+     "On|s",
+     "average,|s"
+    ],
+    [
+     "they|s",
+     "held|s"
+    ],
+    [
+     "$244|x"
+    ],
+    [
+     "each.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "Stores even have a name for money that never comes back. Breakage.",
+   "lines": [
+    [
+     "Money|s",
+     "nobody|s"
+    ],
+    [
+     "comes|s",
+     "back|s",
+     "for?|s"
+    ],
+    [
+     "It's|s",
+     "called|s"
+    ],
+    [
+     "breakage.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "piggy",
+     "x": 540,
+     "y": 1380,
+     "w": 460,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "And they can often count it as sales.",
+   "lines": [
+    [
+     "And|s",
+     "they|s",
+     "can|s"
+    ],
+    [
+     "often|i",
+     "count|s",
+     "it|s"
+    ],
+    [
+     "as|s",
+     "sales.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "cart",
+     "x": 540,
+     "y": 1410,
+     "w": 480,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "And if you use it? Nearly sixty percent of shoppers say they'd spend more than the card is worth.",
+   "lines": [
+    [
+     "You|s",
+     "use|b",
+     "it?|s"
+    ],
+    [
+     "Nearly|s"
+    ],
+    [
+     "60%|x"
+    ],
+    [
+     "would|s",
+     "spend|i",
+     "extra.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "So use it this week. And stop at zero.",
+   "lines": [
+    [
+     "So|s",
+     "use|s",
+     "it|s"
+    ],
+    [
+     "this|b",
+     "week.|b"
+    ],
+    [
+     "And|s",
+     "stop|s",
+     "at|s"
+    ],
+    [
+     "zero.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [
+    {
+     "type": "follow",
+     "x": 540,
+     "y": 1350,
+     "lag": 0.4,
+     "atw": 0
+    }
+   ],
+   "say": "Follow for more money secrets.",
+   "lines": [
+    [
+     "Follow|s",
+     "for|s",
+     "more|s"
+    ],
+    [
+     "money|i"
+    ],
+    [
+     "secrets.|x"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "Bankrate / YouGov gift card survey, published 23 September 2024 (2,373 US adults): 43% have at least one unused gift card, gift voucher or store credit; average $244 per person holding one, median $100",
+  "PBS NewsHour / Associated Press, \"Forget to spend an old gift card? Here's what happens to that money\": breakage is the amount of gift card liability companies believe won't be redeemed based on historical averages; rules on unclaimed cards differ by state",
+  "Blackhawk Network (BHN) gift card research, Business Wire, June 2026 (2,138 US adults): nearly 60% of shoppers would spend beyond the value of the card; average extra spend $73"
+ ],
+ "id": "2026-12-28-short-gift-cards",
+ "format": "short",
+ "publish_date": "2026-12-28",
+ "label": "Ep. 030"
+}

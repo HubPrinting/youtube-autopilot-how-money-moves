@@ -1,0 +1,582 @@
+id: 2026-12-28-long-red-bull
+format: long
+publish_date: 2026-12-28
+label: Ep. 029
+title: How Red Bull Sells 14 Billion Cans It Doesn't Fill
+tags: red bull, how red bull makes money, red bull business model, red bull marketing strategy, red bull story, red bull history, energy drink business, premium pricing, pricing psychology, red bull formula one, red bull stratos, brand marketing, hidden business models, how companies make money, business explained, business case study, money explained, money lesson
+description:
+  How does Red Bull really make money? It sold almost 14 billion cans in 2025, yet another company fills them. What Red Bull really builds is the brand, and it spent about 26 cents of every dollar of sales on marketing.
+
+  You'll learn how two partners started with $500,000 each, why the early taste research was a disaster, why the small can was expensive on purpose, how a Formula One team was bought for one dollar, and a simple test that shows when you're paying for a story.
+
+  #redbull #business #marketing #money #businessexplained
+source: Red Bull company profile (redbull.com): 13.969 billion cans sold in 2025, up 10.2%; group turnover up from 11.227 to 12.196 billion euros; 21,924 employees at the end of 2025; sold in 178 countries; launched in Austria on 1 April 1987; 900+ athletes, artists and teams; 1,350+ events a year; two Formula One teams
+source: Bloomberg, January 2026: 2025 net sales up 8.6% to a record 12.2 billion euros ($14.3 billion)
+source: Salzburger Nachrichten (sn.at), report on Red Bull's 2025 accounts: group profit about 1.9 billion euros; marketing about 3.2 billion euros, of which 1.5 billion sponsoring and almost 900 million advertising
+source: Bloomberg, October 2026: 1.1 billion euros in dividends; the two 49% shareholders received 533 million euros each
+source: Forbes, "The Soda With Buzz" (March 2005): $500,000 from each partner, 49% each and 2% for Yoovidhya's son; market research a "catastrophe"; one million cans and a $1 million deficit in year one, sales doubled in years two and three; about $2 for an 8.3-ounce can, at least double the price of a 12-ounce Coke; marketing 30% of revenue versus 9% at Coca-Cola; students paid to host parties
+source: Bloomberg Businessweek, "Red Bull's Billionaire Maniac" (May 2011): UK research report "No other new product has ever failed this convincingly"; about 50 can designs over a year and a half; Mateschitz on the 15 percent price premium and on taste
+source: The Week, obituary of Chaleo Yoovidhya (2012): Krating Daeng created in 1976, name means "red bull" in Thai, sold to laborers and truck drivers; toothpaste salesman Dietrich Mateschitz found it in 1982
+source: Rauch company history, "The smell of gummi bears instead of blackcurrant": asked in 1986, first batches filled in spring 1987, exclusive filling partner ever since
+source: trend.at (2026): Red Bull works door to door with filling partner Rauch and can maker Ball in Ludesch, Austria
+source: RacingNews365, Crash.net and European Business Magazine: Jaguar Racing bought from Ford in November 2004 for a symbolic $1, with a reported commitment of about $400 million over three seasons. Red Bull Racing (redbullracing.com): six Constructors' and eight Drivers' titles
+source: YouTube Official Blog and Guinness World Records: Red Bull Stratos, 14 October 2012, 8 million concurrent live viewers, jump from about 128,000 feet
+source: Cents per dollar of sales, sales per can and cans per second are our own calculations from the figures above
+image can: plain shiny silver aluminum drink can with no label, product photo | seed=11
+image cans: group of plain silver aluminum drink cans with no labels, product photo | seed=27
+image colacan: plain red aluminum drink can with no label, product photo | seed=6
+image syrup: small brown glass bottle with no label, product photo | seed=33
+image toothpaste: white toothbrush with red bristles, product photo | seed=18
+image suitcase: brown leather travel suitcase, product photo | seed=25
+image plane: white passenger airplane with no markings, product photo | seed=9
+image oldtruck: old blue cargo truck, product photo | seed=14
+image bangkok: busy street with colorful tuk tuks and palm trees, no signs, vintage 1980s photograph | seed=32 | photo | wide
+image mountains: snowy Austrian mountains with a small ski village, photograph | seed=21 | photo | wide
+image factory: large modern factory building with silver tanks, no signs, photograph | seed=38 | photo | wide
+image conveyor: rows of plain silver aluminum cans on a factory conveyor belt, photograph | seed=44 | photo | wide
+image horizon: curved blue horizon of planet Earth from high altitude, black sky, photograph | seed=17 | photo | wide
+image track: empty race track with red and white curbs, no signs, photograph | seed=29 | photo | wide
+image fridge: small black mini fridge, closed door, product photo | seed=14
+image glass: glass of orange juice, food product photo | seed=12
+image oranges: three fresh oranges, food product photo | seed=8
+image gummy: pile of colorful gummy bears, food product photo | seed=23
+image racecar: plain dark blue formula race car with no text, product photo | seed=36
+image trophy: shiny gold trophy cup, product photo | seed=15
+image balloon: large white hot air balloon, product photo | seed=20
+image bike: red mountain bike, product photo | seed=31
+image football: classic black and white soccer ball, product photo | seed=10
+image globe: vintage globe on a wooden stand, product photo | seed=5
+image coin: single shiny gold coin, macro product photo | seed=17
+image coins: small pile of shiny gold coins, product photo | seed=21
+image cash: thick stack of green dollar bills with paper band, product photo | seed=4
+image moneybag: brown canvas money bag tied with rope, product photo | seed=28
+image piggy: pink ceramic piggy bank, product photo | seed=8
+image megaphone: red megaphone, product photo | seed=19
+image scale: old brass balance scale, product photo | seed=36
+image magnifier: brass magnifying glass, product photo | seed=7
+image pencil: yellow pencil and colorful notebook, product photo | seed=24
+image cookies: plate of chocolate chip cookies, food product photo | seed=16
+image sneaker: plain white running shoe, product photo | seed=13
+thumbnail: black left | They don't / *fill the* / [can.] | @img can | @circle
+
+== paper left
+chapter: Intro
+say: Red Bull sold almost fourteen billion cans in one year. And it doesn't fill them itself.
+show: **Red Bull** sold / almost / !!14 billion!! / *cans.*
+@img can atw=start
+
+== black center
+say: Another company pours the drink. So what does Red Bull actually do all day?
+show: Someone else / **pours** the drink. / So what does / Red Bull [do?]
+
+== white left
+say: It runs race cars. It stages wild events. It even helped a man jump from the edge of space.
+show: **Race cars.** / Wild **events.** / A jump from / *the edge of space.*
+@img racecar atw=0
+
+== paper left
+say: And in twenty twenty five, it took in more than fourteen billion dollars.
+show: And in 2025, / it took in / over / [$14 billion.]
+@img cash atw=4
+
+== black center
+say: That's about four hundred and forty cans sold, every single second.
+show: That's about / #440# / cans sold / *every second.*
+
+== white left
+say: But when experts first tested this drink, the result was a disaster.
+show: But the first / **taste tests** / were a / !!disaster.!!
+@img magnifier atw=3
+
+== paper left
+say: So how did a drink that flopped in testing become a money machine?
+show: How did / a *flop* / become a / !!money machine?!!
+@img coins atw=5
+
+== black center
+say: The answer is a trick that works on almost everything you buy. Let's follow the money.
+show: It's a trick / that works on / **almost everything** / [you buy.]
+
+== white center
+chapter: The drink from Thailand
+say: Our story doesn't start in Austria. It starts in Thailand.
+show: It doesn't start / in *Austria.* / It starts in / !!Thailand.!!
+
+== paper right
+say: In nineteen seventy six, a businessman there named Chaleo Yoovidhya created a sweet syrup.
+show: In !!1976,!! / a Thai businessman / created a / *sweet syrup.*
+@img syrup atw=5
+
+== black left
+say: It was cheap. And its fans were workers and truck drivers.
+show: It was **cheap.** / Its fans: / workers and / !!truck drivers.!!
+@img oldtruck atw=5
+
+== white left
+say: Its name was Krating Daeng. In Thai, that means red bull.
+show: Its name: / *Krating Daeng.* / In Thai: / [red bull.]
+@photo bangkok atw=2 color=true
+
+== paper left
+say: Then, in nineteen eighty two, an Austrian toothpaste salesman came to visit.
+show: Then in **1982,** / an Austrian / !!toothpaste!! / *salesman* arrived.
+@img toothpaste atw=5
+
+== black right
+say: Dietrich Mateschitz was tired from the long flight. He tried the local drink. And he liked what he found.
+show: A long flight. / A **tired** salesman. / A *local* / !!drink.!!
+@img plane atw=1
+
+== white center
+say: Most tourists bring home a souvenir. He brought home a business idea.
+show: Most tourists / bring a *souvenir.* / He brought / [a business.]
+
+== paper left
+say: The two men became partners. Each one put in five hundred thousand dollars.
+show: Two partners. / Each put in / {$500,000.}
+@img moneybag atw=4
+
+== black left
+say: Each took forty nine percent. The last two percent went to Chaleo's son.
+show: **49%** each. / The last / !!2%!! / went to a *son.*
+@img coins atw=1
+
+== white center
+say: Remember that five hundred thousand dollars. Because at the end, I'll show you what it turned into.
+show: Remember that / {$500,000.} / You won't believe / *what it became.*
+
+== paper right
+say: First, they changed the recipe for Western buyers. They added bubbles.
+show: First, a / **new recipe.** / They added / !!bubbles.!!
+@img can atw=5
+
+== black left
+say: Then they worked on the look. An ad man friend made about fifty different can designs.
+show: Then the *look.* / About / !!50!! / **can designs.**
+@img pencil atw=2
+
+== white center
+say: Fifty designs. For one small can. That tells you what they were really building.
+show: 50 designs / for one / *small can.* / [That's a clue.]
+
+== paper center
+chapter: The worst test ever
+say: Before the launch, they hired a research firm to test the drink on real people.
+show: Before launch, / they *tested* it / on / !!real people.!!
+
+== black left
+say: The result, in one word? Catastrophe.
+show: The result, / in one word? / [Catastrophe.]
+@img can atw=5
+@xmark atw=5
+
+== white left
+say: Later, a research report in Britain was even more brutal.
+show: Later, a report / in **Britain** / was even more / !!brutal.!!
+@img magnifier atw=4
+
+== red center
+say: It said no other new product had ever failed this convincingly.
+show: "No other / new product / has ever *failed* / this !!convincingly."!!
+
+== paper left
+say: Imagine reading that about your own idea. Most people would quit that afternoon.
+show: Imagine reading / that about / **your own** idea. / *You'd quit.*
+@img suitcase atw=5
+
+== black center
+say: But Mateschitz didn't quit. He ignored the research, and launched it anyway.
+show: He **ignored** / the research / and launched it / [anyway.]
+
+== white left
+say: The test was all about the drink. He was betting on something else.
+show: The test was / about the *drink.* / He was betting on / !!something else.!!
+@img colacan atw=2
+
+== paper left
+say: He once said that taste is of no importance whatsoever.
+show: He said / **taste** / is of / *no importance* / !!whatsoever.!!
+@img gummy atw=2
+
+== black right
+say: That sounds crazy for a drinks company. Unless you're not really selling a drink.
+show: Crazy? / Unless you're / *not* really / selling [a drink.]
+@img can atw=6
+
+== white left
+say: So on April first, nineteen eighty seven, Red Bull went on sale in Austria.
+show: April 1, / !!1987.!! / On sale in / *Austria.*
+@photo mountains atw=2 color=true
+
+== paper center
+say: In the first year, it sold one million cans. And it was about one million dollars in the red.
+show: Year one: / **1 million** cans. / And / [$1 million short.]
+
+== black left
+say: In year two, sales doubled. In year three, they doubled again. And the losses were won back.
+show: Year two: / **doubled.** / Year three: / !!doubled again.!!
+@bars Year_1=1=1M Year_2=2=2M Year_3=4=4M=hi atw=2
+
+== white center
+say: But here's the strange part. They did it with a price that made no sense.
+show: But the / *strange part?* / The / !!price.!!
+
+== paper left
+chapter: Expensive on purpose
+say: Picture a store fridge in America, around two thousand five. You're thirsty.
+show: A store fridge / in **America.** / Around *2005.* / You're !!thirsty.!!
+@img fridge atw=2
+
+== black left
+say: On one side, a normal twelve ounce can of cola.
+show: On one side: / a **12-ounce** / can of / !!cola.!!
+@img colacan atw=8
+
+== white right
+say: On the other side, a skinny little can, with about a third less inside.
+show: On the other: / a *skinny* can / with about / !!a third less.!!
+@img can atw=5
+
+== paper center
+say: Which one costs more? The little one. At about two dollars, it was at least double the price.
+show: The **little** one / costs / at least / [double.]
+
+== black left
+say: Less drink. More money. Normally, that's how you go out of business.
+show: *Less* drink. / !!More!! money. / That should / **fail.**
+@img scale atw=2
+
+== white left
+say: But the high price wasn't a mistake. It was the message.
+show: The price / wasn't a *mistake.* / It was the / !!message.!!
+@img megaphone atw=9
+
+== paper center
+say: Mateschitz explained it like this. Suppose Red Bull cost just fifteen percent more than a soda.
+show: Suppose it / cost just / #15%# / *more than soda.*
+
+== black center
+say: Then people would see a slightly fancy soda. And they'd compare it with every other soda.
+show: Then it's just / a *fancy soda.* / And you / !!compare.!!
+
+== white left
+say: But when it costs twice as much, your brain says, this must be something else.
+show: But **twice** / as much? / This must be / [something else.]
+@img can atw=6
+
+== red center
+say: The price moved it out of the soda aisle, inside your head.
+show: The price / moved it / *out of the soda aisle* / !!in your head.!!
+
+== paper left
+say: The tiny can did the same job. It didn't look like a soda. It looked like something special.
+show: The *tiny can* / did the same. / It looked / !!special.!!
+@img can atw=1
+
+== black center
+say: So Red Bull didn't try to win the soda game. It started a new one.
+show: It didn't win / the soda game. / It *started* / [a new one.]
+
+== white center
+say: That's a powerful idea. But a high price only works if people believe the story.
+show: But a high price / only works / if people / !!believe.!!
+
+== paper left
+say: And that's where most of the work happens. Because it doesn't happen in a factory.
+show: And that work / doesn't happen / in a / !!factory.!!
+@photo factory atw=7 color=true
+
+== black left
+chapter: Who fills the can?
+say: In nineteen eighty six, Red Bull asked a family fruit juice company for help.
+show: In **1986,** / they asked a / *fruit juice* / !!company.!!
+@img oranges atw=5
+
+== white right
+say: The company is called Rauch. It was used to apples, oranges and blackcurrants.
+show: It's called / **Rauch.** / It knew / *juice.*
+@img glass atw=5
+
+== paper left
+say: Some locals doubted that such a small, expensive drink would ever sell.
+show: Some locals / **doubted** it. / So *small.* / So !!expensive.!!
+@img can atw=6
+
+== black left
+say: In spring nineteen eighty seven, the first batches ran through. And the building smelled like gummy bears.
+show: Spring 1987. / The factory / smelled like / !!gummy bears.!!
+@img gummy atw=5
+
+== white center
+say: That juice company says it's been Red Bull's exclusive filling partner ever since.
+show: It's been / their *exclusive* / **filling partner** / [ever since.]
+
+== paper left
+say: At one site in Austria, the can maker, the filler and Red Bull all work door to door.
+show: Can **maker.** / Can **filler.** / Red Bull. / !!Door to door.!!
+@photo conveyor atw=1 color=true
+
+== black right
+say: So the cans don't travel far while they're empty. That matters, because an empty can is mostly air.
+show: An *empty* can / is mostly / !!air.!! / Don't ship it far.
+@img cans atw=2
+
+== white center
+say: Now look at the split. A partner handles the filling. Red Bull handles the feeling.
+show: The partner / does the **filling.** / Red Bull / does the [feeling.]
+
+== paper left
+say: And the feeling is the expensive part. Wait until you see how expensive.
+show: And the *feeling* / is the / !!expensive!! / part.
+@img moneybag atw=4
+
+== black center
+chapter: Where your money goes
+say: Let's take Red Bull's sales for twenty twenty five, and shrink them down to a single dollar.
+show: Take all of / Red Bull's sales. / Shrink them to / {$1.}
+
+== white left
+say: About sixteen cents was left as profit.
+show: About / !!16¢!! / was left as / *profit.*
+@img coins atw=1
+
+== paper left
+say: And about twenty six cents went to marketing.
+show: And about / !!26¢!! / went to / [marketing.]
+@bars Profit=16=16¢ Marketing=26=26¢=hi atw=2
+
+== black center
+say: Read that again. They spend more on telling the story than they keep in profit.
+show: They spend / **more** on the / *story* / than they !!keep.!!
+
+== white left
+say: In total, that's about three point two billion euros of marketing in one year.
+show: In one year: / about / [€3.2 billion] / *of marketing.*
+@img megaphone atw=4
+
+== paper right
+say: And this isn't new. Back in two thousand five, Forbes compared it with Coca-Cola.
+show: And it / isn't *new.* / In 2005, / **Forbes** checked.
+@img magnifier atw=6
+
+== black left
+say: Coca-Cola spent nine percent of its revenue on marketing. Red Bull spent thirty.
+show: Coca-Cola: **9%.** / Red Bull: / !!30%.!!
+@bars Coca-Cola=9=9% Red_Bull=30=30%=hi atw=2
+
+== white center
+say: But here's what's clever. Normal advertising was the smaller part.
+show: But normal / *advertising* / was the / !!smaller part.!!
+
+== paper left
+say: Of that three point two billion, less than nine hundred million went to classic ads.
+show: Classic ads: / under / !!€900 million.!!
+@img coins atw=3
+
+== black left
+say: Almost half, about one and a half billion, went to sponsoring. Teams, athletes and events.
+show: **Sponsoring:** / about / [€1.5 billion.]
+@img trophy atw=0
+
+== white center
+say: Because an ad interrupts the thing you want to watch. Red Bull wants to be the thing you watch.
+show: An ad / *interrupts* the show. / Red Bull wants / to [be the show.]
+
+== paper left
+say: It started small. In the early years, they paid students to throw parties.
+show: It started / *small.* / They paid / **students** to / !!party.!!
+@img fridge atw=3
+
+== black right
+say: Then came the wilder sports. Cliff diving. Mountain bikes. Homemade flying machines.
+show: Cliff **diving.** / Mountain **bikes.** / Homemade / *flying machines.*
+@img bike atw=3
+
+== white left
+say: Today, it backs more than nine hundred athletes, artists and teams.
+show: Today: / over / !!900!! / athletes, artists / *and teams.*
+@img football atw=3
+
+== paper center
+say: And it puts on more than thirteen hundred events a year. That's more than three every day.
+show: Over **1,300** / events a year. / That's more than / !!3 a day.!!
+
+== black left
+chapter: The one dollar race team
+say: And then there's the deal that sounds like a typing mistake.
+show: Then there's / the deal / that sounds like / *a typo.*
+@img racecar atw=4
+
+== white left
+say: In two thousand four, Ford wanted to get rid of its Formula One team, Jaguar Racing.
+show: In **2004,** / Ford wanted out / of / !!Formula One.!!
+@photo track atw=6 color=true
+
+== paper left
+say: Red Bull bought the whole team. The price? One dollar.
+show: Red Bull / bought the team / for / [$1.]
+@img coin atw=6
+
+== black center
+say: So was it the deal of the century? Not so fast. There was a catch.
+show: Deal of the / *century?* / There was / !!a catch.!!
+
+== white left
+say: The buyer reportedly had to promise to invest four hundred million dollars over three seasons.
+show: The reported promise: / invest / {$400 million} / *in three seasons.*
+@img moneybag atw=3
+
+== paper left
+say: In racing, buying the team is cheap. Running it is what hurts.
+show: *Buying* it / is cheap. / **Running** it / !!hurts.!!
+@img racecar atw=5
+
+== black left
+say: But think about what they got. A drink can with wheels, on television, all around the world.
+show: But they got / a drink can / with *wheels,* / on !!TV.!!
+@img globe atw=8
+
+== white center
+say: Other brands pay to put a small sticker on somebody else's car. Red Bull is the name of the team.
+show: Others buy / a *sticker.* / Red Bull / is the [team name.]
+
+== paper left
+say: Every time a reporter says who won, they say the name of a drink.
+show: Every **report** / on who won / says the name / of a !!drink.!!
+@img megaphone atw=1
+
+== black right
+say: And the team did win. Eight driver titles, and six team titles.
+show: And it **won.** / !!8!! driver titles. / *6* team titles.
+@img trophy atw=2
+
+== white center
+chapter: The jump from space
+say: But racing wasn't even the craziest advert. For that, we have to look up.
+show: But the / *craziest* ad? / You have to / !!look up.!!
+
+== paper left
+say: In October twenty twelve, a giant balloon carried a man about twenty four miles above the ground.
+show: October **2012.** / A balloon. / About / !!24 miles!! / *up.*
+@img balloon atw=3
+
+== black left
+say: He opened the door. He looked down at the curve of the Earth. And he jumped.
+show: He opened / the door. / And he / !!jumped.!!
+@photo horizon atw=3 color=true
+
+== white center
+say: At the peak, eight million people were watching live on YouTube. At the time, that was a record.
+show: Watching live / on YouTube: / [8 million] / *A record.*
+
+== paper center
+say: Nobody in that audience was watching a commercial. But everybody saw the logo.
+show: Nobody watched / *a commercial.* / Everybody saw / the !!logo.!!
+
+== black left
+say: And notice what that jump wasn't about. The flavor. The recipe. The price.
+show: Not the / *flavor.* / Not the *recipe.* / Not the !!price.!!
+@img can atw=2
+
+== white center
+say: It sells you a feeling of adventure. The drink is just the part you can carry home.
+show: It sells / **adventure.** / The drink is / *the part you* / [carry home.]
+
+== paper left
+say: So, about that five hundred thousand dollars from the beginning. What did it become?
+show: So what about / that / {$500,000?}
+@img piggy atw=4
+
+== black center
+say: For one recent year, each of the two founding families received about five hundred and thirty three million euros.
+show: In one year, / each founding family / received / [€533 million.]
+
+== red center
+say: That's more than a thousand times the first investment. In a single year.
+show: Over / !!1,000 times!! / the first / investment. / *In one year.*
+
+== white center
+chapter: Recap
+say: Let's recap how Red Bull really makes its money.
+show: Let's recap / how Red Bull / *really* / makes !!money.!!
+
+== paper left
+say: One. It took a cheap local drink, and gave it a new look and a new story.
+show: **One.** / A cheap drink / got a / !!new story.!!
+@img syrup atw=2
+
+== black left
+say: Two. It charged double, so nobody would compare it with soda.
+show: **Two.** / It charged / !!double.!! / *No comparing.*
+@img scale atw=3
+
+== white right
+say: Three. It let a partner fill the cans, and kept its focus on the brand.
+show: **Three.** / A partner / *fills* the / !!cans.!!
+@img cans atw=6
+
+== paper left
+say: Four. It spent about a quarter of its sales on marketing you actually want to watch.
+show: **Four.** / About a / !!quarter!! / goes to *marketing.*
+@img megaphone atw=3
+
+== black center
+say: So the can isn't really the product. The can is the ticket.
+show: The can / isn't the *product.* / It's the / !!ticket.!!
+
+== white left
+chapter: The money lesson
+say: Now let's use this to save you some money. Because Red Bull isn't the only one doing it.
+show: Now let's / use this to / *save you* / !!money.!!
+@img piggy atw=6
+
+== paper left
+say: Shoes. Snacks. Headphones. Many products cost more because of the story around them.
+show: **Shoes.** / **Snacks.** / You often pay / for the !!story.!!
+@img sneaker atw=0
+
+== black center
+say: And that's not always bad. Sometimes the story is worth it to you. But you should choose it.
+show: That's not / *always* bad. / But you / should / [choose it.]
+
+== white left
+say: So try the blank can test. Imagine the same product, with no name and no logo.
+show: Try the / !!blank can!! / test. / *No name. No logo.*
+@img can atw=2
+
+== paper center
+say: Now ask yourself. How much would I pay for it? The gap is the price of the story.
+show: What would / you pay **now?** / The *gap* is the / [story price.]
+
+== black left
+say: Then check the price per ounce, not the price per pack. A small package can hide a big price.
+show: Check the price / per **ounce.** / *Small* pack, / !!big price.!!
+@img magnifier atw=4
+
+== white left
+say: And try a blind test at home. Put the store brand next to the famous one, and don't look.
+show: Try a / **blind test.** / Store brand / vs. *famous.*
+@img cookies atw=2
+
+== paper left
+say: If you can't tell the difference, you just found free money. Every single week.
+show: Can't tell? / You just found / !!free money.!! / *Every week.*
+@img cash atw=5
+
+== black center
+say: Let's say you spend two fifty on a drink, five days a week. That's six hundred and fifty dollars a year.
+show: **$2.50** a day, / 5 days a week / = / [$650 a year.]
+
+== white left
+say: And if you sell something yourself, remember the other side. Don't just be a little better. Be different.
+show: Selling something? / Don't be / a *little better.* / Be !!different.!!
+@img pencil atw=1
+
+== black center
+say: Because when nobody can compare you, nobody can call you too expensive.
+show: If nobody / can **compare** you, / you're not / [too expensive.]
+
+== paper center
+say: Subscribe for a new money story every day.
+show: Subscribe for a / *new money story* / !!every day.!!
+@follow

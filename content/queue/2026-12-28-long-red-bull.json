@@ -1,0 +1,3654 @@
+{
+ "youtube": {
+  "title": "How Red Bull Sells 14 Billion Cans It Doesn't Fill",
+  "tags": [
+   "red bull",
+   "how red bull makes money",
+   "red bull business model",
+   "red bull marketing strategy",
+   "red bull story",
+   "red bull history",
+   "energy drink business",
+   "premium pricing",
+   "pricing psychology",
+   "red bull formula one",
+   "red bull stratos",
+   "brand marketing",
+   "hidden business models",
+   "how companies make money",
+   "business explained",
+   "business case study",
+   "money explained",
+   "money lesson"
+  ],
+  "description": "How does Red Bull really make money? It sold almost 14 billion cans in 2025, yet another company fills them. What Red Bull really builds is the brand, and it spent about 26 cents of every dollar of sales on marketing.\n\nYou'll learn how two partners started with $500,000 each, why the early taste research was a disaster, why the small can was expensive on purpose, how a Formula One team was bought for one dollar, and a simple test that shows when you're paying for a story.\n\n#redbull #business #marketing #money #businessexplained"
+ },
+ "images": {
+  "can": {
+   "prompt": "plain shiny silver aluminum drink can with no label, product photo",
+   "seed": 11
+  },
+  "cans": {
+   "prompt": "group of plain silver aluminum drink cans with no labels, product photo",
+   "seed": 27
+  },
+  "colacan": {
+   "prompt": "plain red aluminum drink can with no label, product photo",
+   "seed": 6
+  },
+  "syrup": {
+   "prompt": "small brown glass bottle with no label, product photo",
+   "seed": 33
+  },
+  "toothpaste": {
+   "prompt": "white toothbrush with red bristles, product photo",
+   "seed": 18
+  },
+  "suitcase": {
+   "prompt": "brown leather travel suitcase, product photo",
+   "seed": 25
+  },
+  "plane": {
+   "prompt": "white passenger airplane with no markings, product photo",
+   "seed": 9
+  },
+  "oldtruck": {
+   "prompt": "old blue cargo truck, product photo",
+   "seed": 14
+  },
+  "bangkok": {
+   "prompt": "busy street with colorful tuk tuks and palm trees, no signs, vintage 1980s photograph",
+   "seed": 32,
+   "cutout": false,
+   "wide": true
+  },
+  "mountains": {
+   "prompt": "snowy Austrian mountains with a small ski village, photograph",
+   "seed": 21,
+   "cutout": false,
+   "wide": true
+  },
+  "factory": {
+   "prompt": "large modern factory building with silver tanks, no signs, photograph",
+   "seed": 38,
+   "cutout": false,
+   "wide": true
+  },
+  "conveyor": {
+   "prompt": "rows of plain silver aluminum cans on a factory conveyor belt, photograph",
+   "seed": 44,
+   "cutout": false,
+   "wide": true
+  },
+  "horizon": {
+   "prompt": "curved blue horizon of planet Earth from high altitude, black sky, photograph",
+   "seed": 17,
+   "cutout": false,
+   "wide": true
+  },
+  "track": {
+   "prompt": "empty race track with red and white curbs, no signs, photograph",
+   "seed": 29,
+   "cutout": false,
+   "wide": true
+  },
+  "fridge": {
+   "prompt": "small black mini fridge, closed door, product photo",
+   "seed": 14
+  },
+  "glass": {
+   "prompt": "glass of orange juice, food product photo",
+   "seed": 12
+  },
+  "oranges": {
+   "prompt": "three fresh oranges, food product photo",
+   "seed": 8
+  },
+  "gummy": {
+   "prompt": "pile of colorful gummy bears, food product photo",
+   "seed": 23
+  },
+  "racecar": {
+   "prompt": "plain dark blue formula race car with no text, product photo",
+   "seed": 36
+  },
+  "trophy": {
+   "prompt": "shiny gold trophy cup, product photo",
+   "seed": 15
+  },
+  "balloon": {
+   "prompt": "large white hot air balloon, product photo",
+   "seed": 20
+  },
+  "bike": {
+   "prompt": "red mountain bike, product photo",
+   "seed": 31
+  },
+  "football": {
+   "prompt": "classic black and white soccer ball, product photo",
+   "seed": 10
+  },
+  "globe": {
+   "prompt": "vintage globe on a wooden stand, product photo",
+   "seed": 5
+  },
+  "coin": {
+   "prompt": "single shiny gold coin, macro product photo",
+   "seed": 17
+  },
+  "coins": {
+   "prompt": "small pile of shiny gold coins, product photo",
+   "seed": 21
+  },
+  "cash": {
+   "prompt": "thick stack of green dollar bills with paper band, product photo",
+   "seed": 4
+  },
+  "moneybag": {
+   "prompt": "brown canvas money bag tied with rope, product photo",
+   "seed": 28
+  },
+  "piggy": {
+   "prompt": "pink ceramic piggy bank, product photo",
+   "seed": 8
+  },
+  "megaphone": {
+   "prompt": "red megaphone, product photo",
+   "seed": 19
+  },
+  "scale": {
+   "prompt": "old brass balance scale, product photo",
+   "seed": 36
+  },
+  "magnifier": {
+   "prompt": "brass magnifying glass, product photo",
+   "seed": 7
+  },
+  "pencil": {
+   "prompt": "yellow pencil and colorful notebook, product photo",
+   "seed": 24
+  },
+  "cookies": {
+   "prompt": "plate of chocolate chip cookies, food product photo",
+   "seed": 16
+  },
+  "sneaker": {
+   "prompt": "plain white running shoe, product photo",
+   "seed": 13
+  }
+ },
+ "scenes": [
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "can",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": "start"
+    }
+   ],
+   "chapter": "Intro",
+   "say": "Red Bull sold almost fourteen billion cans in one year. And it doesn't fill them itself.",
+   "lines": [
+    [
+     "Red|b",
+     "Bull|b",
+     "sold|s"
+    ],
+    [
+     "almost|s"
+    ],
+    [
+     "14|x",
+     "billion|x"
+    ],
+    [
+     "cans.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Another company pours the drink. So what does Red Bull actually do all day?",
+   "lines": [
+    [
+     "Someone|s",
+     "else|s"
+    ],
+    [
+     "pours|b",
+     "the|s",
+     "drink.|s"
+    ],
+    [
+     "So|s",
+     "what|s",
+     "does|s"
+    ],
+    [
+     "Red|s",
+     "Bull|s",
+     "do?|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "racecar",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "It runs race cars. It stages wild events. It even helped a man jump from the edge of space.",
+   "lines": [
+    [
+     "Race|b",
+     "cars.|b"
+    ],
+    [
+     "Wild|s",
+     "events.|b"
+    ],
+    [
+     "A|s",
+     "jump|s",
+     "from|s"
+    ],
+    [
+     "the|i",
+     "edge|i",
+     "of|i",
+     "space.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "And in twenty twenty five, it took in more than fourteen billion dollars.",
+   "lines": [
+    [
+     "And|s",
+     "in|s",
+     "2025,|s"
+    ],
+    [
+     "it|s",
+     "took|s",
+     "in|s"
+    ],
+    [
+     "over|s"
+    ],
+    [
+     "$14 billion.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "That's about four hundred and forty cans sold, every single second.",
+   "lines": [
+    [
+     "That's|s",
+     "about|s"
+    ],
+    [
+     "440|counter"
+    ],
+    [
+     "cans|s",
+     "sold|s"
+    ],
+    [
+     "every|i",
+     "second.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "magnifier",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "But when experts first tested this drink, the result was a disaster.",
+   "lines": [
+    [
+     "But|s",
+     "the|s",
+     "first|s"
+    ],
+    [
+     "taste|b",
+     "tests|b"
+    ],
+    [
+     "were|s",
+     "a|s"
+    ],
+    [
+     "disaster.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "So how did a drink that flopped in testing become a money machine?",
+   "lines": [
+    [
+     "How|s",
+     "did|s"
+    ],
+    [
+     "a|s",
+     "flop|i"
+    ],
+    [
+     "become|s",
+     "a|s"
+    ],
+    [
+     "money|x",
+     "machine?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "The answer is a trick that works on almost everything you buy. Let's follow the money.",
+   "lines": [
+    [
+     "It's|s",
+     "a|s",
+     "trick|s"
+    ],
+    [
+     "that|s",
+     "works|s",
+     "on|s"
+    ],
+    [
+     "almost|b",
+     "everything|b"
+    ],
+    [
+     "you buy.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "chapter": "The drink from Thailand",
+   "say": "Our story doesn't start in Austria. It starts in Thailand.",
+   "lines": [
+    [
+     "It|s",
+     "doesn't|s",
+     "start|s"
+    ],
+    [
+     "in|s",
+     "Austria.|i"
+    ],
+    [
+     "It|s",
+     "starts|s",
+     "in|s"
+    ],
+    [
+     "Thailand.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "syrup",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "In nineteen seventy six, a businessman there named Chaleo Yoovidhya created a sweet syrup.",
+   "lines": [
+    [
+     "In|s",
+     "1976,|x"
+    ],
+    [
+     "a|s",
+     "Thai|s",
+     "businessman|s"
+    ],
+    [
+     "created|s",
+     "a|s"
+    ],
+    [
+     "sweet|i",
+     "syrup.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "oldtruck",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "It was cheap. And its fans were workers and truck drivers.",
+   "lines": [
+    [
+     "It|s",
+     "was|s",
+     "cheap.|b"
+    ],
+    [
+     "Its|s",
+     "fans:|s"
+    ],
+    [
+     "workers|s",
+     "and|s"
+    ],
+    [
+     "truck|x",
+     "drivers.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "bangkok",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 2,
+     "color": "true"
+    }
+   ],
+   "say": "Its name was Krating Daeng. In Thai, that means red bull.",
+   "lines": [
+    [
+     "Its|s",
+     "name:|s"
+    ],
+    [
+     "Krating|i",
+     "Daeng.|i"
+    ],
+    [
+     "In|s",
+     "Thai:|s"
+    ],
+    [
+     "red bull.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "toothpaste",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "Then, in nineteen eighty two, an Austrian toothpaste salesman came to visit.",
+   "lines": [
+    [
+     "Then|s",
+     "in|s",
+     "1982,|b"
+    ],
+    [
+     "an|s",
+     "Austrian|s"
+    ],
+    [
+     "toothpaste|x"
+    ],
+    [
+     "salesman|i",
+     "arrived.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "plane",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "Dietrich Mateschitz was tired from the long flight. He tried the local drink. And he liked what he found.",
+   "lines": [
+    [
+     "A|s",
+     "long|s",
+     "flight.|s"
+    ],
+    [
+     "A|s",
+     "tired|b",
+     "salesman.|s"
+    ],
+    [
+     "A|s",
+     "local|i"
+    ],
+    [
+     "drink.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Most tourists bring home a souvenir. He brought home a business idea.",
+   "lines": [
+    [
+     "Most|s",
+     "tourists|s"
+    ],
+    [
+     "bring|s",
+     "a|s",
+     "souvenir.|i"
+    ],
+    [
+     "He|s",
+     "brought|s"
+    ],
+    [
+     "a business.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "moneybag",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "The two men became partners. Each one put in five hundred thousand dollars.",
+   "lines": [
+    [
+     "Two|s",
+     "partners.|s"
+    ],
+    [
+     "Each|s",
+     "put|s",
+     "in|s"
+    ],
+    [
+     "$500,000.|c"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "Each took forty nine percent. The last two percent went to Chaleo's son.",
+   "lines": [
+    [
+     "49%|b",
+     "each.|s"
+    ],
+    [
+     "The|s",
+     "last|s"
+    ],
+    [
+     "2%|x"
+    ],
+    [
+     "went|s",
+     "to|s",
+     "a|s",
+     "son.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Remember that five hundred thousand dollars. Because at the end, I'll show you what it turned into.",
+   "lines": [
+    [
+     "Remember|s",
+     "that|s"
+    ],
+    [
+     "$500,000.|c"
+    ],
+    [
+     "You|s",
+     "won't|s",
+     "believe|s"
+    ],
+    [
+     "what|i",
+     "it|i",
+     "became.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "can",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "First, they changed the recipe for Western buyers. They added bubbles.",
+   "lines": [
+    [
+     "First,|s",
+     "a|s"
+    ],
+    [
+     "new|b",
+     "recipe.|b"
+    ],
+    [
+     "They|s",
+     "added|s"
+    ],
+    [
+     "bubbles.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "pencil",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "Then they worked on the look. An ad man friend made about fifty different can designs.",
+   "lines": [
+    [
+     "Then|s",
+     "the|s",
+     "look.|i"
+    ],
+    [
+     "About|s"
+    ],
+    [
+     "50|x"
+    ],
+    [
+     "can|b",
+     "designs.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Fifty designs. For one small can. That tells you what they were really building.",
+   "lines": [
+    [
+     "50|s",
+     "designs|s"
+    ],
+    [
+     "for|s",
+     "one|s"
+    ],
+    [
+     "small|i",
+     "can.|i"
+    ],
+    [
+     "That's a clue.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "chapter": "The worst test ever",
+   "say": "Before the launch, they hired a research firm to test the drink on real people.",
+   "lines": [
+    [
+     "Before|s",
+     "launch,|s"
+    ],
+    [
+     "they|s",
+     "tested|i",
+     "it|s"
+    ],
+    [
+     "on|s"
+    ],
+    [
+     "real|x",
+     "people.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "can",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    },
+    {
+     "type": "xmark",
+     "x": 1400,
+     "y": 540,
+     "w": 560,
+     "atw": 5
+    }
+   ],
+   "say": "The result, in one word? Catastrophe.",
+   "lines": [
+    [
+     "The|s",
+     "result,|s"
+    ],
+    [
+     "in|s",
+     "one|s",
+     "word?|s"
+    ],
+    [
+     "Catastrophe.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "magnifier",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "Later, a research report in Britain was even more brutal.",
+   "lines": [
+    [
+     "Later,|s",
+     "a|s",
+     "report|s"
+    ],
+    [
+     "in|s",
+     "Britain|b"
+    ],
+    [
+     "was|s",
+     "even|s",
+     "more|s"
+    ],
+    [
+     "brutal.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "It said no other new product had ever failed this convincingly.",
+   "lines": [
+    [
+     "\"No|s",
+     "other|s"
+    ],
+    [
+     "new|s",
+     "product|s"
+    ],
+    [
+     "has|s",
+     "ever|s",
+     "failed|i"
+    ],
+    [
+     "this|s",
+     "convincingly.\"|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "suitcase",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "Imagine reading that about your own idea. Most people would quit that afternoon.",
+   "lines": [
+    [
+     "Imagine|s",
+     "reading|s"
+    ],
+    [
+     "that|s",
+     "about|s"
+    ],
+    [
+     "your|b",
+     "own|b",
+     "idea.|s"
+    ],
+    [
+     "You'd|i",
+     "quit.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "But Mateschitz didn't quit. He ignored the research, and launched it anyway.",
+   "lines": [
+    [
+     "He|s",
+     "ignored|b"
+    ],
+    [
+     "the|s",
+     "research|s"
+    ],
+    [
+     "and|s",
+     "launched|s",
+     "it|s"
+    ],
+    [
+     "anyway.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "colacan",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "The test was all about the drink. He was betting on something else.",
+   "lines": [
+    [
+     "The|s",
+     "test|s",
+     "was|s"
+    ],
+    [
+     "about|s",
+     "the|s",
+     "drink.|i"
+    ],
+    [
+     "He|s",
+     "was|s",
+     "betting|s",
+     "on|s"
+    ],
+    [
+     "something|x",
+     "else.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "gummy",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "He once said that taste is of no importance whatsoever.",
+   "lines": [
+    [
+     "He|s",
+     "said|s"
+    ],
+    [
+     "taste|b"
+    ],
+    [
+     "is|s",
+     "of|s"
+    ],
+    [
+     "no|i",
+     "importance|i"
+    ],
+    [
+     "whatsoever.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "can",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "That sounds crazy for a drinks company. Unless you're not really selling a drink.",
+   "lines": [
+    [
+     "Crazy?|s"
+    ],
+    [
+     "Unless|s",
+     "you're|s"
+    ],
+    [
+     "not|i",
+     "really|s"
+    ],
+    [
+     "selling|s",
+     "a drink.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "mountains",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 2,
+     "color": "true"
+    }
+   ],
+   "say": "So on April first, nineteen eighty seven, Red Bull went on sale in Austria.",
+   "lines": [
+    [
+     "April|s",
+     "1,|s"
+    ],
+    [
+     "1987.|x"
+    ],
+    [
+     "On|s",
+     "sale|s",
+     "in|s"
+    ],
+    [
+     "Austria.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "In the first year, it sold one million cans. And it was about one million dollars in the red.",
+   "lines": [
+    [
+     "Year|s",
+     "one:|s"
+    ],
+    [
+     "1|b",
+     "million|b",
+     "cans.|s"
+    ],
+    [
+     "And|s"
+    ],
+    [
+     "$1 million short.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Year 1",
+       "value": 1.0,
+       "label_value": "1M"
+      },
+      {
+       "label": "Year 2",
+       "value": 2.0,
+       "label_value": "2M"
+      },
+      {
+       "label": "Year 3",
+       "value": 4.0,
+       "label_value": "4M",
+       "hi": true
+      }
+     ],
+     "atw": 2
+    }
+   ],
+   "say": "In year two, sales doubled. In year three, they doubled again. And the losses were won back.",
+   "lines": [
+    [
+     "Year|s",
+     "two:|s"
+    ],
+    [
+     "doubled.|b"
+    ],
+    [
+     "Year|s",
+     "three:|s"
+    ],
+    [
+     "doubled|x",
+     "again.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "But here's the strange part. They did it with a price that made no sense.",
+   "lines": [
+    [
+     "But|s",
+     "the|s"
+    ],
+    [
+     "strange|i",
+     "part?|i"
+    ],
+    [
+     "The|s"
+    ],
+    [
+     "price.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "fridge",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "chapter": "Expensive on purpose",
+   "say": "Picture a store fridge in America, around two thousand five. You're thirsty.",
+   "lines": [
+    [
+     "A|s",
+     "store|s",
+     "fridge|s"
+    ],
+    [
+     "in|s",
+     "America.|b"
+    ],
+    [
+     "Around|s",
+     "2005.|i"
+    ],
+    [
+     "You're|s",
+     "thirsty.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "colacan",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 7
+    }
+   ],
+   "say": "On one side, a normal twelve ounce can of cola.",
+   "lines": [
+    [
+     "On|s",
+     "one|s",
+     "side:|s"
+    ],
+    [
+     "a|s",
+     "12-ounce|b"
+    ],
+    [
+     "can|s",
+     "of|s"
+    ],
+    [
+     "cola.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "can",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "On the other side, a skinny little can, with about a third less inside.",
+   "lines": [
+    [
+     "On|s",
+     "the|s",
+     "other:|s"
+    ],
+    [
+     "a|s",
+     "skinny|i",
+     "can|s"
+    ],
+    [
+     "with|s",
+     "about|s"
+    ],
+    [
+     "a|x",
+     "third|x",
+     "less.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Which one costs more? The little one. At about two dollars, it was at least double the price.",
+   "lines": [
+    [
+     "The|s",
+     "little|b",
+     "one|s"
+    ],
+    [
+     "costs|s"
+    ],
+    [
+     "at|s",
+     "least|s"
+    ],
+    [
+     "double.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "scale",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "Less drink. More money. Normally, that's how you go out of business.",
+   "lines": [
+    [
+     "Less|i",
+     "drink.|s"
+    ],
+    [
+     "More|x",
+     "money.|s"
+    ],
+    [
+     "That|s",
+     "should|s"
+    ],
+    [
+     "fail.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "megaphone",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 8
+    }
+   ],
+   "say": "But the high price wasn't a mistake. It was the message.",
+   "lines": [
+    [
+     "The|s",
+     "price|s"
+    ],
+    [
+     "wasn't|s",
+     "a|s",
+     "mistake.|i"
+    ],
+    [
+     "It|s",
+     "was|s",
+     "the|s"
+    ],
+    [
+     "message.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Mateschitz explained it like this. Suppose Red Bull cost just fifteen percent more than a soda.",
+   "lines": [
+    [
+     "Suppose|s",
+     "it|s"
+    ],
+    [
+     "cost|s",
+     "just|s"
+    ],
+    [
+     "15%|counter"
+    ],
+    [
+     "more|i",
+     "than|i",
+     "soda.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Then people would see a slightly fancy soda. And they'd compare it with every other soda.",
+   "lines": [
+    [
+     "Then|s",
+     "it's|s",
+     "just|s"
+    ],
+    [
+     "a|s",
+     "fancy|i",
+     "soda.|i"
+    ],
+    [
+     "And|s",
+     "you|s"
+    ],
+    [
+     "compare.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "can",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "But when it costs twice as much, your brain says, this must be something else.",
+   "lines": [
+    [
+     "But|s",
+     "twice|b"
+    ],
+    [
+     "as|s",
+     "much?|s"
+    ],
+    [
+     "This|s",
+     "must|s",
+     "be|s"
+    ],
+    [
+     "something else.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "The price moved it out of the soda aisle, inside your head.",
+   "lines": [
+    [
+     "The|s",
+     "price|s"
+    ],
+    [
+     "moved|s",
+     "it|s"
+    ],
+    [
+     "out|i",
+     "of|i",
+     "the|i",
+     "soda|i",
+     "aisle|i"
+    ],
+    [
+     "in|x",
+     "your|x",
+     "head.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "can",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "The tiny can did the same job. It didn't look like a soda. It looked like something special.",
+   "lines": [
+    [
+     "The|s",
+     "tiny|i",
+     "can|i"
+    ],
+    [
+     "did|s",
+     "the|s",
+     "same.|s"
+    ],
+    [
+     "It|s",
+     "looked|s"
+    ],
+    [
+     "special.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "So Red Bull didn't try to win the soda game. It started a new one.",
+   "lines": [
+    [
+     "It|s",
+     "didn't|s",
+     "win|s"
+    ],
+    [
+     "the|s",
+     "soda|s",
+     "game.|s"
+    ],
+    [
+     "It|s",
+     "started|i"
+    ],
+    [
+     "a new one.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "That's a powerful idea. But a high price only works if people believe the story.",
+   "lines": [
+    [
+     "But|s",
+     "a|s",
+     "high|s",
+     "price|s"
+    ],
+    [
+     "only|s",
+     "works|s"
+    ],
+    [
+     "if|s",
+     "people|s"
+    ],
+    [
+     "believe.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "factory",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 7,
+     "color": "true"
+    }
+   ],
+   "say": "And that's where most of the work happens. Because it doesn't happen in a factory.",
+   "lines": [
+    [
+     "And|s",
+     "that|s",
+     "work|s"
+    ],
+    [
+     "doesn't|s",
+     "happen|s"
+    ],
+    [
+     "in|s",
+     "a|s"
+    ],
+    [
+     "factory.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "oranges",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "chapter": "Who fills the can?",
+   "say": "In nineteen eighty six, Red Bull asked a family fruit juice company for help.",
+   "lines": [
+    [
+     "In|s",
+     "1986,|b"
+    ],
+    [
+     "they|s",
+     "asked|s",
+     "a|s"
+    ],
+    [
+     "fruit|i",
+     "juice|i"
+    ],
+    [
+     "company.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "glass",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "The company is called Rauch. It was used to apples, oranges and blackcurrants.",
+   "lines": [
+    [
+     "It's|s",
+     "called|s"
+    ],
+    [
+     "Rauch.|b"
+    ],
+    [
+     "It|s",
+     "knew|s"
+    ],
+    [
+     "juice.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "can",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "Some locals doubted that such a small, expensive drink would ever sell.",
+   "lines": [
+    [
+     "Some|s",
+     "locals|s"
+    ],
+    [
+     "doubted|b",
+     "it.|s"
+    ],
+    [
+     "So|s",
+     "small.|i"
+    ],
+    [
+     "So|s",
+     "expensive.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "gummy",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "In spring nineteen eighty seven, the first batches ran through. And the building smelled like gummy bears.",
+   "lines": [
+    [
+     "Spring|s",
+     "1987.|s"
+    ],
+    [
+     "The|s",
+     "factory|s"
+    ],
+    [
+     "smelled|s",
+     "like|s"
+    ],
+    [
+     "gummy|x",
+     "bears.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "That juice company says it's been Red Bull's exclusive filling partner ever since.",
+   "lines": [
+    [
+     "It's|s",
+     "been|s"
+    ],
+    [
+     "their|s",
+     "exclusive|i"
+    ],
+    [
+     "filling|b",
+     "partner|b"
+    ],
+    [
+     "ever since.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "conveyor",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": 4,
+     "atw": 1,
+     "color": "true"
+    }
+   ],
+   "say": "At one site in Austria, the can maker, the filler and Red Bull all work door to door.",
+   "lines": [
+    [
+     "Can|s",
+     "maker.|b"
+    ],
+    [
+     "Can|s",
+     "filler.|b"
+    ],
+    [
+     "Red|s",
+     "Bull.|s"
+    ],
+    [
+     "Door|x",
+     "to|x",
+     "door.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "cans",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "So the cans don't travel far while they're empty. That matters, because an empty can is mostly air.",
+   "lines": [
+    [
+     "An|s",
+     "empty|i",
+     "can|s"
+    ],
+    [
+     "is|s",
+     "mostly|s"
+    ],
+    [
+     "air.|x"
+    ],
+    [
+     "Don't|s",
+     "ship|s",
+     "it|s",
+     "far.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Now look at the split. A partner handles the filling. Red Bull handles the feeling.",
+   "lines": [
+    [
+     "The|s",
+     "partner|s"
+    ],
+    [
+     "does|s",
+     "the|s",
+     "filling.|b"
+    ],
+    [
+     "Red|s",
+     "Bull|s"
+    ],
+    [
+     "does|s",
+     "the|s",
+     "feeling.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "moneybag",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "And the feeling is the expensive part. Wait until you see how expensive.",
+   "lines": [
+    [
+     "And|s",
+     "the|s",
+     "feeling|i"
+    ],
+    [
+     "is|s",
+     "the|s"
+    ],
+    [
+     "expensive|x"
+    ],
+    [
+     "part.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "chapter": "Where your money goes",
+   "say": "Let's take Red Bull's sales for twenty twenty five, and shrink them down to a single dollar.",
+   "lines": [
+    [
+     "Take|s",
+     "all|s",
+     "of|s"
+    ],
+    [
+     "Red|s",
+     "Bull's|s",
+     "sales.|s"
+    ],
+    [
+     "Shrink|s",
+     "them|s",
+     "to|s"
+    ],
+    [
+     "$1.|c"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "About sixteen cents was left as profit.",
+   "lines": [
+    [
+     "About|s"
+    ],
+    [
+     "16¢|x"
+    ],
+    [
+     "was|s",
+     "left|s",
+     "as|s"
+    ],
+    [
+     "profit.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Profit",
+       "value": 16.0,
+       "label_value": "16¢"
+      },
+      {
+       "label": "Marketing",
+       "value": 26.0,
+       "label_value": "26¢",
+       "hi": true
+      }
+     ],
+     "atw": 2
+    }
+   ],
+   "say": "And about twenty six cents went to marketing.",
+   "lines": [
+    [
+     "And|s",
+     "about|s"
+    ],
+    [
+     "26¢|x"
+    ],
+    [
+     "went|s",
+     "to|s"
+    ],
+    [
+     "marketing.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Read that again. They spend more on telling the story than they keep in profit.",
+   "lines": [
+    [
+     "They|s",
+     "spend|s"
+    ],
+    [
+     "more|b",
+     "on|s",
+     "the|s"
+    ],
+    [
+     "story|i"
+    ],
+    [
+     "than|s",
+     "they|s",
+     "keep.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "megaphone",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "In total, that's about three point two billion euros of marketing in one year.",
+   "lines": [
+    [
+     "In|s",
+     "one|s",
+     "year:|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "€3.2 billion|r"
+    ],
+    [
+     "of|i",
+     "marketing.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "magnifier",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "And this isn't new. Back in two thousand five, Forbes compared it with Coca-Cola.",
+   "lines": [
+    [
+     "And|s",
+     "it|s"
+    ],
+    [
+     "isn't|s",
+     "new.|i"
+    ],
+    [
+     "In|s",
+     "2005,|s"
+    ],
+    [
+     "Forbes|b",
+     "checked.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Coca-Cola",
+       "value": 9.0,
+       "label_value": "9%"
+      },
+      {
+       "label": "Red Bull",
+       "value": 30.0,
+       "label_value": "30%",
+       "hi": true
+      }
+     ],
+     "atw": 2
+    }
+   ],
+   "say": "Coca-Cola spent nine percent of its revenue on marketing. Red Bull spent thirty.",
+   "lines": [
+    [
+     "Coca-Cola:|s",
+     "9%.|b"
+    ],
+    [
+     "Red|s",
+     "Bull:|s"
+    ],
+    [
+     "30%.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "But here's what's clever. Normal advertising was the smaller part.",
+   "lines": [
+    [
+     "But|s",
+     "normal|s"
+    ],
+    [
+     "advertising|i"
+    ],
+    [
+     "was|s",
+     "the|s"
+    ],
+    [
+     "smaller|x",
+     "part.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Of that three point two billion, less than nine hundred million went to classic ads.",
+   "lines": [
+    [
+     "Classic|s",
+     "ads:|s"
+    ],
+    [
+     "under|s"
+    ],
+    [
+     "€900|x",
+     "million.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "trophy",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 0
+    }
+   ],
+   "say": "Almost half, about one and a half billion, went to sponsoring. Teams, athletes and events.",
+   "lines": [
+    [
+     "Sponsoring:|b"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "€1.5 billion.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Because an ad interrupts the thing you want to watch. Red Bull wants to be the thing you watch.",
+   "lines": [
+    [
+     "An|s",
+     "ad|s"
+    ],
+    [
+     "interrupts|i",
+     "the|s",
+     "show.|s"
+    ],
+    [
+     "Red|s",
+     "Bull|s",
+     "wants|s"
+    ],
+    [
+     "to|s",
+     "be the show.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "fridge",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "It started small. In the early years, they paid students to throw parties.",
+   "lines": [
+    [
+     "It|s",
+     "started|s"
+    ],
+    [
+     "small.|i"
+    ],
+    [
+     "They|s",
+     "paid|s"
+    ],
+    [
+     "students|b",
+     "to|s"
+    ],
+    [
+     "party.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "bike",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "Then came the wilder sports. Cliff diving. Mountain bikes. Homemade flying machines.",
+   "lines": [
+    [
+     "Cliff|s",
+     "diving.|b"
+    ],
+    [
+     "Mountain|s",
+     "bikes.|b"
+    ],
+    [
+     "Homemade|s"
+    ],
+    [
+     "flying|i",
+     "machines.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "football",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "Today, it backs more than nine hundred athletes, artists and teams.",
+   "lines": [
+    [
+     "Today:|s"
+    ],
+    [
+     "over|s"
+    ],
+    [
+     "900|x"
+    ],
+    [
+     "athletes,|s",
+     "artists|s"
+    ],
+    [
+     "and|i",
+     "teams.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "And it puts on more than thirteen hundred events a year. That's more than three every day.",
+   "lines": [
+    [
+     "Over|s",
+     "1,300|b"
+    ],
+    [
+     "events|s",
+     "a|s",
+     "year.|s"
+    ],
+    [
+     "That's|s",
+     "more|s",
+     "than|s"
+    ],
+    [
+     "3|x",
+     "a|x",
+     "day.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "racecar",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "chapter": "The one dollar race team",
+   "say": "And then there's the deal that sounds like a typing mistake.",
+   "lines": [
+    [
+     "Then|s",
+     "there's|s"
+    ],
+    [
+     "the|s",
+     "deal|s"
+    ],
+    [
+     "that|s",
+     "sounds|s",
+     "like|s"
+    ],
+    [
+     "a|i",
+     "typo.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "track",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 6,
+     "color": "true"
+    }
+   ],
+   "say": "In two thousand four, Ford wanted to get rid of its Formula One team, Jaguar Racing.",
+   "lines": [
+    [
+     "In|s",
+     "2004,|b"
+    ],
+    [
+     "Ford|s",
+     "wanted|s",
+     "out|s"
+    ],
+    [
+     "of|s"
+    ],
+    [
+     "Formula|x",
+     "One.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coin",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 6
+    }
+   ],
+   "say": "Red Bull bought the whole team. The price? One dollar.",
+   "lines": [
+    [
+     "Red|s",
+     "Bull|s"
+    ],
+    [
+     "bought|s",
+     "the|s",
+     "team|s"
+    ],
+    [
+     "for|s"
+    ],
+    [
+     "$1.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "So was it the deal of the century? Not so fast. There was a catch.",
+   "lines": [
+    [
+     "Deal|s",
+     "of|s",
+     "the|s"
+    ],
+    [
+     "century?|i"
+    ],
+    [
+     "There|s",
+     "was|s"
+    ],
+    [
+     "a|x",
+     "catch.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "moneybag",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "The buyer reportedly had to promise to invest four hundred million dollars over three seasons.",
+   "lines": [
+    [
+     "The|s",
+     "reported|s",
+     "promise:|s"
+    ],
+    [
+     "invest|s"
+    ],
+    [
+     "$400 million|c"
+    ],
+    [
+     "in|i",
+     "three|i",
+     "seasons.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "racecar",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "In racing, buying the team is cheap. Running it is what hurts.",
+   "lines": [
+    [
+     "Buying|i",
+     "it|s"
+    ],
+    [
+     "is|s",
+     "cheap.|s"
+    ],
+    [
+     "Running|b",
+     "it|s"
+    ],
+    [
+     "hurts.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "globe",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 8
+    }
+   ],
+   "say": "But think about what they got. A drink can with wheels, on television, all around the world.",
+   "lines": [
+    [
+     "But|s",
+     "they|s",
+     "got|s"
+    ],
+    [
+     "a|s",
+     "drink|s",
+     "can|s"
+    ],
+    [
+     "with|s",
+     "wheels,|i"
+    ],
+    [
+     "on|s",
+     "TV.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Other brands pay to put a small sticker on somebody else's car. Red Bull is the name of the team.",
+   "lines": [
+    [
+     "Others|s",
+     "buy|s"
+    ],
+    [
+     "a|s",
+     "sticker.|i"
+    ],
+    [
+     "Red|s",
+     "Bull|s"
+    ],
+    [
+     "is|s",
+     "the|s",
+     "team name.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "megaphone",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "Every time a reporter says who won, they say the name of a drink.",
+   "lines": [
+    [
+     "Every|s",
+     "report|b"
+    ],
+    [
+     "on|s",
+     "who|s",
+     "won|s"
+    ],
+    [
+     "says|s",
+     "the|s",
+     "name|s"
+    ],
+    [
+     "of|s",
+     "a|s",
+     "drink.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "trophy",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "And the team did win. Eight driver titles, and six team titles.",
+   "lines": [
+    [
+     "And|s",
+     "it|s",
+     "won.|b"
+    ],
+    [
+     "8|x",
+     "driver|s",
+     "titles.|s"
+    ],
+    [
+     "6|i",
+     "team|s",
+     "titles.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "chapter": "The jump from space",
+   "say": "But racing wasn't even the craziest advert. For that, we have to look up.",
+   "lines": [
+    [
+     "But|s",
+     "the|s"
+    ],
+    [
+     "craziest|i",
+     "ad?|s"
+    ],
+    [
+     "You|s",
+     "have|s",
+     "to|s"
+    ],
+    [
+     "look|x",
+     "up.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "balloon",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "In October twenty twelve, a giant balloon carried a man about twenty four miles above the ground.",
+   "lines": [
+    [
+     "October|s",
+     "2012.|b"
+    ],
+    [
+     "A|s",
+     "balloon.|s"
+    ],
+    [
+     "About|s"
+    ],
+    [
+     "24|x",
+     "miles|x"
+    ],
+    [
+     "up.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "horizon",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 3,
+     "color": "true"
+    }
+   ],
+   "say": "He opened the door. He looked down at the curve of the Earth. And he jumped.",
+   "lines": [
+    [
+     "He|s",
+     "opened|s"
+    ],
+    [
+     "the|s",
+     "door.|s"
+    ],
+    [
+     "And|s",
+     "he|s"
+    ],
+    [
+     "jumped.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "At the peak, eight million people were watching live on YouTube. At the time, that was a record.",
+   "lines": [
+    [
+     "Watching|s",
+     "live|s"
+    ],
+    [
+     "on|s",
+     "YouTube:|s"
+    ],
+    [
+     "8 million|r"
+    ],
+    [
+     "A|i",
+     "record.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Nobody in that audience was watching a commercial. But everybody saw the logo.",
+   "lines": [
+    [
+     "Nobody|s",
+     "watched|s"
+    ],
+    [
+     "a|i",
+     "commercial.|i"
+    ],
+    [
+     "Everybody|s",
+     "saw|s"
+    ],
+    [
+     "the|s",
+     "logo.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "can",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "And notice what that jump wasn't about. The flavor. The recipe. The price.",
+   "lines": [
+    [
+     "Not|s",
+     "the|s"
+    ],
+    [
+     "flavor.|i"
+    ],
+    [
+     "Not|s",
+     "the|s",
+     "recipe.|i"
+    ],
+    [
+     "Not|s",
+     "the|s",
+     "price.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "It sells you a feeling of adventure. The drink is just the part you can carry home.",
+   "lines": [
+    [
+     "It|s",
+     "sells|s"
+    ],
+    [
+     "adventure.|b"
+    ],
+    [
+     "The|s",
+     "drink|s",
+     "is|s"
+    ],
+    [
+     "the|i",
+     "part|i",
+     "you|i"
+    ],
+    [
+     "carry home.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "piggy",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "So, about that five hundred thousand dollars from the beginning. What did it become?",
+   "lines": [
+    [
+     "So|s",
+     "what|s",
+     "about|s"
+    ],
+    [
+     "that|s"
+    ],
+    [
+     "$500,000?|c"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "For one recent year, each of the two founding families received about five hundred and thirty three million euros.",
+   "lines": [
+    [
+     "In|s",
+     "one|s",
+     "year,|s"
+    ],
+    [
+     "each|s",
+     "founding|s",
+     "family|s"
+    ],
+    [
+     "received|s"
+    ],
+    [
+     "€533 million.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "That's more than a thousand times the first investment. In a single year.",
+   "lines": [
+    [
+     "Over|s"
+    ],
+    [
+     "1,000|x",
+     "times|x"
+    ],
+    [
+     "the|s",
+     "first|s"
+    ],
+    [
+     "investment.|s"
+    ],
+    [
+     "In|i",
+     "one|i",
+     "year.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "chapter": "Recap",
+   "say": "Let's recap how Red Bull really makes its money.",
+   "lines": [
+    [
+     "Let's|s",
+     "recap|s"
+    ],
+    [
+     "how|s",
+     "Red|s",
+     "Bull|s"
+    ],
+    [
+     "really|i"
+    ],
+    [
+     "makes|s",
+     "money.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "syrup",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "One. It took a cheap local drink, and gave it a new look and a new story.",
+   "lines": [
+    [
+     "One.|b"
+    ],
+    [
+     "A|s",
+     "cheap|s",
+     "drink|s"
+    ],
+    [
+     "got|s",
+     "a|s"
+    ],
+    [
+     "new|x",
+     "story.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "scale",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Two. It charged double, so nobody would compare it with soda.",
+   "lines": [
+    [
+     "Two.|b"
+    ],
+    [
+     "It|s",
+     "charged|s"
+    ],
+    [
+     "double.|x"
+    ],
+    [
+     "No|i",
+     "comparing.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "cans",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "Three. It let a partner fill the cans, and kept its focus on the brand.",
+   "lines": [
+    [
+     "Three.|b"
+    ],
+    [
+     "A|s",
+     "partner|s"
+    ],
+    [
+     "fills|i",
+     "the|s"
+    ],
+    [
+     "cans.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "megaphone",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Four. It spent about a quarter of its sales on marketing you actually want to watch.",
+   "lines": [
+    [
+     "Four.|b"
+    ],
+    [
+     "About|s",
+     "a|s"
+    ],
+    [
+     "quarter|x"
+    ],
+    [
+     "goes|s",
+     "to|s",
+     "marketing.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "So the can isn't really the product. The can is the ticket.",
+   "lines": [
+    [
+     "The|s",
+     "can|s"
+    ],
+    [
+     "isn't|s",
+     "the|s",
+     "product.|i"
+    ],
+    [
+     "It's|s",
+     "the|s"
+    ],
+    [
+     "ticket.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "piggy",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "chapter": "The money lesson",
+   "say": "Now let's use this to save you some money. Because Red Bull isn't the only one doing it.",
+   "lines": [
+    [
+     "Now|s",
+     "let's|s"
+    ],
+    [
+     "use|s",
+     "this|s",
+     "to|s"
+    ],
+    [
+     "save|i",
+     "you|i"
+    ],
+    [
+     "money.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "sneaker",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "Shoes. Snacks. Headphones. Many products cost more because of the story around them.",
+   "lines": [
+    [
+     "Shoes.|b"
+    ],
+    [
+     "Snacks.|b"
+    ],
+    [
+     "You|s",
+     "often|s",
+     "pay|s"
+    ],
+    [
+     "for|s",
+     "the|s",
+     "story.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "And that's not always bad. Sometimes the story is worth it to you. But you should choose it.",
+   "lines": [
+    [
+     "That's|s",
+     "not|s"
+    ],
+    [
+     "always|i",
+     "bad.|s"
+    ],
+    [
+     "But|s",
+     "you|s"
+    ],
+    [
+     "should|s"
+    ],
+    [
+     "choose it.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "can",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "So try the blank can test. Imagine the same product, with no name and no logo.",
+   "lines": [
+    [
+     "Try|s",
+     "the|s"
+    ],
+    [
+     "blank|x",
+     "can|x"
+    ],
+    [
+     "test.|s"
+    ],
+    [
+     "No|i",
+     "name.|i",
+     "No|i",
+     "logo.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Now ask yourself. How much would I pay for it? The gap is the price of the story.",
+   "lines": [
+    [
+     "What|s",
+     "would|s"
+    ],
+    [
+     "you|s",
+     "pay|s",
+     "now?|b"
+    ],
+    [
+     "The|s",
+     "gap|i",
+     "is|s",
+     "the|s"
+    ],
+    [
+     "story price.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "magnifier",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "Then check the price per ounce, not the price per pack. A small package can hide a big price.",
+   "lines": [
+    [
+     "Check|s",
+     "the|s",
+     "price|s"
+    ],
+    [
+     "per|s",
+     "ounce.|b"
+    ],
+    [
+     "Small|i",
+     "pack,|s"
+    ],
+    [
+     "big|x",
+     "price.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cookies",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "And try a blind test at home. Put the store brand next to the famous one, and don't look.",
+   "lines": [
+    [
+     "Try|s",
+     "a|s"
+    ],
+    [
+     "blind|b",
+     "test.|b"
+    ],
+    [
+     "Store|s",
+     "brand|s"
+    ],
+    [
+     "vs.|s",
+     "famous.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "If you can't tell the difference, you just found free money. Every single week.",
+   "lines": [
+    [
+     "Can't|s",
+     "tell?|s"
+    ],
+    [
+     "You|s",
+     "just|s",
+     "found|s"
+    ],
+    [
+     "free|x",
+     "money.|x"
+    ],
+    [
+     "Every|i",
+     "week.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Let's say you spend two fifty on a drink, five days a week. That's six hundred and fifty dollars a year.",
+   "lines": [
+    [
+     "$2.50|b",
+     "a|s",
+     "day,|s"
+    ],
+    [
+     "5|s",
+     "days|s",
+     "a|s",
+     "week|s"
+    ],
+    [
+     "=|s"
+    ],
+    [
+     "$650 a year.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "pencil",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "And if you sell something yourself, remember the other side. Don't just be a little better. Be different.",
+   "lines": [
+    [
+     "Selling|s",
+     "something?|s"
+    ],
+    [
+     "Don't|s",
+     "be|s"
+    ],
+    [
+     "a|s",
+     "little|i",
+     "better.|i"
+    ],
+    [
+     "Be|s",
+     "different.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Because when nobody can compare you, nobody can call you too expensive.",
+   "lines": [
+    [
+     "If|s",
+     "nobody|s"
+    ],
+    [
+     "can|s",
+     "compare|b",
+     "you,|s"
+    ],
+    [
+     "you're|s",
+     "not|s"
+    ],
+    [
+     "too expensive.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [
+    {
+     "type": "follow",
+     "x": 960,
+     "y": 900,
+     "lag": 0.4,
+     "atw": 0
+    }
+   ],
+   "say": "Subscribe for a new money story every day.",
+   "lines": [
+    [
+     "Subscribe|s",
+     "for|s",
+     "a|s"
+    ],
+    [
+     "new|i",
+     "money|i",
+     "story|i"
+    ],
+    [
+     "every|x",
+     "day.|x"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "Red Bull company profile (redbull.com): 13.969 billion cans sold in 2025, up 10.2%; group turnover up from 11.227 to 12.196 billion euros; 21,924 employees at the end of 2025; sold in 178 countries; launched in Austria on 1 April 1987; 900+ athletes, artists and teams; 1,350+ events a year; two Formula One teams",
+  "Bloomberg, January 2026: 2025 net sales up 8.6% to a record 12.2 billion euros ($14.3 billion)",
+  "Salzburger Nachrichten (sn.at), report on Red Bull's 2025 accounts: group profit about 1.9 billion euros; marketing about 3.2 billion euros, of which 1.5 billion sponsoring and almost 900 million advertising",
+  "Bloomberg, October 2026: 1.1 billion euros in dividends; the two 49% shareholders received 533 million euros each",
+  "Forbes, \"The Soda With Buzz\" (March 2005): $500,000 from each partner, 49% each and 2% for Yoovidhya's son; market research a \"catastrophe\"; one million cans and a $1 million deficit in year one, sales doubled in years two and three; about $2 for an 8.3-ounce can, at least double the price of a 12-ounce Coke; marketing 30% of revenue versus 9% at Coca-Cola; students paid to host parties",
+  "Bloomberg Businessweek, \"Red Bull's Billionaire Maniac\" (May 2011): UK research report \"No other new product has ever failed this convincingly\"; about 50 can designs over a year and a half; Mateschitz on the 15 percent price premium and on taste",
+  "The Week, obituary of Chaleo Yoovidhya (2012): Krating Daeng created in 1976, name means \"red bull\" in Thai, sold to laborers and truck drivers; toothpaste salesman Dietrich Mateschitz found it in 1982",
+  "Rauch company history, \"The smell of gummi bears instead of blackcurrant\": asked in 1986, first batches filled in spring 1987, exclusive filling partner ever since",
+  "trend.at (2026): Red Bull works door to door with filling partner Rauch and can maker Ball in Ludesch, Austria",
+  "RacingNews365, Crash.net and European Business Magazine: Jaguar Racing bought from Ford in November 2004 for a symbolic $1, with a reported commitment of about $400 million over three seasons. Red Bull Racing (redbullracing.com): six Constructors' and eight Drivers' titles",
+  "YouTube Official Blog and Guinness World Records: Red Bull Stratos, 14 October 2012, 8 million concurrent live viewers, jump from about 128,000 feet",
+  "Cents per dollar of sales, sales per can and cans per second are our own calculations from the figures above"
+ ],
+ "id": "2026-12-28-long-red-bull",
+ "format": "long",
+ "publish_date": "2026-12-28",
+ "label": "Ep. 029",
+ "thumbnail": {
+  "bg": "black",
+  "pos": "left",
+  "lines": [
+   [
+    "They|s",
+    "don't|s"
+   ],
+   [
+    "fill|i",
+    "the|i"
+   ],
+   [
+    "can.|r"
+   ]
+  ],
+  "els": [
+   {
+    "type": "img",
+    "img": "can",
+    "x": 1400,
+    "y": 540,
+    "w": 804,
+    "rot": -4
+   },
+   {
+    "type": "circle",
+    "x": 1400,
+    "y": 540,
+    "w": 1006,
+    "h": 724
+   }
+  ]
+ }
+}
