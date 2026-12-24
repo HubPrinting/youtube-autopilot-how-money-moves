@@ -22,3 +22,4 @@
 - 2026-12-23T15:59 · short · [Why a $100 Bill Lives 3x Longer Than a $1 💵](https://youtu.be/F81riZ9-l24) · public
 - 2026-12-23T22:01 · long · [How Ryanair Makes Money on Super Cheap Flights](https://youtu.be/sqVxiXvEep0) · public
 - 2026-12-24T15:55 · short · [All the Gold Ever Mined Fits in One Cube 🪙](https://youtu.be/_6oVePjNDoc) · public
+- 2026-12-24T21:49 · long · [How LEGO Went From Near Bankruptcy to Billions](https://youtu.be/rRfMxkK19mU) · public
