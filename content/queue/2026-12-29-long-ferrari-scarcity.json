@@ -1,0 +1,3455 @@
+{
+ "youtube": {
+  "title": "Ferrari Sold Fewer Cars and Made More Money",
+  "tags": [
+   "ferrari",
+   "how ferrari makes money",
+   "ferrari business model",
+   "why ferrari is so expensive",
+   "ferrari waiting list",
+   "ferrari scarcity strategy",
+   "scarcity marketing",
+   "luxury pricing",
+   "pricing psychology",
+   "ferrari f80",
+   "ferrari personalization",
+   "car depreciation",
+   "hidden business models",
+   "how companies make money",
+   "business explained",
+   "business case study",
+   "money explained",
+   "money lesson"
+  ],
+  "description": "How does Ferrari really make money? In 2025 it delivered 112 fewer cars than the year before, and still brought in about 469 million euros more. The secret is a very old rule: always sell one car less than the market wants.\n\nYou'll learn why Ferrari keeps a waiting list on purpose, how paint and trim bring in about a fifth of its car money, why it says no to general advertising, and how to spot the same scarcity trick when you shop.\n\n#ferrari #business #pricing #money #businessexplained"
+ },
+ "images": {
+  "redcar": {
+   "prompt": "plain glossy red sports car with no markings, side view, product photo",
+   "seed": 11
+  },
+  "yellowcar": {
+   "prompt": "plain yellow sports car with no markings, product photo",
+   "seed": 24
+  },
+  "bluecar": {
+   "prompt": "plain dark blue sports car with no markings, product photo",
+   "seed": 31
+  },
+  "silvercar": {
+   "prompt": "plain silver family sedan car with no markings, product photo",
+   "seed": 9
+  },
+  "oldcar": {
+   "prompt": "small vintage 1940s red racing car with no markings, product photo",
+   "seed": 17
+  },
+  "racecar": {
+   "prompt": "plain red formula race car with no text, product photo",
+   "seed": 36
+  },
+  "engine": {
+   "prompt": "shiny car engine, product photo",
+   "seed": 14
+  },
+  "wheel": {
+   "prompt": "single shiny car wheel with black tire, product photo",
+   "seed": 6
+  },
+  "paint": {
+   "prompt": "open metal can of bright red paint, product photo",
+   "seed": 19
+  },
+  "brush": {
+   "prompt": "wide paint brush with wooden handle, product photo",
+   "seed": 8
+  },
+  "leather": {
+   "prompt": "rolls of colorful leather, product photo",
+   "seed": 27
+  },
+  "thread": {
+   "prompt": "spools of colorful sewing thread, product photo",
+   "seed": 12
+  },
+  "track": {
+   "prompt": "empty race track with red and white curbs, no signs, photograph",
+   "seed": 29,
+   "cutout": false,
+   "wide": true
+  },
+  "hills": {
+   "prompt": "green hills of northern Italy with a small village, photograph",
+   "seed": 21,
+   "cutout": false,
+   "wide": true
+  },
+  "workshop": {
+   "prompt": "clean empty car workshop with tools on the wall, no signs, photograph",
+   "seed": 38,
+   "cutout": false,
+   "wide": true
+  },
+  "parking": {
+   "prompt": "huge parking lot full of new cars seen from above, no signs, photograph",
+   "seed": 44,
+   "cutout": false,
+   "wide": true
+  },
+  "coaster": {
+   "prompt": "red roller coaster track, no signs, photograph",
+   "seed": 33,
+   "cutout": false,
+   "wide": true
+  },
+  "rope": {
+   "prompt": "red velvet rope between two golden posts, product photo",
+   "seed": 15
+  },
+  "door": {
+   "prompt": "closed elegant wooden door, product photo",
+   "seed": 26
+  },
+  "key": {
+   "prompt": "single silver car key, product photo",
+   "seed": 13
+  },
+  "keys": {
+   "prompt": "bunch of old brass keys, product photo",
+   "seed": 5
+  },
+  "cap": {
+   "prompt": "plain red baseball cap, product photo",
+   "seed": 18
+  },
+  "toycar": {
+   "prompt": "small red wooden toy car, product photo",
+   "seed": 20
+  },
+  "trophy": {
+   "prompt": "shiny gold trophy cup, product photo",
+   "seed": 15
+  },
+  "megaphone": {
+   "prompt": "red megaphone, product photo",
+   "seed": 19
+  },
+  "hourglass": {
+   "prompt": "wooden hourglass with sand, product photo",
+   "seed": 10
+  },
+  "cash": {
+   "prompt": "thick stack of green dollar bills with paper band, product photo",
+   "seed": 4
+  },
+  "coins": {
+   "prompt": "small pile of shiny gold coins, product photo",
+   "seed": 21
+  },
+  "moneybag": {
+   "prompt": "brown canvas money bag tied with rope, product photo",
+   "seed": 28
+  },
+  "piggy": {
+   "prompt": "pink ceramic piggy bank, product photo",
+   "seed": 8
+  },
+  "scale": {
+   "prompt": "old brass balance scale, product photo",
+   "seed": 36
+  },
+  "magnifier": {
+   "prompt": "brass magnifying glass, product photo",
+   "seed": 7
+  },
+  "cookie": {
+   "prompt": "single chocolate chip cookie on a white plate, food product photo",
+   "seed": 16
+  },
+  "sneaker": {
+   "prompt": "plain white running shoe, product photo",
+   "seed": 13
+  },
+  "burger": {
+   "prompt": "classic cheeseburger, food product photo",
+   "seed": 5
+  }
+ },
+ "scenes": [
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "redcar",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": "start"
+    }
+   ],
+   "chapter": "Intro",
+   "say": "Ferrari sold fewer cars last year. And it made more money.",
+   "lines": [
+    [
+     "Ferrari|b",
+     "sold|s"
+    ],
+    [
+     "fewer|x",
+     "cars.|s"
+    ],
+    [
+     "And|s",
+     "made|s"
+    ],
+    [
+     "more money.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "That sounds like a mistake. It's actually the plan.",
+   "lines": [
+    [
+     "That|s",
+     "sounds|s"
+    ],
+    [
+     "like|s",
+     "a|s",
+     "mistake.|i"
+    ],
+    [
+     "It's|s",
+     "actually|s"
+    ],
+    [
+     "the|x",
+     "plan.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "key",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "In twenty twenty five, it delivered a hundred and twelve fewer cars than the year before.",
+   "lines": [
+    [
+     "In|s",
+     "2025:|b"
+    ],
+    [
+     "112|x"
+    ],
+    [
+     "fewer|i",
+     "cars|s"
+    ],
+    [
+     "than|s",
+     "the|s",
+     "year|s",
+     "before.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "moneybag",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "But the money coming in went up, by about four hundred and sixty nine million euros.",
+   "lines": [
+    [
+     "But|s",
+     "sales|s"
+    ],
+    [
+     "went|s",
+     "up|b"
+    ],
+    [
+     "by|s",
+     "about|s"
+    ],
+    [
+     "€469 million.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Most companies dream of selling to everybody. Ferrari works hard to say no.",
+   "lines": [
+    [
+     "Most|s",
+     "sell|s"
+    ],
+    [
+     "to|s",
+     "everybody.|i"
+    ],
+    [
+     "Ferrari|s"
+    ],
+    [
+     "says|s",
+     "no.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "hourglass",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "It keeps rich people waiting. On purpose. And they thank it for that.",
+   "lines": [
+    [
+     "It|s",
+     "keeps|s"
+    ],
+    [
+     "rich|b",
+     "people|b"
+    ],
+    [
+     "waiting.|x"
+    ],
+    [
+     "On|i",
+     "purpose.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "So how do you get richer by selling less? And who is using the same trick on you?",
+   "lines": [
+    [
+     "Get|s",
+     "richer|i"
+    ],
+    [
+     "by|s",
+     "selling|s"
+    ],
+    [
+     "less?|x"
+    ],
+    [
+     "How?|s"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "It starts with one strange rule. And that rule is only five words long.",
+   "lines": [
+    [
+     "It|s",
+     "starts|s"
+    ],
+    [
+     "with|s",
+     "one|s"
+    ],
+    [
+     "strange|i",
+     "rule.|i"
+    ],
+    [
+     "Just|s",
+     "five words.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "chapter": "The founder's rule",
+   "say": "Always sell one car less.",
+   "lines": [
+    [
+     "Always|s",
+     "sell|s"
+    ],
+    [
+     "one|x",
+     "car|x"
+    ],
+    [
+     "less.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "redcar",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "Less than what? Less than the market wants. The company says that was its founder's belief.",
+   "lines": [
+    [
+     "Less|s",
+     "than|s"
+    ],
+    [
+     "the|s",
+     "market|b"
+    ],
+    [
+     "wants.|x"
+    ],
+    [
+     "The|i",
+     "founder's|i",
+     "belief.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Want it",
+       "value": 100.0,
+       "label_value": "100"
+      },
+      {
+       "label": "Get it",
+       "value": 99.0,
+       "label_value": "99",
+       "hi": true
+      }
+     ],
+     "atw": 0
+    }
+   ],
+   "say": "So if a hundred people want the car, you build ninety nine.",
+   "lines": [
+    [
+     "100|b",
+     "people|s"
+    ],
+    [
+     "want|s",
+     "one?|s"
+    ],
+    [
+     "Build|s"
+    ],
+    [
+     "99.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "You lose one sale. But look at what you get in return.",
+   "lines": [
+    [
+     "You|s",
+     "lose|b"
+    ],
+    [
+     "one|s",
+     "sale.|s"
+    ],
+    [
+     "But|s",
+     "look|s",
+     "what|s"
+    ],
+    [
+     "you|s",
+     "get.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "door",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "One person leaves without a car. And everyone else feels lucky.",
+   "lines": [
+    [
+     "One|s",
+     "person|s"
+    ],
+    [
+     "goes|s",
+     "without.|i"
+    ],
+    [
+     "Everyone|s",
+     "else|s"
+    ],
+    [
+     "feels|s",
+     "lucky.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "oldcar",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "And here's the funny part. Ferrari didn't begin as a car shop at all.",
+   "lines": [
+    [
+     "The|s",
+     "funny|s",
+     "part:|s"
+    ],
+    [
+     "Ferrari|s"
+    ],
+    [
+     "didn't|s",
+     "begin|i"
+    ],
+    [
+     "as|s",
+     "a|s",
+     "car|x",
+     "shop.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "hills",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 0,
+     "color": "true"
+    }
+   ],
+   "say": "The company was founded in Italy, in nineteen forty seven. And its big love was racing.",
+   "lines": [
+    [
+     "Italy,|b"
+    ],
+    [
+     "1947.|x"
+    ],
+    [
+     "The|s",
+     "big|s",
+     "love|s"
+    ],
+    [
+     "was|s",
+     "racing.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "oldcar",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "But racing eats money. So the company built road cars to help pay for it.",
+   "lines": [
+    [
+     "Racing|s",
+     "eats|i"
+    ],
+    [
+     "money.|s"
+    ],
+    [
+     "So|s",
+     "road|b",
+     "cars|b"
+    ],
+    [
+     "paid|s",
+     "the bill.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Think about that. For the founder, the car in the street was the side job.",
+   "lines": [
+    [
+     "The|s",
+     "car|s"
+    ],
+    [
+     "in|s",
+     "the|s",
+     "street|s"
+    ],
+    [
+     "was|s",
+     "the|s"
+    ],
+    [
+     "side|x",
+     "job.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "workshop",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": 4,
+     "atw": 0,
+     "color": "true"
+    }
+   ],
+   "say": "Since then, it has built about three hundred and thirty thousand cars. In its whole history.",
+   "lines": [
+    [
+     "Built|s",
+     "since|s",
+     "then:|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "330,000|x"
+    ],
+    [
+     "Total.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "silvercar",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Is that a lot? Let's compare it with the biggest car maker on the planet.",
+   "lines": [
+    [
+     "Is|s",
+     "that|s"
+    ],
+    [
+     "a|i",
+     "lot?|i"
+    ],
+    [
+     "Let's|s"
+    ],
+    [
+     "compare.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "Toyota's group sells that many in about eleven days.",
+   "lines": [
+    [
+     "Toyota|b"
+    ],
+    [
+     "sells|s",
+     "that|s",
+     "many|s"
+    ],
+    [
+     "in|s",
+     "about|s"
+    ],
+    [
+     "11|x",
+     "days.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "parking",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 2,
+     "color": "true"
+    }
+   ],
+   "say": "And Ferrari's whole year of cars? Toyota needs less than eleven hours.",
+   "lines": [
+    [
+     "Ferrari's|s",
+     "year?|b"
+    ],
+    [
+     "Toyota|s",
+     "needs|s"
+    ],
+    [
+     "under|s"
+    ],
+    [
+     "11|x",
+     "hours.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "So Ferrari is tiny. But now watch what happens when we follow the money.",
+   "lines": [
+    [
+     "Ferrari|s",
+     "is|s"
+    ],
+    [
+     "tiny.|i"
+    ],
+    [
+     "Now|s",
+     "follow|s"
+    ],
+    [
+     "the|s",
+     "money.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "chapter": "The money per car",
+   "say": "In twenty twenty five, Ferrari took in more than seven billion euros.",
+   "lines": [
+    [
+     "In|s",
+     "2025,|s"
+    ],
+    [
+     "Ferrari|s",
+     "took|s",
+     "in|s"
+    ],
+    [
+     "over|s"
+    ],
+    [
+     "€7 billion.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "yellowcar",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "It delivered just thirteen thousand, six hundred and forty cars.",
+   "lines": [
+    [
+     "From|s",
+     "just|s"
+    ],
+    [
+     "13,640|x"
+    ],
+    [
+     "cars.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "redcar",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "Take only the money from cars and parts, and share it out. That's about four hundred and forty thousand euros per car.",
+   "lines": [
+    [
+     "Cars|s",
+     "and|s",
+     "parts,|s"
+    ],
+    [
+     "per|b",
+     "car:|b"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "€440,000|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "Now the profit. For every hundred euros of sales, it kept about thirty as operating profit.",
+   "lines": [
+    [
+     "For|s",
+     "every|s"
+    ],
+    [
+     "€100|b",
+     "of|s",
+     "sales,|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "€30|x"
+    ],
+    [
+     "is|s",
+     "operating|i",
+     "profit.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "That's the money left after running the business, but before interest and taxes.",
+   "lines": [
+    [
+     "That's|s",
+     "after|i"
+    ],
+    [
+     "running|s",
+     "the|s",
+     "business,|s"
+    ],
+    [
+     "but|s",
+     "before|b"
+    ],
+    [
+     "interest|x",
+     "and|x",
+     "taxes.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "magnifier",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "So how can one car carry so much money? It has three secret helpers.",
+   "lines": [
+    [
+     "One|s",
+     "car.|s"
+    ],
+    [
+     "So|s",
+     "much|s",
+     "money.|s"
+    ],
+    [
+     "It|s",
+     "has|s"
+    ],
+    [
+     "3|x",
+     "helpers.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "The first helper is the queue. And the queue is no accident.",
+   "lines": [
+    [
+     "Helper|s",
+     "one|s"
+    ],
+    [
+     "is|s",
+     "the|s"
+    ],
+    [
+     "queue.|x"
+    ],
+    [
+     "No|i",
+     "accident.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "chapter": "The waiting list is the product",
+   "say": "At a burger place, a long line is a problem. People get angry, and they leave.",
+   "lines": [
+    [
+     "At|s",
+     "a|s",
+     "burger|i",
+     "place,|i"
+    ],
+    [
+     "a|s",
+     "long|s",
+     "line|s"
+    ],
+    [
+     "is|s",
+     "a|s"
+    ],
+    [
+     "problem.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "burger",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 6
+    }
+   ],
+   "say": "At Ferrari, the line is part of the meal.",
+   "lines": [
+    [
+     "At|s",
+     "Ferrari,|b"
+    ],
+    [
+     "the|s",
+     "line|s"
+    ],
+    [
+     "is|s",
+     "part|s",
+     "of|s"
+    ],
+    [
+     "the|x",
+     "meal.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "rope",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "In its own annual report, the company says it carefully manages its waiting lists.",
+   "lines": [
+    [
+     "The|s",
+     "company|s"
+    ],
+    [
+     "carefully|i"
+    ],
+    [
+     "manages|b",
+     "its|s"
+    ],
+    [
+     "waiting lists.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "hourglass",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "And early in twenty twenty six, it said its order book reached towards the end of twenty twenty seven.",
+   "lines": [
+    [
+     "Early|s",
+     "2026:|b"
+    ],
+    [
+     "orders|s",
+     "reach|s"
+    ],
+    [
+     "towards|s",
+     "the|s",
+     "end|s",
+     "of|s"
+    ],
+    [
+     "2027.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Why not just build a bigger factory? Any normal company would.",
+   "lines": [
+    [
+     "Why|s",
+     "not|s"
+    ],
+    [
+     "build|s",
+     "a|s"
+    ],
+    [
+     "bigger|i"
+    ],
+    [
+     "factory?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "keys",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "Because the wait tells you something. It says other people want this too.",
+   "lines": [
+    [
+     "The|s",
+     "wait|b"
+    ],
+    [
+     "says:|s"
+    ],
+    [
+     "other|i",
+     "people|i"
+    ],
+    [
+     "want|s",
+     "it|s",
+     "too.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "scale",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "And in the same report, Ferrari says low volume is an important factor in the prices people will pay.",
+   "lines": [
+    [
+     "Low|s",
+     "volume|b"
+    ],
+    [
+     "helps|s",
+     "explain|s"
+    ],
+    [
+     "the|s",
+     "high|s"
+    ],
+    [
+     "prices.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Let me say that in plain English. If it was easy to get, it would be worth less.",
+   "lines": [
+    [
+     "Easy|s",
+     "to|s",
+     "get?|s"
+    ],
+    [
+     "Then|s",
+     "it's|s"
+    ],
+    [
+     "worth|i"
+    ],
+    [
+     "less.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "redcar",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "In nineteen ninety five, they turned this into a show. They unveiled a special car, the F fifty.",
+   "lines": [
+    [
+     "In|s",
+     "1995,|b"
+    ],
+    [
+     "they|s",
+     "unveiled|s"
+    ],
+    [
+     "the|s"
+    ],
+    [
+     "F50.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "engine",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "They said they would build only three hundred and forty nine. What an odd number.",
+   "lines": [
+    [
+     "Only|s"
+    ],
+    [
+     "349|x"
+    ],
+    [
+     "would|s",
+     "be|s",
+     "built.|s"
+    ],
+    [
+     "Odd|i",
+     "number.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Why not three fifty? Because three forty nine was one less than they thought they could sell.",
+   "lines": [
+    [
+     "Why|s",
+     "not|s",
+     "350?|i"
+    ],
+    [
+     "349|s",
+     "was|s"
+    ],
+    [
+     "one|b",
+     "less|b"
+    ],
+    [
+     "than|s",
+     "they|s"
+    ],
+    [
+     "could sell.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "The rule wasn't a secret. It was the advert.",
+   "lines": [
+    [
+     "The|s",
+     "rule|s"
+    ],
+    [
+     "wasn't|s",
+     "a|s",
+     "secret.|i"
+    ],
+    [
+     "It|s",
+     "was|s"
+    ],
+    [
+     "the|x",
+     "advert.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "bluecar",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "chapter": "You can't just buy one",
+   "say": "Now jump to twenty twenty four. A new top model arrives, the F eighty.",
+   "lines": [
+    [
+     "Jump|s",
+     "to|s"
+    ],
+    [
+     "2024.|b"
+    ],
+    [
+     "Meet|s",
+     "the|s"
+    ],
+    [
+     "F80.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "moneybag",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "The base price was three point six million euros. And that's before you pick any extras.",
+   "lines": [
+    [
+     "Base|s",
+     "price:|s"
+    ],
+    [
+     "€3.6 million|r"
+    ],
+    [
+     "Before|i",
+     "extras.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "They planned just seven hundred and ninety nine. And every single one already had a buyer.",
+   "lines": [
+    [
+     "Just|s"
+    ],
+    [
+     "799|counter"
+    ],
+    [
+     "All|i",
+     "taken.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Cars",
+       "value": 1.0,
+       "label_value": "1x"
+      },
+      {
+       "label": "Requests",
+       "value": 3.0,
+       "label_value": "up to 3x",
+       "hi": true
+      }
+     ],
+     "atw": 1
+    }
+   ],
+   "say": "The company said it had two to three times more requests than cars.",
+   "lines": [
+    [
+     "Requests:|s"
+    ],
+    [
+     "2|x",
+     "to|x",
+     "3|x",
+     "times|x"
+    ],
+    [
+     "more|i"
+    ],
+    [
+     "than|s",
+     "cars.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "Imagine that. You have millions to spend, and the answer is still no.",
+   "lines": [
+    [
+     "You|s",
+     "have|s"
+    ],
+    [
+     "millions.|i"
+    ],
+    [
+     "The|s",
+     "answer|s"
+    ],
+    [
+     "is|s",
+     "still|s",
+     "no.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "right",
+   "els": [
+    {
+     "type": "img",
+     "img": "key",
+     "x": 520,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "So who gets a yes? Mostly, people who already said yes to Ferrari.",
+   "lines": [
+    [
+     "Who|s",
+     "gets|s"
+    ],
+    [
+     "a|s",
+     "yes?|b"
+    ],
+    [
+     "Mostly|s"
+    ],
+    [
+     "old|x",
+     "friends.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "yellowcar",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "Fortune reported that about eighty one percent of new cars went to existing owners in twenty twenty four.",
+   "lines": [
+    [
+     "About|s"
+    ],
+    [
+     "81%|x"
+    ],
+    [
+     "went|s",
+     "to|s"
+    ],
+    [
+     "existing|i",
+     "owners.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Any owner",
+       "value": 81.0,
+       "label_value": "81%"
+      },
+      {
+       "label": "Own several",
+       "value": 48.0,
+       "label_value": "48%",
+       "hi": true
+      }
+     ],
+     "atw": 1
+    }
+   ],
+   "say": "And almost half went to people who own more than one.",
+   "lines": [
+    [
+     "And|s",
+     "almost|s"
+    ],
+    [
+     "half|b"
+    ],
+    [
+     "went|s",
+     "to|s",
+     "people|s"
+    ],
+    [
+     "with|s",
+     "more|x",
+     "than|x",
+     "one.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "rope",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "The company says its most loyal clients get preferential access to the newest and most exclusive cars.",
+   "lines": [
+    [
+     "Loyal|b",
+     "clients|s"
+    ],
+    [
+     "get|s",
+     "first|i",
+     "access|i"
+    ],
+    [
+     "to|s",
+     "the|s"
+    ],
+    [
+     "rarest|x",
+     "cars.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "See the trick? If you want the rare car, it helps to be a good customer first.",
+   "lines": [
+    [
+     "Want|s",
+     "the|s"
+    ],
+    [
+     "rare|i",
+     "car?|s"
+    ],
+    [
+     "First,|s",
+     "be|s",
+     "a|s"
+    ],
+    [
+     "good|x",
+     "customer.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "trophy",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "So the rarest car helps to sell the other cars. It's a prize at the end of a very expensive ladder.",
+   "lines": [
+    [
+     "The|s",
+     "rare|s",
+     "car|s"
+    ],
+    [
+     "is|s",
+     "a|s",
+     "prize|b"
+    ],
+    [
+     "on|s",
+     "a|s",
+     "very|s"
+    ],
+    [
+     "expensive|x"
+    ],
+    [
+     "ladder.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "But that's not the only clever part. Because once you get your yes, the spending starts again.",
+   "lines": [
+    [
+     "You|s",
+     "got|s"
+    ],
+    [
+     "your|s",
+     "yes?|i"
+    ],
+    [
+     "The|s",
+     "spending|s"
+    ],
+    [
+     "starts|s",
+     "again.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "paint",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "chapter": "The paint job machine",
+   "say": "Helper number two is the little stuff. Paint. Leather. Stitching. Wheels.",
+   "lines": [
+    [
+     "Helper|s",
+     "two:|s"
+    ],
+    [
+     "Paint.|b",
+     "Leather.|s"
+    ],
+    [
+     "Stitching.|i"
+    ],
+    [
+     "Wheels.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "thread",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "Ferrari says every one of its clients' cars is personalized. Not most. All of them.",
+   "lines": [
+    [
+     "Personalized|s",
+     "cars:|s"
+    ],
+    [
+     "100%|counter"
+    ],
+    [
+     "All|i",
+     "of|i",
+     "them.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Car and parts",
+       "value": 80.0,
+       "label_value": "80%"
+      },
+      {
+       "label": "Extras",
+       "value": 20.0,
+       "label_value": "20%",
+       "hi": true
+      }
+     ],
+     "atw": 4
+    }
+   ],
+   "say": "And those choices bring in about twenty percent of the money from cars and parts.",
+   "lines": [
+    [
+     "Those|s",
+     "choices|i"
+    ],
+    [
+     "bring|s",
+     "in|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "20%|x"
+    ],
+    [
+     "of|s",
+     "car|s",
+     "money.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "leather",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "Let's do the math. That's roughly eighty eight thousand euros per car. Just for the extras.",
+   "lines": [
+    [
+     "That's|s",
+     "roughly|s"
+    ],
+    [
+     "€88,000|r"
+    ],
+    [
+     "per|s",
+     "car.|s"
+    ],
+    [
+     "Just|i",
+     "for|i",
+     "extras.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "You could buy a whole family car with that. Maybe two.",
+   "lines": [
+    [
+     "That's|s",
+     "a|s",
+     "whole|s"
+    ],
+    [
+     "family|i",
+     "car.|i"
+    ],
+    [
+     "Maybe|s"
+    ],
+    [
+     "two.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "workshop",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": 4,
+     "atw": 0,
+     "color": "true"
+    }
+   ],
+   "say": "And notice, it's the same factory and the same waiting list. No extra car is needed.",
+   "lines": [
+    [
+     "Same|s",
+     "factory.|s"
+    ],
+    [
+     "Same|s",
+     "list.|s"
+    ],
+    [
+     "No|i",
+     "extra|i",
+     "car|i"
+    ],
+    [
+     "needed.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "brush",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "It works so well that they're building a new paint shop, to make even more special colors possible.",
+   "lines": [
+    [
+     "So|s",
+     "they're|s"
+    ],
+    [
+     "building|s",
+     "a|s"
+    ],
+    [
+     "new|i"
+    ],
+    [
+     "paint|x",
+     "shop.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "burger",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "You know this trick already. It's the extra cheese. The bigger screen. The nicer seat.",
+   "lines": [
+    [
+     "You|s",
+     "know|s",
+     "this.|s"
+    ],
+    [
+     "It's|s",
+     "the|s"
+    ],
+    [
+     "extra|i"
+    ],
+    [
+     "cheese.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Once you've said yes to a big price, small extras feel like nothing.",
+   "lines": [
+    [
+     "After|s",
+     "a|s"
+    ],
+    [
+     "big|b",
+     "price,|s"
+    ],
+    [
+     "extras|s",
+     "feel|s",
+     "like|s"
+    ],
+    [
+     "nothing.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "scale",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "Next to three hundred thousand, five thousand looks tiny. But it's still five thousand.",
+   "lines": [
+    [
+     "Next|s",
+     "to|s",
+     "300,000,|b"
+    ],
+    [
+     "5,000|s",
+     "looks|s"
+    ],
+    [
+     "tiny.|i"
+    ],
+    [
+     "It's|s",
+     "still|s"
+    ],
+    [
+     "5,000.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "chapter": "Ads that pay Ferrari",
+   "say": "Helper number three is my favorite. Most brands pay for ads. Ferrari found a better deal.",
+   "lines": [
+    [
+     "Most|s",
+     "brands|s"
+    ],
+    [
+     "pay|b",
+     "for|s",
+     "ads.|s"
+    ],
+    [
+     "Ferrari|s",
+     "found|s"
+    ],
+    [
+     "a|s",
+     "better|x",
+     "deal.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "megaphone",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    },
+    {
+     "type": "xmark",
+     "x": 1400,
+     "y": 540,
+     "w": 560,
+     "atw": 4
+    }
+   ],
+   "say": "In its annual report, it says it does not promote its cars through general advertising.",
+   "lines": [
+    [
+     "It|s",
+     "doesn't|s"
+    ],
+    [
+     "use|s"
+    ],
+    [
+     "general|i"
+    ],
+    [
+     "advertising.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "track",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 2,
+     "color": "true"
+    }
+   ],
+   "say": "Instead, it goes racing. And millions of people watch those red cars go around.",
+   "lines": [
+    [
+     "Instead,|s"
+    ],
+    [
+     "it|s",
+     "goes|s"
+    ],
+    [
+     "racing.|x"
+    ],
+    [
+     "Millions|i",
+     "watch.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "racecar",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "Racing costs a fortune, of course. But sponsors pay to be on the car.",
+   "lines": [
+    [
+     "Racing|s",
+     "costs|s"
+    ],
+    [
+     "a|i",
+     "fortune.|i"
+    ],
+    [
+     "But|s",
+     "sponsors|b"
+    ],
+    [
+     "pay|x",
+     "in.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "Sponsors, racing income and the brand brought in about eight hundred and twenty million euros.",
+   "lines": [
+    [
+     "Sponsors,|s",
+     "racing|s"
+    ],
+    [
+     "and|s",
+     "the|s",
+     "brand:|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "€820 million|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "That grew by twenty two percent in one year. While the number of cars went down.",
+   "lines": [
+    [
+     "Up|s"
+    ],
+    [
+     "22%|counter"
+    ],
+    [
+     "in|i",
+     "one|i",
+     "year.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "coaster",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 5,
+     "color": "true"
+    }
+   ],
+   "say": "Then there's the name itself. Ferrari licenses it to other companies, and even to theme parks.",
+   "lines": [
+    [
+     "It|s",
+     "licenses|b"
+    ],
+    [
+     "the|s",
+     "name.|s"
+    ],
+    [
+     "Even|s",
+     "to|s"
+    ],
+    [
+     "theme|x",
+     "parks.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cap",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "Why does that work? Because the company counts more than four hundred million fans.",
+   "lines": [
+    [
+     "Fans:|s"
+    ],
+    [
+     "over|s"
+    ],
+    [
+     "400|x",
+     "million.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "key",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "And active clients? Around ninety thousand. So almost no fan will ever own the car.",
+   "lines": [
+    [
+     "Active|b",
+     "clients:|b"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "90,000.|x"
+    ],
+    [
+     "Almost|i",
+     "nobody.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "But a cap? A toy? A ticket? That, they can own today.",
+   "lines": [
+    [
+     "But|s",
+     "a|s",
+     "cap?|b"
+    ],
+    [
+     "A|s",
+     "toy?|i"
+    ],
+    [
+     "They|s",
+     "can|s",
+     "own|s",
+     "that|s"
+    ],
+    [
+     "today.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "toycar",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "The dream is for everyone. The car is for almost no one. And both halves make money.",
+   "lines": [
+    [
+     "The|s",
+     "dream:|i"
+    ],
+    [
+     "everyone.|s"
+    ],
+    [
+     "The|s",
+     "car:|b"
+    ],
+    [
+     "almost|x",
+     "no|x",
+     "one.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "chapter": "The value trick",
+   "say": "Now, here's a problem every car owner knows. Cars lose value. Fast.",
+   "lines": [
+    [
+     "Every|s",
+     "owner|s"
+    ],
+    [
+     "knows|s",
+     "it.|s"
+    ],
+    [
+     "Cars|s"
+    ],
+    [
+     "lose|i",
+     "value.|i"
+    ],
+    [
+     "Fast.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "New",
+       "value": 100.0,
+       "label_value": "100%"
+      },
+      {
+       "label": "After 5 years",
+       "value": 45.0,
+       "label_value": "45%",
+       "hi": true
+      }
+     ],
+     "atw": 2
+    }
+   ],
+   "say": "Kelley Blue Book says a new car often loses about fifty five percent in five years.",
+   "lines": [
+    [
+     "In|s",
+     "5|b",
+     "years,|b"
+    ],
+    [
+     "a|s",
+     "new|s",
+     "car|s"
+    ],
+    [
+     "often|s",
+     "loses|s"
+    ],
+    [
+     "55%.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "redcar",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "Ferrari says its cars hold their value much better than other luxury car brands.",
+   "lines": [
+    [
+     "Ferrari|s",
+     "says|s"
+    ],
+    [
+     "its|s",
+     "cars|s"
+    ],
+    [
+     "hold|i",
+     "value|i"
+    ],
+    [
+     "better.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "And why would that be? Think about supply. There are never too many for sale.",
+   "lines": [
+    [
+     "Why?|s"
+    ],
+    [
+     "Think|s",
+     "supply.|b"
+    ],
+    [
+     "There|s",
+     "are|s",
+     "never|s"
+    ],
+    [
+     "too|x",
+     "many.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "oldcar",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "Of all the cars it ever built, over ninety percent still exist today.",
+   "lines": [
+    [
+     "Of|s",
+     "all|s",
+     "the|s",
+     "cars|s"
+    ],
+    [
+     "it|s",
+     "ever|s",
+     "built,|s"
+    ],
+    [
+     "over|s"
+    ],
+    [
+     "90%|x"
+    ],
+    [
+     "still|i",
+     "exist.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "So the buyer feels safer paying a huge price. That makes the next sale easier.",
+   "lines": [
+    [
+     "Buyers|s",
+     "feel|s"
+    ],
+    [
+     "safer|i",
+     "paying.|s"
+    ],
+    [
+     "The|s",
+     "next|s",
+     "sale|s"
+    ],
+    [
+     "gets|s",
+     "easier.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "wheel",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "But be careful. This isn't a reason to buy a fancy car. Insurance, service and repairs still cost real money.",
+   "lines": [
+    [
+     "Careful.|i"
+    ],
+    [
+     "Service|s",
+     "and|s"
+    ],
+    [
+     "repairs|b",
+     "still|s"
+    ],
+    [
+     "cost|s",
+     "real money.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "And there's a danger for Ferrari, too. If it builds too many, the magic can disappear.",
+   "lines": [
+    [
+     "Build|s"
+    ],
+    [
+     "too|b",
+     "many|b"
+    ],
+    [
+     "and|s",
+     "the|s",
+     "magic|i"
+    ],
+    [
+     "can|s",
+     "disappear.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "scale",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "The company warns about this itself. It admits that staying small limits its sales and profits.",
+   "lines": [
+    [
+     "Staying|s",
+     "small|b"
+    ],
+    [
+     "limits|i"
+    ],
+    [
+     "its|s",
+     "sales|s"
+    ],
+    [
+     "and|s",
+     "profits.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "So every year, it has to turn down easy money today, to protect the price tomorrow.",
+   "lines": [
+    [
+     "Say|s",
+     "no|s",
+     "to|s"
+    ],
+    [
+     "easy|i",
+     "money|i"
+    ],
+    [
+     "today.|s"
+    ],
+    [
+     "Protect|s"
+    ],
+    [
+     "tomorrow.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "chapter": "Recap",
+   "say": "Let's recap how Ferrari turns fewer cars into more money.",
+   "lines": [
+    [
+     "Let's|s",
+     "recap.|s"
+    ],
+    [
+     "Fewer|i",
+     "cars,|s"
+    ],
+    [
+     "more|x",
+     "money.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "rope",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "One. It sells a little less than people want, so the car stays special.",
+   "lines": [
+    [
+     "One.|b"
+    ],
+    [
+     "Sell|s",
+     "a|s",
+     "little|s"
+    ],
+    [
+     "less|i"
+    ],
+    [
+     "than|s",
+     "people|s",
+     "want.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "trophy",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "Two. The rarest models go to loyal buyers first, so people keep coming back.",
+   "lines": [
+    [
+     "Two.|b"
+    ],
+    [
+     "Rare|s",
+     "cars|s",
+     "go|s"
+    ],
+    [
+     "to|s"
+    ],
+    [
+     "loyal|x",
+     "buyers.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "paint",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "Three. Every car gets extras, and those bring in about a fifth of the car money.",
+   "lines": [
+    [
+     "Three.|b"
+    ],
+    [
+     "Extras|s",
+     "bring|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "a|x",
+     "fifth.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "racecar",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "Four. Racing works like an advert, and sponsors help to pay for it.",
+   "lines": [
+    [
+     "Four.|b"
+    ],
+    [
+     "Racing|s",
+     "is|s"
+    ],
+    [
+     "the|i",
+     "advert.|i"
+    ],
+    [
+     "Sponsors|s",
+     "help|x",
+     "pay.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "So Ferrari doesn't only sell cars. It sells the feeling of being let in.",
+   "lines": [
+    [
+     "It|s",
+     "sells|s"
+    ],
+    [
+     "the|s",
+     "feeling|i"
+    ],
+    [
+     "of|s",
+     "being|s"
+    ],
+    [
+     "let in.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "piggy",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "chapter": "The money lesson",
+   "say": "Now, what about you? Because you meet this trick every week, without a sports car.",
+   "lines": [
+    [
+     "You|s",
+     "meet|s"
+    ],
+    [
+     "this|s",
+     "trick|s"
+    ],
+    [
+     "every|x",
+     "week.|x"
+    ],
+    [
+     "No|i",
+     "Ferrari|i",
+     "needed.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "sneaker",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "Only three left. Limited edition. Members only. Ends tonight.",
+   "lines": [
+    [
+     "Only|b",
+     "3|b",
+     "left.|b"
+    ],
+    [
+     "Limited|i",
+     "edition.|i"
+    ],
+    [
+     "Members|s",
+     "only.|s"
+    ],
+    [
+     "Ends tonight.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Sometimes it's true. Sometimes it's just a sentence on a page. So use three simple questions.",
+   "lines": [
+    [
+     "Sometimes|s",
+     "true.|i"
+    ],
+    [
+     "Sometimes|s",
+     "not.|s"
+    ],
+    [
+     "Ask|s"
+    ],
+    [
+     "3|x",
+     "questions.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cookie",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "Question one. Would I still want this if there were a million of them?",
+   "lines": [
+    [
+     "One.|b"
+    ],
+    [
+     "Would|s",
+     "I|s",
+     "want|s",
+     "it|s"
+    ],
+    [
+     "if|s",
+     "there|s",
+     "were|s"
+    ],
+    [
+     "a|x",
+     "million?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "trophy",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 8
+    }
+   ],
+   "say": "If the answer is no, you don't want the thing. You want to win the race for it.",
+   "lines": [
+    [
+     "If|s",
+     "no,|i"
+    ],
+    [
+     "you|s",
+     "don't|s",
+     "want|s"
+    ],
+    [
+     "the|s",
+     "thing.|s"
+    ],
+    [
+     "You|s",
+     "want|s"
+    ],
+    [
+     "to|x",
+     "win.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "scale",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "Question two. What does it really cost me? That's the price, minus what I can sell it for later.",
+   "lines": [
+    [
+     "Two.|b"
+    ],
+    [
+     "Real|s",
+     "cost|s",
+     "=|s"
+    ],
+    [
+     "price|s",
+     "minus|s"
+    ],
+    [
+     "resale.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "silvercar",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "Say a car costs forty thousand dollars, and loses fifty five percent in five years.",
+   "lines": [
+    [
+     "A|s",
+     "$40,000|b",
+     "car|s"
+    ],
+    [
+     "loses|s"
+    ],
+    [
+     "55%|x"
+    ],
+    [
+     "in|s",
+     "five|i",
+     "years.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "That's twenty two thousand dollars gone. Or about three hundred and sixty seven dollars, every month.",
+   "lines": [
+    [
+     "$22,000|c"
+    ],
+    [
+     "gone.|s"
+    ],
+    [
+     "About|s"
+    ],
+    [
+     "$367 a month.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "key",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "And that's before gas, insurance and repairs. A car that's a few years old can let someone else take the biggest drop.",
+   "lines": [
+    [
+     "A|s",
+     "slightly|i",
+     "older|i",
+     "car?|s"
+    ],
+    [
+     "Someone|s",
+     "else|s"
+    ],
+    [
+     "paid|s",
+     "for|s",
+     "the|s"
+    ],
+    [
+     "big|x",
+     "drop.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "hourglass",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "Question three. Will I still want it in two days? Then wait two days, and find out.",
+   "lines": [
+    [
+     "Three.|b"
+    ],
+    [
+     "Wait|s"
+    ],
+    [
+     "two|x",
+     "days.|x"
+    ],
+    [
+     "Still|i",
+     "want|i",
+     "it?|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Ferrari makes its buyers wait, and that makes them want it more. You can use waiting to want things less.",
+   "lines": [
+    [
+     "Ferrari|s",
+     "uses|s"
+    ],
+    [
+     "waiting|b",
+     "to|s",
+     "make|s"
+    ],
+    [
+     "people|s",
+     "want|s",
+     "more.|i"
+    ],
+    [
+     "Use|s",
+     "it|s",
+     "to|s"
+    ],
+    [
+     "want|x",
+     "less.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "brush",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "And if you sell your own work, remember this. You don't have to say yes to everybody.",
+   "lines": [
+    [
+     "Selling|s"
+    ],
+    [
+     "your|b",
+     "own|b",
+     "work?|s"
+    ],
+    [
+     "Don't|s",
+     "say|s",
+     "yes|i"
+    ],
+    [
+     "to|s",
+     "everybody.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Because sometimes, the most valuable word in business is no.",
+   "lines": [
+    [
+     "The|s",
+     "most|s"
+    ],
+    [
+     "valuable|b",
+     "word|s"
+    ],
+    [
+     "in|s",
+     "business?|s"
+    ],
+    [
+     "No.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [
+    {
+     "type": "follow",
+     "x": 960,
+     "y": 900,
+     "lag": 0.4,
+     "atw": 0
+    }
+   ],
+   "say": "Subscribe for a new money story every day.",
+   "lines": [
+    [
+     "Subscribe|s",
+     "for|s",
+     "a|s"
+    ],
+    [
+     "new|i",
+     "money|i",
+     "story|i"
+    ],
+    [
+     "every|x",
+     "day.|x"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "Ferrari FY2025 results press release (10 February 2026): 13,640 cars delivered in 2025 vs 13,752 in 2024; net revenues 7,146 vs 6,677 million euros; operating profit 2,110 million euros (29.5% margin); cars and spare parts 6,005 million euros; sponsorship, commercial and brand 820 million euros, up 22%; order book extends towards the end of 2027",
+  "Ferrari Capital Markets Day press release (9 October 2025): founder's belief to sell one car less than the market demands; about 330,000 cars produced since the founding, over 90% still in existence; 90,000 active clients; 100% of clients' cars personalized; more than 400 million fans; new paint shop and Tailor Made centers due in 2027",
+  "Ferrari 2023 Annual Report and Form 20-F: low volume strategy and car waiting lists; preferential access to the newest cars for the most loyal clients; \"We do not promote our brand or our cars through general advertising\"; Formula 1 as promotion; importance of resale value; licensing including theme parks",
+  "Ferrari N.V. Q4 2025 earnings summaries (Quartr, AlphaSense): personalizations about 20% of revenues from cars and spare parts",
+  "Ferrari.com, F50 pages: 349 cars announced at the 1995 Geneva show, one less than Ferrari thought it could sell",
+  "Fox Business, CarExpert and TimesLIVE, October 2024: F80 limited to 799 cars, 3.6 million euros ($3.9 million) base price, already assigned; two to three times more requests than cars",
+  "Fortune, March 2025: about 81% of new Ferraris sold in 2024 went to existing owners, 48% to people who own more than one",
+  "Bloomberg and Nippon.com, January 2026: Toyota group sold about 11.3 million vehicles in 2025",
+  "Kelley Blue Book: new cars often lose about 55% of their purchase price within five years",
+  "Yahoo Finance and Irish Times on Ferrari history: road cars were built to help pay for racing; company founded in 1947",
+  "Per car, per day and per month amounts are our own calculations from the figures above"
+ ],
+ "id": "2026-12-29-long-ferrari-scarcity",
+ "format": "long",
+ "publish_date": "2026-12-29",
+ "label": "Ep. 031",
+ "thumbnail": {
+  "bg": "black",
+  "pos": "left",
+  "lines": [
+   [
+    "Sell|s"
+   ],
+   [
+    "LESS.|x"
+   ],
+   [
+    "Earn|s"
+   ],
+   [
+    "MORE.|r"
+   ]
+  ],
+  "els": [
+   {
+    "type": "img",
+    "img": "redcar",
+    "x": 1400,
+    "y": 540,
+    "w": 804,
+    "rot": 4
+   }
+  ]
+ }
+}

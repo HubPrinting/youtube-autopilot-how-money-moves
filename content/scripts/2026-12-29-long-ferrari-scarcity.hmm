@@ -1,0 +1,555 @@
+id: 2026-12-29-long-ferrari-scarcity
+format: long
+publish_date: 2026-12-29
+label: Ep. 031
+title: Ferrari Sold Fewer Cars and Made More Money
+tags: ferrari, how ferrari makes money, ferrari business model, why ferrari is so expensive, ferrari waiting list, ferrari scarcity strategy, scarcity marketing, luxury pricing, pricing psychology, ferrari f80, ferrari personalization, car depreciation, hidden business models, how companies make money, business explained, business case study, money explained, money lesson
+description:
+  How does Ferrari really make money? In 2025 it delivered 112 fewer cars than the year before, and still brought in about 469 million euros more. The secret is a very old rule: always sell one car less than the market wants.
+
+  You'll learn why Ferrari keeps a waiting list on purpose, how paint and trim bring in about a fifth of its car money, why it says no to general advertising, and how to spot the same scarcity trick when you shop.
+
+  #ferrari #business #pricing #money #businessexplained
+source: Ferrari FY2025 results press release (10 February 2026): 13,640 cars delivered in 2025 vs 13,752 in 2024; net revenues 7,146 vs 6,677 million euros; operating profit 2,110 million euros (29.5% margin); cars and spare parts 6,005 million euros; sponsorship, commercial and brand 820 million euros, up 22%; order book extends towards the end of 2027
+source: Ferrari Capital Markets Day press release (9 October 2025): founder's belief to sell one car less than the market demands; about 330,000 cars produced since the founding, over 90% still in existence; 90,000 active clients; 100% of clients' cars personalized; more than 400 million fans; new paint shop and Tailor Made centers due in 2027
+source: Ferrari 2023 Annual Report and Form 20-F: low volume strategy and car waiting lists; preferential access to the newest cars for the most loyal clients; "We do not promote our brand or our cars through general advertising"; Formula 1 as promotion; importance of resale value; licensing including theme parks
+source: Ferrari N.V. Q4 2025 earnings summaries (Quartr, AlphaSense): personalizations about 20% of revenues from cars and spare parts
+source: Ferrari.com, F50 pages: 349 cars announced at the 1995 Geneva show, one less than Ferrari thought it could sell
+source: Fox Business, CarExpert and TimesLIVE, October 2024: F80 limited to 799 cars, 3.6 million euros ($3.9 million) base price, already assigned; two to three times more requests than cars
+source: Fortune, March 2025: about 81% of new Ferraris sold in 2024 went to existing owners, 48% to people who own more than one
+source: Bloomberg and Nippon.com, January 2026: Toyota group sold about 11.3 million vehicles in 2025
+source: Kelley Blue Book: new cars often lose about 55% of their purchase price within five years
+source: Yahoo Finance and Irish Times on Ferrari history: road cars were built to help pay for racing; company founded in 1947
+source: Per car, per day and per month amounts are our own calculations from the figures above
+image redcar: plain glossy red sports car with no markings, side view, product photo | seed=11
+image yellowcar: plain yellow sports car with no markings, product photo | seed=24
+image bluecar: plain dark blue sports car with no markings, product photo | seed=31
+image silvercar: plain silver family sedan car with no markings, product photo | seed=9
+image oldcar: small vintage 1940s red racing car with no markings, product photo | seed=17
+image racecar: plain red formula race car with no text, product photo | seed=36
+image engine: shiny car engine, product photo | seed=14
+image wheel: single shiny car wheel with black tire, product photo | seed=6
+image paint: open metal can of bright red paint, product photo | seed=19
+image brush: wide paint brush with wooden handle, product photo | seed=8
+image leather: rolls of colorful leather, product photo | seed=27
+image thread: spools of colorful sewing thread, product photo | seed=12
+image track: empty race track with red and white curbs, no signs, photograph | seed=29 | photo | wide
+image hills: green hills of northern Italy with a small village, photograph | seed=21 | photo | wide
+image workshop: clean empty car workshop with tools on the wall, no signs, photograph | seed=38 | photo | wide
+image parking: huge parking lot full of new cars seen from above, no signs, photograph | seed=44 | photo | wide
+image coaster: red roller coaster track, no signs, photograph | seed=33 | photo | wide
+image rope: red velvet rope between two golden posts, product photo | seed=15
+image door: closed elegant wooden door, product photo | seed=26
+image key: single silver car key, product photo | seed=13
+image keys: bunch of old brass keys, product photo | seed=5
+image cap: plain red baseball cap, product photo | seed=18
+image toycar: small red wooden toy car, product photo | seed=20
+image trophy: shiny gold trophy cup, product photo | seed=15
+image megaphone: red megaphone, product photo | seed=19
+image hourglass: wooden hourglass with sand, product photo | seed=10
+image cash: thick stack of green dollar bills with paper band, product photo | seed=4
+image coins: small pile of shiny gold coins, product photo | seed=21
+image moneybag: brown canvas money bag tied with rope, product photo | seed=28
+image piggy: pink ceramic piggy bank, product photo | seed=8
+image scale: old brass balance scale, product photo | seed=36
+image magnifier: brass magnifying glass, product photo | seed=7
+image cookie: single chocolate chip cookie on a white plate, food product photo | seed=16
+image sneaker: plain white running shoe, product photo | seed=13
+image burger: classic cheeseburger, food product photo | seed=5
+thumbnail: black left | Sell / !!LESS.!! / Earn / [MORE.] | @img redcar
+
+== paper left
+chapter: Intro
+say: Ferrari sold fewer cars last year. And it made more money.
+show: **Ferrari** sold / !!fewer!! cars. / And made / [more money.]
+@img redcar atw=start
+
+== black center
+say: That sounds like a mistake. It's actually the plan.
+show: That sounds / like a *mistake.* / It's actually / !!the plan.!!
+
+== white left
+say: In twenty twenty five, it delivered a hundred and twelve fewer cars than the year before.
+show: In **2025:** / !!112!! / *fewer* cars / than the year before.
+@img key atw=1
+
+== paper left
+say: But the money coming in went up, by about four hundred and sixty nine million euros.
+show: But sales / went **up** / by about / [€469 million.]
+@img moneybag atw=3
+
+== black center
+say: Most companies dream of selling to everybody. Ferrari works hard to say no.
+show: Most sell / to *everybody.* / Ferrari / says [no.]
+
+== white left
+say: It keeps rich people waiting. On purpose. And they thank it for that.
+show: It keeps / **rich people** / !!waiting.!! / *On purpose.*
+@img hourglass atw=4
+
+== paper left
+say: So how do you get richer by selling less? And who is using the same trick on you?
+show: Get *richer* / by selling / !!less?!! / How?
+@img coins atw=1
+
+== black center
+say: It starts with one strange rule. And that rule is only five words long.
+show: It starts / with one / *strange rule.* / Just [five words.]
+
+== white center
+chapter: The founder's rule
+say: Always sell one car less.
+show: Always sell / !!one car!! / [less.]
+
+== paper left
+say: Less than what? Less than the market wants. The company says that was its founder's belief.
+show: Less than / the **market** / !!wants.!! / *The founder's belief.*
+@img redcar atw=3
+
+== black left
+say: So if a hundred people want the car, you build ninety nine.
+show: **100** people / want one? / Build / !!99.!!
+@bars Want_it=100=100 Get_it=99=99=hi atw=0
+
+== white center
+say: You lose one sale. But look at what you get in return.
+show: You **lose** / one sale. / But look what / you !!get.!!
+
+== paper right
+say: One person leaves without a car. And everyone else feels lucky.
+show: One person / goes *without.* / Everyone else / feels !!lucky.!!
+@img door atw=1
+
+== black left
+say: And here's the funny part. Ferrari didn't begin as a car shop at all.
+show: The funny part: / Ferrari / didn't *begin* / as a !!car shop.!!
+@img oldcar atw=3
+
+== white left
+say: The company was founded in Italy, in nineteen forty seven. And its big love was racing.
+show: **Italy,** / !!1947.!! / The big love / was *racing.*
+@photo hills atw=0 color=true
+
+== paper left
+say: But racing eats money. So the company built road cars to help pay for it.
+show: Racing *eats* / money. / So **road cars** / paid [the bill.]
+@img oldcar atw=1
+
+== black center
+say: Think about that. For the founder, the car in the street was the side job.
+show: The car / in the street / was the / !!side job.!!
+
+== white left
+say: Since then, it has built about three hundred and thirty thousand cars. In its whole history.
+show: Built since then: / about / !!330,000!! / *Total.*
+@photo workshop atw=0 color=true
+
+== paper left
+say: Is that a lot? Let's compare it with the biggest car maker on the planet.
+show: Is that / *a lot?* / Let's / !!compare.!!
+@img silvercar atw=3
+
+== red center
+say: Toyota's group sells that many in about eleven days.
+show: **Toyota** / sells that many / in about / !!11 days.!!
+
+== white left
+say: And Ferrari's whole year of cars? Toyota needs less than eleven hours.
+show: Ferrari's **year?** / Toyota needs / under / !!11 hours.!!
+@photo parking atw=2 color=true
+
+== paper center
+say: So Ferrari is tiny. But now watch what happens when we follow the money.
+show: Ferrari is / *tiny.* / Now follow / the !!money.!!
+
+== black center
+chapter: The money per car
+say: In twenty twenty five, Ferrari took in more than seven billion euros.
+show: In 2025, / Ferrari took in / over / [€7 billion.]
+
+== white left
+say: It delivered just thirteen thousand, six hundred and forty cars.
+show: From just / !!13,640!! / *cars.*
+@img yellowcar atw=1
+
+== paper left
+say: Take only the money from cars and parts, and share it out. That's about four hundred and forty thousand euros per car.
+show: Cars and parts, / **per car:** / about / [€440,000]
+@img redcar atw=3
+
+== black left
+say: Now the profit. For every hundred euros of sales, it kept about thirty as operating profit.
+show: For every / **€100** of sales, / about / !!€30!! / is *operating profit.*
+@img coins atw=5
+
+== white center
+say: That's the money left after running the business, but before interest and taxes.
+show: That's *after* / running the business, / but **before** / !!interest and taxes.!!
+
+== paper left
+say: So how can one car carry so much money? It has three secret helpers.
+show: One car. / So much money. / It has / !!3 helpers.!!
+@img magnifier atw=5
+
+== black center
+say: The first helper is the queue. And the queue is no accident.
+show: Helper one / is the / !!queue.!! / *No accident.*
+
+== white center
+chapter: The waiting list is the product
+say: At a burger place, a long line is a problem. People get angry, and they leave.
+show: At a *burger place,* / a long line / is a / !!problem.!!
+
+== paper left
+say: At Ferrari, the line is part of the meal.
+show: At **Ferrari,** / the line / is part of / !!the meal.!!
+@img burger atw=6
+
+== black left
+say: In its own annual report, the company says it carefully manages its waiting lists.
+show: The company / *carefully* / **manages** its / [waiting lists.]
+@img rope atw=4
+
+== white left
+say: And early in twenty twenty six, it said its order book reached towards the end of twenty twenty seven.
+show: Early **2026:** / orders reach / towards the end of / !!2027.!!
+@img hourglass atw=2
+
+== paper center
+say: Why not just build a bigger factory? Any normal company would.
+show: Why not / build a / *bigger* / !!factory?!!
+
+== black left
+say: Because the wait tells you something. It says other people want this too.
+show: The **wait** / says: / *other people* / want it !!too.!!
+@img keys atw=4
+
+== white left
+say: And in the same report, Ferrari says low volume is an important factor in the prices people will pay.
+show: Low **volume** / helps explain / the high / !!prices.!!
+@img scale atw=5
+
+== paper center
+say: Let me say that in plain English. If it was easy to get, it would be worth less.
+show: Easy to get? / Then it's / *worth* / !!less.!!
+
+== black left
+say: In nineteen ninety five, they turned this into a show. They unveiled a special car, the F fifty.
+show: In **1995,** / they unveiled / the / !!F50.!!
+@img redcar atw=5
+
+== white left
+say: They said they would build only three hundred and forty nine. What an odd number.
+show: Only / !!349!! / would be built. / *Odd number.*
+@img engine atw=1
+
+== paper center
+say: Why not three fifty? Because three forty nine was one less than they thought they could sell.
+show: Why not *350?* / 349 was / **one less** / than they / [could sell.]
+
+== red center
+say: The rule wasn't a secret. It was the advert.
+show: The rule / wasn't a *secret.* / It was / !!the advert.!!
+
+== white left
+chapter: You can't just buy one
+say: Now jump to twenty twenty four. A new top model arrives, the F eighty.
+show: Jump to / **2024.** / Meet the / !!F80.!!
+@img bluecar atw=4
+
+== paper left
+say: The base price was three point six million euros. And that's before you pick any extras.
+show: Base price: / [€3.6 million] / *Before* extras.
+@img moneybag atw=2
+
+== black center
+say: They planned just seven hundred and ninety nine. And every single one already had a buyer.
+show: Just / #799# / *All taken.*
+
+== white left
+say: The company said it had two to three times more requests than cars.
+show: Requests: / !!2 to 3 times!! / *more* / than cars.
+@bars Cars=1=1x Requests=3=up_to_3x=hi atw=1
+
+== paper left
+say: Imagine that. You have millions to spend, and the answer is still no.
+show: You have / *millions.* / The answer / is still [no.]
+@img cash atw=3
+
+== black right
+say: So who gets a yes? Mostly, people who already said yes to Ferrari.
+show: Who gets / a **yes?** / Mostly / !!old friends.!!
+@img key atw=3
+
+== white left
+say: Fortune reported that about eighty one percent of new cars went to existing owners in twenty twenty four.
+show: About / !!81%!! / went to / *existing owners.*
+@img yellowcar atw=1
+
+== paper left
+say: And almost half went to people who own more than one.
+show: And almost / **half** / went to people / with !!more than one.!!
+@bars Any_owner=81=81% Own_several=48=48%=hi atw=1
+
+== black left
+say: The company says its most loyal clients get preferential access to the newest and most exclusive cars.
+show: **Loyal** clients / get *first access* / to the / !!rarest!! cars.
+@img rope atw=2
+
+== white center
+say: See the trick? If you want the rare car, it helps to be a good customer first.
+show: Want the / *rare* car? / First, be a / !!good customer.!!
+
+== paper left
+say: So the rarest car helps to sell the other cars. It's a prize at the end of a very expensive ladder.
+show: The rare car / is a **prize** / on a very / !!expensive!! / *ladder.*
+@img trophy atw=5
+
+== black center
+say: But that's not the only clever part. Because once you get your yes, the spending starts again.
+show: You got / your *yes?* / The spending / starts [again.]
+
+== white left
+chapter: The paint job machine
+say: Helper number two is the little stuff. Paint. Leather. Stitching. Wheels.
+show: Helper two: / **Paint.** Leather. / *Stitching.* / !!Wheels.!!
+@img paint atw=2
+
+== paper left
+say: Ferrari says every one of its clients' cars is personalized. Not most. All of them.
+show: Personalized cars: / #100%# / *All of them.*
+@img thread atw=2
+
+== black left
+say: And those choices bring in about twenty percent of the money from cars and parts.
+show: Those *choices* / bring in / about / !!20%!! / of car money.
+@bars Car_and_parts=80=80% Extras=20=20%=hi atw=4
+
+== white left
+say: Let's do the math. That's roughly eighty eight thousand euros per car. Just for the extras.
+show: That's roughly / [€88,000] / per car. / *Just for extras.*
+@img leather atw=2
+
+== paper center
+say: You could buy a whole family car with that. Maybe two.
+show: That's a whole / *family car.* / Maybe / !!two.!!
+
+== black left
+say: And notice, it's the same factory and the same waiting list. No extra car is needed.
+show: Same factory. / Same list. / *No extra car* / !!needed.!!
+@photo workshop atw=0 color=true
+
+== white left
+say: It works so well that they're building a new paint shop, to make even more special colors possible.
+show: So they're / building a / *new* / !!paint shop.!!
+@img brush atw=4
+
+== paper left
+say: You know this trick already. It's the extra cheese. The bigger screen. The nicer seat.
+show: You know this. / It's the / *extra* / !!cheese.!!
+@img burger atw=3
+
+== black center
+say: Once you've said yes to a big price, small extras feel like nothing.
+show: After a / **big** price, / extras feel like / !!nothing.!!
+
+== white left
+say: Next to three hundred thousand, five thousand looks tiny. But it's still five thousand.
+show: Next to **300,000,** / 5,000 looks / *tiny.* / It's still / [5,000.]
+@img scale atw=5
+
+== black center
+chapter: Ads that pay Ferrari
+say: Helper number three is my favorite. Most brands pay for ads. Ferrari found a better deal.
+show: Most brands / **pay** for ads. / Ferrari found / a !!better deal.!!
+
+== paper left
+say: In its annual report, it says it does not promote its cars through general advertising.
+show: It doesn't / use / *general* / [advertising.]
+@img megaphone atw=4
+@xmark atw=4
+
+== white left
+say: Instead, it goes racing. And millions of people watch those red cars go around.
+show: Instead, / it goes / !!racing.!! / *Millions watch.*
+@photo track atw=2 color=true
+
+== black left
+say: Racing costs a fortune, of course. But sponsors pay to be on the car.
+show: Racing costs / *a fortune.* / But **sponsors** / !!pay in.!!
+@img racecar atw=5
+
+== paper left
+say: Sponsors, racing income and the brand brought in about eight hundred and twenty million euros.
+show: Sponsors, racing / and the brand: / about / [€820 million]
+@img coins atw=6
+
+== white center
+say: That grew by twenty two percent in one year. While the number of cars went down.
+show: Up / #22%# / *in one year.*
+
+== black left
+say: Then there's the name itself. Ferrari licenses it to other companies, and even to theme parks.
+show: It **licenses** / the name. / Even to / !!theme parks.!!
+@photo coaster atw=5 color=true
+
+== paper left
+say: Why does that work? Because the company counts more than four hundred million fans.
+show: Fans: / over / !!400 million.!!
+@img cap atw=2
+
+== white left
+say: And active clients? Around ninety thousand. So almost no fan will ever own the car.
+show: **Active clients:** / about / !!90,000.!! / *Almost nobody.*
+@img key atw=3
+
+== black center
+say: But a cap? A toy? A ticket? That, they can own today.
+show: But a **cap?** / A *toy?* / They can own that / !!today.!!
+
+== paper left
+say: The dream is for everyone. The car is for almost no one. And both halves make money.
+show: The *dream:* / everyone. / The **car:** / !!almost no one.!!
+@img toycar atw=1
+
+== black center
+chapter: The value trick
+say: Now, here's a problem every car owner knows. Cars lose value. Fast.
+show: Every owner / knows it. / Cars / *lose value.* / !!Fast.!!
+
+== white left
+say: Kelley Blue Book says a new car often loses about fifty five percent in five years.
+show: In **5 years,** / a new car / often loses / !!55%.!!
+@bars New=100=100% After_5_years=45=45%=hi atw=2
+
+== paper left
+say: Ferrari says its cars hold their value much better than other luxury car brands.
+show: Ferrari says / its cars / *hold value* / !!better.!!
+@img redcar atw=2
+
+== black center
+say: And why would that be? Think about supply. There are never too many for sale.
+show: Why? / Think **supply.** / There are never / !!too many.!!
+
+== white left
+say: Of all the cars it ever built, over ninety percent still exist today.
+show: Of all the cars / it ever built, / over / !!90%!! / *still exist.*
+@img oldcar atw=5
+
+== paper center
+say: So the buyer feels safer paying a huge price. That makes the next sale easier.
+show: Buyers feel / *safer* paying. / The next sale / gets !!easier.!!
+
+== black left
+say: But be careful. This isn't a reason to buy a fancy car. Insurance, service and repairs still cost real money.
+show: *Careful.* / Service and / **repairs** still / cost [real money.]
+@img wheel atw=4
+
+== white center
+say: And there's a danger for Ferrari, too. If it builds too many, the magic can disappear.
+show: Build / **too many** / and the *magic* / can !!disappear.!!
+
+== paper left
+say: The company warns about this itself. It admits that staying small limits its sales and profits.
+show: Staying **small** / *limits* / its sales / and !!profits.!!
+@img scale atw=3
+
+== black center
+say: So every year, it has to turn down easy money today, to protect the price tomorrow.
+show: Say no to / *easy money* / today. / Protect / !!tomorrow.!!
+
+== white center
+chapter: Recap
+say: Let's recap how Ferrari turns fewer cars into more money.
+show: Let's recap. / *Fewer* cars, / !!more money.!!
+
+== paper left
+say: One. It sells a little less than people want, so the car stays special.
+show: **One.** / Sell a little / *less* / than people !!want.!!
+@img rope atw=4
+
+== black left
+say: Two. The rarest models go to loyal buyers first, so people keep coming back.
+show: **Two.** / Rare cars go / to / !!loyal buyers.!!
+@img trophy atw=1
+
+== white left
+say: Three. Every car gets extras, and those bring in about a fifth of the car money.
+show: **Three.** / Extras bring / about / !!a fifth.!!
+@img paint atw=1
+
+== paper left
+say: Four. Racing works like an advert, and sponsors help to pay for it.
+show: **Four.** / Racing is / *the advert.* / Sponsors !!help pay.!!
+@img racecar atw=1
+
+== black center
+say: So Ferrari doesn't only sell cars. It sells the feeling of being let in.
+show: It sells / the *feeling* / of being / [let in.]
+
+== white left
+chapter: The money lesson
+say: Now, what about you? Because you meet this trick every week, without a sports car.
+show: You meet / this trick / !!every week.!! / *No Ferrari needed.*
+@img piggy atw=4
+
+== paper left
+say: Only three left. Limited edition. Members only. Ends tonight.
+show: **Only 3 left.** / *Limited edition.* / Members only. / [Ends tonight.]
+@img sneaker atw=0
+
+== black center
+say: Sometimes it's true. Sometimes it's just a sentence on a page. So use three simple questions.
+show: Sometimes *true.* / Sometimes not. / Ask / !!3 questions.!!
+
+== white left
+say: Question one. Would I still want this if there were a million of them?
+show: **One.** / Would I want it / if there were / !!a million?!!
+@img cookie atw=3
+
+== paper left
+say: If the answer is no, you don't want the thing. You want to win the race for it.
+show: If *no,* / you don't want / the thing. / You want / !!to win.!!
+@img trophy atw=8
+
+== black left
+say: Question two. What does it really cost me? That's the price, minus what I can sell it for later.
+show: **Two.** / Real cost = / price minus / !!resale.!!
+@img scale atw=1
+
+== white left
+say: Say a car costs forty thousand dollars, and loses fifty five percent in five years.
+show: A **$40,000** car / loses / !!55%!! / in *five years.*
+@img silvercar atw=1
+
+== paper center
+say: That's twenty two thousand dollars gone. Or about three hundred and sixty seven dollars, every month.
+show: {$22,000} / gone. / About / [$367 a month.]
+
+== black left
+say: And that's before gas, insurance and repairs. A car that's a few years old can let someone else take the biggest drop.
+show: A *slightly older* car? / Someone else / paid for the / !!big drop.!!
+@img key atw=5
+
+== white left
+say: Question three. Will I still want it in two days? Then wait two days, and find out.
+show: **Three.** / Wait / !!two days.!! / *Still want it?*
+@img hourglass atw=2
+
+== paper center
+say: Ferrari makes its buyers wait, and that makes them want it more. You can use waiting to want things less.
+show: Ferrari uses / **waiting** to make / people want *more.* / Use it to / !!want less.!!
+
+== black left
+say: And if you sell your own work, remember this. You don't have to say yes to everybody.
+show: Selling / **your own** work? / Don't say *yes* / to !!everybody.!!
+@img brush atw=2
+
+== white center
+say: Because sometimes, the most valuable word in business is no.
+show: The most / **valuable** word / in business? / [No.]
+
+== paper center
+say: Subscribe for a new money story every day.
+show: Subscribe for a / *new money story* / !!every day.!!
+@follow
