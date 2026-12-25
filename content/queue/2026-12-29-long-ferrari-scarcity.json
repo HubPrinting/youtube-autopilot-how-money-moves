@@ -976,21 +976,18 @@
    "say": "That's the money left after running the business, but before interest and taxes.",
    "lines": [
     [
-     "That's|s",
-     "after|i"
+     "After|i",
+     "costs.|s"
     ],
     [
-     "running|s",
-     "the|s",
-     "business,|s"
+     "But|s",
+     "before|s"
     ],
     [
-     "but|s",
-     "before|b"
+     "interest|b",
+     "and|s"
     ],
     [
-     "interest|x",
-     "and|x",
      "taxes.|x"
     ]
    ]

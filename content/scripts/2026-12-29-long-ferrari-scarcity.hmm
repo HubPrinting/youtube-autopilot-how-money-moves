@@ -184,7 +184,7 @@ show: For every / **€100** of sales, / about / !!€30!! / is *operating profi
 
 == white center
 say: That's the money left after running the business, but before interest and taxes.
-show: That's *after* / running the business, / but **before** / !!interest and taxes.!!
+show: *After* costs. / But before / **interest** and / !!taxes.!!
 
 == paper left
 say: So how can one car carry so much money? It has three secret helpers.
