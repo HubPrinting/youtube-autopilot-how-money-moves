@@ -1,0 +1,3485 @@
+{
+ "youtube": {
+  "title": "How Airlines Make Billions Without Flying You",
+  "tags": [
+   "airline miles",
+   "how airlines make money",
+   "frequent flyer miles",
+   "airline loyalty programs",
+   "how airline miles work",
+   "airline credit cards",
+   "delta skymiles",
+   "united mileageplus",
+   "american airlines aadvantage",
+   "are airline miles worth it",
+   "pudding guy",
+   "travel rewards",
+   "hidden business models",
+   "how companies make money",
+   "business explained",
+   "business case study",
+   "money explained",
+   "money lesson"
+  ],
+  "description": "How do airlines really make money? A big part of it comes from selling miles to banks. In 2025, Delta received $8.2 billion from its credit card partner, American Express.\n\nYou'll learn how one mile can be sold for about two cents and paid back for about one, why United's miles program was once valued at almost $22 billion, how an engineer turned pudding cups into 1.25 million miles, and how to check if miles are really worth it for you.\n\n#airlines #miles #business #money #businessexplained"
+ },
+ "images": {
+  "plane": {
+   "prompt": "plain light blue passenger jet airplane with no markings, side view, product photo",
+   "seed": 11
+  },
+  "smallplane": {
+   "prompt": "small vintage propeller airplane with no markings, product photo",
+   "seed": 23
+  },
+  "toyplane": {
+   "prompt": "small wooden toy airplane, product photo",
+   "seed": 17
+  },
+  "seat": {
+   "prompt": "single blue airplane passenger seat, product photo",
+   "seed": 9
+  },
+  "engine": {
+   "prompt": "large jet engine, product photo",
+   "seed": 31
+  },
+  "suitcase": {
+   "prompt": "brown leather travel suitcase, product photo",
+   "seed": 14
+  },
+  "redbag": {
+   "prompt": "red hard shell travel suitcase with wheels, product photo",
+   "seed": 26
+  },
+  "globe": {
+   "prompt": "classic desk globe on a wooden stand, product photo",
+   "seed": 6
+  },
+  "wallet": {
+   "prompt": "brown leather wallet, product photo",
+   "seed": 12
+  },
+  "cash": {
+   "prompt": "thick stack of green dollar bills with paper band, product photo",
+   "seed": 4
+  },
+  "coins": {
+   "prompt": "small pile of shiny gold coins, product photo",
+   "seed": 21
+  },
+  "twocoins": {
+   "prompt": "two shiny copper coins, product photo",
+   "seed": 33
+  },
+  "onecoin": {
+   "prompt": "single shiny copper coin, product photo",
+   "seed": 35
+  },
+  "moneybag": {
+   "prompt": "brown canvas money bag tied with rope, product photo",
+   "seed": 28
+  },
+  "piggy": {
+   "prompt": "pink ceramic piggy bank, product photo",
+   "seed": 8
+  },
+  "bank": {
+   "prompt": "classic stone bank building with columns, no signs, product photo",
+   "seed": 19
+  },
+  "vault": {
+   "prompt": "heavy round steel bank vault door, product photo",
+   "seed": 22
+  },
+  "cart": {
+   "prompt": "metal shopping cart full of groceries, product photo",
+   "seed": 15
+  },
+  "coffee": {
+   "prompt": "red cup of coffee on a saucer, food product photo",
+   "seed": 13
+  },
+  "pudding": {
+   "prompt": "small plastic cup of chocolate pudding, food product photo",
+   "seed": 16
+  },
+  "spoon": {
+   "prompt": "single silver spoon, product photo",
+   "seed": 7
+  },
+  "fuelpump": {
+   "prompt": "plain red fuel pump with hose and no text, product photo",
+   "seed": 25
+  },
+  "scale": {
+   "prompt": "old brass balance scale, product photo",
+   "seed": 36
+  },
+  "magnifier": {
+   "prompt": "brass magnifying glass, product photo",
+   "seed": 5
+  },
+  "hourglass": {
+   "prompt": "wooden hourglass with sand, product photo",
+   "seed": 10
+  },
+  "key": {
+   "prompt": "single old brass key, product photo",
+   "seed": 18
+  },
+  "armchair": {
+   "prompt": "comfortable brown leather armchair, product photo",
+   "seed": 20
+  },
+  "gift": {
+   "prompt": "gift box with red ribbon, product photo",
+   "seed": 27
+  },
+  "ice": {
+   "prompt": "melting strawberry ice cream cone, food product photo",
+   "seed": 29
+  },
+  "sky": {
+   "prompt": "airplane wing above white clouds seen from the window, photograph",
+   "seed": 38,
+   "cutout": false,
+   "wide": true
+  },
+  "runway": {
+   "prompt": "empty airport runway at sunset, no signs, photograph",
+   "seed": 41,
+   "cutout": false,
+   "wide": true
+  },
+  "cabin": {
+   "prompt": "empty airplane cabin with rows of seats, photograph",
+   "seed": 44,
+   "cutout": false,
+   "wide": true
+  },
+  "beach": {
+   "prompt": "tropical beach with palm trees and blue sea, photograph",
+   "seed": 47,
+   "cutout": false,
+   "wide": true
+  },
+  "shelf": {
+   "prompt": "supermarket shelf full of small plain cups, no signs, photograph",
+   "seed": 30,
+   "cutout": false,
+   "wide": true
+  }
+ },
+ "scenes": [
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "plane",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": "start"
+    }
+   ],
+   "chapter": "Intro",
+   "say": "Airlines make billions of dollars without flying you anywhere.",
+   "lines": [
+    [
+     "Airlines|b",
+     "make|s"
+    ],
+    [
+     "billions|x"
+    ],
+    [
+     "without|i"
+    ],
+    [
+     "flying you.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "No fuel. No seat. No tiny bag of peanuts.",
+   "lines": [
+    [
+     "No|s",
+     "fuel.|b"
+    ],
+    [
+     "No|s",
+     "seat.|i"
+    ],
+    [
+     "No|s",
+     "tiny|s"
+    ],
+    [
+     "peanuts.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "moneybag",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "In twenty twenty five, Delta received eight point two billion dollars from one single partner.",
+   "lines": [
+    [
+     "In|s",
+     "2025,|s"
+    ],
+    [
+     "Delta|b",
+     "got|s"
+    ],
+    [
+     "$8.2 billion|r"
+    ],
+    [
+     "from|s",
+     "one|i",
+     "partner.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "wallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "That partner wasn't a travel agent. It was a credit card company.",
+   "lines": [
+    [
+     "Not|s",
+     "a|s"
+    ],
+    [
+     "travel|i",
+     "agent.|i"
+    ],
+    [
+     "A|s",
+     "credit|b",
+     "card|b"
+    ],
+    [
+     "company.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "So what did it buy? Mostly, something the airline can make out of thin air.",
+   "lines": [
+    [
+     "It|s",
+     "bought|s"
+    ],
+    [
+     "something|s",
+     "made|s"
+    ],
+    [
+     "out|i",
+     "of|i"
+    ],
+    [
+     "thin|x",
+     "air.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Miles.",
+   "lines": [
+    [
+     "Miles.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coffee",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 8
+    }
+   ],
+   "say": "The same miles you collect when you fly, or when you buy a coffee.",
+   "lines": [
+    [
+     "The|s",
+     "miles|b"
+    ],
+    [
+     "you|s",
+     "collect|i"
+    ],
+    [
+     "when|s",
+     "you|s",
+     "buy|s"
+    ],
+    [
+     "a|s",
+     "coffee.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "pudding",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "One of these programs was valued at almost twenty two billion dollars. And one man filled his up with pudding.",
+   "lines": [
+    [
+     "One|s",
+     "program:|s"
+    ],
+    [
+     "almost|s"
+    ],
+    [
+     "$22 billion|r"
+    ],
+    [
+     "And|i",
+     "pudding?|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "So who really pays for your free flight? Let's follow one mile and find out.",
+   "lines": [
+    [
+     "Who|s",
+     "pays|s",
+     "for|s"
+    ],
+    [
+     "your|s",
+     "free|i",
+     "flight?|s"
+    ],
+    [
+     "Follow|s"
+    ],
+    [
+     "one|x",
+     "mile.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "chapter": "Flying is a hard business",
+   "say": "First, you need to know why airlines love miles so much. Flying is a brutal way to make money.",
+   "lines": [
+    [
+     "Flying|b"
+    ],
+    [
+     "is|s",
+     "a|s"
+    ],
+    [
+     "brutal|i"
+    ],
+    [
+     "business.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "engine",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "You need planes, and each one costs a fortune.",
+   "lines": [
+    [
+     "You|s",
+     "need|s"
+    ],
+    [
+     "planes.|b"
+    ],
+    [
+     "Each|s",
+     "costs|s"
+    ],
+    [
+     "a|x",
+     "fortune.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "fuelpump",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 0
+    }
+   ],
+   "say": "You need fuel, crews, gates and repairs. And you pay for them even when seats are empty.",
+   "lines": [
+    [
+     "Fuel.|b",
+     "Crews.|s"
+    ],
+    [
+     "Gates.|s",
+     "Repairs.|i"
+    ],
+    [
+     "Even|s",
+     "with|s"
+    ],
+    [
+     "empty|x",
+     "seats.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "plane",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Look at American Airlines. In twenty twenty five, it took in about fifty four point six billion dollars.",
+   "lines": [
+    [
+     "American|b",
+     "Airlines,|b"
+    ],
+    [
+     "2025:|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$54.6 billion|r"
+    ],
+    [
+     "came|s",
+     "in.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "After everything was paid, its profit was a hundred and eleven million.",
+   "lines": [
+    [
+     "Final|s",
+     "profit?|i"
+    ],
+    [
+     "$111|x"
+    ],
+    [
+     "million.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "onecoin",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 7
+    }
+   ],
+   "say": "That sounds big. But it's only about twenty cents for every hundred dollars of sales.",
+   "lines": [
+    [
+     "Per|s",
+     "$100|b"
+    ],
+    [
+     "of|s",
+     "sales,|s"
+    ],
+    [
+     "it|s",
+     "kept|s",
+     "about|s"
+    ],
+    [
+     "20|x",
+     "cents.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Twenty cents. One storm, or one jump in fuel prices, can eat that.",
+   "lines": [
+    [
+     "One|s",
+     "storm|i"
+    ],
+    [
+     "can|s"
+    ],
+    [
+     "eat|x",
+     "that.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "But in the same year, partners paid its miles program about six point two billion dollars in cash.",
+   "lines": [
+    [
+     "But|s",
+     "partners|s"
+    ],
+    [
+     "paid|s",
+     "for|s"
+    ],
+    [
+     "its|b",
+     "miles:|b"
+    ],
+    [
+     "$6.2 billion|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "That's money coming in, not pure profit. But you can see why the miles matter.",
+   "lines": [
+    [
+     "Not|s",
+     "pure|s"
+    ],
+    [
+     "profit.|i"
+    ],
+    [
+     "But|s",
+     "now|s",
+     "you|s",
+     "see|s"
+    ],
+    [
+     "why|s",
+     "miles|s"
+    ],
+    [
+     "matter.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "And it all began as a simple thank you.",
+   "lines": [
+    [
+     "It|s",
+     "began|s"
+    ],
+    [
+     "as|s",
+     "a|s",
+     "simple|s"
+    ],
+    [
+     "thank|i",
+     "you.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "seat",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "chapter": "The birth of the mile",
+   "say": "Go back to nineteen eighty one. Airlines had a problem. One seat felt a lot like another.",
+   "lines": [
+    [
+     "Back|s",
+     "to|s"
+    ],
+    [
+     "1981.|x"
+    ],
+    [
+     "Every|s",
+     "seat|s",
+     "felt|s"
+    ],
+    [
+     "the|i",
+     "same.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "suitcase",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "So why would you pick the same airline twice? Mostly, you wouldn't.",
+   "lines": [
+    [
+     "Why|s",
+     "pick|s"
+    ],
+    [
+     "the|s",
+     "same|s",
+     "airline|s"
+    ],
+    [
+     "twice?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Then American Airlines launched a program for its best customers. You needed an invitation to join.",
+   "lines": [
+    [
+     "A|s",
+     "new|s",
+     "program.|s"
+    ],
+    [
+     "For|s",
+     "the|s"
+    ],
+    [
+     "best|i",
+     "customers.|s"
+    ],
+    [
+     "Invitation only.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "armchair",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "The more you flew, the more miles you got. And the big prize was a first class ticket.",
+   "lines": [
+    [
+     "More|s",
+     "flying,|i"
+    ],
+    [
+     "more|s",
+     "miles.|b"
+    ],
+    [
+     "The|s",
+     "prize?|s"
+    ],
+    [
+     "First|x",
+     "class.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "smallplane",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "A smaller airline, Texas International, had tried a mileage idea two years before. But this one went big.",
+   "lines": [
+    [
+     "A|s",
+     "smaller|i",
+     "airline|s"
+    ],
+    [
+     "tried|s",
+     "it|s",
+     "in|s",
+     "1979.|b"
+    ],
+    [
+     "This|s",
+     "one|s"
+    ],
+    [
+     "went|s",
+     "big.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "cabin",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 1,
+     "color": "true"
+    }
+   ],
+   "say": "And look at how clever the prize is. An empty seat is worth nothing once the door closes.",
+   "lines": [
+    [
+     "An|s",
+     "empty|b",
+     "seat|b"
+    ],
+    [
+     "is|s",
+     "worth|s"
+    ],
+    [
+     "nothing|x"
+    ],
+    [
+     "after|i",
+     "takeoff.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "So the airline gives away something that might have been wasted. And you feel like a king.",
+   "lines": [
+    [
+     "It|s",
+     "gives|s",
+     "away|s"
+    ],
+    [
+     "a|s",
+     "spare|i",
+     "seat.|s"
+    ],
+    [
+     "You|s",
+     "feel|s",
+     "like|s"
+    ],
+    [
+     "a|x",
+     "king.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "gift",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "For years, that was the whole idea. Fly more, get a gift.",
+   "lines": [
+    [
+     "Fly|s",
+     "more.|b"
+    ],
+    [
+     "Get|s",
+     "a|s"
+    ],
+    [
+     "gift.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "Then somebody asked a much better question.",
+   "lines": [
+    [
+     "Then|s",
+     "came|s"
+    ],
+    [
+     "a|s"
+    ],
+    [
+     "better|x"
+    ],
+    [
+     "question.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "What if people could earn miles, without ever getting on a plane?",
+   "lines": [
+    [
+     "What|s",
+     "if|s",
+     "you|s"
+    ],
+    [
+     "earn|s",
+     "miles|b"
+    ],
+    [
+     "without|i"
+    ],
+    [
+     "a|x",
+     "plane?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cart",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 6
+    }
+   ],
+   "chapter": "Follow one mile",
+   "say": "Here's how it works today. Say you have an airline credit card, and you buy your groceries.",
+   "lines": [
+    [
+     "You|s",
+     "have|s",
+     "an|s"
+    ],
+    [
+     "airline|b",
+     "card.|b"
+    ],
+    [
+     "You|s",
+     "buy|s"
+    ],
+    [
+     "groceries.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "bank",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "You get miles. They look free. But they are not free for the bank.",
+   "lines": [
+    [
+     "You|s",
+     "get|s"
+    ],
+    [
+     "miles.|b"
+    ],
+    [
+     "Free?|i"
+    ],
+    [
+     "Not|s",
+     "for|s"
+    ],
+    [
+     "the|x",
+     "bank.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "The bank had to buy those miles from the airline.",
+   "lines": [
+    [
+     "The|s",
+     "bank|s"
+    ],
+    [
+     "has|s",
+     "to|s"
+    ],
+    [
+     "buy|x",
+     "them|x"
+    ],
+    [
+     "from|s",
+     "the|s",
+     "airline.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "key",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "How much does a mile cost? Airlines normally keep that quiet.",
+   "lines": [
+    [
+     "The|s",
+     "price|b"
+    ],
+    [
+     "of|s",
+     "a|s",
+     "mile?|s"
+    ],
+    [
+     "Airlines|s"
+    ],
+    [
+     "keep|i",
+     "quiet.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "magnifier",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "But in twenty twenty, United needed cash, and it showed investors how the machine works.",
+   "lines": [
+    [
+     "In|s",
+     "2020,|b"
+    ],
+    [
+     "United|i"
+    ],
+    [
+     "opened|s",
+     "up|s"
+    ],
+    [
+     "the|x",
+     "machine.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "It even gave a simple example. So let's walk through it, step by step.",
+   "lines": [
+    [
+     "It|s",
+     "gave|s"
+    ],
+    [
+     "a|s",
+     "simple|i"
+    ],
+    [
+     "example.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "wallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "You spend ten thousand dollars with a partner. You earn fifteen thousand miles.",
+   "lines": [
+    [
+     "You|s",
+     "spend|s"
+    ],
+    [
+     "$10,000|c"
+    ],
+    [
+     "and|s",
+     "earn|s"
+    ],
+    [
+     "15,000|x"
+    ],
+    [
+     "miles.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "twocoins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "The partner buys those miles for two cents each. That's three hundred dollars.",
+   "lines": [
+    [
+     "Partner|s",
+     "pays|s"
+    ],
+    [
+     "2|b",
+     "cents|b"
+    ],
+    [
+     "per|s",
+     "mile.|s"
+    ],
+    [
+     "That's|s"
+    ],
+    [
+     "$300|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "onecoin",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 8
+    }
+   ],
+   "say": "Later, you swap your miles for a seat. The program pays one cent a mile for it.",
+   "lines": [
+    [
+     "You|s",
+     "swap|i",
+     "them|s"
+    ],
+    [
+     "for|s",
+     "a|s",
+     "seat.|s"
+    ],
+    [
+     "Its|s",
+     "cost:|s"
+    ],
+    [
+     "1|x",
+     "cent|x"
+    ],
+    [
+     "per|s",
+     "mile.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Sold for",
+       "value": 300.0,
+       "label_value": "$300"
+      },
+      {
+       "label": "Paid out",
+       "value": 150.0,
+       "label_value": "$150",
+       "hi": true
+      }
+     ],
+     "atw": 0
+    }
+   ],
+   "say": "One hundred and fifty dollars. So it sold your miles for three hundred, and paid out half.",
+   "lines": [
+    [
+     "Sold|b",
+     "for|s",
+     "$300.|s"
+    ],
+    [
+     "Paid|i",
+     "out|i"
+    ],
+    [
+     "$150|r"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "In that example, the program makes a fifty percent profit.",
+   "lines": [
+    [
+     "In|s",
+     "that|s",
+     "example,|s"
+    ],
+    [
+     "the|s",
+     "profit|s",
+     "is|s"
+    ],
+    [
+     "50%|counter"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Read that again. The airline sells a promise for two cents, and keeps it for one.",
+   "lines": [
+    [
+     "Sell|s",
+     "a|s",
+     "promise|i"
+    ],
+    [
+     "for|s",
+     "2|b",
+     "cents.|b"
+    ],
+    [
+     "Keep|s",
+     "it|s"
+    ],
+    [
+     "for|s",
+     "1.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "But why would a bank agree to that? Hold on, because the bank isn't losing.",
+   "lines": [
+    [
+     "Why|s",
+     "does|s"
+    ],
+    [
+     "the|s",
+     "bank|i"
+    ],
+    [
+     "agree?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "chapter": "Why banks say yes",
+   "say": "Every time you pay by card, the store pays a small fee. Part of it goes to your bank.",
+   "lines": [
+    [
+     "You|s",
+     "pay.|i"
+    ],
+    [
+     "The|s",
+     "store|b"
+    ],
+    [
+     "pays|s",
+     "a|s"
+    ],
+    [
+     "small|x",
+     "fee.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "Many airline cards charge a yearly fee, too. And if you don't pay in full, you pay interest.",
+   "lines": [
+    [
+     "Plus|s",
+     "a|s"
+    ],
+    [
+     "yearly|b",
+     "fee.|b"
+    ],
+    [
+     "Plus|s"
+    ],
+    [
+     "interest.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "So a bank wants one thing. It wants you to reach for its card first.",
+   "lines": [
+    [
+     "The|s",
+     "bank|s",
+     "wants|s"
+    ],
+    [
+     "its|i",
+     "card|i"
+    ],
+    [
+     "to|s",
+     "come|s"
+    ],
+    [
+     "first.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "wallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "Now ask yourself. What makes people love a piece of plastic? Not the bank.",
+   "lines": [
+    [
+     "What|s",
+     "makes|s",
+     "you|s"
+    ],
+    [
+     "love|i"
+    ],
+    [
+     "a|s",
+     "piece|s",
+     "of|s"
+    ],
+    [
+     "plastic?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "beach",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 2,
+     "color": "true"
+    }
+   ],
+   "say": "It's the beach. The dream trip. The feeling that every coffee brings you closer to the sea.",
+   "lines": [
+    [
+     "It's|s",
+     "the|s"
+    ],
+    [
+     "beach.|x"
+    ],
+    [
+     "Every|s",
+     "coffee|i"
+    ],
+    [
+     "brings|s",
+     "it|s",
+     "closer.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "The bank rents that dream. The airline owns it.",
+   "lines": [
+    [
+     "The|s",
+     "bank|s"
+    ],
+    [
+     "rents|i"
+    ],
+    [
+     "the|s",
+     "dream.|s"
+    ],
+    [
+     "The|s",
+     "airline|s"
+    ],
+    [
+     "owns|x",
+     "it.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "redbag",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "Delta's report lists what the money covers. Miles, free bags, lounge visits, early boarding, and even the use of its name.",
+   "lines": [
+    [
+     "Miles.|s",
+     "Lounges.|i"
+    ],
+    [
+     "Free|b",
+     "bags.|b"
+    ],
+    [
+     "Early|s",
+     "boarding.|s"
+    ],
+    [
+     "And|s",
+     "its|x",
+     "name.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "moneybag",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 6
+    }
+   ],
+   "say": "So how big is eight point two billion a year? It's about twenty two million dollars a day.",
+   "lines": [
+    [
+     "$8.2|s",
+     "billion|s"
+    ],
+    [
+     "a|s",
+     "year|s"
+    ],
+    [
+     "is|s",
+     "about|s"
+    ],
+    [
+     "$22 million|r"
+    ],
+    [
+     "a|i",
+     "day.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Card money",
+       "value": 8.2,
+       "label_value": "$8.2B"
+      },
+      {
+       "label": "Net profit",
+       "value": 5.0,
+       "label_value": "$5.0B",
+       "hi": true
+      }
+     ],
+     "atw": 1
+    }
+   ],
+   "say": "In that same year, Delta's whole profit, after tax, was about five billion.",
+   "lines": [
+    [
+     "Delta's|s",
+     "whole|s"
+    ],
+    [
+     "profit|b"
+    ],
+    [
+     "that|s",
+     "year?|s"
+    ],
+    [
+     "About|s"
+    ],
+    [
+     "$5|x",
+     "billion.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "To be fair, these two are different things. Card money still has costs behind it, like your free seat.",
+   "lines": [
+    [
+     "To|s",
+     "be|s",
+     "fair:|i"
+    ],
+    [
+     "card|s",
+     "money|s"
+    ],
+    [
+     "still|s",
+     "has|s"
+    ],
+    [
+     "costs.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "plane",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "But Delta expects that card money to reach ten billion a year, in the next few years.",
+   "lines": [
+    [
+     "Delta|s",
+     "expects|s"
+    ],
+    [
+     "it|s",
+     "to|s",
+     "reach|s"
+    ],
+    [
+     "$10 billion|r"
+    ],
+    [
+     "a|i",
+     "year.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "chapter": "The program worth billions",
+   "say": "Now let's get to that crazy number from the start.",
+   "lines": [
+    [
+     "Now,|s"
+    ],
+    [
+     "that|s",
+     "crazy|i"
+    ],
+    [
+     "number.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "runway",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": 4,
+     "atw": 0,
+     "color": "true"
+    }
+   ],
+   "say": "It's June, twenty twenty. Travel has almost stopped. Planes are parked, and airlines are burning cash.",
+   "lines": [
+    [
+     "June|s",
+     "2020.|b"
+    ],
+    [
+     "Travel|s",
+     "has|s"
+    ],
+    [
+     "almost|i"
+    ],
+    [
+     "stopped.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "vault",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "United wants a five billion dollar loan. So what does it offer as security? Not only planes.",
+   "lines": [
+    [
+     "United|s",
+     "wants|s"
+    ],
+    [
+     "a|s",
+     "$5 billion|r"
+    ],
+    [
+     "loan.|i"
+    ],
+    [
+     "Backed|s",
+     "by|s"
+    ],
+    [
+     "what?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "It offers its miles program.",
+   "lines": [
+    [
+     "Its|s"
+    ],
+    [
+     "miles|x"
+    ],
+    [
+     "program.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "globe",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "United worked out a value for it. About twenty one point nine billion dollars.",
+   "lines": [
+    [
+     "United's|s",
+     "own|s"
+    ],
+    [
+     "estimate|b"
+    ],
+    [
+     "of|s",
+     "its|s",
+     "value:|s"
+    ],
+    [
+     "$21.9 billion|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "That was an estimate, not a price somebody paid. And some experts doubted it.",
+   "lines": [
+    [
+     "An|s",
+     "estimate.|i"
+    ],
+    [
+     "Not|s",
+     "a|s",
+     "price|s"
+    ],
+    [
+     "somebody|s"
+    ],
+    [
+     "paid.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "But the numbers behind it were real. In twenty nineteen, the program sold miles for about five point three billion dollars.",
+   "lines": [
+    [
+     "In|s",
+     "2019,|b"
+    ],
+    [
+     "miles|s",
+     "sales:|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$5.3 billion|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Of money",
+       "value": 12.0,
+       "label_value": "12%"
+      },
+      {
+       "label": "Of profit",
+       "value": 26.0,
+       "label_value": "26%",
+       "hi": true
+      }
+     ],
+     "atw": 1
+    }
+   ],
+   "say": "It brought in about twelve percent of the airline's money, but about a quarter of its operating profit measure.",
+   "lines": [
+    [
+     "About|s",
+     "12%|b"
+    ],
+    [
+     "of|s",
+     "the|s",
+     "money.|i"
+    ],
+    [
+     "About|s"
+    ],
+    [
+     "a|x",
+     "quarter|x"
+    ],
+    [
+     "of|s",
+     "the|s",
+     "profit.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "bank",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "And who bought most of those miles? Seventy one percent of the cash came from outside partners.",
+   "lines": [
+    [
+     "Cash|s",
+     "from|s"
+    ],
+    [
+     "outside|i"
+    ],
+    [
+     "partners:|s"
+    ],
+    [
+     "71%|counter"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "So most of the money didn't come from people sitting on planes. It came from people shopping.",
+   "lines": [
+    [
+     "Not|s",
+     "from|s"
+    ],
+    [
+     "flying.|i"
+    ],
+    [
+     "From|s"
+    ],
+    [
+     "shopping.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Now that explains why the flight crew sometimes tells you about a credit card.",
+   "lines": [
+    [
+     "So|s",
+     "that's|i",
+     "why|s"
+    ],
+    [
+     "they|s",
+     "talk|s",
+     "about|s"
+    ],
+    [
+     "credit|b",
+     "cards|b"
+    ],
+    [
+     "on|s",
+     "the|x",
+     "plane.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "spoon",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "chapter": "The pudding man",
+   "say": "But a system like this has cracks. And in nineteen ninety nine, an engineer in California found a delicious one.",
+   "lines": [
+    [
+     "In|s",
+     "1999,|b"
+    ],
+    [
+     "an|s",
+     "engineer|s",
+     "found|s"
+    ],
+    [
+     "a|s",
+     "delicious|i"
+    ],
+    [
+     "crack.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cart",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "He was shopping, and he saw a food company giving away airline miles for bar codes.",
+   "lines": [
+    [
+     "A|s",
+     "food|s",
+     "company|s"
+    ],
+    [
+     "gave|s",
+     "miles|b"
+    ],
+    [
+     "for|s"
+    ],
+    [
+     "bar|x",
+     "codes.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Send in ten bar codes early, and you got a thousand miles.",
+   "lines": [
+    [
+     "10|b",
+     "bar|s",
+     "codes|s"
+    ],
+    [
+     "=|s"
+    ],
+    [
+     "1,000|x"
+    ],
+    [
+     "miles.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "pudding",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "So he looked for the cheapest thing in the promotion. Chocolate pudding. Twenty five cents a cup.",
+   "lines": [
+    [
+     "The|s",
+     "cheapest|i"
+    ],
+    [
+     "product?|s"
+    ],
+    [
+     "Pudding.|b"
+    ],
+    [
+     "25 cents|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "twocoins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "Can you do the math? Ten cups cost two dollars fifty, and paid a thousand miles.",
+   "lines": [
+    [
+     "Spend|s"
+    ],
+    [
+     "$2.50|c"
+    ],
+    [
+     "and|s",
+     "get|s"
+    ],
+    [
+     "1,000|x"
+    ],
+    [
+     "miles.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "shelf",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 3,
+     "color": "true"
+    }
+   ],
+   "say": "So he bought about twelve thousand cups.",
+   "lines": [
+    [
+     "So|s",
+     "he|s",
+     "bought|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "12,000|x"
+    ],
+    [
+     "cups.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "His family peeled labels against the clock. The extra pudding went to charity.",
+   "lines": [
+    [
+     "They|s",
+     "peeled|s"
+    ],
+    [
+     "labels.|i"
+    ],
+    [
+     "The|s",
+     "pudding|s"
+    ],
+    [
+     "went|s",
+     "to|s"
+    ],
+    [
+     "charity.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "In total he spent about three thousand, one hundred and forty dollars.",
+   "lines": [
+    [
+     "Total|s"
+    ],
+    [
+     "spent:|b"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$3,140|r"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "And he walked away with one and a quarter million miles.",
+   "lines": [
+    [
+     "He|s",
+     "got|s"
+    ],
+    [
+     "1.25|x"
+    ],
+    [
+     "million|b"
+    ],
+    [
+     "miles.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "globe",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "By his own count, that was worth about a hundred and fifty thousand dollars of travel.",
+   "lines": [
+    [
+     "Worth|s",
+     "about|s"
+    ],
+    [
+     "$150,000|r"
+    ],
+    [
+     "by|i",
+     "his|i"
+    ],
+    [
+     "own|i",
+     "count.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "It's a great story. But notice something. He won because he did the math first.",
+   "lines": [
+    [
+     "He|s",
+     "won|s"
+    ],
+    [
+     "because|s",
+     "he|s"
+    ],
+    [
+     "did|i"
+    ],
+    [
+     "the|x",
+     "math.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Most of us don't. And that's where the airline has one more advantage.",
+   "lines": [
+    [
+     "Most|s",
+     "of|s",
+     "us|s"
+    ],
+    [
+     "don't.|i"
+    ],
+    [
+     "And|s",
+     "airlines|s"
+    ],
+    [
+     "know|x",
+     "it.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "piggy",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "chapter": "A currency they control",
+   "say": "Miles feel like money. You save them. You count them. You check your balance.",
+   "lines": [
+    [
+     "Miles|s"
+    ],
+    [
+     "feel|i",
+     "like|i"
+    ],
+    [
+     "money.|x"
+    ],
+    [
+     "You|s",
+     "save|s",
+     "them.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "But who decides what a mile can buy? The airline does.",
+   "lines": [
+    [
+     "Who|s",
+     "decides|s"
+    ],
+    [
+     "what|s",
+     "they|s"
+    ],
+    [
+     "buy?|i"
+    ],
+    [
+     "The airline.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Today",
+       "value": 20.0,
+       "label_value": "20,000"
+      },
+      {
+       "label": "Next year",
+       "value": 30.0,
+       "label_value": "30,000",
+       "hi": true
+      }
+     ],
+     "atw": 0
+    }
+   ],
+   "say": "If a flight costs twenty thousand miles today, it could cost thirty thousand next year.",
+   "lines": [
+    [
+     "20,000|b",
+     "today.|s"
+    ],
+    [
+     "Maybe|s"
+    ],
+    [
+     "30,000|x"
+    ],
+    [
+     "next|i",
+     "year.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "ice",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "Your miles didn't disappear. They just melted a little, like ice cream in the sun.",
+   "lines": [
+    [
+     "They|s",
+     "didn't|s"
+    ],
+    [
+     "disappear.|i"
+    ],
+    [
+     "They|s"
+    ],
+    [
+     "melted.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "And unlike cash in a savings account, miles don't earn you any interest while you wait.",
+   "lines": [
+    [
+     "While|s",
+     "you|s"
+    ],
+    [
+     "wait,|i"
+    ],
+    [
+     "miles|s",
+     "earn|s"
+    ],
+    [
+     "no interest.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "hourglass",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "So who likes it when you wait? The airline has already been paid.",
+   "lines": [
+    [
+     "You|s",
+     "wait.|i"
+    ],
+    [
+     "The|s",
+     "airline|s"
+    ],
+    [
+     "is|s",
+     "already|b"
+    ],
+    [
+     "paid.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "vault",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "At the end of twenty twenty five, Delta had about nine point three billion dollars tied to miles not used yet.",
+   "lines": [
+    [
+     "Delta's|s",
+     "miles|s"
+    ],
+    [
+     "not|i",
+     "used|i",
+     "yet:|i"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$9.3 billion|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "seat",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 6
+    }
+   ],
+   "say": "That's a debt, but a friendly one. It gets paid back in seats, not in cash.",
+   "lines": [
+    [
+     "It's|s",
+     "a|s"
+    ],
+    [
+     "friendly|i",
+     "debt.|s"
+    ],
+    [
+     "Paid|s",
+     "back|s"
+    ],
+    [
+     "in|s",
+     "seats,|b"
+    ],
+    [
+     "not|x",
+     "cash.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "And some rewards are simply forgotten. In a twenty twenty five Bankrate survey, almost one in four people with a rewards card used none that year.",
+   "lines": [
+    [
+     "Used|s",
+     "no|b",
+     "rewards|s"
+    ],
+    [
+     "in|s",
+     "a|s",
+     "year:|s"
+    ],
+    [
+     "almost|s"
+    ],
+    [
+     "1|x",
+     "in|x",
+     "4|x"
+    ],
+    [
+     "cardholders.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "sky",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 2,
+     "color": "true"
+    }
+   ],
+   "say": "Still, it isn't a trick with no winners. Delta members took about thirty five million award trips that year.",
+   "lines": [
+    [
+     "But|s",
+     "people|s"
+    ],
+    [
+     "do|i",
+     "win.|i"
+    ],
+    [
+     "35|b",
+     "million|b"
+    ],
+    [
+     "award|s",
+     "tickets.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "So the real question is simple. Are you one of the winners?",
+   "lines": [
+    [
+     "So,|s"
+    ],
+    [
+     "are|s",
+     "you|s"
+    ],
+    [
+     "one|s",
+     "of|s",
+     "the|s"
+    ],
+    [
+     "winners?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "chapter": "Recap",
+   "say": "Quick recap. Here is the whole machine, in four steps.",
+   "lines": [
+    [
+     "Quick|s",
+     "recap.|i"
+    ],
+    [
+     "The|s",
+     "machine|s"
+    ],
+    [
+     "in|s"
+    ],
+    [
+     "4|x",
+     "steps.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "engine",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "One. Flying has thin profits, and big bills.",
+   "lines": [
+    [
+     "One.|b"
+    ],
+    [
+     "Flying|s",
+     "has|s"
+    ],
+    [
+     "thin|i"
+    ],
+    [
+     "profits.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "bank",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 6
+    }
+   ],
+   "say": "Two. Airlines create miles, and sell them to banks.",
+   "lines": [
+    [
+     "Two.|b"
+    ],
+    [
+     "They|s",
+     "create|i"
+    ],
+    [
+     "miles|s",
+     "and|s"
+    ],
+    [
+     "sell|x",
+     "them.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "wallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "Three. Banks use the miles, so you'll love their card.",
+   "lines": [
+    [
+     "Three.|b"
+    ],
+    [
+     "Miles|s",
+     "make|s",
+     "you|s"
+    ],
+    [
+     "love|i"
+    ],
+    [
+     "the|x",
+     "card.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "seat",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "Four. You get a seat later. And the airline sets the price of that seat.",
+   "lines": [
+    [
+     "Four.|b"
+    ],
+    [
+     "You|s",
+     "get|s",
+     "a|s",
+     "seat|s"
+    ],
+    [
+     "later.|i"
+    ],
+    [
+     "They|s",
+     "set|x",
+     "the|x",
+     "price.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "So an airline isn't only a flying company. It also runs a little money of its own.",
+   "lines": [
+    [
+     "Not|s",
+     "only|s"
+    ],
+    [
+     "a|s",
+     "flying|i",
+     "company.|s"
+    ],
+    [
+     "It|s",
+     "runs|s"
+    ],
+    [
+     "its own money.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "pudding",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "chapter": "The money lesson",
+   "say": "Now let's make this useful for you. Because the pudding man's secret works for everyone.",
+   "lines": [
+    [
+     "Now|s"
+    ],
+    [
+     "your|b",
+     "turn.|b"
+    ],
+    [
+     "Use|s",
+     "the|s"
+    ],
+    [
+     "pudding|x",
+     "secret.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "onecoin",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "Rule one. Know what a mile is worth. NerdWallet puts most United States airline miles between one and one point nine cents.",
+   "lines": [
+    [
+     "Rule|b",
+     "1.|b"
+    ],
+    [
+     "One|s",
+     "mile|s"
+    ],
+    [
+     "is|s",
+     "worth|s",
+     "about|s"
+    ],
+    [
+     "1|x",
+     "to|x",
+     "1.9|x"
+    ],
+    [
+     "cents.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "scale",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "Here's a quick test. Take the cash price of the flight, and divide it by the miles.",
+   "lines": [
+    [
+     "Cash|b",
+     "price|b"
+    ],
+    [
+     "divided|s",
+     "by|s"
+    ],
+    [
+     "miles.|x"
+    ],
+    [
+     "Quick|i",
+     "test.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "toyplane",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 0
+    }
+   ],
+   "say": "A three hundred dollar flight for twenty thousand miles? That's one and a half cents per mile. Pretty normal.",
+   "lines": [
+    [
+     "$300|c",
+     "for|s"
+    ],
+    [
+     "20,000|b",
+     "miles|s"
+    ],
+    [
+     "is|s"
+    ],
+    [
+     "1.5|x",
+     "cents|x"
+    ],
+    [
+     "each.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "The same flight for forty thousand miles? That's less than one cent. Maybe pay cash, and keep your miles.",
+   "lines": [
+    [
+     "For|s",
+     "40,000?|b"
+    ],
+    [
+     "Under|i",
+     "1|s",
+     "cent.|s"
+    ],
+    [
+     "Maybe|s"
+    ],
+    [
+     "pay|x",
+     "cash.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Rule two is the big one. Never pay interest to earn miles.",
+   "lines": [
+    [
+     "Rule|b",
+     "2.|b"
+    ],
+    [
+     "Never|s",
+     "pay|s"
+    ],
+    [
+     "interest|r"
+    ],
+    [
+     "for|s",
+     "miles.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "Say you spend a thousand dollars, and get a thousand miles. That's worth ten to nineteen dollars.",
+   "lines": [
+    [
+     "Spend|s",
+     "$1,000.|b"
+    ],
+    [
+     "Get|s",
+     "miles|s"
+    ],
+    [
+     "worth|s"
+    ],
+    [
+     "$10|x",
+     "to|x",
+     "$19.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Miles",
+       "value": 19.0,
+       "label_value": "up to $19"
+      },
+      {
+       "label": "Interest",
+       "value": 220.0,
+       "label_value": "$220",
+       "hi": true
+      }
+     ],
+     "atw": 4
+    }
+   ],
+   "say": "But if you carry that thousand dollars for a year, at about twenty two percent, interest costs around two hundred and twenty.",
+   "lines": [
+    [
+     "Carry|s",
+     "it|s"
+    ],
+    [
+     "a|b",
+     "year|b"
+    ],
+    [
+     "and|s",
+     "interest|i"
+    ],
+    [
+     "is|s",
+     "about|s"
+    ],
+    [
+     "$220|r"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "You just paid two hundred and twenty dollars for a nineteen dollar gift.",
+   "lines": [
+    [
+     "Paying|s",
+     "$220|c"
+    ],
+    [
+     "for|s",
+     "a|s"
+    ],
+    [
+     "$19|x"
+    ],
+    [
+     "gift.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cart",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "Rule three. Don't buy things you don't need just to get miles. The miles are a small discount, not a reason.",
+   "lines": [
+    [
+     "Rule|b",
+     "3.|b"
+    ],
+    [
+     "Miles|s",
+     "are|s"
+    ],
+    [
+     "a|s",
+     "small|s",
+     "discount.|i"
+    ],
+    [
+     "Not|s",
+     "a|s"
+    ],
+    [
+     "reason.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "suitcase",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 9
+    }
+   ],
+   "say": "And rule four. Don't save them forever. Pick a trip, reach the number, and go.",
+   "lines": [
+    [
+     "Rule|b",
+     "4.|b"
+    ],
+    [
+     "Don't|s",
+     "save|i"
+    ],
+    [
+     "them|s",
+     "forever.|s"
+    ],
+    [
+     "Pick|s",
+     "a|s",
+     "trip.|s"
+    ],
+    [
+     "Go.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Because a mile is only worth something on the day you use it.",
+   "lines": [
+    [
+     "A|s",
+     "mile|s"
+    ],
+    [
+     "has|s",
+     "value|i"
+    ],
+    [
+     "on|s",
+     "the|s",
+     "day|s"
+    ],
+    [
+     "you|s",
+     "use|x",
+     "it.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "plane",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "So next time you hear about free miles, ask the question we started with. Who paid for them?",
+   "lines": [
+    [
+     "Free|s",
+     "miles?|i"
+    ],
+    [
+     "Always|s",
+     "ask:|s"
+    ],
+    [
+     "who|b"
+    ],
+    [
+     "paid?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Now you know. And now you can make them work for you.",
+   "lines": [
+    [
+     "Now|s"
+    ],
+    [
+     "you|s",
+     "know.|i"
+    ],
+    [
+     "Make|s",
+     "them|s"
+    ],
+    [
+     "work|x",
+     "for|x",
+     "you.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [
+    {
+     "type": "follow",
+     "x": 960,
+     "y": 900,
+     "lag": 0.4,
+     "atw": 0
+    }
+   ],
+   "say": "Subscribe for a new money story every day.",
+   "lines": [
+    [
+     "Subscribe|s"
+    ],
+    [
+     "for|s",
+     "a|s",
+     "new|s"
+    ],
+    [
+     "money|i",
+     "story|i"
+    ],
+    [
+     "every|x",
+     "day.|x"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "Delta Air Lines 2025 Form 10-K: American Express remuneration $8.2 billion, expected to grow to $10 billion over the next few years; net income $5.0 billion; 1,314 aircraft; about 35 million award tickets and 12% of revenue miles from award travel; $9.3 billion of loyalty deferred revenue; majority of new miles redeemed within two years; marketing agreements pay for miles, bag fee waivers, lounge access, priority boarding and use of the brand",
+  "Delta Air Lines full year 2025 results (13 January 2026): more than 200 million customers served",
+  "United Airlines Form 8-K and MileagePlus investor presentation (15 June 2020): program valued at about $21.9 billion (12 times 2019 EBITDA); 100+ million members; 71% of 2019 cash flow from sales came from third party partners; illustrative example of 15,000 miles sold at $0.02 and redeemed at $0.01 per mile",
+  "Head for Points and View from the Wing on the same United filing: $5.3 billion of cash sales and $1.8 billion EBITDA in 2019, about 12% of revenue and 26% of adjusted profit",
+  "American Airlines full year 2025 results: revenue $54.6 billion, net income $111 million; 2025 10-K summary (StockTitan): $6.2 billion in cash payments from co-branded card and other partners",
+  "American Airlines newsroom: AAdvantage launched on 1 May 1981, by invitation only, with a first-class ticket among the rewards; Texas International had a mileage program in 1979 (View from the Wing)",
+  "UC Davis, 4 February 2000: engineer David Phillips, $3,140 of pudding cups and other products, 1.25 million miles, worth about $150,000 by his own count",
+  "NerdWallet 2026 valuations: most US airline miles are worth 1.0 to 1.9 cents each",
+  "Bankrate 2025 survey: 23% of rewards cardholders did not redeem any rewards in the past year",
+  "Federal Reserve G.19: average credit card rate on accounts assessed interest about 22% in 2026",
+  "Per day, per $100 and reward examples are our own calculations from the figures above"
+ ],
+ "id": "2026-12-30-long-airline-miles",
+ "format": "long",
+ "publish_date": "2026-12-30",
+ "label": "Ep. 033",
+ "thumbnail": {
+  "bg": "black",
+  "pos": "left",
+  "lines": [
+   [
+    "They|s",
+    "sell|s"
+   ],
+   [
+    "MILES|x"
+   ],
+   [
+    "not|s"
+   ],
+   [
+    "SEATS?|r"
+   ]
+  ],
+  "els": [
+   {
+    "type": "img",
+    "img": "plane",
+    "x": 1400,
+    "y": 540,
+    "w": 804,
+    "rot": -4
+   }
+  ]
+ }
+}

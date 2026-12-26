@@ -1,0 +1,566 @@
+id: 2026-12-30-long-airline-miles
+format: long
+publish_date: 2026-12-30
+label: Ep. 033
+title: How Airlines Make Billions Without Flying You
+tags: airline miles, how airlines make money, frequent flyer miles, airline loyalty programs, how airline miles work, airline credit cards, delta skymiles, united mileageplus, american airlines aadvantage, are airline miles worth it, pudding guy, travel rewards, hidden business models, how companies make money, business explained, business case study, money explained, money lesson
+description:
+  How do airlines really make money? A big part of it comes from selling miles to banks. In 2025, Delta received $8.2 billion from its credit card partner, American Express.
+
+  You'll learn how one mile can be sold for about two cents and paid back for about one, why United's miles program was once valued at almost $22 billion, how an engineer turned pudding cups into 1.25 million miles, and how to check if miles are really worth it for you.
+
+  #airlines #miles #business #money #businessexplained
+source: Delta Air Lines 2025 Form 10-K: American Express remuneration $8.2 billion, expected to grow to $10 billion over the next few years; net income $5.0 billion; 1,314 aircraft; about 35 million award tickets and 12% of revenue miles from award travel; $9.3 billion of loyalty deferred revenue; majority of new miles redeemed within two years; marketing agreements pay for miles, bag fee waivers, lounge access, priority boarding and use of the brand
+source: Delta Air Lines full year 2025 results (13 January 2026): more than 200 million customers served
+source: United Airlines Form 8-K and MileagePlus investor presentation (15 June 2020): program valued at about $21.9 billion (12 times 2019 EBITDA); 100+ million members; 71% of 2019 cash flow from sales came from third party partners; illustrative example of 15,000 miles sold at $0.02 and redeemed at $0.01 per mile
+source: Head for Points and View from the Wing on the same United filing: $5.3 billion of cash sales and $1.8 billion EBITDA in 2019, about 12% of revenue and 26% of adjusted profit
+source: American Airlines full year 2025 results: revenue $54.6 billion, net income $111 million; 2025 10-K summary (StockTitan): $6.2 billion in cash payments from co-branded card and other partners
+source: American Airlines newsroom: AAdvantage launched on 1 May 1981, by invitation only, with a first-class ticket among the rewards; Texas International had a mileage program in 1979 (View from the Wing)
+source: UC Davis, 4 February 2000: engineer David Phillips, $3,140 of pudding cups and other products, 1.25 million miles, worth about $150,000 by his own count
+source: NerdWallet 2026 valuations: most US airline miles are worth 1.0 to 1.9 cents each
+source: Bankrate 2025 survey: 23% of rewards cardholders did not redeem any rewards in the past year
+source: Federal Reserve G.19: average credit card rate on accounts assessed interest about 22% in 2026
+source: Per day, per $100 and reward examples are our own calculations from the figures above
+image plane: plain light blue passenger jet airplane with no markings, side view, product photo | seed=11
+image smallplane: small vintage propeller airplane with no markings, product photo | seed=23
+image toyplane: small wooden toy airplane, product photo | seed=17
+image seat: single blue airplane passenger seat, product photo | seed=9
+image engine: large jet engine, product photo | seed=31
+image suitcase: brown leather travel suitcase, product photo | seed=14
+image redbag: red hard shell travel suitcase with wheels, product photo | seed=26
+image globe: classic desk globe on a wooden stand, product photo | seed=6
+image wallet: brown leather wallet, product photo | seed=12
+image cash: thick stack of green dollar bills with paper band, product photo | seed=4
+image coins: small pile of shiny gold coins, product photo | seed=21
+image twocoins: two shiny copper coins, product photo | seed=33
+image onecoin: single shiny copper coin, product photo | seed=35
+image moneybag: brown canvas money bag tied with rope, product photo | seed=28
+image piggy: pink ceramic piggy bank, product photo | seed=8
+image bank: classic stone bank building with columns, no signs, product photo | seed=19
+image vault: heavy round steel bank vault door, product photo | seed=22
+image cart: metal shopping cart full of groceries, product photo | seed=15
+image coffee: red cup of coffee on a saucer, food product photo | seed=13
+image pudding: small plastic cup of chocolate pudding, food product photo | seed=16
+image spoon: single silver spoon, product photo | seed=7
+image fuelpump: plain red fuel pump with hose and no text, product photo | seed=25
+image scale: old brass balance scale, product photo | seed=36
+image magnifier: brass magnifying glass, product photo | seed=5
+image hourglass: wooden hourglass with sand, product photo | seed=10
+image key: single old brass key, product photo | seed=18
+image armchair: comfortable brown leather armchair, product photo | seed=20
+image gift: gift box with red ribbon, product photo | seed=27
+image ice: melting strawberry ice cream cone, food product photo | seed=29
+image sky: airplane wing above white clouds seen from the window, photograph | seed=38 | photo | wide
+image runway: empty airport runway at sunset, no signs, photograph | seed=41 | photo | wide
+image cabin: empty airplane cabin with rows of seats, photograph | seed=44 | photo | wide
+image beach: tropical beach with palm trees and blue sea, photograph | seed=47 | photo | wide
+image shelf: supermarket shelf full of small plain cups, no signs, photograph | seed=30 | photo | wide
+thumbnail: black left | They sell / !!MILES!! / not / [SEATS?] | @img plane
+
+== paper left
+chapter: Intro
+say: Airlines make billions of dollars without flying you anywhere.
+show: **Airlines** make / !!billions!! / *without* / [flying you.]
+@img plane atw=start
+
+== black center
+say: No fuel. No seat. No tiny bag of peanuts.
+show: No **fuel.** / No *seat.* / No tiny / !!peanuts.!!
+
+== white left
+say: In twenty twenty five, Delta received eight point two billion dollars from one single partner.
+show: In 2025, / **Delta** got / [$8.2 billion] / from *one partner.*
+@img moneybag atw=4
+
+== paper left
+say: That partner wasn't a travel agent. It was a credit card company.
+show: Not a / *travel agent.* / A **credit card** / !!company.!!
+@img wallet atw=4
+
+== black center
+say: So what did it buy? Mostly, something the airline can make out of thin air.
+show: It bought / something made / *out of* / !!thin air.!!
+
+== white center
+say: Miles.
+show: [Miles.]
+
+== paper left
+say: The same miles you collect when you fly, or when you buy a coffee.
+show: The **miles** / you *collect* / when you buy / a !!coffee.!!
+@img coffee atw=8
+
+== white left
+say: One of these programs was valued at almost twenty two billion dollars. And one man filled his up with pudding.
+show: One program: / almost / [$22 billion] / *And pudding?*
+@img pudding atw=4
+
+== black center
+say: So who really pays for your free flight? Let's follow one mile and find out.
+show: Who pays for / your *free* flight? / Follow / !!one mile.!!
+
+== paper center
+chapter: Flying is a hard business
+say: First, you need to know why airlines love miles so much. Flying is a brutal way to make money.
+show: **Flying** / is a / *brutal* / !!business.!!
+
+== white left
+say: You need planes, and each one costs a fortune.
+show: You need / **planes.** / Each costs / !!a fortune.!!
+@img engine atw=2
+
+== paper left
+say: You need fuel, crews, gates and repairs. And you pay for them even when seats are empty.
+show: **Fuel.** Crews. / Gates. *Repairs.* / Even with / !!empty seats.!!
+@img fuelpump atw=0
+
+== black left
+say: Look at American Airlines. In twenty twenty five, it took in about fifty four point six billion dollars.
+show: **American Airlines,** / 2025: / about / [$54.6 billion] / came in.
+@img plane atw=3
+
+== white center
+say: After everything was paid, its profit was a hundred and eleven million.
+show: Final *profit?* / !!$111!! / **million.**
+
+== paper left
+say: That sounds big. But it's only about twenty cents for every hundred dollars of sales.
+show: Per **$100** / of sales, / it kept about / !!20 cents.!!
+@img onecoin atw=7
+
+== black center
+say: Twenty cents. One storm, or one jump in fuel prices, can eat that.
+show: One *storm* / can / !!eat that.!!
+
+== white left
+say: But in the same year, partners paid its miles program about six point two billion dollars in cash.
+show: But partners / paid for / **its miles:** / [$6.2 billion]
+@img cash atw=5
+
+== paper center
+say: That's money coming in, not pure profit. But you can see why the miles matter.
+show: Not pure / *profit.* / But now you see / why miles / !!matter.!!
+
+== black center
+say: And it all began as a simple thank you.
+show: It began / as a simple / *thank you.*
+
+== white left
+chapter: The birth of the mile
+say: Go back to nineteen eighty one. Airlines had a problem. One seat felt a lot like another.
+show: Back to / !!1981.!! / Every seat felt / *the same.*
+@img seat atw=2
+
+== paper left
+say: So why would you pick the same airline twice? Mostly, you wouldn't.
+show: Why pick / the same airline / !!twice?!!
+@img suitcase atw=1
+
+== black center
+say: Then American Airlines launched a program for its best customers. You needed an invitation to join.
+show: A new program. / For the / *best* customers. / [Invitation only.]
+
+== white left
+say: The more you flew, the more miles you got. And the big prize was a first class ticket.
+show: More *flying,* / more **miles.** / The prize? / !!First class.!!
+@img armchair atw=5
+
+== paper left
+say: A smaller airline, Texas International, had tried a mileage idea two years before. But this one went big.
+show: A *smaller* airline / tried it in **1979.** / This one / went !!big.!!
+@img smallplane atw=1
+
+== black left
+say: And look at how clever the prize is. An empty seat is worth nothing once the door closes.
+show: An **empty seat** / is worth / !!nothing!! / *after takeoff.*
+@photo cabin atw=1 color=true
+
+== white center
+say: So the airline gives away something that might have been wasted. And you feel like a king.
+show: It gives away / a *spare* seat. / You feel like / !!a king.!!
+
+== paper left
+say: For years, that was the whole idea. Fly more, get a gift.
+show: Fly **more.** / Get a / !!gift.!!
+@img gift atw=4
+
+== red center
+say: Then somebody asked a much better question.
+show: Then came / a / !!better!! / *question.*
+
+== black center
+say: What if people could earn miles, without ever getting on a plane?
+show: What if you / earn **miles** / *without* / !!a plane?!!
+
+== white left
+chapter: Follow one mile
+say: Here's how it works today. Say you have an airline credit card, and you buy your groceries.
+show: You have an / **airline card.** / You buy / !!groceries.!!
+@img cart atw=6
+
+== paper left
+say: You get miles. They look free. But they are not free for the bank.
+show: You get / **miles.** / *Free?* / Not for / !!the bank.!!
+@img bank atw=5
+
+== black center
+say: The bank had to buy those miles from the airline.
+show: The bank / has to / !!buy them!! / from the *airline.*
+
+== white left
+say: How much does a mile cost? Airlines normally keep that quiet.
+show: The **price** / of a mile? / Airlines / *keep quiet.*
+@img key atw=6
+
+== paper left
+say: But in twenty twenty, United needed cash, and it showed investors how the machine works.
+show: In **2020,** / *United* / opened up / !!the machine.!!
+@img magnifier atw=4
+
+== black center
+say: It even gave a simple example. So let's walk through it, step by step.
+show: It gave / a *simple* / !!example.!!
+
+== white left
+say: You spend ten thousand dollars with a partner. You earn fifteen thousand miles.
+show: You spend / {$10,000} / and earn / !!15,000!! / *miles.*
+@img wallet atw=1
+
+== paper left
+say: The partner buys those miles for two cents each. That's three hundred dollars.
+show: Partner pays / **2 cents** / per mile. / That's / [$300]
+@img twocoins atw=2
+
+== black left
+say: Later, you swap your miles for a seat. The program pays one cent a mile for it.
+show: You *swap* them / for a seat. / Its cost: / !!1 cent!! / per mile.
+@img onecoin atw=8
+
+== white left
+say: One hundred and fifty dollars. So it sold your miles for three hundred, and paid out half.
+show: **Sold** for $300. / *Paid out* / [$150]
+@bars Sold_for=300=$300 Paid_out=150=$150=hi atw=0
+
+== red center
+say: In that example, the program makes a fifty percent profit.
+show: In that example, / the profit is / #50%#
+
+== paper center
+say: Read that again. The airline sells a promise for two cents, and keeps it for one.
+show: Sell a *promise* / for **2 cents.** / Keep it / for !!1.!!
+
+== black center
+say: But why would a bank agree to that? Hold on, because the bank isn't losing.
+show: Why does / the *bank* / !!agree?!!
+
+== white left
+chapter: Why banks say yes
+say: Every time you pay by card, the store pays a small fee. Part of it goes to your bank.
+show: You *pay.* / The **store** / pays a / !!small fee.!!
+@img coins atw=5
+
+== paper left
+say: Many airline cards charge a yearly fee, too. And if you don't pay in full, you pay interest.
+show: Plus a / **yearly fee.** / Plus / [interest.]
+@img cash atw=3
+
+== black center
+say: So a bank wants one thing. It wants you to reach for its card first.
+show: The bank wants / *its card* / to come / !!first.!!
+
+== white left
+say: Now ask yourself. What makes people love a piece of plastic? Not the bank.
+show: What makes you / *love* / a piece of / !!plastic?!!
+@img wallet atw=3
+
+== paper left
+say: It's the beach. The dream trip. The feeling that every coffee brings you closer to the sea.
+show: It's the / !!beach.!! / Every *coffee* / brings it **closer.**
+@photo beach atw=2 color=true
+
+== black center
+say: The bank rents that dream. The airline owns it.
+show: The bank / *rents* / the dream. / The airline / !!owns it.!!
+
+== white left
+say: Delta's report lists what the money covers. Miles, free bags, lounge visits, early boarding, and even the use of its name.
+show: Miles. *Lounges.* / **Free bags.** / Early boarding. / And !!its name.!!
+@img redbag atw=2
+
+== paper left
+say: So how big is eight point two billion a year? It's about twenty two million dollars a day.
+show: $8.2 billion / a year / is about / [$22 million] / *a day.*
+@img moneybag atw=6
+
+== black left
+say: In that same year, Delta's whole profit, after tax, was about five billion.
+show: Delta's whole / **profit** / that year? / About / !!$5 billion.!!
+@bars Card_money=8.2=$8.2B Net_profit=5=$5.0B=hi atw=1
+
+== white center
+say: To be fair, these two are different things. Card money still has costs behind it, like your free seat.
+show: To be *fair:* / card money / still has / !!costs.!!
+
+== paper left
+say: But Delta expects that card money to reach ten billion a year, in the next few years.
+show: Delta expects / it to reach / [$10 billion] / *a year.*
+@img plane atw=3
+
+== black center
+chapter: The program worth billions
+say: Now let's get to that crazy number from the start.
+show: Now, / that *crazy* / !!number.!!
+
+== white left
+say: It's June, twenty twenty. Travel has almost stopped. Planes are parked, and airlines are burning cash.
+show: June **2020.** / Travel has / *almost* / !!stopped.!!
+@photo runway atw=0 color=true
+
+== paper left
+say: United wants a five billion dollar loan. So what does it offer as security? Not only planes.
+show: United wants / a [$5 billion] / *loan.* / Backed by / !!what?!!
+@img vault atw=6
+
+== red center
+say: It offers its miles program.
+show: Its / !!miles!! / *program.*
+
+== black left
+say: United worked out a value for it. About twenty one point nine billion dollars.
+show: United's own / **estimate** / of its value: / [$21.9 billion]
+@img globe atw=2
+
+== white center
+say: That was an estimate, not a price somebody paid. And some experts doubted it.
+show: An *estimate.* / Not a price / somebody / !!paid.!!
+
+== paper left
+say: But the numbers behind it were real. In twenty nineteen, the program sold miles for about five point three billion dollars.
+show: In **2019,** / miles sales: / about / [$5.3 billion]
+@img cash atw=3
+
+== black left
+say: It brought in about twelve percent of the airline's money, but about a quarter of its operating profit measure.
+show: About **12%** / of the *money.* / About / !!a quarter!! / of the **profit.**
+@bars Of_money=12=12% Of_profit=26=26%=hi atw=1
+
+== white left
+say: And who bought most of those miles? Seventy one percent of the cash came from outside partners.
+show: Cash from / *outside* / partners: / #71%#
+@img bank atw=1
+
+== paper center
+say: So most of the money didn't come from people sitting on planes. It came from people shopping.
+show: Not from / *flying.* / From / !!shopping.!!
+
+== black center
+say: Now that explains why the flight crew sometimes tells you about a credit card.
+show: So *that's* why / they talk about / **credit cards** / on !!the plane.!!
+
+== white left
+chapter: The pudding man
+say: But a system like this has cracks. And in nineteen ninety nine, an engineer in California found a delicious one.
+show: In **1999,** / an engineer found / a *delicious* / !!crack.!!
+@img spoon atw=5
+
+== paper left
+say: He was shopping, and he saw a food company giving away airline miles for bar codes.
+show: A food company / gave **miles** / for / !!bar codes.!!
+@img cart atw=3
+
+== black center
+say: Send in ten bar codes early, and you got a thousand miles.
+show: **10** bar codes / = / !!1,000!! / *miles.*
+
+== white left
+say: So he looked for the cheapest thing in the promotion. Chocolate pudding. Twenty five cents a cup.
+show: The *cheapest* / product? / **Pudding.** / [25 cents]
+@img pudding atw=2
+
+== paper left
+say: Can you do the math? Ten cups cost two dollars fifty, and paid a thousand miles.
+show: Spend / {$2.50} / and get / !!1,000!! / *miles.*
+@img twocoins atw=1
+
+== black left
+say: So he bought about twelve thousand cups.
+show: So he bought / about / !!12,000!! / *cups.*
+@photo shelf atw=3 color=true
+
+== white center
+say: His family peeled labels against the clock. The extra pudding went to charity.
+show: They peeled / *labels.* / The pudding / went to / !!charity.!!
+
+== paper left
+say: In total he spent about three thousand, one hundred and forty dollars.
+show: Total / **spent:** / about / [$3,140]
+@img cash atw=1
+
+== red center
+say: And he walked away with one and a quarter million miles.
+show: He got / !!1.25!! / **million** / *miles.*
+
+== white left
+say: By his own count, that was worth about a hundred and fifty thousand dollars of travel.
+show: Worth about / [$150,000] / *by his* / *own count.*
+@img globe atw=2
+
+== black center
+say: It's a great story. But notice something. He won because he did the math first.
+show: He won / because he / *did* / !!the math.!!
+
+== paper center
+say: Most of us don't. And that's where the airline has one more advantage.
+show: Most of us / *don't.* / And airlines / !!know it.!!
+
+== white left
+chapter: A currency they control
+say: Miles feel like money. You save them. You count them. You check your balance.
+show: Miles / *feel like* / !!money.!! / You save them.
+@img piggy atw=4
+
+== black center
+say: But who decides what a mile can buy? The airline does.
+show: Who decides / what they / *buy?* / [The airline.]
+
+== paper left
+say: If a flight costs twenty thousand miles today, it could cost thirty thousand next year.
+show: **20,000** today. / Maybe / !!30,000!! / *next year.*
+@bars Today=20=20,000 Next_year=30=30,000=hi atw=0
+
+== white left
+say: Your miles didn't disappear. They just melted a little, like ice cream in the sun.
+show: They didn't / *disappear.* / They / !!melted.!!
+@img ice atw=4
+
+== black center
+say: And unlike cash in a savings account, miles don't earn you any interest while you wait.
+show: While you / *wait,* / miles earn / [no interest.]
+
+== paper left
+say: So who likes it when you wait? The airline has already been paid.
+show: You *wait.* / The airline / is **already** / !!paid.!!
+@img hourglass atw=1
+
+== white left
+say: At the end of twenty twenty five, Delta had about nine point three billion dollars tied to miles not used yet.
+show: Delta's miles / *not used yet:* / about / [$9.3 billion]
+@img vault atw=3
+
+== black left
+say: That's a debt, but a friendly one. It gets paid back in seats, not in cash.
+show: It's a / *friendly* debt. / Paid back / in **seats,** / !!not cash.!!
+@img seat atw=6
+
+== paper center
+say: And some rewards are simply forgotten. In a twenty twenty five Bankrate survey, almost one in four people with a rewards card used none that year.
+show: Used **no** rewards / in a year: / almost / !!1 in 4!! / *cardholders.*
+
+== white left
+say: Still, it isn't a trick with no winners. Delta members took about thirty five million award trips that year.
+show: But people / *do win.* / **35 million** / award !!tickets.!!
+@photo sky atw=2 color=true
+
+== black center
+say: So the real question is simple. Are you one of the winners?
+show: So, / are you / one of the / !!winners?!!
+
+== paper center
+chapter: Recap
+say: Quick recap. Here is the whole machine, in four steps.
+show: Quick *recap.* / The machine / in / !!4 steps.!!
+
+== white left
+say: One. Flying has thin profits, and big bills.
+show: **One.** / Flying has / *thin* / !!profits.!!
+@img engine atw=1
+
+== paper left
+say: Two. Airlines create miles, and sell them to banks.
+show: **Two.** / They *create* / miles and / !!sell them.!!
+@img bank atw=6
+
+== black left
+say: Three. Banks use the miles, so you'll love their card.
+show: **Three.** / Miles make you / *love* / !!the card.!!
+@img wallet atw=5
+
+== white left
+say: Four. You get a seat later. And the airline sets the price of that seat.
+show: **Four.** / You get a seat / *later.* / They !!set the price.!!
+@img seat atw=4
+
+== black center
+say: So an airline isn't only a flying company. It also runs a little money of its own.
+show: Not only / a *flying* company. / It runs / [its own money.]
+
+== white left
+chapter: The money lesson
+say: Now let's make this useful for you. Because the pudding man's secret works for everyone.
+show: Now / **your turn.** / Use the / !!pudding secret.!!
+@img pudding atw=4
+
+== paper left
+say: Rule one. Know what a mile is worth. NerdWallet puts most United States airline miles between one and one point nine cents.
+show: **Rule 1.** / One mile / is worth about / !!1 to 1.9!! / *cents.*
+@img onecoin atw=2
+
+== black left
+say: Here's a quick test. Take the cash price of the flight, and divide it by the miles.
+show: **Cash price** / divided by / !!miles.!! / *Quick test.*
+@img scale atw=0
+
+== white left
+say: A three hundred dollar flight for twenty thousand miles? That's one and a half cents per mile. Pretty normal.
+show: {$300} for / **20,000** miles / is / !!1.5 cents!! / *each.*
+@img toyplane atw=0
+
+== paper center
+say: The same flight for forty thousand miles? That's less than one cent. Maybe pay cash, and keep your miles.
+show: For **40,000?** / *Under* 1 cent. / Maybe / !!pay cash.!!
+
+== black center
+say: Rule two is the big one. Never pay interest to earn miles.
+show: **Rule 2.** / Never pay / [interest] / for *miles.*
+
+== white left
+say: Say you spend a thousand dollars, and get a thousand miles. That's worth ten to nineteen dollars.
+show: Spend **$1,000.** / Get miles / worth / !!$10 to $19.!!
+@img coins atw=2
+
+== paper left
+say: But if you carry that thousand dollars for a year, at about twenty two percent, interest costs around two hundred and twenty.
+show: Carry it / **a year** / and *interest* / is about / [$220]
+@bars Miles=19=up_to_$19 Interest=220=$220=hi atw=4
+
+== red center
+say: You just paid two hundred and twenty dollars for a nineteen dollar gift.
+show: Paying {$220} / for a / !!$19!! / *gift.*
+
+== white left
+say: Rule three. Don't buy things you don't need just to get miles. The miles are a small discount, not a reason.
+show: **Rule 3.** / Miles are / a small *discount.* / Not a / !!reason.!!
+@img cart atw=1
+
+== black left
+say: And rule four. Don't save them forever. Pick a trip, reach the number, and go.
+show: **Rule 4.** / Don't *save* / them forever. / Pick a trip. / !!Go.!!
+@img suitcase atw=9
+
+== paper center
+say: Because a mile is only worth something on the day you use it.
+show: A mile / has *value* / on the day / you !!use it.!!
+
+== black left
+say: So next time you hear about free miles, ask the question we started with. Who paid for them?
+show: Free *miles?* / Always ask: / **who** / !!paid?!!
+@img plane atw=0
+
+== white center
+say: Now you know. And now you can make them work for you.
+show: Now / you *know.* / Make them / !!work for you.!!
+
+== paper center
+say: Subscribe for a new money story every day.
+show: Subscribe / for a new / *money story* / !!every day.!!
+@follow

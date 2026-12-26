@@ -1,0 +1,398 @@
+{
+ "youtube": {
+  "title": "Play-Doh Was Made to Clean Dirty Walls 🧱",
+  "tags": [
+   "play-doh",
+   "play-doh history",
+   "play-doh wallpaper cleaner",
+   "who invented play-doh",
+   "accidental inventions",
+   "toy history",
+   "business pivot",
+   "failed products that became famous",
+   "kutol",
+   "business stories",
+   "brand stories",
+   "hidden business stories",
+   "business explained",
+   "money facts",
+   "money explained",
+   "shorts"
+  ],
+  "description": "Play-Doh started as a wallpaper cleaner. When homes switched from coal to cleaner heating, walls stayed cleaner, and sales of the product dropped.\n\nThen a nursery school teacher saw that children could play with it. It was launched as a toy in 1956, and more than 3 billion cans have been sold since. The lesson: sometimes a business doesn't need a new product, just a new customer.\n\n#shorts #playdoh #business #money #moneyfacts"
+ },
+ "images": {
+  "dough": {
+   "prompt": "round lump of bright yellow modeling clay, product photo",
+   "seed": 11
+  },
+  "clay": {
+   "prompt": "colorful balls of modeling clay in red, blue and yellow, product photo",
+   "seed": 14
+  },
+  "wallpaper": {
+   "prompt": "roll of old floral wallpaper, product photo",
+   "seed": 22
+  },
+  "coal": {
+   "prompt": "small pile of black coal, product photo",
+   "seed": 7
+  },
+  "blocks": {
+   "prompt": "colorful wooden toy blocks, product photo",
+   "seed": 18
+  },
+  "tv": {
+   "prompt": "small vintage 1950s television set with dark blank glass, product photo",
+   "seed": 25
+  },
+  "coins": {
+   "prompt": "small pile of shiny gold coins, product photo",
+   "seed": 21
+  }
+ },
+ "scenes": [
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "dough",
+     "x": 540,
+     "y": 1390,
+     "w": 500,
+     "rot": -4,
+     "atw": "start"
+    }
+   ],
+   "say": "Play-Doh was never meant to be a toy.",
+   "lines": [
+    [
+     "Play-Doh|b"
+    ],
+    [
+     "was|s",
+     "never|i"
+    ],
+    [
+     "meant|s",
+     "to|s",
+     "be|s"
+    ],
+    [
+     "a|s",
+     "toy.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "It was made to clean dirty walls. And it was dying.",
+   "lines": [
+    [
+     "It|s",
+     "was|s",
+     "made|s"
+    ],
+    [
+     "to|s",
+     "clean|i"
+    ],
+    [
+     "dirty|x",
+     "walls.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "coal",
+     "x": 540,
+     "y": 1400,
+     "w": 460,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "Homes burned coal for heat, and the soot stuck to the wallpaper.",
+   "lines": [
+    [
+     "Homes|s"
+    ],
+    [
+     "burned|s",
+     "coal.|b"
+    ],
+    [
+     "Soot|i",
+     "stuck|s",
+     "to|s"
+    ],
+    [
+     "the|s",
+     "wallpaper.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "wallpaper",
+     "x": 540,
+     "y": 1400,
+     "w": 460,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "So people rolled this soft dough over the walls.",
+   "lines": [
+    [
+     "People|s",
+     "rolled|i"
+    ],
+    [
+     "this|s",
+     "soft|b",
+     "dough|b"
+    ],
+    [
+     "over|s"
+    ],
+    [
+     "the|x",
+     "walls.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Then homes switched to cleaner heat. No soot. No sales.",
+   "lines": [
+    [
+     "Then|s",
+     "came|s"
+    ],
+    [
+     "cleaner|i",
+     "heat.|i"
+    ],
+    [
+     "No|s",
+     "soot.|s"
+    ],
+    [
+     "No sales.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "blocks",
+     "x": 540,
+     "y": 1400,
+     "w": 460,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "But a nursery school teacher tried it with her children. They loved it.",
+   "lines": [
+    [
+     "A|s",
+     "teacher|b"
+    ],
+    [
+     "gave|s",
+     "it|s",
+     "to|s"
+    ],
+    [
+     "children.|i"
+    ],
+    [
+     "They|s",
+     "loved|x",
+     "it.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "clay",
+     "x": 540,
+     "y": 1400,
+     "w": 500,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "Same basic dough, new customer. In nineteen fifty six, it became a toy.",
+   "lines": [
+    [
+     "Same|s",
+     "basic|i",
+     "dough.|s"
+    ],
+    [
+     "New|b",
+     "customer.|b"
+    ],
+    [
+     "1956:|x"
+    ],
+    [
+     "a|s",
+     "toy.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "tv",
+     "x": 540,
+     "y": 1400,
+     "w": 460,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "A kids' TV host talked about it twice a week, for two percent of sales.",
+   "lines": [
+    [
+     "A|s",
+     "TV|b",
+     "host|b"
+    ],
+    [
+     "talked|s",
+     "about|s",
+     "it|s"
+    ],
+    [
+     "for|s"
+    ],
+    [
+     "2% of sales|r"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "Since then, it has sold more than three billion cans.",
+   "lines": [
+    [
+     "Sold|s"
+    ],
+    [
+     "since|i",
+     "then:|i"
+    ],
+    [
+     "over|s"
+    ],
+    [
+     "3|x",
+     "billion|x"
+    ],
+    [
+     "cans.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 540,
+     "y": 1400,
+     "w": 440,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "Sometimes you don't need a new product. You need a new customer.",
+   "lines": [
+    [
+     "Not|s",
+     "a|s"
+    ],
+    [
+     "new|i",
+     "product.|i"
+    ],
+    [
+     "A|s"
+    ],
+    [
+     "new|x",
+     "customer.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [
+    {
+     "type": "follow",
+     "x": 540,
+     "y": 1350,
+     "lag": 0.4,
+     "atw": 0
+    }
+   ],
+   "say": "Follow for more money secrets.",
+   "lines": [
+    [
+     "Follow|s",
+     "for|s",
+     "more|s"
+    ],
+    [
+     "money|i"
+    ],
+    [
+     "secrets.|x"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "Smithsonian Magazine, \"The Accidental Invention of Play-Doh\" (2019): wallpaper cleaner by Kutol Products of Cincinnati; less soot as homes moved from coal to oil, gas and electricity; Kay Zufall, a nursery school teacher, tested it with children; toy debut in 1956; TV host earned 2 percent of sales; more than 3 billion cans sold since 1956",
+  "The Strong National Museum of Play, \"The History of Play-Doh: Good, Clean Fun!\": made from water, salt and flour; wallpaper cleaner sales fell by the early 1950s; more than one million cans a year by 1964"
+ ],
+ "id": "2026-12-30-short-play-doh",
+ "format": "short",
+ "publish_date": "2026-12-30",
+ "label": "Ep. 034"
+}

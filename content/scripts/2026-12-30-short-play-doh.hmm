@@ -1,0 +1,73 @@
+id: 2026-12-30-short-play-doh
+format: short
+publish_date: 2026-12-30
+label: Ep. 034
+title: Play-Doh Was Made to Clean Dirty Walls 🧱
+tags: play-doh, play-doh history, play-doh wallpaper cleaner, who invented play-doh, accidental inventions, toy history, business pivot, failed products that became famous, kutol, business stories, brand stories, hidden business stories, business explained, money facts, money explained, shorts
+description:
+  Play-Doh started as a wallpaper cleaner. When homes switched from coal to cleaner heating, walls stayed cleaner, and sales of the product dropped.
+
+  Then a nursery school teacher saw that children could play with it. It was launched as a toy in 1956, and more than 3 billion cans have been sold since. The lesson: sometimes a business doesn't need a new product, just a new customer.
+
+  #shorts #playdoh #business #money #moneyfacts
+source: Smithsonian Magazine, "The Accidental Invention of Play-Doh" (2019): wallpaper cleaner by Kutol Products of Cincinnati; less soot as homes moved from coal to oil, gas and electricity; Kay Zufall, a nursery school teacher, tested it with children; toy debut in 1956; TV host earned 2 percent of sales; more than 3 billion cans sold since 1956
+source: The Strong National Museum of Play, "The History of Play-Doh: Good, Clean Fun!": made from water, salt and flour; wallpaper cleaner sales fell by the early 1950s; more than one million cans a year by 1964
+image dough: round lump of bright yellow modeling clay, product photo | seed=11
+image clay: colorful balls of modeling clay in red, blue and yellow, product photo | seed=14
+image wallpaper: roll of old floral wallpaper, product photo | seed=22
+image coal: small pile of black coal, product photo | seed=7
+image blocks: colorful wooden toy blocks, product photo | seed=18
+image tv: small vintage 1950s television set with dark blank glass, product photo | seed=25
+image coins: small pile of shiny gold coins, product photo | seed=21
+
+== paper top
+say: Play-Doh was never meant to be a toy.
+show: **Play-Doh** / was *never* / meant to be / a !!toy.!!
+@img dough atw=start y=1390 w=500
+
+== black center
+say: It was made to clean dirty walls. And it was dying.
+show: It was made / to *clean* / !!dirty walls.!!
+
+== white top
+say: Homes burned coal for heat, and the soot stuck to the wallpaper.
+show: Homes / burned **coal.** / *Soot* stuck to / the !!wallpaper.!!
+@img coal atw=2 y=1400 w=460
+
+== paper top
+say: So people rolled this soft dough over the walls.
+show: People *rolled* / this **soft dough** / over / !!the walls.!!
+@img wallpaper atw=5 y=1400 w=460
+
+== black center
+say: Then homes switched to cleaner heat. No soot. No sales.
+show: Then came / *cleaner heat.* / No soot. / [No sales.]
+
+== white top
+say: But a nursery school teacher tried it with her children. They loved it.
+show: A **teacher** / gave it to / *children.* / They !!loved!! it.
+@img blocks atw=5 y=1400 w=460
+
+== paper top
+say: Same basic dough, new customer. In nineteen fifty six, it became a toy.
+show: Same *basic* dough. / **New customer.** / !!1956:!! / a toy.
+@img clay atw=5 y=1400 w=500
+
+== black top
+say: A kids' TV host talked about it twice a week, for two percent of sales.
+show: A **TV host** / talked about it / for / [2% of sales]
+@img tv atw=2 y=1400 w=460
+
+== red center
+say: Since then, it has sold more than three billion cans.
+show: Sold / *since then:* / over / !!3 billion!! / **cans.**
+
+== white top
+say: Sometimes you don't need a new product. You need a new customer.
+show: Not a / *new product.* / A / !!new customer.!!
+@img coins atw=5 y=1400 w=440
+
+== paper center
+say: Follow for more money secrets.
+show: Follow for more / *money* / !!secrets.!!
+@follow
