@@ -27,3 +27,4 @@
 - 2026-12-25T21:31 · long · [How De Beers Convinced the World to Buy Diamonds](https://youtu.be/z9N0XR3TAsU) · public
 - 2026-12-26T15:45 · short · [Why Shoppers Hated the First Shopping Cart 🛒](https://youtu.be/V6AeLboxShE) · public
 - 2026-12-26T21:54 · long · [What Really Happens to the Stuff You Return](https://youtu.be/8PrEcN3BeHo) · public
+- 2026-12-27T15:46 · short · [Why Hotels Are Killing the Minibar 🍫](https://youtu.be/J2SjUpNxH0k) · public
