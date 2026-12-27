@@ -1,0 +1,543 @@
+id: 2026-12-31-long-gym-memberships
+format: long
+publish_date: 2026-12-31
+label: Ep. 035
+title: Why Gyms Make Money When You Don't Show Up
+tags: how gyms make money, gym membership, planet fitness business model, how planet fitness makes money, gym business model, why gyms are cheap, new years resolution gym, subscription business model, unused subscriptions, franchise business model, hidden business models, pricing psychology, how companies make money, business explained, business case study, money explained, money lesson
+description:
+  How do gyms make money when a membership costs only $15 a month? The answer is that thousands of people share a space built for a few hundred, and most of them are never there at the same time.
+
+  You'll learn how Planet Fitness has about 7,000 members per club, why it earns money from royalties and treadmills as well as memberships, what economists found when they tracked 7,752 gym members, and a simple test to check if your own subscriptions are worth it.
+
+  #gym #planetfitness #business #money #businessexplained
+source: Planet Fitness 2025 annual report (Form 10-K): about 20.8 million members; 2,896 clubs, 2,604 franchisee-owned and 292 corporate-owned; revenue $1.32 billion; system-wide sales $5.3 billion; royalty revenue $314.6 million; average royalty rate 6.7%; corporate-owned clubs 41.2%, franchise 35.4% and equipment 23.4% of revenue; equipment revenue $310.1 million; equipment replaced every five to nine years; franchise segment adjusted EBITDA $336.6 million on $468.0 million of revenue; Classic Card from $15, Black Card $24.99, annual fee $49; Black Card share 66.5%; industry average dues $69 in 2024; no pools, group classes, day care or juice bars; joins typically higher in January; Times Square New Year's Eve sponsorship; non-committal membership option
+source: NPR Planet Money, Stacey Vanek Smith, "Why We Sign Up For Gym Memberships But Never Go To The Gym" (30 December 2014, via GBH): average of 6,500 members per Planet Fitness gym, most hold around 300 people; most gyms lose around half their members a year; monthly bagel breakfasts and pizza dinners; weight rooms often placed at the back
+source: Stefano DellaVigna and Ulrike Malmendier, "Paying Not to Go to the Gym", American Economic Review (2006): 7,752 members of three US health clubs over three years; monthly fee over $70, 4.3 visits a month, over $17 per visit versus a $10 pass; 80% would have saved by paying per visit; about $600 lost per membership; 9.5 visits predicted versus 4.17 actual; 2.31 full months between last visit and cancellation
+source: CBS News (May 2024): Planet Fitness raised its Classic price for new members from $10 to $15, the first rise since 1998
+source: Members per club, average paid per member, crowd and cost per visit examples are our own calculations from the figures above
+image dumbbell: pair of black hexagonal dumbbells, product photo | seed=11
+image kettlebell: single red kettlebell, product photo | seed=14
+image treadmill: modern black treadmill with no display text, product photo | seed=17
+image bike: black exercise bike, product photo | seed=23
+image shoes: pair of bright blue running shoes with no logo, product photo | seed=9
+image bottle: plain blue metal water bottle, product photo | seed=12
+image towel: neatly folded white and blue striped towel, product photo | seed=20
+image sofa: comfortable green sofa with cushions, product photo | seed=6
+image bagel: fresh bagel with cream cheese, food product photo | seed=16
+image pizza: whole pepperoni pizza, food product photo | seed=13
+image coins: small pile of shiny gold coins, product photo | seed=21
+image cash: thick stack of green dollar bills with paper band, product photo | seed=4
+image moneybag: brown canvas money bag tied with rope, product photo | seed=28
+image piggy: pink ceramic piggy bank, product photo | seed=8
+image wallet: brown leather wallet, product photo | seed=12
+image building: large plain modern warehouse store building, no signs, product photo | seed=19
+image key: single old brass key, product photo | seed=18
+image keys: bunch of metal keys on a ring, product photo | seed=26
+image door: closed red wooden front door with frame, product photo | seed=24
+image chairs: single simple wooden chair, product photo | seed=33
+image clock: classic red alarm clock with two bells, product photo | seed=10
+image hourglass: wooden hourglass with sand, product photo | seed=15
+image scale: old brass balance scale, product photo | seed=36
+image magnifier: brass magnifying glass, product photo | seed=5
+image champagne: bottle of champagne and a filled glass, product photo | seed=27
+image confetti: colorful party hat with confetti, product photo | seed=30
+image massage: black leather massage chair, product photo | seed=22
+image burger: classic cheeseburger, studio product photo | seed=5
+image notebook: closed bright orange notebook with a pencil, product photo | seed=29
+image pool: empty indoor swimming pool with blue water, photograph | seed=38 | photo | wide
+image gym: empty modern gym with rows of treadmills, no signs, photograph | seed=41 | photo | wide
+image weights: rack of dumbbells in an empty gym, no signs, photograph | seed=44 | photo | wide
+image lobby: elegant empty hotel lobby with sofas and plants, photograph | seed=47 | photo | wide
+thumbnail: black left | You pay. / You / !!STAY!! / [HOME.] | @img treadmill
+
+== paper left
+chapter: Intro
+say: Your gym makes good money when you stay on the sofa.
+show: Your **gym** / makes *money* / when you / [stay home.]
+@img sofa atw=start
+
+== black center
+say: That sounds like a joke. But look at the numbers.
+show: Sounds like / a *joke?* / Look at / !!the numbers.!!
+
+== white left
+say: Planet Fitness is one of the biggest gym chains in the world. It has about seven thousand members for every club.
+show: **Planet Fitness:** / about / [7,000 members] / *per club.*
+@img dumbbell atw=1
+
+== paper left
+say: So how many people can fit inside one? Around three hundred.
+show: How many / *fit inside?* / Around / !!300.!!
+@img building atw=3
+
+== black center
+say: Seven thousand people pay for a room that holds three hundred.
+show: **7,000** pay. / Only / !!300!! / *fit.*
+
+== white left
+say: And for a new member, it starts at just fifteen dollars a month. That's less than a couple of pizzas.
+show: From just / [$15] / *a month.* / Less than / **two pizzas.**
+@img pizza atw=6
+
+== paper left
+say: So how does a price that small build a company with over a billion dollars in yearly revenue?
+show: How does / *that* build / a !!billion!! / **dollar** company?
+@img moneybag atw=5
+
+== black center
+say: The answer is hiding in your calendar, in the treadmill, and in one very human mistake.
+show: The *answer?* / One very / **human** / !!mistake.!!
+
+== paper center
+chapter: The empty room trick
+say: Let's start with the math that every gym has to solve.
+show: The *math* / every **gym** / has to / !!solve.!!
+
+== white left
+say: A gym is expensive before the first person walks in. There's rent, machines, power, cleaning and staff.
+show: Rent. *Machines.* / **Power.** / Cleaning. / !!Staff.!!
+@img treadmill atw=1
+
+== paper left
+say: And those bills are almost the same, whether ten people come or two hundred.
+show: **10** people / or **200?** / Almost / !!the same bill.!!
+@img cash atw=5
+
+== black center
+say: So one extra member who rarely comes costs the gym almost nothing.
+show: A member / who *rarely* comes / costs almost / !!nothing.!!
+
+== white left
+say: But a member who comes every single day takes a machine, a locker and a parking space.
+show: A **daily** member / takes a *machine,* / a locker, / !!a space.!!
+@img bike atw=5
+
+== paper center
+say: Both of them pay the same price.
+show: And both / *pay* / the !!same price.!!
+
+== black left
+say: Now imagine all seven thousand members arrive at once. Three hundred go in. Sixty seven hundred wait outside.
+show: *All at once?* / **300** go in. / !!6,700!! / wait *outside.*
+@img door atw=4
+
+== white left
+say: It never happens, of course. People come at different times. And many don't come much at all.
+show: It *never* / happens. / Many / !!don't come!! / much.
+@photo gym atw=2 color=true
+
+== paper left
+say: So a cheap gym is a bit like an airline that sells the same seat over and over.
+show: Like selling / the *same* / !!seat!! / **again and again.**
+@img chairs atw=4
+
+== black center
+say: But this only works if the right people sign up. And that's where it gets clever.
+show: But it needs / the *right* / !!people.!!
+
+== white left
+chapter: Built for people who don't love gyms
+say: Think of a classic gym. Heavy weights, loud music, and people who train every day.
+show: A *classic* gym: / **heavy weights,** / loud music, / !!every day.!!
+@photo weights atw=3 color=true
+
+== paper left
+say: Those members are loyal. But they use the place a lot.
+show: They're *loyal.* / But they / !!use it!! / **a lot.**
+@img kettlebell atw=4
+
+== black center
+say: Planet Fitness went the other way. It wants everyone else.
+show: Planet Fitness / wants / !!everyone!! / *else.*
+
+== white left
+say: Its own report says it's for all fitness levels, even beginners. You don't need to be fit to join.
+show: *All levels.* / Even / !!beginners.!!
+@img shoes atw=3
+
+== paper left
+say: And look at what you won't find inside. No pool. No group classes. No day care. No juice bar.
+show: No **pool.** / No *classes.* / No day care. / No !!juice bar.!!
+@photo pool atw=1 color=true
+
+== white center
+say: Those things cost money, and take up space. So the club fills the room with machines instead.
+show: Fewer *extras.* / More / !!machines.!! / **Lower price.**
+
+== black left
+say: And the price does the rest. In twenty twenty four, the average United States gym cost about sixty nine dollars a month.
+show: **Average gym:** / about / [$69 a month]
+@bars Average=69=$69 Basic_card=15=$15=hi atw=1
+
+== paper left
+say: Fifteen dollars feels different. It's so small that you don't really think about it.
+show: **$15** feels / *so small* / you don't / !!think about it.!!
+@img coins atw=0
+
+== black center
+say: And that is the most powerful thing about a low price. It's easy to say yes. And it's easy to forget.
+show: *Easy* to / say **yes.** / Easy to / !!forget.!!
+
+== white left
+say: For about twenty six years, the basic price was even lower. Ten dollars. It only went up for new members in twenty twenty four.
+show: From **1998** / to 2024: / [$10] / *a month.*
+@img wallet atw=4
+
+== paper center
+say: Now here's the funny part. Sometimes, this gym gave its members pizza.
+show: And *sometimes,* / the gym / gave out / !!pizza.!!
+
+== white left
+chapter: Pizza in a gym
+say: Yes, really. NPR reported on it in twenty fourteen. Pizza dinners and bagel breakfasts, once a month.
+show: *Yes, really.* / Pizza dinners. / **Bagel** / !!breakfasts.!!
+@img bagel atw=4
+
+== black center
+say: Why would a gym do that? Because it has a different fear.
+show: Why would / a **gym** / *do that?*
+
+== paper left
+say: Its fear isn't that you don't come. Its fear is that you cancel.
+show: The *fear* / isn't an / empty gym. / It's / [you cancel.]
+@img door atw=8
+
+== white left
+say: The same report said that most gyms lose around half of their members every year.
+show: Most gyms / *lose* around / !!half!! / their members / **every year.**
+@img hourglass atw=5
+
+== black center
+say: So a gym is like a bucket with a hole. It has to keep pouring in new people.
+show: Like a / *bucket* / with a / !!hole.!!
+
+== paper left
+say: A free slice makes you feel like you got something back. Even in a month when you never touched a machine.
+show: A free *slice* / makes you feel / you got / !!something back.!!
+@img pizza atw=2
+
+== white left
+say: And the entrance matters too. Many gyms now have lobbies that look like nice hotels.
+show: And the / **lobby** / looks like / a !!hotel.!!
+@photo lobby atw=2 color=true
+
+== paper center
+say: The heavy weights often sit at the back, so a beginner doesn't get scared at the door.
+show: *Scary* weights? / Often / !!at the back.!!
+
+== black center
+say: Nice, friendly, cheap. But that's not the crazy part. The crazy part is inside your head.
+show: The *crazy* part / is / [inside your head.]
+
+== white left
+chapter: What 7,752 gym members did
+say: Two economists wanted to know if people choose the right gym deal. So they got real data.
+show: Two *economists* / wanted / !!real data.!!
+@img magnifier atw=4
+
+== paper left
+say: Three health clubs. Three years. Seven thousand, seven hundred and fifty two members.
+show: **3** clubs. / *3 years.* / !!7,752!! / members.
+@img keys atw=4
+
+== black center
+say: These were not Planet Fitness clubs. They were normal, more expensive gyms.
+show: Not / *Planet Fitness.* / Normal, / !!pricier!! / gyms.
+
+== white left
+say: People could buy ten visits for a hundred dollars. That's ten dollars each time.
+show: Option **one:** / 10 visits, / [$10 each]
+@img coins atw=4
+
+== paper left
+say: Or they could pay a monthly fee, of over seventy dollars, and come as often as they liked.
+show: Option **two:** / *unlimited,* / over / [$70 a month]
+@img wallet atw=2
+
+== black center
+say: Unlimited sounds better, right? So guess how often those monthly members came.
+show: *Unlimited* / sounds / !!better,!! / right?
+
+== red center
+say: About four times a month.
+show: About / !!4 times!! / *a month.*
+
+== white left
+say: So every visit really cost them more than seventeen dollars. They could have paid ten.
+show: Each visit / *really* cost / over / [$17]
+@bars Pass=10=$10 Monthly_plan=17=$17=hi atw=2
+
+== paper left
+say: Eighty percent of the monthly members would have saved money by paying per visit.
+show: Would have / *saved* by / paying **per visit:** / #80%#
+@img piggy atw=3
+
+== black left
+say: On average, they gave up about six hundred dollars over their whole membership.
+show: *Lost* savings, / on average: / about / [$600]
+@img cash atw=1
+
+== white center
+say: These people weren't silly. They made the same mistake that nearly all of us make.
+show: They weren't / *silly.* / They were / !!human.!!
+
+== paper left
+say: When members were asked, they expected to go about nine and a half times a month.
+show: What they / *expected:* / !!9.5!! / **visits** a month.
+@img notebook atw=2
+
+== black left
+say: The real number was a little over four.
+show: What / *happened:* / a bit over / !!4.!!
+@bars Plan=9.5=9.5 Reality=4.2=4.2=hi atw=1
+
+== red center
+say: We don't buy for the person we are. We buy for the person we hope to be.
+show: We buy / for the person / we *hope* / !!to be.!!
+
+== black center
+say: And then comes the slow part. Quitting.
+show: Then comes / the *slow* part: / [quitting.]
+
+== white left
+say: In the study, monthly members waited more than two full months between their last visit and the day they cancelled.
+show: *Last visit* / to **cancelling:** / over / !!2 months.!!
+@img clock atw=1
+
+== paper left
+say: At seventy dollars a month, that's about a hundred and forty dollars, for nothing at all.
+show: 2 months / at **$70** / is about / [$140] / *for nothing.*
+@img moneybag atw=6
+
+== white left
+chapter: January
+say: Now, when do people feel most hopeful about the person they'll become?
+show: When do we / feel / *most* / !!hopeful?!!
+@img champagne atw=5
+
+== black center
+say: You know the answer. It's the start of a new year.
+show: You *know.* / A !!new!! / **year.**
+
+== paper left
+say: Planet Fitness tells its investors that more people usually join in January than in other months.
+show: The big / *joining* / month? / [January.]
+@img confetti atw=2
+
+== white left
+say: And remember the famous New Year's Eve party in Times Square? For more than ten years, this gym has been a sponsor.
+show: The party in / **Times Square?** / This gym / !!sponsors it.!!
+@img champagne atw=3
+
+== paper center
+say: The company says over a billion people around the world see it on TV.
+show: Seen by / over / !!1 billion!! / *people,* / it says.
+
+== black left
+say: So you're on the sofa, with cake, making promises. And there it is. A gym, for a few dollars.
+show: You. / *Sofa.* / **Promises.** / And / !!a cheap gym.!!
+@img sofa atw=1
+
+== white center
+say: It might be some of the best timed advertising on earth.
+show: Now that's / *perfect* / !!timing.!!
+
+== paper center
+say: But memberships are only the part you can see. There's a second business behind the front door.
+show: But there's / a *second* / !!business.!!
+
+== white left
+chapter: The real money machine
+say: At the end of twenty twenty five, there were two thousand, eight hundred and ninety six clubs.
+show: End of **2025:** / !!2,896!! / *clubs.*
+@img building atw=3
+
+== paper left
+say: How many did the company own itself? Only two hundred and ninety two. About one in ten.
+show: It *owned* / only / !!292.!! / About / **1 in 10.**
+@bars All_clubs=2896=2,896 Company_owned=292=292=hi atw=1
+
+== black center
+say: The rest belong to franchise owners. They pay to use the name and the system.
+show: The rest / belong to / *franchise* / !!owners.!!
+
+== white left
+say: It's the same idea that made burger chains so big. Somebody else opens the store, and you take a share.
+show: Same *idea* / as the / !!burger!! / **chains.**
+@img burger atw=4
+
+== paper left
+say: That share is called a royalty. On average, it's about six point seven percent of the members' fees.
+show: The *royalty:* / about / [6.7%] / of **member fees.**
+@img key atw=1
+
+== black left
+say: It sounds tiny. But in twenty twenty five, royalties brought in about three hundred and fifteen million dollars.
+show: *Tiny?* / In 2025: / about / [$315 million]
+@img cash atw=4
+
+== white center
+say: And who pays the rent at those clubs? The club owner does.
+show: And who / pays the / *rent?* / [The club owner.]
+
+== paper center
+say: But wait. There's something even smarter, and you've probably run on it.
+show: Something / even *smarter.* / You may have / !!run on it.!!
+
+== white left
+say: The treadmills. When a franchise owner opens a club, the company sells them the machines.
+show: The / !!treadmills.!! / The company / *sells* them / to **owners.**
+@img treadmill atw=1
+
+== paper left
+say: And generally, those machines must be replaced every five to nine years. So the sale comes back again.
+show: *Replaced* / every / !!5 to 9!! / **years.**
+@img clock atw=0
+
+== black left
+say: In one year, equipment brought in about three hundred and ten million dollars. Almost as much as the royalties.
+show: Equipment: / about / [$310 million] / *in a year.*
+@bars Royalties=315=$315M Equipment=310=$310M=hi atw=0
+
+== white center
+say: So out of every hundred dollars of revenue, about forty one came from its own clubs.
+show: Per *$100:* / about / !!$41!! / from its / **own clubs.**
+
+== paper left
+say: About thirty five came from the franchise side. And about twenty three came from selling equipment.
+show: **$35** franchise. / !!$23!! / *equipment.*
+@img bike atw=3
+
+== black center
+say: So it's a gym. But it's also a landlord of a brand, and a treadmill shop.
+show: A **gym.** / A *brand.* / And a / !!treadmill shop.!!
+
+== white left
+chapter: The small upgrade
+say: And there's one more trick on the price board. The basic card is fifteen dollars. The better one is about twenty five.
+show: Basic: **$15.** / *Better:* / about / [$25]
+@bars Basic=15=$15 Black_Card=25=$25=hi atw=0
+
+== paper left
+say: With the better card, you can use every club, bring a friend, and sit in a massage chair.
+show: Every *club.* / Bring **a friend.** / And a / !!massage chair.!!
+@img massage atw=8
+
+== black center
+say: Ten dollars more. It feels small, because the first price was small.
+show: Just / !!$10!! / *more.* / Feels **small.**
+
+== white left
+say: So how many members pick the more expensive card? About two out of three.
+show: Who picks / the *pricier* card? / About / !!2 in 3.!!
+@img keys atw=3
+
+== paper left
+say: Then add a yearly fee. Forty nine dollars is the standard. Many people forget about that one.
+show: Plus a / **yearly fee:** / [$49] / *Easy to forget.*
+@img wallet atw=2
+
+== black left
+say: Put it together, and the average member brings in about two hundred and fifty dollars a year.
+show: Average / *member:* / about / [$250 a year]
+@img moneybag atw=1
+
+== white center
+say: To be fair, that can be a great deal. If you go three times a week, it's under two dollars a visit.
+show: Go *3 times* / a week? / Under / !!$2!! / **a visit.**
+
+== paper center
+say: And that's the beautiful, strange thing. The people who don't come help pay for the people who do.
+show: People who / *don't* come / help pay for / those who / !!do.!!
+
+== black center
+chapter: Recap
+say: Quick recap. Here's the gym machine in four steps.
+show: Quick *recap.* / In / !!4 steps.!!
+
+== white left
+say: One. Sell far more memberships than there is space.
+show: **One.** / Sell *more* / than / !!the space.!!
+@img door atw=2
+
+== paper left
+say: Two. Keep the price so low that it's easy to join, and easy to forget.
+show: **Two.** / A price so / *low* / you !!forget it.!!
+@img coins atw=4
+
+== black left
+say: Three. Arrive in January, when we all believe in our future selves.
+show: **Three.** / Show up / in / !!January.!!
+@img confetti atw=4
+
+== white left
+say: Four. Let other people open the clubs, take a share, and sell them the machines.
+show: **Four.** / *Take a share.* / And sell / !!the machines.!!
+@img treadmill atw=6
+
+== paper center
+chapter: The money lesson
+say: Now let's turn this around, and use it to save you money.
+show: Now let's / *save* / !!you!! / **money.**
+
+== white left
+say: Rule one. Don't look at the monthly price. Look at the price per use.
+show: **Rule 1.** / Look at the / *price* / !!per use.!!
+@img scale atw=5
+
+== paper left
+say: Take what you paid last month, and divide it by how many times you really went.
+show: What you **paid** / divided by / *times you* / !!really went.!!
+@img notebook atw=2
+
+== black left
+say: Fifteen dollars and one visit? That's a fifteen dollar visit. Fifteen dollars and ten visits? A dollar fifty.
+show: 1 visit: **$15.** / 10 visits: / [$1.50 each]
+@bars One_visit=15=$15 Ten_visits=1.5=$1.50=hi atw=2
+
+== white left
+say: It works for everything. Streaming, apps, clubs, even that bread machine in the kitchen.
+show: *Streaming.* / Apps. **Clubs.** / Works for / !!everything.!!
+@img magnifier atw=5
+
+== black center
+say: Rule two. Plan with your past, not with your hopes.
+show: **Rule 2.** / Plan with / your !!past,!! / not your *hopes.*
+
+== paper left
+say: If you went four times last month, you'll probably go about four times next month. Buy for that person.
+show: Went **4 times?** / *Expect* / !!about 4.!!
+@img shoes atw=1
+
+== white left
+say: Rule three. Start with the smallest deal. A day pass, or a month with no contract. Upgrade when you've earned it.
+show: **Rule 3.** / Start *small.* / Upgrade / !!later.!!
+@img bottle atw=3
+
+== black left
+say: And rule four. The day you pay for something new, set a reminder to check it in sixty days.
+show: **Rule 4.** / Set a / *reminder:* / [60 days]
+@img clock atw=4
+
+== paper center
+say: If you're using it, great. Keep it. If you aren't, cancel it that same day.
+show: *Using it?* / Keep it. / **Not using it?** / [Cancel today.]
+
+== white left
+say: Because the most expensive membership isn't the one with the highest price.
+show: The most / **expensive** / membership / isn't the / !!priciest.!!
+@img towel atw=3
+
+== red center
+say: It's the one you never use.
+show: It's the one / you / !!never!! / *use.*
+
+== black left
+say: So if you join a gym this January, enjoy it. And go often. You'll be getting the best deal in the building.
+show: Joining? / *Go often.* / Get the / !!best deal!! / in the **building.**
+@img dumbbell atw=0
+
+== paper center
+say: Subscribe for a new money story every day.
+show: Subscribe / for a new / *money story* / !!every day.!!
+@follow

@@ -1,0 +1,3320 @@
+{
+ "youtube": {
+  "title": "Why Gyms Make Money When You Don't Show Up",
+  "tags": [
+   "how gyms make money",
+   "gym membership",
+   "planet fitness business model",
+   "how planet fitness makes money",
+   "gym business model",
+   "why gyms are cheap",
+   "new years resolution gym",
+   "subscription business model",
+   "unused subscriptions",
+   "franchise business model",
+   "hidden business models",
+   "pricing psychology",
+   "how companies make money",
+   "business explained",
+   "business case study",
+   "money explained",
+   "money lesson"
+  ],
+  "description": "How do gyms make money when a membership costs only $15 a month? The answer is that thousands of people share a space built for a few hundred, and most of them are never there at the same time.\n\nYou'll learn how Planet Fitness has about 7,000 members per club, why it earns money from royalties and treadmills as well as memberships, what economists found when they tracked 7,752 gym members, and a simple test to check if your own subscriptions are worth it.\n\n#gym #planetfitness #business #money #businessexplained"
+ },
+ "images": {
+  "dumbbell": {
+   "prompt": "pair of black hexagonal dumbbells, product photo",
+   "seed": 11
+  },
+  "kettlebell": {
+   "prompt": "single red kettlebell, product photo",
+   "seed": 14
+  },
+  "treadmill": {
+   "prompt": "modern black treadmill with no display text, product photo",
+   "seed": 17
+  },
+  "bike": {
+   "prompt": "black exercise bike, product photo",
+   "seed": 23
+  },
+  "shoes": {
+   "prompt": "pair of bright blue running shoes with no logo, product photo",
+   "seed": 9
+  },
+  "bottle": {
+   "prompt": "plain blue metal water bottle, product photo",
+   "seed": 12
+  },
+  "towel": {
+   "prompt": "neatly folded white and blue striped towel, product photo",
+   "seed": 20
+  },
+  "sofa": {
+   "prompt": "comfortable green sofa with cushions, product photo",
+   "seed": 6
+  },
+  "bagel": {
+   "prompt": "fresh bagel with cream cheese, food product photo",
+   "seed": 16
+  },
+  "pizza": {
+   "prompt": "whole pepperoni pizza, food product photo",
+   "seed": 13
+  },
+  "coins": {
+   "prompt": "small pile of shiny gold coins, product photo",
+   "seed": 21
+  },
+  "cash": {
+   "prompt": "thick stack of green dollar bills with paper band, product photo",
+   "seed": 4
+  },
+  "moneybag": {
+   "prompt": "brown canvas money bag tied with rope, product photo",
+   "seed": 28
+  },
+  "piggy": {
+   "prompt": "pink ceramic piggy bank, product photo",
+   "seed": 8
+  },
+  "wallet": {
+   "prompt": "brown leather wallet, product photo",
+   "seed": 12
+  },
+  "building": {
+   "prompt": "large plain modern warehouse store building, no signs, product photo",
+   "seed": 19
+  },
+  "key": {
+   "prompt": "single old brass key, product photo",
+   "seed": 18
+  },
+  "keys": {
+   "prompt": "bunch of metal keys on a ring, product photo",
+   "seed": 26
+  },
+  "door": {
+   "prompt": "closed red wooden front door with frame, product photo",
+   "seed": 24
+  },
+  "chairs": {
+   "prompt": "single simple wooden chair, product photo",
+   "seed": 33
+  },
+  "clock": {
+   "prompt": "classic red alarm clock with two bells, product photo",
+   "seed": 10
+  },
+  "hourglass": {
+   "prompt": "wooden hourglass with sand, product photo",
+   "seed": 15
+  },
+  "scale": {
+   "prompt": "old brass balance scale, product photo",
+   "seed": 36
+  },
+  "magnifier": {
+   "prompt": "brass magnifying glass, product photo",
+   "seed": 5
+  },
+  "champagne": {
+   "prompt": "bottle of champagne and a filled glass, product photo",
+   "seed": 27
+  },
+  "confetti": {
+   "prompt": "colorful party hat with confetti, product photo",
+   "seed": 30
+  },
+  "massage": {
+   "prompt": "black leather massage chair, product photo",
+   "seed": 22
+  },
+  "burger": {
+   "prompt": "classic cheeseburger, studio product photo",
+   "seed": 5
+  },
+  "notebook": {
+   "prompt": "closed bright orange notebook with a pencil, product photo",
+   "seed": 29
+  },
+  "pool": {
+   "prompt": "empty indoor swimming pool with blue water, photograph",
+   "seed": 38,
+   "cutout": false,
+   "wide": true
+  },
+  "gym": {
+   "prompt": "empty modern gym with rows of treadmills, no signs, photograph",
+   "seed": 41,
+   "cutout": false,
+   "wide": true
+  },
+  "weights": {
+   "prompt": "rack of dumbbells in an empty gym, no signs, photograph",
+   "seed": 44,
+   "cutout": false,
+   "wide": true
+  },
+  "lobby": {
+   "prompt": "elegant empty hotel lobby with sofas and plants, photograph",
+   "seed": 47,
+   "cutout": false,
+   "wide": true
+  }
+ },
+ "scenes": [
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "sofa",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": "start"
+    }
+   ],
+   "chapter": "Intro",
+   "say": "Your gym makes good money when you stay on the sofa.",
+   "lines": [
+    [
+     "Your|s",
+     "gym|b"
+    ],
+    [
+     "makes|s",
+     "money|i"
+    ],
+    [
+     "when|s",
+     "you|s"
+    ],
+    [
+     "stay home.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "That sounds like a joke. But look at the numbers.",
+   "lines": [
+    [
+     "Sounds|s",
+     "like|s"
+    ],
+    [
+     "a|s",
+     "joke?|i"
+    ],
+    [
+     "Look|s",
+     "at|s"
+    ],
+    [
+     "the|x",
+     "numbers.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "dumbbell",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "Planet Fitness is one of the biggest gym chains in the world. It has about seven thousand members for every club.",
+   "lines": [
+    [
+     "Planet|b",
+     "Fitness:|b"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "7,000 members|r"
+    ],
+    [
+     "per|i",
+     "club.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "building",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "So how many people can fit inside one? Around three hundred.",
+   "lines": [
+    [
+     "How|s",
+     "many|s"
+    ],
+    [
+     "fit|i",
+     "inside?|i"
+    ],
+    [
+     "Around|s"
+    ],
+    [
+     "300.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Seven thousand people pay for a room that holds three hundred.",
+   "lines": [
+    [
+     "7,000|b",
+     "pay.|s"
+    ],
+    [
+     "Only|s"
+    ],
+    [
+     "300|x"
+    ],
+    [
+     "fit.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "pizza",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "And for a new member, it starts at just fifteen dollars a month. That's less than a couple of pizzas.",
+   "lines": [
+    [
+     "From|s",
+     "just|s"
+    ],
+    [
+     "$15|r"
+    ],
+    [
+     "a|i",
+     "month.|i"
+    ],
+    [
+     "Less|s",
+     "than|s"
+    ],
+    [
+     "two|b",
+     "pizzas.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "moneybag",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "So how does a price that small build a company with over a billion dollars in yearly revenue?",
+   "lines": [
+    [
+     "How|s",
+     "does|s"
+    ],
+    [
+     "that|i",
+     "build|s"
+    ],
+    [
+     "a|s",
+     "billion|x"
+    ],
+    [
+     "dollar|b",
+     "company?|s"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "The answer is hiding in your calendar, in the treadmill, and in one very human mistake.",
+   "lines": [
+    [
+     "The|s",
+     "answer?|i"
+    ],
+    [
+     "One|s",
+     "very|s"
+    ],
+    [
+     "human|b"
+    ],
+    [
+     "mistake.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "chapter": "The empty room trick",
+   "say": "Let's start with the math that every gym has to solve.",
+   "lines": [
+    [
+     "The|s",
+     "math|i"
+    ],
+    [
+     "every|s",
+     "gym|b"
+    ],
+    [
+     "has|s",
+     "to|s"
+    ],
+    [
+     "solve.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "treadmill",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "A gym is expensive before the first person walks in. There's rent, machines, power, cleaning and staff.",
+   "lines": [
+    [
+     "Rent.|s",
+     "Machines.|i"
+    ],
+    [
+     "Power.|b"
+    ],
+    [
+     "Cleaning.|s"
+    ],
+    [
+     "Staff.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "And those bills are almost the same, whether ten people come or two hundred.",
+   "lines": [
+    [
+     "10|b",
+     "people|s"
+    ],
+    [
+     "or|s",
+     "200?|b"
+    ],
+    [
+     "Almost|s"
+    ],
+    [
+     "the|x",
+     "same|x",
+     "bill.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "So one extra member who rarely comes costs the gym almost nothing.",
+   "lines": [
+    [
+     "A|s",
+     "member|s"
+    ],
+    [
+     "who|s",
+     "rarely|i",
+     "comes|s"
+    ],
+    [
+     "costs|s",
+     "almost|s"
+    ],
+    [
+     "nothing.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "bike",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "But a member who comes every single day takes a machine, a locker and a parking space.",
+   "lines": [
+    [
+     "A|s",
+     "daily|b",
+     "member|s"
+    ],
+    [
+     "takes|s",
+     "a|s",
+     "machine,|i"
+    ],
+    [
+     "a|s",
+     "locker,|s"
+    ],
+    [
+     "a|x",
+     "space.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Both of them pay the same price.",
+   "lines": [
+    [
+     "And|s",
+     "both|s"
+    ],
+    [
+     "pay|i"
+    ],
+    [
+     "the|s",
+     "same|x",
+     "price.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "door",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "Now imagine all seven thousand members arrive at once. Three hundred go in. Sixty seven hundred wait outside.",
+   "lines": [
+    [
+     "All|i",
+     "at|i",
+     "once?|i"
+    ],
+    [
+     "300|b",
+     "go|s",
+     "in.|s"
+    ],
+    [
+     "6,700|x"
+    ],
+    [
+     "wait|s",
+     "outside.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "gym",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 2,
+     "color": "true"
+    }
+   ],
+   "say": "It never happens, of course. People come at different times. And many don't come much at all.",
+   "lines": [
+    [
+     "It|s",
+     "never|i"
+    ],
+    [
+     "happens.|s"
+    ],
+    [
+     "Many|s"
+    ],
+    [
+     "don't|x",
+     "come|x"
+    ],
+    [
+     "much.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "chairs",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "So a cheap gym is a bit like an airline that sells the same seat over and over.",
+   "lines": [
+    [
+     "Like|s",
+     "selling|s"
+    ],
+    [
+     "the|s",
+     "same|i"
+    ],
+    [
+     "seat|x"
+    ],
+    [
+     "again|b",
+     "and|b",
+     "again.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "But this only works if the right people sign up. And that's where it gets clever.",
+   "lines": [
+    [
+     "But|s",
+     "it|s",
+     "needs|s"
+    ],
+    [
+     "the|s",
+     "right|i"
+    ],
+    [
+     "people.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "weights",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 3,
+     "color": "true"
+    }
+   ],
+   "chapter": "Built for people who don't love gyms",
+   "say": "Think of a classic gym. Heavy weights, loud music, and people who train every day.",
+   "lines": [
+    [
+     "A|s",
+     "classic|i",
+     "gym:|s"
+    ],
+    [
+     "heavy|b",
+     "weights,|b"
+    ],
+    [
+     "loud|s",
+     "music,|s"
+    ],
+    [
+     "every|x",
+     "day.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "kettlebell",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "Those members are loyal. But they use the place a lot.",
+   "lines": [
+    [
+     "They're|s",
+     "loyal.|i"
+    ],
+    [
+     "But|s",
+     "they|s"
+    ],
+    [
+     "use|x",
+     "it|x"
+    ],
+    [
+     "a|b",
+     "lot.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Planet Fitness went the other way. It wants everyone else.",
+   "lines": [
+    [
+     "Planet|s",
+     "Fitness|s"
+    ],
+    [
+     "wants|s"
+    ],
+    [
+     "everyone|x"
+    ],
+    [
+     "else.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "shoes",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Its own report says it's for all fitness levels, even beginners. You don't need to be fit to join.",
+   "lines": [
+    [
+     "All|i",
+     "levels.|i"
+    ],
+    [
+     "Even|s"
+    ],
+    [
+     "beginners.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "pool",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": 4,
+     "atw": 1,
+     "color": "true"
+    }
+   ],
+   "say": "And look at what you won't find inside. No pool. No group classes. No day care. No juice bar.",
+   "lines": [
+    [
+     "No|s",
+     "pool.|b"
+    ],
+    [
+     "No|s",
+     "classes.|i"
+    ],
+    [
+     "No|s",
+     "day|s",
+     "care.|s"
+    ],
+    [
+     "No|s",
+     "juice|x",
+     "bar.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Those things cost money, and take up space. So the club fills the room with machines instead.",
+   "lines": [
+    [
+     "Fewer|s",
+     "extras.|i"
+    ],
+    [
+     "More|s"
+    ],
+    [
+     "machines.|x"
+    ],
+    [
+     "Lower|b",
+     "price.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Average",
+       "value": 69.0,
+       "label_value": "$69"
+      },
+      {
+       "label": "Basic card",
+       "value": 15.0,
+       "label_value": "$15",
+       "hi": true
+      }
+     ],
+     "atw": 1
+    }
+   ],
+   "say": "And the price does the rest. In twenty twenty four, the average United States gym cost about sixty nine dollars a month.",
+   "lines": [
+    [
+     "Average|b",
+     "gym:|b"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$69 a month|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "Fifteen dollars feels different. It's so small that you don't really think about it.",
+   "lines": [
+    [
+     "$15|b",
+     "feels|s"
+    ],
+    [
+     "so|i",
+     "small|i"
+    ],
+    [
+     "you|s",
+     "don't|s"
+    ],
+    [
+     "think|x",
+     "about|x",
+     "it.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "And that is the most powerful thing about a low price. It's easy to say yes. And it's easy to forget.",
+   "lines": [
+    [
+     "Easy|i",
+     "to|s"
+    ],
+    [
+     "say|s",
+     "yes.|b"
+    ],
+    [
+     "Easy|s",
+     "to|s"
+    ],
+    [
+     "forget.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "wallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "For about twenty six years, the basic price was even lower. Ten dollars. It only went up for new members in twenty twenty four.",
+   "lines": [
+    [
+     "From|s",
+     "1998|b"
+    ],
+    [
+     "to|s",
+     "2024:|s"
+    ],
+    [
+     "$10|r"
+    ],
+    [
+     "a|i",
+     "month.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Now here's the funny part. Sometimes, this gym gave its members pizza.",
+   "lines": [
+    [
+     "And|s",
+     "sometimes,|i"
+    ],
+    [
+     "the|s",
+     "gym|s"
+    ],
+    [
+     "gave|s",
+     "out|s"
+    ],
+    [
+     "pizza.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "bagel",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "chapter": "Pizza in a gym",
+   "say": "Yes, really. NPR reported on it in twenty fourteen. Pizza dinners and bagel breakfasts, once a month.",
+   "lines": [
+    [
+     "Yes,|i",
+     "really.|i"
+    ],
+    [
+     "Pizza|s",
+     "dinners.|s"
+    ],
+    [
+     "Bagel|b"
+    ],
+    [
+     "breakfasts.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Why would a gym do that? Because it has a different fear.",
+   "lines": [
+    [
+     "Why|s",
+     "would|s"
+    ],
+    [
+     "a|s",
+     "gym|b"
+    ],
+    [
+     "do|i",
+     "that?|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "door",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 7
+    }
+   ],
+   "say": "Its fear isn't that you don't come. Its fear is that you cancel.",
+   "lines": [
+    [
+     "The|s",
+     "fear|i"
+    ],
+    [
+     "isn't|s",
+     "an|s"
+    ],
+    [
+     "empty|s",
+     "gym.|s"
+    ],
+    [
+     "It's|s"
+    ],
+    [
+     "you cancel.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "hourglass",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "The same report said that most gyms lose around half of their members every year.",
+   "lines": [
+    [
+     "Most|s",
+     "gyms|s"
+    ],
+    [
+     "lose|i",
+     "around|s"
+    ],
+    [
+     "half|x"
+    ],
+    [
+     "their|s",
+     "members|s"
+    ],
+    [
+     "every|b",
+     "year.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "So a gym is like a bucket with a hole. It has to keep pouring in new people.",
+   "lines": [
+    [
+     "Like|s",
+     "a|s"
+    ],
+    [
+     "bucket|i"
+    ],
+    [
+     "with|s",
+     "a|s"
+    ],
+    [
+     "hole.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "pizza",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "A free slice makes you feel like you got something back. Even in a month when you never touched a machine.",
+   "lines": [
+    [
+     "A|s",
+     "free|s",
+     "slice|i"
+    ],
+    [
+     "makes|s",
+     "you|s",
+     "feel|s"
+    ],
+    [
+     "you|s",
+     "got|s"
+    ],
+    [
+     "something|x",
+     "back.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "lobby",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 2,
+     "color": "true"
+    }
+   ],
+   "say": "And the entrance matters too. Many gyms now have lobbies that look like nice hotels.",
+   "lines": [
+    [
+     "And|s",
+     "the|s"
+    ],
+    [
+     "lobby|b"
+    ],
+    [
+     "looks|s",
+     "like|s"
+    ],
+    [
+     "a|s",
+     "hotel.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "The heavy weights often sit at the back, so a beginner doesn't get scared at the door.",
+   "lines": [
+    [
+     "Scary|i",
+     "weights?|s"
+    ],
+    [
+     "Often|s"
+    ],
+    [
+     "at|x",
+     "the|x",
+     "back.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Nice, friendly, cheap. But that's not the crazy part. The crazy part is inside your head.",
+   "lines": [
+    [
+     "The|s",
+     "crazy|i",
+     "part|s"
+    ],
+    [
+     "is|s"
+    ],
+    [
+     "inside your head.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "magnifier",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "chapter": "What 7,752 gym members did",
+   "say": "Two economists wanted to know if people choose the right gym deal. So they got real data.",
+   "lines": [
+    [
+     "Two|s",
+     "economists|i"
+    ],
+    [
+     "wanted|s"
+    ],
+    [
+     "real|x",
+     "data.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "keys",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "Three health clubs. Three years. Seven thousand, seven hundred and fifty two members.",
+   "lines": [
+    [
+     "3|b",
+     "clubs.|s"
+    ],
+    [
+     "3|i",
+     "years.|i"
+    ],
+    [
+     "7,752|x"
+    ],
+    [
+     "members.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "These were not Planet Fitness clubs. They were normal, more expensive gyms.",
+   "lines": [
+    [
+     "Not|s"
+    ],
+    [
+     "Planet|i",
+     "Fitness.|i"
+    ],
+    [
+     "Normal,|s"
+    ],
+    [
+     "pricier|x"
+    ],
+    [
+     "gyms.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "People could buy ten visits for a hundred dollars. That's ten dollars each time.",
+   "lines": [
+    [
+     "Option|s",
+     "one:|b"
+    ],
+    [
+     "10|s",
+     "visits,|s"
+    ],
+    [
+     "$10 each|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "wallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "Or they could pay a monthly fee, of over seventy dollars, and come as often as they liked.",
+   "lines": [
+    [
+     "Option|s",
+     "two:|b"
+    ],
+    [
+     "unlimited,|i"
+    ],
+    [
+     "over|s"
+    ],
+    [
+     "$70 a month|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Unlimited sounds better, right? So guess how often those monthly members came.",
+   "lines": [
+    [
+     "Unlimited|i"
+    ],
+    [
+     "sounds|s"
+    ],
+    [
+     "better,|x"
+    ],
+    [
+     "right?|s"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "About four times a month.",
+   "lines": [
+    [
+     "About|s"
+    ],
+    [
+     "4|x",
+     "times|x"
+    ],
+    [
+     "a|i",
+     "month.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Pass",
+       "value": 10.0,
+       "label_value": "$10"
+      },
+      {
+       "label": "Monthly plan",
+       "value": 17.0,
+       "label_value": "$17",
+       "hi": true
+      }
+     ],
+     "atw": 2
+    }
+   ],
+   "say": "So every visit really cost them more than seventeen dollars. They could have paid ten.",
+   "lines": [
+    [
+     "Each|s",
+     "visit|s"
+    ],
+    [
+     "really|i",
+     "cost|s"
+    ],
+    [
+     "over|s"
+    ],
+    [
+     "$17|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "piggy",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Eighty percent of the monthly members would have saved money by paying per visit.",
+   "lines": [
+    [
+     "Would|s",
+     "have|s"
+    ],
+    [
+     "saved|i",
+     "by|s"
+    ],
+    [
+     "paying|s",
+     "per|b",
+     "visit:|b"
+    ],
+    [
+     "80%|counter"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "On average, they gave up about six hundred dollars over their whole membership.",
+   "lines": [
+    [
+     "Lost|i",
+     "savings,|s"
+    ],
+    [
+     "on|s",
+     "average:|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$600|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "These people weren't silly. They made the same mistake that nearly all of us make.",
+   "lines": [
+    [
+     "They|s",
+     "weren't|s"
+    ],
+    [
+     "silly.|i"
+    ],
+    [
+     "They|s",
+     "were|s"
+    ],
+    [
+     "human.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "notebook",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "When members were asked, they expected to go about nine and a half times a month.",
+   "lines": [
+    [
+     "What|s",
+     "they|s"
+    ],
+    [
+     "expected:|i"
+    ],
+    [
+     "9.5|x"
+    ],
+    [
+     "visits|b",
+     "a|s",
+     "month.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Plan",
+       "value": 9.5,
+       "label_value": "9.5"
+      },
+      {
+       "label": "Reality",
+       "value": 4.2,
+       "label_value": "4.2",
+       "hi": true
+      }
+     ],
+     "atw": 1
+    }
+   ],
+   "say": "The real number was a little over four.",
+   "lines": [
+    [
+     "What|s"
+    ],
+    [
+     "happened:|i"
+    ],
+    [
+     "a|s",
+     "bit|s",
+     "over|s"
+    ],
+    [
+     "4.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "We don't buy for the person we are. We buy for the person we hope to be.",
+   "lines": [
+    [
+     "We|s",
+     "buy|s"
+    ],
+    [
+     "for|s",
+     "the|s",
+     "person|s"
+    ],
+    [
+     "we|s",
+     "hope|i"
+    ],
+    [
+     "to|x",
+     "be.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "And then comes the slow part. Quitting.",
+   "lines": [
+    [
+     "Then|s",
+     "comes|s"
+    ],
+    [
+     "the|s",
+     "slow|i",
+     "part:|s"
+    ],
+    [
+     "quitting.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "clock",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "In the study, monthly members waited more than two full months between their last visit and the day they cancelled.",
+   "lines": [
+    [
+     "Last|i",
+     "visit|i"
+    ],
+    [
+     "to|s",
+     "cancelling:|b"
+    ],
+    [
+     "over|s"
+    ],
+    [
+     "2|x",
+     "months.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "moneybag",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 6
+    }
+   ],
+   "say": "At seventy dollars a month, that's about a hundred and forty dollars, for nothing at all.",
+   "lines": [
+    [
+     "2|s",
+     "months|s"
+    ],
+    [
+     "at|s",
+     "$70|b"
+    ],
+    [
+     "is|s",
+     "about|s"
+    ],
+    [
+     "$140|r"
+    ],
+    [
+     "for|i",
+     "nothing.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "champagne",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "chapter": "January",
+   "say": "Now, when do people feel most hopeful about the person they'll become?",
+   "lines": [
+    [
+     "When|s",
+     "do|s",
+     "we|s"
+    ],
+    [
+     "feel|s"
+    ],
+    [
+     "most|i"
+    ],
+    [
+     "hopeful?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "You know the answer. It's the start of a new year.",
+   "lines": [
+    [
+     "You|s",
+     "know.|i"
+    ],
+    [
+     "A|s",
+     "new|x"
+    ],
+    [
+     "year.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "confetti",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "Planet Fitness tells its investors that more people usually join in January than in other months.",
+   "lines": [
+    [
+     "The|s",
+     "big|s"
+    ],
+    [
+     "joining|i"
+    ],
+    [
+     "month?|s"
+    ],
+    [
+     "January.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "champagne",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "And remember the famous New Year's Eve party in Times Square? For more than ten years, this gym has been a sponsor.",
+   "lines": [
+    [
+     "The|s",
+     "party|s",
+     "in|s"
+    ],
+    [
+     "Times|b",
+     "Square?|b"
+    ],
+    [
+     "This|s",
+     "gym|s"
+    ],
+    [
+     "sponsors|x",
+     "it.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "The company says over a billion people around the world see it on TV.",
+   "lines": [
+    [
+     "Seen|s",
+     "by|s"
+    ],
+    [
+     "over|s"
+    ],
+    [
+     "1|x",
+     "billion|x"
+    ],
+    [
+     "people,|i"
+    ],
+    [
+     "it|s",
+     "says.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "sofa",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "So you're on the sofa, with cake, making promises. And there it is. A gym, for a few dollars.",
+   "lines": [
+    [
+     "You.|s"
+    ],
+    [
+     "Sofa.|i"
+    ],
+    [
+     "Promises.|b"
+    ],
+    [
+     "And|s"
+    ],
+    [
+     "a|x",
+     "cheap|x",
+     "gym.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "It might be some of the best timed advertising on earth.",
+   "lines": [
+    [
+     "Now|s",
+     "that's|s"
+    ],
+    [
+     "perfect|i"
+    ],
+    [
+     "timing.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "But memberships are only the part you can see. There's a second business behind the front door.",
+   "lines": [
+    [
+     "But|s",
+     "there's|s"
+    ],
+    [
+     "a|s",
+     "second|i"
+    ],
+    [
+     "business.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "building",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "chapter": "The real money machine",
+   "say": "At the end of twenty twenty five, there were two thousand, eight hundred and ninety six clubs.",
+   "lines": [
+    [
+     "End|s",
+     "of|s",
+     "2025:|b"
+    ],
+    [
+     "2,896|x"
+    ],
+    [
+     "clubs.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "All clubs",
+       "value": 2896.0,
+       "label_value": "2,896"
+      },
+      {
+       "label": "Company owned",
+       "value": 292.0,
+       "label_value": "292",
+       "hi": true
+      }
+     ],
+     "atw": 1
+    }
+   ],
+   "say": "How many did the company own itself? Only two hundred and ninety two. About one in ten.",
+   "lines": [
+    [
+     "It|s",
+     "owned|i"
+    ],
+    [
+     "only|s"
+    ],
+    [
+     "292.|x"
+    ],
+    [
+     "About|s"
+    ],
+    [
+     "1|b",
+     "in|b",
+     "10.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "The rest belong to franchise owners. They pay to use the name and the system.",
+   "lines": [
+    [
+     "The|s",
+     "rest|s"
+    ],
+    [
+     "belong|s",
+     "to|s"
+    ],
+    [
+     "franchise|i"
+    ],
+    [
+     "owners.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "burger",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "It's the same idea that made burger chains so big. Somebody else opens the store, and you take a share.",
+   "lines": [
+    [
+     "Same|s",
+     "idea|i"
+    ],
+    [
+     "as|s",
+     "the|s"
+    ],
+    [
+     "burger|x"
+    ],
+    [
+     "chains.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "key",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "That share is called a royalty. On average, it's about six point seven percent of the members' fees.",
+   "lines": [
+    [
+     "The|s",
+     "royalty:|i"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "6.7%|r"
+    ],
+    [
+     "of|s",
+     "member|b",
+     "fees.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "It sounds tiny. But in twenty twenty five, royalties brought in about three hundred and fifteen million dollars.",
+   "lines": [
+    [
+     "Tiny?|i"
+    ],
+    [
+     "In|s",
+     "2025:|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$315 million|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "And who pays the rent at those clubs? The club owner does.",
+   "lines": [
+    [
+     "And|s",
+     "who|s"
+    ],
+    [
+     "pays|s",
+     "the|s"
+    ],
+    [
+     "rent?|i"
+    ],
+    [
+     "The club owner.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "But wait. There's something even smarter, and you've probably run on it.",
+   "lines": [
+    [
+     "Something|s"
+    ],
+    [
+     "even|s",
+     "smarter.|i"
+    ],
+    [
+     "You|s",
+     "may|s",
+     "have|s"
+    ],
+    [
+     "run|x",
+     "on|x",
+     "it.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "treadmill",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "The treadmills. When a franchise owner opens a club, the company sells them the machines.",
+   "lines": [
+    [
+     "The|s"
+    ],
+    [
+     "treadmills.|x"
+    ],
+    [
+     "The|s",
+     "company|s"
+    ],
+    [
+     "sells|i",
+     "them|s"
+    ],
+    [
+     "to|s",
+     "owners.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "clock",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "And generally, those machines must be replaced every five to nine years. So the sale comes back again.",
+   "lines": [
+    [
+     "Replaced|i"
+    ],
+    [
+     "every|s"
+    ],
+    [
+     "5|x",
+     "to|x",
+     "9|x"
+    ],
+    [
+     "years.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Royalties",
+       "value": 315.0,
+       "label_value": "$315M"
+      },
+      {
+       "label": "Equipment",
+       "value": 310.0,
+       "label_value": "$310M",
+       "hi": true
+      }
+     ],
+     "atw": 0
+    }
+   ],
+   "say": "In one year, equipment brought in about three hundred and ten million dollars. Almost as much as the royalties.",
+   "lines": [
+    [
+     "Equipment:|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$310 million|r"
+    ],
+    [
+     "in|i",
+     "a|i",
+     "year.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "So out of every hundred dollars of revenue, about forty one came from its own clubs.",
+   "lines": [
+    [
+     "Per|s",
+     "$100:|i"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$41|x"
+    ],
+    [
+     "from|s",
+     "its|s"
+    ],
+    [
+     "own|b",
+     "clubs.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "bike",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "About thirty five came from the franchise side. And about twenty three came from selling equipment.",
+   "lines": [
+    [
+     "$35|b",
+     "franchise.|s"
+    ],
+    [
+     "$23|x"
+    ],
+    [
+     "equipment.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "So it's a gym. But it's also a landlord of a brand, and a treadmill shop.",
+   "lines": [
+    [
+     "A|s",
+     "gym.|b"
+    ],
+    [
+     "A|s",
+     "brand.|i"
+    ],
+    [
+     "And|s",
+     "a|s"
+    ],
+    [
+     "treadmill|x",
+     "shop.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Basic",
+       "value": 15.0,
+       "label_value": "$15"
+      },
+      {
+       "label": "Black Card",
+       "value": 25.0,
+       "label_value": "$25",
+       "hi": true
+      }
+     ],
+     "atw": 0
+    }
+   ],
+   "chapter": "The small upgrade",
+   "say": "And there's one more trick on the price board. The basic card is fifteen dollars. The better one is about twenty five.",
+   "lines": [
+    [
+     "Basic:|s",
+     "$15.|b"
+    ],
+    [
+     "Better:|i"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$25|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "massage",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 8
+    }
+   ],
+   "say": "With the better card, you can use every club, bring a friend, and sit in a massage chair.",
+   "lines": [
+    [
+     "Every|s",
+     "club.|i"
+    ],
+    [
+     "Bring|s",
+     "a|b",
+     "friend.|b"
+    ],
+    [
+     "And|s",
+     "a|s"
+    ],
+    [
+     "massage|x",
+     "chair.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Ten dollars more. It feels small, because the first price was small.",
+   "lines": [
+    [
+     "Just|s"
+    ],
+    [
+     "$10|x"
+    ],
+    [
+     "more.|i"
+    ],
+    [
+     "Feels|s",
+     "small.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "keys",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "So how many members pick the more expensive card? About two out of three.",
+   "lines": [
+    [
+     "Who|s",
+     "picks|s"
+    ],
+    [
+     "the|s",
+     "pricier|i",
+     "card?|s"
+    ],
+    [
+     "About|s"
+    ],
+    [
+     "2|x",
+     "in|x",
+     "3.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "wallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "Then add a yearly fee. Forty nine dollars is the standard. Many people forget about that one.",
+   "lines": [
+    [
+     "Plus|s",
+     "a|s"
+    ],
+    [
+     "yearly|b",
+     "fee:|b"
+    ],
+    [
+     "$49|r"
+    ],
+    [
+     "Easy|i",
+     "to|i",
+     "forget.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "moneybag",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "Put it together, and the average member brings in about two hundred and fifty dollars a year.",
+   "lines": [
+    [
+     "Average|s"
+    ],
+    [
+     "member:|i"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$250 a year|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "To be fair, that can be a great deal. If you go three times a week, it's under two dollars a visit.",
+   "lines": [
+    [
+     "Go|s",
+     "3|i",
+     "times|i"
+    ],
+    [
+     "a|s",
+     "week?|s"
+    ],
+    [
+     "Under|s"
+    ],
+    [
+     "$2|x"
+    ],
+    [
+     "a|b",
+     "visit.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "And that's the beautiful, strange thing. The people who don't come help pay for the people who do.",
+   "lines": [
+    [
+     "People|s",
+     "who|s"
+    ],
+    [
+     "don't|i",
+     "come|s"
+    ],
+    [
+     "help|s",
+     "pay|s",
+     "for|s"
+    ],
+    [
+     "those|s",
+     "who|s"
+    ],
+    [
+     "do.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "chapter": "Recap",
+   "say": "Quick recap. Here's the gym machine in four steps.",
+   "lines": [
+    [
+     "Quick|s",
+     "recap.|i"
+    ],
+    [
+     "In|s"
+    ],
+    [
+     "4|x",
+     "steps.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "door",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "One. Sell far more memberships than there is space.",
+   "lines": [
+    [
+     "One.|b"
+    ],
+    [
+     "Sell|s",
+     "more|i"
+    ],
+    [
+     "than|s"
+    ],
+    [
+     "the|x",
+     "space.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "Two. Keep the price so low that it's easy to join, and easy to forget.",
+   "lines": [
+    [
+     "Two.|b"
+    ],
+    [
+     "A|s",
+     "price|s",
+     "so|s"
+    ],
+    [
+     "low|i"
+    ],
+    [
+     "you|s",
+     "forget|x",
+     "it.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "confetti",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "Three. Arrive in January, when we all believe in our future selves.",
+   "lines": [
+    [
+     "Three.|b"
+    ],
+    [
+     "Show|s",
+     "up|s"
+    ],
+    [
+     "in|s"
+    ],
+    [
+     "January.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "treadmill",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "Four. Let other people open the clubs, take a share, and sell them the machines.",
+   "lines": [
+    [
+     "Four.|b"
+    ],
+    [
+     "Take|i",
+     "a|i",
+     "share.|i"
+    ],
+    [
+     "And|s",
+     "sell|s"
+    ],
+    [
+     "the|x",
+     "machines.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "chapter": "The money lesson",
+   "say": "Now let's turn this around, and use it to save you money.",
+   "lines": [
+    [
+     "Now|s",
+     "let's|s"
+    ],
+    [
+     "save|i"
+    ],
+    [
+     "you|x"
+    ],
+    [
+     "money.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "scale",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "Rule one. Don't look at the monthly price. Look at the price per use.",
+   "lines": [
+    [
+     "Rule|b",
+     "1.|b"
+    ],
+    [
+     "Look|s",
+     "at|s",
+     "the|s"
+    ],
+    [
+     "price|i"
+    ],
+    [
+     "per|x",
+     "use.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "notebook",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "Take what you paid last month, and divide it by how many times you really went.",
+   "lines": [
+    [
+     "What|s",
+     "you|s",
+     "paid|b"
+    ],
+    [
+     "divided|s",
+     "by|s"
+    ],
+    [
+     "times|i",
+     "you|i"
+    ],
+    [
+     "really|x",
+     "went.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "One visit",
+       "value": 15.0,
+       "label_value": "$15"
+      },
+      {
+       "label": "Ten visits",
+       "value": 1.5,
+       "label_value": "$1.50",
+       "hi": true
+      }
+     ],
+     "atw": 2
+    }
+   ],
+   "say": "Fifteen dollars and one visit? That's a fifteen dollar visit. Fifteen dollars and ten visits? A dollar fifty.",
+   "lines": [
+    [
+     "1|s",
+     "visit:|s",
+     "$15.|b"
+    ],
+    [
+     "10|s",
+     "visits:|s"
+    ],
+    [
+     "$1.50 each|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "magnifier",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "It works for everything. Streaming, apps, clubs, even that bread machine in the kitchen.",
+   "lines": [
+    [
+     "Streaming.|i"
+    ],
+    [
+     "Apps.|s",
+     "Clubs.|b"
+    ],
+    [
+     "Works|s",
+     "for|s"
+    ],
+    [
+     "everything.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Rule two. Plan with your past, not with your hopes.",
+   "lines": [
+    [
+     "Rule|b",
+     "2.|b"
+    ],
+    [
+     "Plan|s",
+     "with|s"
+    ],
+    [
+     "your|s",
+     "past,|x"
+    ],
+    [
+     "not|s",
+     "your|s",
+     "hopes.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "shoes",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "If you went four times last month, you'll probably go about four times next month. Buy for that person.",
+   "lines": [
+    [
+     "Went|s",
+     "4|b",
+     "times?|b"
+    ],
+    [
+     "Expect|i"
+    ],
+    [
+     "about|x",
+     "4.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "bottle",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "Rule three. Start with the smallest deal. A day pass, or a month with no contract. Upgrade when you've earned it.",
+   "lines": [
+    [
+     "Rule|b",
+     "3.|b"
+    ],
+    [
+     "Start|s",
+     "small.|i"
+    ],
+    [
+     "Upgrade|s"
+    ],
+    [
+     "later.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "clock",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "And rule four. The day you pay for something new, set a reminder to check it in sixty days.",
+   "lines": [
+    [
+     "Rule|b",
+     "4.|b"
+    ],
+    [
+     "Set|s",
+     "a|s"
+    ],
+    [
+     "reminder:|i"
+    ],
+    [
+     "60 days|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "If you're using it, great. Keep it. If you aren't, cancel it that same day.",
+   "lines": [
+    [
+     "Using|i",
+     "it?|i"
+    ],
+    [
+     "Keep|s",
+     "it.|s"
+    ],
+    [
+     "Not|b",
+     "using|b",
+     "it?|b"
+    ],
+    [
+     "Cancel today.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "towel",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Because the most expensive membership isn't the one with the highest price.",
+   "lines": [
+    [
+     "The|s",
+     "most|s"
+    ],
+    [
+     "expensive|b"
+    ],
+    [
+     "membership|s"
+    ],
+    [
+     "isn't|s",
+     "the|s"
+    ],
+    [
+     "priciest.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "It's the one you never use.",
+   "lines": [
+    [
+     "It's|s",
+     "the|s",
+     "one|s"
+    ],
+    [
+     "you|s"
+    ],
+    [
+     "never|x"
+    ],
+    [
+     "use.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "dumbbell",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 0
+    }
+   ],
+   "say": "So if you join a gym this January, enjoy it. And go often. You'll be getting the best deal in the building.",
+   "lines": [
+    [
+     "Joining?|s"
+    ],
+    [
+     "Go|i",
+     "often.|i"
+    ],
+    [
+     "Get|s",
+     "the|s"
+    ],
+    [
+     "best|x",
+     "deal|x"
+    ],
+    [
+     "in|s",
+     "the|s",
+     "building.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [
+    {
+     "type": "follow",
+     "x": 960,
+     "y": 900,
+     "lag": 0.4,
+     "atw": 0
+    }
+   ],
+   "say": "Subscribe for a new money story every day.",
+   "lines": [
+    [
+     "Subscribe|s"
+    ],
+    [
+     "for|s",
+     "a|s",
+     "new|s"
+    ],
+    [
+     "money|i",
+     "story|i"
+    ],
+    [
+     "every|x",
+     "day.|x"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "Planet Fitness 2025 annual report (Form 10-K): about 20.8 million members; 2,896 clubs, 2,604 franchisee-owned and 292 corporate-owned; revenue $1.32 billion; system-wide sales $5.3 billion; royalty revenue $314.6 million; average royalty rate 6.7%; corporate-owned clubs 41.2%, franchise 35.4% and equipment 23.4% of revenue; equipment revenue $310.1 million; equipment replaced every five to nine years; franchise segment adjusted EBITDA $336.6 million on $468.0 million of revenue; Classic Card from $15, Black Card $24.99, annual fee $49; Black Card share 66.5%; industry average dues $69 in 2024; no pools, group classes, day care or juice bars; joins typically higher in January; Times Square New Year's Eve sponsorship; non-committal membership option",
+  "NPR Planet Money, Stacey Vanek Smith, \"Why We Sign Up For Gym Memberships But Never Go To The Gym\" (30 December 2014, via GBH): average of 6,500 members per Planet Fitness gym, most hold around 300 people; most gyms lose around half their members a year; monthly bagel breakfasts and pizza dinners; weight rooms often placed at the back",
+  "Stefano DellaVigna and Ulrike Malmendier, \"Paying Not to Go to the Gym\", American Economic Review (2006): 7,752 members of three US health clubs over three years; monthly fee over $70, 4.3 visits a month, over $17 per visit versus a $10 pass; 80% would have saved by paying per visit; about $600 lost per membership; 9.5 visits predicted versus 4.17 actual; 2.31 full months between last visit and cancellation",
+  "CBS News (May 2024): Planet Fitness raised its Classic price for new members from $10 to $15, the first rise since 1998",
+  "Members per club, average paid per member, crowd and cost per visit examples are our own calculations from the figures above"
+ ],
+ "id": "2026-12-31-long-gym-memberships",
+ "format": "long",
+ "publish_date": "2026-12-31",
+ "label": "Ep. 035",
+ "thumbnail": {
+  "bg": "black",
+  "pos": "left",
+  "lines": [
+   [
+    "You|s",
+    "pay.|s"
+   ],
+   [
+    "You|s"
+   ],
+   [
+    "STAY|x"
+   ],
+   [
+    "HOME.|r"
+   ]
+  ],
+  "els": [
+   {
+    "type": "img",
+    "img": "treadmill",
+    "x": 1400,
+    "y": 540,
+    "w": 804,
+    "rot": -4
+   }
+  ]
+ }
+}

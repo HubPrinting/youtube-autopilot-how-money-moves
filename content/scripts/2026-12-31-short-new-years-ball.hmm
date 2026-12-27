@@ -1,0 +1,72 @@
+id: 2026-12-31-short-new-years-ball
+format: short
+publish_date: 2026-12-31
+label: Ep. 036
+title: The New Year's Eve Ball Began as Marketing 🎆
+tags: new year's eve, times square ball drop, new year's eve ball history, why do we drop a ball on new year's eve, times square history, new year's eve facts, marketing stories, clever marketing, publicity stunt, hidden business stories, brand stories, business explained, money facts, money explained, shorts
+description:
+  Why does a ball drop in Times Square on New Year's Eve? It started with a newspaper that wanted publicity for its new headquarters.
+
+  The New York Times threw a big fireworks party in 1904. When the city banned the fireworks, the paper lowered a glowing 700-pound ball instead, on the last night of 1907. The newspaper moved out a few years later, but the tradition stayed. The lesson: the best marketing is something people want to come back to.
+
+  #shorts #newyearseve #business #marketing #moneyfacts
+source: Times Square Alliance, "History of New Year's Eve and the Times Square Ball": 1904 party opened the new New York Times headquarters, with over 200,000 people reported; city banned the fireworks; first ball of iron and wood with one hundred 25-watt bulbs, five feet across, 700 pounds; newspaper moved in 1914 (some sources say 1913); no ball in 1942 and 1943
+source: Smithsonian Magazine, "The First-Ever Times Square Ball Drop" (2024): publisher Adolph Ochs wanted publicity for the paper's new headquarters
+source: Planet Fitness 2025 annual report (10-K): sponsor of the Times Square New Year's Eve celebration, estimated over one billion TV viewers a year
+image ball: shiny round glass disco ball glowing with golden lights, product photo | seed=11
+image papers: rolled old newspaper tied with string, product photo | seed=14
+image tower: tall narrow old stone skyscraper building, no signs, product photo | seed=19
+image rocket: red firework rocket on a wooden stick, product photo | seed=8
+image bulb: single glowing vintage light bulb, product photo | seed=21
+image coins: small pile of shiny gold coins, product photo | seed=21
+
+== black top
+say: The New Year's Eve ball began as marketing.
+show: The / **New Year's** / *ball* began / as !!marketing.!!
+@img ball atw=start y=1390 w=520
+
+== paper center
+say: And it only exists because fireworks got banned.
+show: It *exists* / because / **fireworks** / got !!banned.!!
+
+== white top
+say: In nineteen oh four, a New York newspaper opened a new tower.
+show: **1904.** / A *newspaper* / opens a / !!new tower.!!
+@img tower atw=5 y=1400 w=480
+
+== paper top
+say: It wanted publicity. So it threw a giant New Year's party, with fireworks.
+show: It wanted / *publicity.* / So: a party / with !!fireworks.!!
+@img rocket atw=7 y=1400 w=460
+
+== black center
+say: About two hundred thousand people came. Then the city banned the show.
+show: About / !!200,000!! / *people* came. / [Then: banned.]
+
+== white top
+say: So in nineteen oh seven, the paper lowered a glowing ball instead.
+show: So in **1907,** / it *lowered* / a glowing / !!ball.!!
+@img bulb atw=6 y=1400 w=440
+
+== red center
+say: Iron and wood. One hundred light bulbs. Seven hundred pounds.
+show: *Iron and wood.* / **100** bulbs. / !!700!! / **pounds.**
+
+== paper top
+say: A few years later, the newspaper moved out. The ball stayed.
+show: The **newspaper** / *moved out.* / The ball / !!stayed.!!
+@img papers atw=1 y=1400 w=480
+
+== black center
+say: Now sponsors pay to be part of it, with about a billion people watching.
+show: Now **sponsors** / *pay* to join. / About / [1 billion watch]
+
+== white top
+say: Great marketing doesn't feel like an ad. It feels like a tradition.
+show: Not / *an ad.* / A / !!tradition.!!
+@img coins atw=4 y=1400 w=440
+
+== paper center
+say: Follow for more money secrets.
+show: Follow for more / *money* / !!secrets.!!
+@follow
