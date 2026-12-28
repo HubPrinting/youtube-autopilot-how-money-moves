@@ -1,0 +1,572 @@
+id: 2027-01-01-long-dollar-stores
+format: long
+publish_date: 2027-01-01
+label: Ep. 037
+title: How Dollar Stores Make Billions From Tiny Prices
+tags: how dollar stores make money, dollar store, dollar general business model, dollar tree business model, dollar general, dollar tree, why dollar tree raised prices, are dollar stores cheaper, unit price, shrinkflation, pricing psychology, retail business explained, hidden business models, how companies make money, business explained, business case study, money explained, save money on groceries, money lesson
+description:
+  How do dollar stores make money when everything is so cheap? Dollar General sold $42.7 billion of goods in fiscal 2025, but kept only about 3.5 cents of every dollar as profit.
+
+  You'll learn how a simple one-dollar idea from 1955 grew into more than 20,000 stores, why package size matters more than the price tag, how Dollar Tree kept its $1 price for about 35 years, and the ten-second check that shows you if a small pack is really a good deal.
+
+  #dollarstore #business #money #savemoney #businessexplained
+source: Dollar General fiscal 2025 Form 10-K (March 2026): net sales $42.7 billion; cost of goods $29.6 billion; selling and general expenses $10.9 billion; net income $1.5 billion (3.54% of sales); 20,893 stores at 30 January 2026; about 75% of the US population within five miles; about 80% of stores in towns of 20,000 or fewer people; about 7,500 square feet per store; typical staff; consumables 82% of sales with the lowest margin, seasonal and home products with the highest; prices typically $10 or less
+source: Dollar Tree fiscal 2025 annual report and Form 10-K (March 2026): net sales $19.4 billion; 9,282 stores; gross margin 36.4%; income from continuing operations 6.3% of revenue; about 8,400 items per store; about 40% of purchases (retail value) imported directly; custom packaging, product sizes and package quantities; most products at $1.25 and 85% at $2.00 or less
+source: Cal Turner Jr., Vanderbilt University News (19 November 2018): Dollar Days idea, first store in Springfield, Kentucky on 1 June 1955, shoes sold at $1 each, canners bought at $12.75 a dozen and sold for $1; 29 stores and about $5 million of sales by 1957
+source: Dollar Tree, Our History: Only $1.00 started in 1986 with five stores; $1.25 rollout completed in 2022; Fortune (24 November 2021) on the price change
+source: The Guardian (28 June 2018), "Dollar stores are thriving": 4.5-ounce raisins against a 72-ounce bag for $10.50 (52% more); 16-ounce milk works out at $8 per gallon
+source: Consumer Reports, "Can you get good deals at dollar stores?": on like-sized items, at least one dollar store beat both supermarkets on the total bill
+source: McDonald's Restaurants by Market 2025: 13,706 restaurants in the United States
+source: US Bureau of Labor Statistics CPI-U annual averages: 109.6 (1986) and 270.970 (2021)
+source: Per store, per day, per item and per ounce examples are our own calculations from the figures above
+image onecoin: single shiny gold coin, product photo | seed=35
+image coins: small pile of shiny gold coins, product photo | seed=21
+image cash: thick stack of green dollar bills with paper band, product photo | seed=4
+image moneybag: brown canvas money bag tied with rope, product photo | seed=28
+image piggy: pink ceramic piggy bank, product photo | seed=8
+image store: small plain yellow single story shop building, no signs, product photo | seed=15
+image basket: red plastic shopping basket full of groceries, product photo | seed=13
+image cart: metal shopping cart full of groceries, product photo | seed=17
+image shoes: pair of brown leather shoes, product photo | seed=24
+image oneshoe: single brown leather shoe, product photo | seed=26
+image pot: large blue enamel cooking pot with lid, product photo | seed=11
+image vase: small white ceramic vase, product photo | seed=18
+image milk: small glass bottle of milk, food product photo | seed=6
+image bigmilk: large plain plastic gallon jug of milk, no label, food product photo | seed=33
+image raisins: small wooden bowl of raisins, food product photo | seed=22
+image flour: small paper sack of white flour with a wooden scoop, food product photo | seed=30
+image soap: bar of green soap, product photo | seed=14
+image sponge: yellow kitchen sponge, product photo | seed=20
+image toiletpaper: stack of toilet paper rolls, product photo | seed=39
+image balloons: bunch of colorful party balloons, product photo | seed=27
+image pumpkin: orange halloween pumpkin, product photo | seed=36
+image mug: plain red ceramic mug, product photo | seed=10
+image candle: scented candle in a glass jar without label, product photo | seed=25
+image ship: large cargo container ship, no text, product photo | seed=41
+image truck: plain white delivery truck, no text, product photo | seed=43
+image racket: tennis racket with yellow tennis ball, product photo | seed=37
+image scale: old brass balance scale, product photo | seed=34
+image magnifier: brass magnifying glass, product photo | seed=7
+image hourglass: wooden hourglass with sand, product photo | seed=12
+image car: small red family car, product photo | seed=16
+image key: single old brass key, product photo | seed=19
+image scissors: pair of steel scissors, product photo | seed=29
+image town: quiet small american town main street with brick buildings, no signs, photograph | seed=44 | photo | wide
+image road: long empty country road through green fields, photograph | seed=47 | photo | wide
+image aisle: discount store aisle with shelves full of colorful household products, no signs, photograph | seed=50 | photo | wide
+thumbnail: black left | Cheap / *isn't* / [CHEAP] | @img onecoin | @circle
+
+== paper left
+chapter: Intro
+say: This store keeps less than four cents of every dollar you spend.
+show: It keeps / *less than* / !!4 cents!! / of your **dollar.**
+@img onecoin atw=start
+
+== black center
+say: And it still made one and a half billion dollars in a single year.
+show: And it *still* / made / !!$1.5 billion!! / **in a year.**
+
+== white left
+say: Dollar stores look simple. Small shop, small prices, small stuff.
+show: Small **shop.** / Small *prices.* / !!Small stuff.!!
+@img store atw=1
+
+== paper left
+say: But the biggest one, Dollar General, has almost twenty one thousand stores.
+show: **Dollar General:** / almost / !!21,000!! / *stores.*
+@img basket atw=3
+
+== black left
+say: McDonald's has under fourteen thousand restaurants in the United States.
+show: McDonald's / *in the U.S.:* / under / **14,000.**
+@bars McDonald's=13706=13,706 Dollar_General=20893=20,893=hi atw=0
+
+== white center
+say: So how do you build something that big, out of prices that small?
+show: So *big.* / From prices / !!so small?!!
+
+== paper left
+say: The answer is a shoe, a tiny bottle of milk, and one number most shoppers never read.
+show: A *shoe.* / Tiny **milk.** / And one / !!hidden number.!!
+@img milk atw=2
+
+== black center
+say: And once you see that number, you can't unsee it.
+show: Once you / *see it,* / you can't / !!unsee it.!!
+
+== white left
+chapter: Nothing over a dollar
+say: Let's go back to the nineteen fifties, in Kentucky. A man named Cal Turner runs a family store business.
+show: The *1950s.* / **Kentucky.** / A family / *store* / !!business.!!
+@photo town atw=1 color=true
+
+== paper left
+say: He notices something in the big city newspapers. Once a month, large department stores hold Dollar Days.
+show: In the *big city:* / once a month, / !!Dollar Days.!!
+@img magnifier atw=0
+
+== black center
+say: Everything in the ad has one price. One dollar. And shoppers love it.
+show: One *price.* / !!One dollar.!! / Shoppers **love** it.
+
+== white left
+say: So he asks a simple question. What if a store did that every day?
+show: What if / a *store* / did that / !!every day?!!
+@img store atw=2
+
+== paper left
+say: On June first, nineteen fifty five, he tries it in the small town of Springfield, Kentucky.
+show: **June 1, 1955.** / Springfield, / *Kentucky.*
+@img key atw=3
+
+== red center
+say: So many people came that the staff only let shoppers in when others walked out.
+show: *One out,* / !!one in.!!
+
+== white left
+say: There was just one problem. Shoes. Nobody can make a good pair for a dollar.
+show: One *problem:* / !!shoes.!!
+@img shoes atw=2
+
+== black left
+say: So he sold them for one dollar each. Not each pair. Each shoe.
+show: *$1 each.* / Not each **pair.** / Each / !!shoe.!!
+@img oneshoe atw=7
+
+== paper left
+say: And yes, some people really bought just one. The store was left with shoes that didn't match.
+show: Some people / bought / !!just one.!!
+@img oneshoe atw=4
+
+== white center
+say: So shoes went to two dollars a pair. Even a simple price has its limits.
+show: New price: / [$2 a pair] / Even *simple* / has **limits.**
+
+== black center
+say: But hidden in that little store was a trick that shops still use today.
+show: But that store / had a / !!trick.!!
+
+== paper left
+say: Picture a big cooking pot, the kind families used for canning food at home.
+show: Picture / a big / !!cooking pot.!!
+@img pot atw=2
+
+== white left
+say: The store might pay twelve dollars and seventy five cents for a dozen of them. Then it sold them for a dollar each.
+show: Paid: **$12.75** / a *dozen.* / Sold: / [$1 each]
+@img pot atw=0
+
+== black left
+say: Do the math. Twelve pots bring in twelve dollars. Every dozen lost seventy five cents.
+show: **12 pots** = $12. / *Every dozen* / lost / !!75 cents.!!
+@bars Paid=12.75=$12.75=hi Sold=12=$12.00 atw=0
+
+== paper center
+say: Why would anyone do that on purpose?
+show: *Why* / would you do that / !!on purpose?!!
+
+== white left
+say: Because the pot got people through the door. And next to it sat cheap ceramics, also for a dollar.
+show: The pot / *brings you in.* / Next to it: / *cheap* / !!ceramics.!!
+@img vase atw=8
+
+== black left
+say: Those cost the store much less. So they paid for the pots.
+show: The *cheap* stuff / **paid for** / !!the pots.!!
+@img coins atw=4
+
+== paper center
+say: Same price on both. Very different profit. Remember that, because it's the heart of this whole business.
+show: *Same* price. / Very different / !!profit.!!
+
+== white left
+say: By nineteen fifty seven, there were twenty nine stores, selling about five million dollars a year.
+show: By **1957:** / !!29!! *stores,* / about / **$5 million** a year.
+@img moneybag atw=5
+
+== black center
+say: Today, that company sells that much in about an hour.
+show: *Today?* / That takes / about / !!one hour.!!
+
+== paper left
+chapter: The size trick
+say: Now imagine it's twenty eighteen, and you pick up a small dollar store milk. Sixteen ounces. One dollar.
+show: Small **milk.** / *16 ounces.* / !!$1.!!
+@img milk atw=1
+
+== white center
+say: That feels cheap. It's just a dollar.
+show: Feels / !!cheap,!! / *right?*
+
+== black left
+say: But a gallon is a hundred and twenty eight ounces. That's eight of those little bottles.
+show: One *gallon* / is / !!8!! / **little bottles.**
+@img bigmilk atw=1
+
+== red center
+say: So you're paying eight dollars a gallon.
+show: That's / !!$8!! / *a gallon.*
+
+== paper left
+say: The Guardian did that math in twenty eighteen. It said that's more than fancy milk at an expensive supermarket.
+show: More than / **fancy** milk / at an *expensive* / !!store.!!
+@img bigmilk atw=3
+
+== white left
+say: They did it with raisins too. A small dollar store pack held four and a half ounces.
+show: Now **raisins.** / Small pack: / !!4.5!! / *ounces.*
+@img raisins atw=1
+
+== black left
+say: A big box store sold seventy two ounces for ten dollars and fifty cents.
+show: Big bag: / **72** ounces / *for* / !!$10.50.!!
+@img cart atw=1
+
+== paper left
+say: Per ounce, the small pack was about fifty two percent more expensive.
+show: *Per ounce,* / the small pack cost / #52%# / **more.**
+@bars Big_bag=14.6=14.6¢ Small_pack=22.2=22.2¢=hi atw=2
+
+== white center
+say: The price tag was lower. The price was higher.
+show: Lower *price tag.* / !!Higher price.!!
+
+== black left
+say: And this isn't an accident. Dollar Tree tells its investors that it can customize product sizes and package quantities.
+show: Not an *accident.* / Dollar Tree can / **customize** / !!the size.!!
+@img scissors atw=6
+
+== paper left
+say: So a normal store asks: what should this product cost?
+show: A *normal* store: / what should it / !!cost?!!
+@img scale atw=2
+
+== white left
+say: But a dollar store can flip the question. The price is fixed. So how much product fits inside?
+show: A *dollar* store: / the price is **fixed.** / How much / !!fits inside?!!
+@img soap atw=9
+
+== black center
+say: Now, does that mean dollar stores are a bad deal? Hold on. The answer may surprise you, and we'll get there.
+show: So is it a / *bad deal?* / !!Hold on.!!
+
+== paper left
+chapter: Close to everyone
+say: First, look at a map. About seventy five percent of Americans live within five miles of a Dollar General.
+show: Within / **5 miles:** / #75%# / of *Americans.*
+@img car atw=1
+
+== white left
+say: And about eighty percent of its stores are in towns of twenty thousand people or fewer.
+show: #80%# / of its stores: / *small* / !!towns.!!
+@photo town atw=1 color=true
+
+== black center
+say: Why go where there are fewer customers?
+show: Why go / where there are / !!fewer!! / *customers?*
+
+== paper left
+say: Because there are often fewer competitors too. A giant supermarket needs a lot of people nearby.
+show: *Fewer* / **competitors.** / Giants need / !!big crowds.!!
+@img cart atw=3
+
+== white left
+say: A tiny store doesn't. An average Dollar General has about seventy five hundred square feet of selling space.
+show: *Average* store: / about / !!7,500!! / **square feet.**
+@img store atw=0
+
+== black left
+say: That's smaller than three tennis courts.
+show: Smaller than / !!3!! / *tennis courts.*
+@img racket atw=3
+
+== paper left
+say: The company describes its buildings as low cost, and no frills. No bakery smell. No fancy lights.
+show: *Low cost.* / !!No frills.!!
+@photo aisle atw=2 color=true
+
+== white left
+say: And a typical team is small. A manager, an assistant or two, and four or more sales workers.
+show: A **manager.** / An assistant / *or two.* / !!4+ workers.!!
+@img key atw=1
+
+== black center
+say: So the store doesn't need a crowd to survive. How much does it need? Let's open the cash register.
+show: Doesn't need / a *crowd.* / So / !!how much?!!
+
+== paper left
+chapter: Two hundred dollars a day
+say: In its twenty twenty five financial year, Dollar General sold almost forty three billion dollars of stuff.
+show: In *one year:* / almost / [$43 billion]
+@img moneybag atw=3
+
+== white left
+say: Split that between its stores. It's about two million dollars per store, per year.
+show: Per *store:* / about / !!$2 million!! / **a year.**
+@img store atw=1
+
+== black left
+say: Or about fifty six hundred dollars a day.
+show: Or about / [$5,600] / *a day.*
+@img cash atw=2
+
+== paper center
+say: So how much of that is profit? Take a guess.
+show: How much / is *profit?* / !!Take a guess.!!
+
+== red center
+say: About two hundred dollars.
+show: About / !!$200.!!
+
+== white left
+say: Let's follow one single dollar. About sixty nine cents goes to buying and moving the products.
+show: From **$1:** / about / !!69¢!! / buys the *products.*
+@img truck atw=3
+
+== paper left
+say: Around twenty five and a half cents goes to workers, rent, power, and everything else that runs a store.
+show: About / !!25.5¢!! / **workers,** *rent,* / power.
+@img toiletpaper atw=2
+
+== black left
+say: Then come interest and taxes. And at the end, about three and a half cents are left.
+show: *At the end:* / about / !!3.5¢!! / **is left.**
+@bars Products=69=69¢ Running_stores=25.5=25.5¢ Profit=3.5=3.5¢=hi atw=0
+
+== white center
+say: That's it. The whole empire runs on three and a half cents.
+show: A whole / *empire* / on / !!3.5 cents.!!
+
+== paper left
+say: It works because it happens again, and again, and again, in almost twenty one thousand places.
+show: *Again.* / **And again.** / !!21,000!! / *places.*
+@img coins atw=0
+
+== black center
+say: But not every product is equal. Some of them are there to bring you in. Others are there to pay the bills.
+show: Some *bring you in.* / Others / !!pay the bills.!!
+
+== white left
+chapter: Soap brings you, pumpkins pay
+say: Eighty two percent of Dollar General's sales are consumables. Food, paper, soap. Things you use up.
+show: #82%# / of sales: / *things you* / !!use up.!!
+@img toiletpaper atw=1
+
+== paper left
+say: The company says this group usually makes the lowest profit margin.
+show: But they make / the *lowest* / !!margin.!!
+@img soap atw=4
+
+== black left
+say: So why sell them? Because you run out. And when you run out, you come back.
+show: You *run out.* / You / !!come back.!!
+@img sponge atw=1
+
+== white left
+say: And on the way to the soap, you pass the candles, the mugs, and the Halloween pumpkins.
+show: On the *way:* / candles, **mugs,** / !!pumpkins.!!
+@img pumpkin atw=5
+
+== paper left
+say: Seasonal items and home products usually make the highest margins in the store.
+show: **Seasonal** / and *home:* / the highest / !!margins.!!
+@img candle atw=2
+
+== black center
+say: It's the cooking pot from nineteen fifty five all over again.
+show: It's the / *cooking pot* / all over / !!again.!!
+
+== white left
+say: One product opens the door. Another product makes the money.
+show: One *opens* / **the door.** / One makes / !!the money.!!
+@img pot atw=1
+
+== paper center
+say: But there's another famous dollar store. And it did something that sounds impossible.
+show: Another store / did something / !!impossible.!!
+
+== black left
+chapter: Thirty-five years at one dollar
+say: In nineteen eighty six, three partners opened five stores. The name was the whole idea. Only One Dollar.
+show: **1986.** / 5 stores. / *Only* / !!$1.00.!!
+@img onecoin atw=3
+
+== white left
+say: Later, it became Dollar Tree. And it kept that one dollar price for about thirty five years.
+show: **Dollar Tree** / kept it for / about / !!35 years.!!
+@img hourglass atw=5
+
+== paper left
+say: But a dollar didn't stay a dollar. What cost one dollar in nineteen eighty six cost about two forty seven by twenty twenty one.
+show: *$1 in 1986* / was like / !!$2.47!! / **in 2021.**
+@bars 1986=1=$1.00 2021=2.47=$2.47=hi atw=5
+
+== black center
+say: Prices around it more than doubled. Dollar Tree's price didn't move. How?
+show: Prices / *doubled.* / Theirs / !!didn't move.!!
+
+== white left
+say: One. It could change what you got for the dollar. A different size. A different product.
+show: **One.** / Change / *what you get* / !!for $1.!!
+@img sponge atw=4
+
+== paper left
+say: Two. It looks for cheaper places to buy. About forty percent of what it buys, by shelf price, is imported directly.
+show: **Two.** / *Imported* directly: / about / #40%#
+@img ship atw=1
+
+== white left
+say: And three. It leans on fun things, like party supplies, toys and decorations. You can't easily compare those prices.
+show: **Three.** / Sell *fun things* / that are hard / !!to compare.!!
+@img balloons atw=2
+
+== black center
+say: Think about it. You know what milk costs. But what should a bunch of balloons cost?
+show: You know / *milk.* / But / !!balloons?!!
+
+== paper left
+say: That helps explain why Dollar Tree keeps about thirty six cents of each dollar after paying for the products. Dollar General keeps about thirty one.
+show: Left *after* / **products:** / !!36¢!! / vs. 31¢
+@bars Dollar_General=30.7=31¢ Dollar_Tree=36.4=36¢=hi atw=2
+
+== white center
+say: But even the best trick runs out. And in twenty twenty one, this one did.
+show: But every / *trick* / !!runs out.!!
+
+== red center
+say: Dollar Tree raised its main price to a dollar twenty five.
+show: From **$1** / to / !!$1.25.!!
+
+== black left
+say: Twenty five cents. It sounds like nothing. But it's a twenty five percent jump.
+show: Just *25 cents?* / That's / #25%# / **more.**
+@img coins atw=2
+
+== white left
+say: And the new price gave the store room again. It could bring back things that no longer worked at one dollar.
+show: *New price,* / more / !!room!! / **on the shelf.**
+@img mug atw=3
+
+== paper left
+say: Did shoppers run away? In its latest financial year, sales grew by about ten percent, to more than nineteen billion dollars.
+show: Did shoppers / *leave?* / Sales: / [$19 billion]
+@img cart atw=2
+
+== black left
+say: Today, most of its products cost a dollar twenty five. And eighty five percent cost two dollars or less.
+show: *Two dollars* / or less: / #85%# / **of products.**
+@img basket atw=4
+
+== white center
+say: So the name on the door is now more of a feeling than a price.
+show: The *name* / is now / a / !!feeling.!!
+
+== paper center
+say: And that brings us back to the big question.
+show: Back to / the / !!big question.!!
+
+== black center
+chapter: So is it a bad deal?
+say: Are dollar stores ripping you off?
+show: Is it a / !!rip-off?!!
+
+== white left
+say: Not always. Consumer Reports sent shoppers to compare items of a similar size.
+show: *Not always.* / They compared / **similar** / !!sizes.!!
+@img magnifier atw=2
+
+== paper left
+say: On the total bill, at least one dollar store beat both supermarkets, every time.
+show: On the *total:* / a dollar store / !!won.!!
+@img basket atw=4
+
+== black center
+say: So the store isn't the problem. The size is.
+show: Not the *store.* / !!The size.!!
+
+== white left
+say: A small pack can even be the smart choice. If you need one spoon of flour, don't buy ten pounds.
+show: *Small* can be / !!smart.!! / Need a little? / **Buy a little.**
+@img flour atw=3
+
+== paper left
+say: And if a long drive costs you five dollars in gas, the shop next door might win.
+show: A *long drive* / costs / !!money!! / **too.**
+@photo road atw=1 color=true
+
+== black center
+say: But there's a catch. Buying small, every week, for years, adds up.
+show: But *small,* / **every week,** / !!adds up.!!
+
+== white left
+say: It's a strange rule of money. When cash is tight, you buy the small one. And the small one often costs more.
+show: Tight *cash?* / You buy / **small.** / Small / !!costs more.!!
+@img piggy atw=1
+
+== paper center
+chapter: Recap
+say: Quick recap. Here's the dollar store machine in four steps.
+show: Quick *recap.* / In / !!4 steps.!!
+
+== white left
+say: One. Make the price so small that nobody stops to think.
+show: **One.** / A price / *too small* / !!to question.!!
+@img onecoin atw=1
+
+== black left
+say: Two. Adjust the size, until the price works.
+show: **Two.** / Adjust / !!the size.!!
+@img scissors atw=1
+
+== paper left
+say: Three. Build small, cheap stores, close to people, and often far from the giants.
+show: **Three.** / *Small* stores, / !!close to you.!!
+@img store atw=1
+
+== white left
+say: Four. Use soap to bring you in, and pumpkins to make the profit.
+show: **Four.** / *Soap* brings you. / !!Pumpkins pay.!!
+@img pumpkin atw=4
+
+== black center
+chapter: The money lesson
+say: Now, the number most shoppers never read. It's called the unit price.
+show: The *hidden* number: / the / !!unit price.!!
+
+== paper left
+say: It tells you the cost per ounce, or per sheet, or per pound. Many stores print it in small letters on the shelf.
+show: Cost / per *ounce.* / Per **sheet.** / !!Per pound.!!
+@img scale atw=2
+
+== white left
+say: If it's not there, take the price, and divide it by the size. It takes ten seconds.
+show: **Price** / divided by / !!size.!! / *10 seconds.*
+@img hourglass atw=4
+
+== black left
+say: Try it on the five things you buy most often. Those are the ones that matter.
+show: Check the / !!5 things!! / you buy / *most.*
+@img cart atw=2
+
+== paper left
+say: Then buy those bigger when you can, but only if you'll really use them. Wasted food is never a bargain.
+show: Buy *bigger,* / if you'll / !!really use it.!!
+@img raisins atw=1
+
+== white left
+say: And get the party balloons, the mugs and the gift bags at the dollar store, if the price is right.
+show: Balloons? / *Mugs?* / The dollar store / !!can win.!!
+@img balloons atw=0
+
+== black center
+say: Because cheap isn't the number on the tag.
+show: *Cheap* isn't / the number / **on the tag.**
+
+== red center
+say: It's what you get for it.
+show: It's / *what* / !!you get.!!
+
+== paper center
+say: Subscribe for a new money story every day.
+show: Subscribe / for a new / *money story* / !!every day.!!
+@follow
