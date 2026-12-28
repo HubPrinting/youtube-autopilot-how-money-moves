@@ -29,3 +29,4 @@
 - 2026-12-26T21:54 · long · [What Really Happens to the Stuff You Return](https://youtu.be/8PrEcN3BeHo) · public
 - 2026-12-27T15:46 · short · [Why Hotels Are Killing the Minibar 🍫](https://youtu.be/J2SjUpNxH0k) · public
 - 2026-12-27T21:18 · long · [How Storage Units Make Billions From Empty Rooms](https://youtu.be/cviGz3nByNc) · public
+- 2026-12-28T15:57 · short · [Why Stores Love Your Unused Gift Card 🎁](https://youtu.be/ANqcq_2fj7g) · public
