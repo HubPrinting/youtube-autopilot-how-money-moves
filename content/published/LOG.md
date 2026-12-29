@@ -31,3 +31,4 @@
 - 2026-12-27T21:18 · long · [How Storage Units Make Billions From Empty Rooms](https://youtu.be/cviGz3nByNc) · public
 - 2026-12-28T15:57 · short · [Why Stores Love Your Unused Gift Card 🎁](https://youtu.be/ANqcq_2fj7g) · public
 - 2026-12-28T21:47 · long · [How Red Bull Sells 14 Billion Cans It Doesn't Fill](https://youtu.be/MYc7jqAwJTA) · public
+- 2026-12-29T15:59 · short · [Why WD-40 Never Patented Its Secret Formula 🤫](https://youtu.be/H5ZKJ7XxZY4) · public
