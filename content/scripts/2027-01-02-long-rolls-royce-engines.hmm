@@ -1,0 +1,560 @@
+id: 2027-01-02-long-rolls-royce-engines
+format: long
+publish_date: 2027-01-02
+label: Ep. 039
+title: Why Rolls-Royce Sold Jet Engines at a Loss
+tags: how rolls-royce makes money, rolls-royce jet engines, power by the hour, totalcare, rolls-royce business model, jet engine business, why jet engines are sold at a loss, trent xwb, how jet engine makers make money, product as a service, razor and blades model, airline business explained, hidden business models, how companies make money, business explained, business case study, money explained, cost per use, money lesson
+description:
+  How does Rolls-Royce make money from jet engines? In 2019 it lost an average of £1.2 million on every widebody engine it sold. The real business starts after the sale, when airlines pay for every hour the engine flies.
+
+  You'll learn how an idea from 1962 called "Power by the Hour" turned a machine into a subscription, why it makes the engine maker want fewer repairs, how the same idea backfired in 2020, and the simple question that helps you judge any deal at home.
+
+  #rollsroyce #business #aviation #money #businessexplained
+source: Rolls-Royce Holdings annual reports 2018 and 2019: average loss per widebody engine sold £1.6 million (2017), £1.4 million (2018) and £1.2 million (2019)
+source: Rolls-Royce Holdings 2025 full year results (26 February 2026): Civil Aerospace revenue £10.4 billion, of which services £7.2 billion and original equipment £3.2 billion; 20.0 million engine flying hours under long-term service agreements (17.0 million on large engines, 111% of 2019 levels); invoiced flying hour receipts £6.0 billion; long-term service agreement balance £10.4 billion; group free cash flow £3.3 billion; plan to more than double engine durability by the end of 2027
+source: Rolls-Royce Holdings 2020 full year results (11 March 2021): large engine flying hours down 57% (15.3 million to 6.6 million); underlying loss before tax £4.0 billion; free cash outflow £4.2 billion; about 7,000 roles removed
+source: Rolls-Royce press release (30 October 2012), 50th anniversary of Power-by-the-Hour: introduced in 1962 for the Viper engine on a business jet, fixed cost per flying hour
+source: Rolls-Royce, TotalCare: fixed dollar rate per flying hour, "we are only rewarded for engines that perform"; about 25% longer between overhauls
+source: Rolls-Royce, Trent XWB in focus (August 2020): 18,000 parts; first overhauled engines averaged 14 million kilometres, about 350 trips around the world
+source: Aviation Week, "Six Facts About the Trent XWB Engine": fan nearly 10 feet across, a squash court of air every second, 68 high-pressure turbine blades of about 900 horsepower each
+source: Rolls-Royce press release (21 June 2012), Rotherham casting facility: turbine blades work in gas up to 200 degrees above the melting point of their alloy
+source: Rolls-Royce, Engine Health Monitoring (over 8,000 aircraft) and 15 years of the Airline Aircraft Availability Centre in Derby (24 hours a day, 365 days a year)
+source: Reuters (29 July 2015): $580 million TotalCare contract with Vietnam Airlines for the engines of 14 Airbus A350 aircraft
+source: CNBC / Reuters (7 November 2019): Trent 1000 problems estimated to cost £2.4 billion over 2017-2023, with aircraft grounded
+source: Signify (Philips Lighting) and Schiphol Group: the airport pays for light while the lighting company keeps ownership of the fixtures; 50% less electricity
+source: The per-hour, per-flight, per-plane and shoe examples are our own calculations; dollar amounts use the average exchange rates of the year
+image engine: large silver jet turbofan engine, front view, product photo | seed=11
+image engineside: big airplane jet engine on a metal stand, side view, product photo | seed=27
+image plane: white passenger airplane with no markings, flying, product photo | seed=18
+image bizjet: small white private jet airplane with no markings, product photo | seed=23
+image car: classic black luxury car, no logo, product photo | seed=16
+image coins: small pile of shiny gold coins, product photo | seed=21
+image onecoin: single shiny gold coin, product photo | seed=35
+image cash: thick stack of green dollar bills with paper band, product photo | seed=4
+image moneybag: brown canvas money bag tied with rope, product photo | seed=28
+image piggy: pink ceramic piggy bank, product photo | seed=8
+image clock: round brass alarm clock with bells, product photo | seed=30
+image hourglass: wooden hourglass with sand, product photo | seed=12
+image wrench: large steel wrench, product photo | seed=19
+image toolbox: red metal toolbox full of tools, product photo | seed=33
+image gears: pile of shiny steel gears, product photo | seed=26
+image blade: single curved metal turbine blade, product photo | seed=15
+image icecube: single clear ice cube on a blue plate, product photo | seed=24
+image oven: small vintage red kitchen oven, product photo | seed=36
+image globe: blue and green world globe on a stand, product photo | seed=6
+image razor: classic steel safety razor, product photo | seed=20
+image satellite: small space satellite with blue solar panels, product photo | seed=39
+image stethoscope: black stethoscope, product photo | seed=32
+image scale: old brass balance scale, product photo | seed=34
+image taxi: yellow taxi car without text, product photo | seed=41
+image lamp: glowing glass light bulb, product photo | seed=13
+image boots: pair of sturdy brown leather boots, product photo | seed=25
+image sandals: pair of cheap blue plastic sandals, product photo | seed=29
+image washer: white washing machine, front view, product photo | seed=38
+image umbrella: open red umbrella, product photo | seed=10
+image key: single old brass key, product photo | seed=7
+image hangar: huge empty aircraft hangar with a white airplane inside, no signs, photograph | seed=44 | photo | wide
+image runway: empty airport runway at sunset, photograph | seed=47 | photo | wide
+image parked: long row of parked white airplanes in a dry desert, no markings, photograph | seed=52 | photo | wide
+thumbnail: black left | Sold at / *a* / [LOSS] | @img engine | @circle
+
+== paper left
+chapter: Intro
+say: This company lost more than a million pounds on the average big jet engine it sold.
+show: They *lost* / over / !!£1 million!! / on each **engine.**
+@img engine atw=start
+
+== black center
+say: Year after year. And it kept on selling them.
+show: *Year after year.* / And it / !!kept selling.!!
+
+== white left
+say: The company is Rolls-Royce. And no, not the car maker. That's a separate business, owned by BMW.
+show: **Rolls-Royce.** / *Not* the / !!car maker.!!
+@img car atw=1
+@xmark atw=2
+
+== paper left
+say: This Rolls-Royce builds giant engines for long distance planes.
+show: This one / builds / **giant** / !!engines.!!
+@img engineside atw=4
+
+== black left
+say: In twenty nineteen, its average loss was one point two million pounds per engine. About one and a half million dollars.
+show: **2019:** / average loss / !!£1.2 million!! / *per engine.*
+@bars 2017=1.6=£1.6M 2018=1.4=£1.4M 2019=1.2=£1.2M=hi atw=1
+
+== white center
+say: So why would anyone build one of the hardest machines on Earth, and sell it at a loss?
+show: *Why* build it, / and / !!sell at a loss?!!
+
+== paper left
+say: Because the engine isn't really the product. The product is something you can't touch.
+show: The engine / *isn't* / **the product.** / You can't / !!touch it.!!
+@img hourglass atw=5
+
+== black center
+say: And once you understand it, you'll look at every price tag in your home differently.
+show: You'll see / every *price tag* / !!differently.!!
+
+== white left
+chapter: The impossible machine
+say: First, let's see what an airline is actually buying.
+show: First: / *what* are they / !!buying?!!
+@photo hangar atw=1 color=true
+
+== paper left
+say: One of these engines, the Trent XWB, has about eighteen thousand parts.
+show: **Trent XWB:** / about / !!18,000!! / *parts.*
+@img gears atw=3
+
+== white left
+say: The fan at the front is nearly ten feet wide. That's wider than the body of the Concorde jet.
+show: The *fan:* / nearly / !!10 feet!! / **wide.**
+@img engine atw=1
+
+== black left
+say: At takeoff, it swallows a squash court full of air. Every second.
+show: A *squash court* / of **air.** / !!Every second.!!
+@img plane atw=1
+
+== paper left
+say: Deep inside sit sixty eight small metal blades. Each one makes about nine hundred horsepower.
+show: **68 blades.** / *Each one:* / about / !!900!! / horsepower.
+@img blade atw=0
+
+== white center
+say: One small blade. The power of a racing car.
+show: One *small* blade. / A whole / !!racing car.!!
+
+== black left
+say: And the gas around those blades can be two hundred degrees hotter than the melting point of the metal.
+show: Gas **200°** / *hotter* than / the metal's / !!melting point.!!
+@img oven atw=1
+
+== paper left
+say: It's like keeping an ice cube solid inside a hot oven.
+show: Like an / !!ice cube!! / *in a* / **hot oven.**
+@img icecube atw=2
+
+== white left
+say: So these engines need care. Inspections. New parts. And big repairs that take the engine off the plane.
+show: So they need / *checks,* / **parts,** / !!big repairs.!!
+@img toolbox atw=4
+
+== red center
+say: And that's where the money is.
+show: That's *where* / !!the money is.!!
+
+== paper left
+say: Think about how repairs normally work. Your washing machine breaks. You call someone. You pay.
+show: It *breaks.* / You **call.** / !!You pay.!!
+@img washer atw=1
+
+== white left
+say: Now ask an uncomfortable question. Who is happy when your machine breaks?
+show: Who's *happy* / when it / !!breaks?!!
+@img wrench atw=2
+
+== black center
+say: Not you. But the person selling the parts just had a good day.
+show: Not *you.* / The **parts seller** / had a / !!good day.!!
+
+== paper left
+say: For airlines, that problem is huge. A broken engine means a big bill, and a plane that can't fly.
+show: A **big bill,** / and a *plane* / that / !!can't fly.!!
+@img plane atw=4
+
+== white left
+say: And a parked plane earns nothing. It just sits there, costing money.
+show: A *parked* plane / **earns** / !!nothing.!!
+@photo parked atw=1 color=true
+
+== black left
+say: So the airline wants fewer repairs. But a normal repair shop earns more when there are more repairs.
+show: Airline: / *fewer* repairs. / Repair shop: / !!more repairs.!!
+@img scale atw=3
+
+== white center
+say: Two sides, pulling in opposite directions. So how do you fix that?
+show: Two sides. / *Opposite* / !!directions.!!
+
+== paper left
+chapter: Power by the Hour
+say: The answer is older than you might think. It goes back to nineteen sixty two.
+show: The *answer* / is from / !!1962.!!
+@img clock atw=1
+
+== white left
+say: There was a small jet engine called the Viper. It powered a new business jet.
+show: A small engine: / the **Viper.** / For a / *business jet.*
+@img bizjet atw=7
+
+== black left
+say: Companies with one little jet didn't want a surprise repair bill. So they got a new kind of offer.
+show: No more / *surprise* / !!repair bills.!!
+@img umbrella atw=2
+
+== paper left
+say: Pay a fixed price for every hour you fly. And engine replacements are taken care of.
+show: Pay a / *fixed price* / for every / !!hour!! / **you fly.**
+@img clock atw=6
+
+== white center
+say: It got a perfect name. Power by the Hour.
+show: The *name:* / **Power** / by the / !!Hour.!!
+
+== black left
+say: It's like a taxi meter for a jet engine. When the engine runs, the meter runs.
+show: Like a / **taxi meter** / *for a* / !!jet engine.!!
+@img taxi atw=2
+
+== red center
+say: And when the engine stops, the money stops too.
+show: Engine *stops.* / !!Money stops.!!
+
+== paper left
+say: Decades later, Rolls-Royce turned that idea into a huge program for airlines. It's called TotalCare.
+show: For *big airlines:* / !!TotalCare.!!
+@img plane atw=1
+
+== white left
+say: The airline pays a fixed number of dollars per flying hour. Rolls-Royce plans the repairs, and takes the risk.
+show: Airline *pays* / **per hour.** / Rolls-Royce / takes / !!the risk.!!
+@img coins atw=2
+
+== black left
+say: In twenty fifteen, Vietnam Airlines signed one of these deals. It covered the engines on fourteen planes.
+show: **2015:** / Vietnam Airlines. / !!14!! / *planes.*
+@img globe atw=1
+
+== paper center
+say: The price? Five hundred and eighty million dollars.
+show: The *price?* / [$580 million]
+
+== white left
+say: That's about forty one million dollars per plane. Not for the engines. For looking after them.
+show: About / !!$41 million!! / *per plane.* / Just for / **the care.**
+@img moneybag atw=1
+
+== black center
+say: Now you can see why losing a million on the engine might be okay. But how much does one hour cost?
+show: So what / does / !!one hour!! / *cost?*
+
+== paper left
+chapter: What one hour costs
+say: Rolls-Royce doesn't publish a price list. But its results give us a clue.
+show: No *price list.* / But we have / !!a clue.!!
+@img key atw=6
+
+== white left
+say: In twenty twenty five, engines under these contracts flew twenty million hours.
+show: **2025:** / !!20 million!! / *flying hours.*
+@img clock atw=1
+
+== black left
+say: And the company billed about six billion pounds for those hours.
+show: *Billed:* / about / [£6 billion]
+@img cash atw=2
+
+== paper center
+say: Divide one by the other. It's about three hundred pounds an hour. Roughly four hundred dollars.
+show: *Divide.* / About / !!$400!! / **an hour.**
+
+== white left
+say: That's an average, for one engine. Small jets and giant jets, all mixed together.
+show: An *average.* / For / !!one engine.!!
+@img engineside atw=3
+
+== black left
+say: So picture a plane with two engines, on an eight hour flight across the ocean.
+show: **2 engines.** / *8 hours.* / !!One ocean.!!
+@img plane atw=0
+
+== paper left
+say: At that average, the engine meter reads about sixty four hundred dollars. For one flight.
+show: The *meter:* / about / !!$6,400!! / **for one flight.**
+@img taxi atw=1
+
+== white left
+say: The next day, it flies again. And the day after that. For years.
+show: *Tomorrow,* / **again.** / And again. / !!For years.!!
+@photo runway atw=0 color=true
+
+== black left
+say: The first of these big engines to get a full overhaul had flown about fourteen million kilometers each.
+show: Before the / *first overhaul:* / about / !!14 million!! / **km.**
+@img globe atw=3
+
+== paper center
+say: That's around three hundred and fifty trips around the world. With the meter running.
+show: About / !!350 trips!! / *around* / **the world.**
+
+== white left
+say: And that's how the whole business flips. Look at the airline engine division in twenty twenty five.
+show: Now the / *business* / !!flips.!!
+@img coins atw=2
+
+== black left
+say: New engines and equipment brought in about three billion pounds. Services brought in more than seven.
+show: *Engines:* **£3.2B** / Services: / !!£7.2B!!
+@bars New_engines=3.2=£3.2B Services=7.2=£7.2B=hi atw=0
+
+== red center
+say: So about sixty nine percent of the money comes after the sale.
+show: #69%# / comes *after* / !!the sale.!!
+
+== white center
+say: But here's the part most people miss. It isn't just about more money.
+show: But it's / *not just* / !!more money.!!
+
+== paper left
+chapter: The twist
+say: You may know the razor trick. Sell the razor cheap, then make money on the blades.
+show: Cheap **razor.** / *Expensive* / !!blades.!!
+@img razor atw=1
+
+== white left
+say: With razors, the company wins when you use more blades.
+show: They *win* / when you / use / !!more.!!
+@img razor atw=1
+
+== black center
+say: Power by the Hour turns that upside down.
+show: This turns it / !!upside down.!!
+
+== paper left
+say: The airline has already agreed to a price per hour. So every extra repair comes out of the engine maker's pocket.
+show: Every *extra* / **repair** / costs / !!the maker.!!
+@img wrench atw=2
+
+== white left
+say: Suddenly, Rolls-Royce wants the same thing as the airline. An engine that never breaks.
+show: Now *both* want / an engine / that / !!never breaks.!!
+@img engine atw=5
+
+== black left
+say: The company says it clearly. It's only rewarded for engines that perform.
+show: Only *rewarded* / for engines / !!that perform.!!
+@img onecoin atw=1
+
+== paper left
+say: And it works. Rolls-Royce says the program stretches the time between big overhauls by about twenty five percent.
+show: **Time between** / *overhauls:* / about / !!25%!! / longer.
+@img hourglass atw=5
+
+== white left
+say: Now it's trying to go further. The goal is to more than double how long its newest engines last between repairs.
+show: The *goal:* / engines that last / !!twice!! / **as long.**
+@img gears atw=5
+
+== black center
+say: Think about that. A company spending money so you need fewer repairs.
+show: Spending *money* / so you need / !!fewer repairs.!!
+
+== paper left
+say: That's what happens when you change who pays for the problem.
+show: Just change / *who pays* / for / !!the problem.!!
+@img scale atw=3
+
+== white center
+say: But to make this work, you need to spot a problem before it happens. How?
+show: Spot it / *before* / !!it happens.!!
+
+== black left
+chapter: The engine doctor
+say: The engine talks. Sensors measure things like heat, pressure, and vibration.
+show: *Heat.* / **Pressure.** / !!Vibration.!!
+@img stethoscope atw=0
+
+== paper left
+say: Rolls-Royce studies data from every flight. It watches more than eight thousand aircraft.
+show: *Watching* / over / !!8,000!! / **aircraft.**
+@img satellite atw=0
+
+== white left
+say: In Derby, in England, a team is on duty all day, all night, every day of the year.
+show: **Derby,** England. / *24 hours.* / !!365 days.!!
+@img clock atw=2
+
+== black left
+say: So parts and people can be ready before the plane even needs them.
+show: **Parts** and / *people,* / !!ready early.!!
+@img toolbox atw=0
+
+== paper center
+say: A small fix today beats a grounded plane tomorrow.
+show: Small fix / *today* / beats / a **grounded plane** / !!tomorrow.!!
+
+== white left
+say: And there's another quiet benefit. Airlines pay as they fly. But the big repairs come years later.
+show: Pay *now.* / Repair / !!years later.!!
+@img piggy atw=1
+
+== black left
+say: At the end of twenty twenty five, Rolls-Royce had about ten billion pounds from customers that it hadn't counted as sales yet.
+show: Paid *ahead:* / about / [£10 billion]
+@img moneybag atw=1
+
+== paper center
+say: Steady money. Happy customers. It sounds like the perfect business.
+show: *Steady* money. / The **perfect** / !!business?!!
+
+== red center
+say: Then, one spring, the sky went quiet.
+show: Then / the *sky* / !!went quiet.!!
+
+== white left
+chapter: When the meter stopped
+say: In twenty twenty, the pandemic stopped travel around the world.
+show: **2020.** / *Travel* / !!stops.!!
+@photo parked atw=1 color=true
+
+== black left
+say: Rolls-Royce's big engines had flown more than fifteen million hours the year before. Now, it was under seven million.
+show: From **15.3** / *million hours* / to / !!6.6.!!
+@bars 2019=15.3=15.3M 2020=6.6=6.6M=hi atw=0
+
+== paper left
+say: That's a drop of fifty seven percent. And remember the deal. No flying, no meter.
+show: Down / #57%# / *No flying,* / !!no meter.!!
+@img taxi atw=3
+
+== white left
+say: The company reported an underlying loss of about four billion pounds for the year.
+show: A *loss* / of about / [£4 billion]
+@img piggy atw=1
+
+== black center
+say: Around seven thousand jobs were cut that same year.
+show: About / !!7,000!! / *jobs cut.*
+
+== paper left
+say: And that wasn't the only risk. Before that, blades in one engine model wore out faster than expected.
+show: Before that: / *blades* wore out / !!too fast.!!
+@img blade atw=2
+
+== white left
+say: Planes were grounded. By late twenty nineteen, the expected bill had reached two point four billion pounds.
+show: The *bill:* / about / !!£2.4 billion.!!
+@img wrench atw=1
+
+== black center
+say: That's the price of taking someone else's risk. When it goes wrong, it's yours.
+show: Take the *risk,* / and it's / !!yours.!!
+
+== paper left
+say: But then people started flying again. And the meter started running again.
+show: Then planes / *flew* / !!again.!!
+@img plane atw=1
+
+== white left
+say: By twenty twenty five, big engine hours were eleven percent above the old level.
+show: **2025:** / flying hours / !!11%!! / *above 2019.*
+@img globe atw=2
+
+== black left
+say: And the whole company brought in more than three billion pounds of free cash in one year.
+show: *Free cash:* / over / [£3 billion] / **in a year.**
+@img cash atw=2
+
+== white center
+say: Same idea. Same meter. It just needed planes in the sky.
+show: Same *meter.* / It needed / !!the sky.!!
+
+== paper left
+chapter: It's not just engines
+say: Once you see this idea, you find it in strange places. Like the lights at an airport.
+show: Now look at / *airport* / !!lights.!!
+@img lamp atw=4
+
+== white left
+say: In one lounge at Amsterdam's main airport, the airport doesn't own the lights. The lighting company does.
+show: The *airport* / doesn't / **own** / !!the lights.!!
+@img lamp atw=4
+
+== black left
+say: The airport simply pays for light. So the lighting company has a reason to make lamps that last.
+show: It *pays* / **for light.** / So lamps / !!must last.!!
+@img hourglass atw=5
+
+== paper center
+say: The new lights also use about half the electricity of the old ones.
+show: And they use / *about* / !!half!! / **the power.**
+
+== white left
+say: Nobody wants a light bulb. They want to see. And no airline dreams of owning an engine. It wants to fly.
+show: You don't want / a *bulb.* / You want / !!to see.!!
+@img lamp atw=4
+
+== red center
+say: People don't buy the thing. They buy what the thing does.
+show: Don't sell / *the thing.* / Sell what / !!it does.!!
+
+== paper left
+chapter: Your money lesson
+say: Here's how you can use this at home. Before you pay, ask one question.
+show: *Before* / you pay, / !!ask this.!!
+@img key atw=0
+
+== black center
+say: When this breaks, who loses money?
+show: When it *breaks,* / who / !!loses money?!!
+
+== white left
+say: If the answer is only you, be careful. Look for a longer warranty, or a fixed price for the whole job.
+show: Only *you?* / Look for a / **warranty** / or a / !!fixed price.!!
+@img umbrella atw=5
+
+== paper left
+say: And then do what the airlines do. Think in cost per use, not in price.
+show: Think in / **cost** / !!per use,!! / *not price.*
+@img scale atw=2
+
+== white left
+say: Say you buy boots for a hundred and twenty dollars, and wear them two hundred times. That's sixty cents each time.
+show: **$120** boots, / *200 times:* / !!60¢!! / per wear.
+@img boots atw=0
+
+== black left
+say: Cheap sandals for thirty dollars that fall apart after fifteen days cost two dollars each time.
+show: **$30** sandals, / *15 times:* / !!$2!! / per wear.
+@img sandals atw=0
+
+== paper left
+say: The cheap pair was more than three times as expensive.
+show: The *cheap* pair / cost over / !!3 times!! / **as much.**
+@bars Boots=0.6=60¢ Sandals=2=$2.00=hi atw=2
+
+== white center
+say: It works the other way too. A bargain you never use is the most expensive thing in your house.
+show: *Never used?* / That's / !!expensive.!!
+
+== black left
+chapter: Recap
+say: So, let's put it together. Rolls-Royce lost money on the engine, to win the hours.
+show: Lose on / *the engine.* / Win / !!the hours.!!
+@img engine atw=3
+
+== paper left
+say: The airline gets fewer surprises. The engine maker gets paid for every hour in the air.
+show: *Fewer* surprises. / **Paid** for / !!every hour.!!
+@img clock atw=4
+
+== white left
+say: And both of them want the same thing. A machine that keeps on running.
+show: Both want / *one thing:* / it keeps / !!running.!!
+@img gears atw=4
+
+== black center
+say: So what was the product you can't touch?
+show: The *product* / you can't / !!touch?!!
+
+== red center
+say: Time in the sky.
+show: *Time* / in / !!the sky.!!
+
+== paper center
+say: Subscribe for a new money story every day.
+show: Subscribe / for a new / *money story* / !!every day.!!
+@follow

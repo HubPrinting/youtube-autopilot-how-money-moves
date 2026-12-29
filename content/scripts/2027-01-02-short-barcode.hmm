@@ -1,0 +1,75 @@
+id: 2027-01-02-short-barcode
+format: short
+publish_date: 2027-01-02
+label: Ep. 040
+title: The Barcode Was Invented in Beach Sand 🏖️
+tags: barcode, who invented the barcode, barcode history, first barcode scanned, norman joseph woodland, upc code, how barcodes work, first product scanned, invention stories, patents explained, supermarket history, hidden business stories, business explained, money facts, shorts
+description:
+  Who invented the barcode? In January 1949, Joe Woodland was sitting on Miami Beach when he drew the first idea with his fingers in the sand, inspired by Morse code.
+
+  The invention was about 25 years too early. The first grocery item was scanned in 1974, a 67-cent pack of gum in Ohio. By then, Woodland and his partner Bernard Silver had sold their patent for $15,000. Today barcodes are scanned more than 10 billion times a day.
+
+  #shorts #barcode #inventions #business #moneyfacts
+source: Smithsonian Magazine, "The History of the Bar Code": Miami Beach in January 1949, lines drawn in the sand, Morse code, patent filed in 1949 and granted in 1952, first UPC scan on 26 June 1974 at a Marsh supermarket in Troy, Ohio
+source: CNBC / Associated Press (December 2012), obituary of Norman Joseph Woodland: thick and thin bars instead of dots and dashes; first product was a 67-cent package of Wrigley's gum
+source: AARP, The Register and Inc. on the sale of the patent by Woodland and Bernard Silver to Philco for $15,000
+source: GS1, 2024 year in review: barcodes are scanned over 10 billion times a day (GS1 estimate)
+image sandcastle: small sandcastle made of golden beach sand, product photo | seed=14
+image beachchair: striped wooden beach chair, product photo | seed=22
+image telegraph: antique brass telegraph key on a wooden base, product photo | seed=31
+image cart: metal shopping cart full of groceries, product photo | seed=17
+image hourglass: wooden hourglass with sand, product photo | seed=12
+image gum: small stack of chewing gum sticks wrapped in plain silver foil, product photo | seed=9
+image basket: red plastic shopping basket full of groceries, product photo | seed=13
+
+== paper top
+say: The barcode was invented with a finger in the sand.
+show: The ^barcode^ / was *invented* / in the / !!sand.!!
+@img sandcastle atw=start y=1390 w=520
+
+== black center
+say: But it paid its inventors surprisingly little.
+show: But it *paid* / its inventors / !!very little.!!
+
+== white top
+say: In nineteen forty nine, Joe Woodland sat on Miami Beach, thinking about slow checkout lines.
+show: **1949.** / *Miami Beach.* / Thinking about / !!slow checkouts.!!
+@img beachchair atw=1 y=1400 w=480
+
+== paper top
+say: He knew Morse code. Dots and dashes.
+show: He knew / **Morse code.** / *Dots* and / !!dashes.!!
+@img telegraph atw=2 y=1390 w=500
+
+== black center
+say: So he drew them in the sand, and stretched them into thick and thin lines.
+show: He *stretched* them / into **thick** / and thin / !!lines.!!
+
+== white top
+say: But the idea came too early. Stores needed twenty five more years.
+show: *Too early.* / Stores needed / !!25 more!! / **years.**
+@img hourglass atw=4 y=1410 w=420
+
+== paper top
+say: In nineteen seventy four, an Ohio supermarket scanned the first product. Gum, for sixty seven cents.
+show: **1974:** / the *first product* / scanned is / **gum.** / [67 cents]
+@img gum atw=5 y=1410 w=440
+
+== red center
+say: By then, the patent was long gone. Sold for fifteen thousand dollars.
+show: The *patent?* / Sold for / !!$15,000.!!
+
+== black top
+say: Today, barcodes are scanned more than ten billion times a day.
+show: *Today:* / over / [10 billion] / **scans a day.**
+@img basket atw=2 y=1400 w=480
+
+== white top
+say: A great idea pays when the world is ready.
+show: A great *idea* / **pays** when / the world / is !!ready.!!
+@img cart atw=2 y=1400 w=480
+
+== paper center
+say: Follow for more money secrets.
+show: Follow for more / *money* / !!secrets.!!
+@follow

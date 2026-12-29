@@ -1,0 +1,3232 @@
+{
+ "youtube": {
+  "title": "Why Rolls-Royce Sold Jet Engines at a Loss",
+  "tags": [
+   "how rolls-royce makes money",
+   "rolls-royce jet engines",
+   "power by the hour",
+   "totalcare",
+   "rolls-royce business model",
+   "jet engine business",
+   "why jet engines are sold at a loss",
+   "trent xwb",
+   "how jet engine makers make money",
+   "product as a service",
+   "razor and blades model",
+   "airline business explained",
+   "hidden business models",
+   "how companies make money",
+   "business explained",
+   "business case study",
+   "money explained",
+   "cost per use",
+   "money lesson"
+  ],
+  "description": "How does Rolls-Royce make money from jet engines? In 2019 it lost an average of £1.2 million on every widebody engine it sold. The real business starts after the sale, when airlines pay for every hour the engine flies.\n\nYou'll learn how an idea from 1962 called \"Power by the Hour\" turned a machine into a subscription, why it makes the engine maker want fewer repairs, how the same idea backfired in 2020, and the simple question that helps you judge any deal at home.\n\n#rollsroyce #business #aviation #money #businessexplained"
+ },
+ "images": {
+  "engine": {
+   "prompt": "large silver jet turbofan engine, front view, product photo",
+   "seed": 11
+  },
+  "engineside": {
+   "prompt": "big airplane jet engine on a metal stand, side view, product photo",
+   "seed": 27
+  },
+  "plane": {
+   "prompt": "white passenger airplane with no markings, flying, product photo",
+   "seed": 18
+  },
+  "bizjet": {
+   "prompt": "small white private jet airplane with no markings, product photo",
+   "seed": 23
+  },
+  "car": {
+   "prompt": "classic black luxury car, no logo, product photo",
+   "seed": 16
+  },
+  "coins": {
+   "prompt": "small pile of shiny gold coins, product photo",
+   "seed": 21
+  },
+  "onecoin": {
+   "prompt": "single shiny gold coin, product photo",
+   "seed": 35
+  },
+  "cash": {
+   "prompt": "thick stack of green dollar bills with paper band, product photo",
+   "seed": 4
+  },
+  "moneybag": {
+   "prompt": "brown canvas money bag tied with rope, product photo",
+   "seed": 28
+  },
+  "piggy": {
+   "prompt": "pink ceramic piggy bank, product photo",
+   "seed": 8
+  },
+  "clock": {
+   "prompt": "round brass alarm clock with bells, product photo",
+   "seed": 30
+  },
+  "hourglass": {
+   "prompt": "wooden hourglass with sand, product photo",
+   "seed": 12
+  },
+  "wrench": {
+   "prompt": "large steel wrench, product photo",
+   "seed": 19
+  },
+  "toolbox": {
+   "prompt": "red metal toolbox full of tools, product photo",
+   "seed": 33
+  },
+  "gears": {
+   "prompt": "pile of shiny steel gears, product photo",
+   "seed": 26
+  },
+  "blade": {
+   "prompt": "single curved metal turbine blade, product photo",
+   "seed": 15
+  },
+  "icecube": {
+   "prompt": "single clear ice cube on a blue plate, product photo",
+   "seed": 24
+  },
+  "oven": {
+   "prompt": "small vintage red kitchen oven, product photo",
+   "seed": 36
+  },
+  "globe": {
+   "prompt": "blue and green world globe on a stand, product photo",
+   "seed": 6
+  },
+  "razor": {
+   "prompt": "classic steel safety razor, product photo",
+   "seed": 20
+  },
+  "satellite": {
+   "prompt": "small space satellite with blue solar panels, product photo",
+   "seed": 39
+  },
+  "stethoscope": {
+   "prompt": "black stethoscope, product photo",
+   "seed": 32
+  },
+  "scale": {
+   "prompt": "old brass balance scale, product photo",
+   "seed": 34
+  },
+  "taxi": {
+   "prompt": "yellow taxi car without text, product photo",
+   "seed": 41
+  },
+  "lamp": {
+   "prompt": "glowing glass light bulb, product photo",
+   "seed": 13
+  },
+  "boots": {
+   "prompt": "pair of sturdy brown leather boots, product photo",
+   "seed": 25
+  },
+  "sandals": {
+   "prompt": "pair of cheap blue plastic sandals, product photo",
+   "seed": 29
+  },
+  "washer": {
+   "prompt": "white washing machine, front view, product photo",
+   "seed": 38
+  },
+  "umbrella": {
+   "prompt": "open red umbrella, product photo",
+   "seed": 10
+  },
+  "key": {
+   "prompt": "single old brass key, product photo",
+   "seed": 7
+  },
+  "hangar": {
+   "prompt": "huge empty aircraft hangar with a white airplane inside, no signs, photograph",
+   "seed": 44,
+   "cutout": false,
+   "wide": true
+  },
+  "runway": {
+   "prompt": "empty airport runway at sunset, photograph",
+   "seed": 47,
+   "cutout": false,
+   "wide": true
+  },
+  "parked": {
+   "prompt": "long row of parked white airplanes in a dry desert, no markings, photograph",
+   "seed": 52,
+   "cutout": false,
+   "wide": true
+  }
+ },
+ "scenes": [
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "engine",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": "start"
+    }
+   ],
+   "chapter": "Intro",
+   "say": "This company lost more than a million pounds on the average big jet engine it sold.",
+   "lines": [
+    [
+     "They|s",
+     "lost|i"
+    ],
+    [
+     "over|s"
+    ],
+    [
+     "£1|x",
+     "million|x"
+    ],
+    [
+     "on|s",
+     "each|s",
+     "engine.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Year after year. And it kept on selling them.",
+   "lines": [
+    [
+     "Year|i",
+     "after|i",
+     "year.|i"
+    ],
+    [
+     "And|s",
+     "it|s"
+    ],
+    [
+     "kept|x",
+     "selling.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "car",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    },
+    {
+     "type": "xmark",
+     "x": 1400,
+     "y": 540,
+     "w": 560,
+     "atw": 2
+    }
+   ],
+   "say": "The company is Rolls-Royce. And no, not the car maker. That's a separate business, owned by BMW.",
+   "lines": [
+    [
+     "Rolls-Royce.|b"
+    ],
+    [
+     "Not|i",
+     "the|s"
+    ],
+    [
+     "car|x",
+     "maker.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "engineside",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "This Rolls-Royce builds giant engines for long distance planes.",
+   "lines": [
+    [
+     "This|s",
+     "one|s"
+    ],
+    [
+     "builds|s"
+    ],
+    [
+     "giant|b"
+    ],
+    [
+     "engines.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "2017",
+       "value": 1.6,
+       "label_value": "£1.6M"
+      },
+      {
+       "label": "2018",
+       "value": 1.4,
+       "label_value": "£1.4M"
+      },
+      {
+       "label": "2019",
+       "value": 1.2,
+       "label_value": "£1.2M",
+       "hi": true
+      }
+     ],
+     "atw": 1
+    }
+   ],
+   "say": "In twenty nineteen, its average loss was one point two million pounds per engine. About one and a half million dollars.",
+   "lines": [
+    [
+     "2019:|b"
+    ],
+    [
+     "average|s",
+     "loss|s"
+    ],
+    [
+     "£1.2|x",
+     "million|x"
+    ],
+    [
+     "per|i",
+     "engine.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "So why would anyone build one of the hardest machines on Earth, and sell it at a loss?",
+   "lines": [
+    [
+     "Why|i",
+     "build|s",
+     "it,|s"
+    ],
+    [
+     "and|s"
+    ],
+    [
+     "sell|x",
+     "at|x",
+     "a|x",
+     "loss?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "hourglass",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "Because the engine isn't really the product. The product is something you can't touch.",
+   "lines": [
+    [
+     "The|s",
+     "engine|s"
+    ],
+    [
+     "isn't|i"
+    ],
+    [
+     "the|b",
+     "product.|b"
+    ],
+    [
+     "You|s",
+     "can't|s"
+    ],
+    [
+     "touch|x",
+     "it.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "And once you understand it, you'll look at every price tag in your home differently.",
+   "lines": [
+    [
+     "You'll|s",
+     "see|s"
+    ],
+    [
+     "every|s",
+     "price|i",
+     "tag|i"
+    ],
+    [
+     "differently.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "hangar",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": 4,
+     "atw": 1,
+     "color": "true"
+    }
+   ],
+   "chapter": "The impossible machine",
+   "say": "First, let's see what an airline is actually buying.",
+   "lines": [
+    [
+     "First:|s"
+    ],
+    [
+     "what|i",
+     "are|s",
+     "they|s"
+    ],
+    [
+     "buying?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "gears",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "One of these engines, the Trent XWB, has about eighteen thousand parts.",
+   "lines": [
+    [
+     "Trent|b",
+     "XWB:|b"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "18,000|x"
+    ],
+    [
+     "parts.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "engine",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "The fan at the front is nearly ten feet wide. That's wider than the body of the Concorde jet.",
+   "lines": [
+    [
+     "The|s",
+     "fan:|i"
+    ],
+    [
+     "nearly|s"
+    ],
+    [
+     "10|x",
+     "feet|x"
+    ],
+    [
+     "wide.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "plane",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "At takeoff, it swallows a squash court full of air. Every second.",
+   "lines": [
+    [
+     "A|s",
+     "squash|i",
+     "court|i"
+    ],
+    [
+     "of|s",
+     "air.|b"
+    ],
+    [
+     "Every|x",
+     "second.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "blade",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "Deep inside sit sixty eight small metal blades. Each one makes about nine hundred horsepower.",
+   "lines": [
+    [
+     "68|b",
+     "blades.|b"
+    ],
+    [
+     "Each|i",
+     "one:|i"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "900|x"
+    ],
+    [
+     "horsepower.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "One small blade. The power of a racing car.",
+   "lines": [
+    [
+     "One|s",
+     "small|i",
+     "blade.|s"
+    ],
+    [
+     "A|s",
+     "whole|s"
+    ],
+    [
+     "racing|x",
+     "car.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "oven",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "And the gas around those blades can be two hundred degrees hotter than the melting point of the metal.",
+   "lines": [
+    [
+     "Gas|s",
+     "200°|b"
+    ],
+    [
+     "hotter|i",
+     "than|s"
+    ],
+    [
+     "the|s",
+     "metal's|s"
+    ],
+    [
+     "melting|x",
+     "point.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "icecube",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "It's like keeping an ice cube solid inside a hot oven.",
+   "lines": [
+    [
+     "Like|s",
+     "an|s"
+    ],
+    [
+     "ice|x",
+     "cube|x"
+    ],
+    [
+     "in|i",
+     "a|i"
+    ],
+    [
+     "hot|b",
+     "oven.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "toolbox",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "So these engines need care. Inspections. New parts. And big repairs that take the engine off the plane.",
+   "lines": [
+    [
+     "So|s",
+     "they|s",
+     "need|s"
+    ],
+    [
+     "checks,|i"
+    ],
+    [
+     "parts,|b"
+    ],
+    [
+     "big|x",
+     "repairs.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "And that's where the money is.",
+   "lines": [
+    [
+     "That's|s",
+     "where|i"
+    ],
+    [
+     "the|x",
+     "money|x",
+     "is.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "washer",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "Think about how repairs normally work. Your washing machine breaks. You call someone. You pay.",
+   "lines": [
+    [
+     "It|s",
+     "breaks.|i"
+    ],
+    [
+     "You|s",
+     "call.|b"
+    ],
+    [
+     "You|x",
+     "pay.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "wrench",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "Now ask an uncomfortable question. Who is happy when your machine breaks?",
+   "lines": [
+    [
+     "Who's|s",
+     "happy|i"
+    ],
+    [
+     "when|s",
+     "it|s"
+    ],
+    [
+     "breaks?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Not you. But the person selling the parts just had a good day.",
+   "lines": [
+    [
+     "Not|s",
+     "you.|i"
+    ],
+    [
+     "The|s",
+     "parts|b",
+     "seller|b"
+    ],
+    [
+     "had|s",
+     "a|s"
+    ],
+    [
+     "good|x",
+     "day.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "plane",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "For airlines, that problem is huge. A broken engine means a big bill, and a plane that can't fly.",
+   "lines": [
+    [
+     "A|s",
+     "big|b",
+     "bill,|b"
+    ],
+    [
+     "and|s",
+     "a|s",
+     "plane|i"
+    ],
+    [
+     "that|s"
+    ],
+    [
+     "can't|x",
+     "fly.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "parked",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": 4,
+     "atw": 1,
+     "color": "true"
+    }
+   ],
+   "say": "And a parked plane earns nothing. It just sits there, costing money.",
+   "lines": [
+    [
+     "A|s",
+     "parked|i",
+     "plane|s"
+    ],
+    [
+     "earns|b"
+    ],
+    [
+     "nothing.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "scale",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "So the airline wants fewer repairs. But a normal repair shop earns more when there are more repairs.",
+   "lines": [
+    [
+     "Airline:|s"
+    ],
+    [
+     "fewer|i",
+     "repairs.|s"
+    ],
+    [
+     "Repair|s",
+     "shop:|s"
+    ],
+    [
+     "more|x",
+     "repairs.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Two sides, pulling in opposite directions. So how do you fix that?",
+   "lines": [
+    [
+     "Two|s",
+     "sides.|s"
+    ],
+    [
+     "Opposite|i"
+    ],
+    [
+     "directions.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "clock",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "chapter": "Power by the Hour",
+   "say": "The answer is older than you might think. It goes back to nineteen sixty two.",
+   "lines": [
+    [
+     "The|s",
+     "answer|i"
+    ],
+    [
+     "is|s",
+     "from|s"
+    ],
+    [
+     "1962.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "bizjet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 7
+    }
+   ],
+   "say": "There was a small jet engine called the Viper. It powered a new business jet.",
+   "lines": [
+    [
+     "A|s",
+     "small|s",
+     "engine:|s"
+    ],
+    [
+     "the|s",
+     "Viper.|b"
+    ],
+    [
+     "For|s",
+     "a|s"
+    ],
+    [
+     "business|i",
+     "jet.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "umbrella",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "Companies with one little jet didn't want a surprise repair bill. So they got a new kind of offer.",
+   "lines": [
+    [
+     "No|s",
+     "more|s"
+    ],
+    [
+     "surprise|i"
+    ],
+    [
+     "repair|x",
+     "bills.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "clock",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "Pay a fixed price for every hour you fly. And engine replacements are taken care of.",
+   "lines": [
+    [
+     "Pay|s",
+     "a|s"
+    ],
+    [
+     "fixed|i",
+     "price|i"
+    ],
+    [
+     "for|s",
+     "every|s"
+    ],
+    [
+     "hour|x"
+    ],
+    [
+     "you|b",
+     "fly.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "It got a perfect name. Power by the Hour.",
+   "lines": [
+    [
+     "The|s",
+     "name:|i"
+    ],
+    [
+     "Power|b"
+    ],
+    [
+     "by|s",
+     "the|s"
+    ],
+    [
+     "Hour.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "taxi",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "It's like a taxi meter for a jet engine. When the engine runs, the meter runs.",
+   "lines": [
+    [
+     "Like|s",
+     "a|s"
+    ],
+    [
+     "taxi|b",
+     "meter|b"
+    ],
+    [
+     "for|i",
+     "a|i"
+    ],
+    [
+     "jet|x",
+     "engine.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "And when the engine stops, the money stops too.",
+   "lines": [
+    [
+     "Engine|s",
+     "stops.|i"
+    ],
+    [
+     "Money|x",
+     "stops.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "plane",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "Decades later, Rolls-Royce turned that idea into a huge program for airlines. It's called TotalCare.",
+   "lines": [
+    [
+     "For|s",
+     "big|i",
+     "airlines:|i"
+    ],
+    [
+     "TotalCare.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "The airline pays a fixed number of dollars per flying hour. Rolls-Royce plans the repairs, and takes the risk.",
+   "lines": [
+    [
+     "Airline|s",
+     "pays|i"
+    ],
+    [
+     "per|b",
+     "hour.|b"
+    ],
+    [
+     "Rolls-Royce|s"
+    ],
+    [
+     "takes|s"
+    ],
+    [
+     "the|x",
+     "risk.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "globe",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "In twenty fifteen, Vietnam Airlines signed one of these deals. It covered the engines on fourteen planes.",
+   "lines": [
+    [
+     "2015:|b"
+    ],
+    [
+     "Vietnam|s",
+     "Airlines.|s"
+    ],
+    [
+     "14|x"
+    ],
+    [
+     "planes.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "The price? Five hundred and eighty million dollars.",
+   "lines": [
+    [
+     "The|s",
+     "price?|i"
+    ],
+    [
+     "$580 million|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "moneybag",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "That's about forty one million dollars per plane. Not for the engines. For looking after them.",
+   "lines": [
+    [
+     "About|s"
+    ],
+    [
+     "$41|x",
+     "million|x"
+    ],
+    [
+     "per|i",
+     "plane.|i"
+    ],
+    [
+     "Just|s",
+     "for|s"
+    ],
+    [
+     "the|b",
+     "care.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Now you can see why losing a million on the engine might be okay. But how much does one hour cost?",
+   "lines": [
+    [
+     "So|s",
+     "what|s"
+    ],
+    [
+     "does|s"
+    ],
+    [
+     "one|x",
+     "hour|x"
+    ],
+    [
+     "cost?|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "key",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "chapter": "What one hour costs",
+   "say": "Rolls-Royce doesn't publish a price list. But its results give us a clue.",
+   "lines": [
+    [
+     "No|s",
+     "price|i",
+     "list.|i"
+    ],
+    [
+     "But|s",
+     "we|s",
+     "have|s"
+    ],
+    [
+     "a|x",
+     "clue.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "clock",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "In twenty twenty five, engines under these contracts flew twenty million hours.",
+   "lines": [
+    [
+     "2025:|b"
+    ],
+    [
+     "20|x",
+     "million|x"
+    ],
+    [
+     "flying|i",
+     "hours.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "And the company billed about six billion pounds for those hours.",
+   "lines": [
+    [
+     "Billed:|i"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "£6 billion|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Divide one by the other. It's about three hundred pounds an hour. Roughly four hundred dollars.",
+   "lines": [
+    [
+     "Divide.|i"
+    ],
+    [
+     "About|s"
+    ],
+    [
+     "$400|x"
+    ],
+    [
+     "an|b",
+     "hour.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "engineside",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "That's an average, for one engine. Small jets and giant jets, all mixed together.",
+   "lines": [
+    [
+     "An|s",
+     "average.|i"
+    ],
+    [
+     "For|s"
+    ],
+    [
+     "one|x",
+     "engine.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "plane",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "So picture a plane with two engines, on an eight hour flight across the ocean.",
+   "lines": [
+    [
+     "2|b",
+     "engines.|b"
+    ],
+    [
+     "8|i",
+     "hours.|i"
+    ],
+    [
+     "One|x",
+     "ocean.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "taxi",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "At that average, the engine meter reads about sixty four hundred dollars. For one flight.",
+   "lines": [
+    [
+     "The|s",
+     "meter:|i"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$6,400|x"
+    ],
+    [
+     "for|b",
+     "one|b",
+     "flight.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "runway",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": 4,
+     "atw": 0,
+     "color": "true"
+    }
+   ],
+   "say": "The next day, it flies again. And the day after that. For years.",
+   "lines": [
+    [
+     "Tomorrow,|i"
+    ],
+    [
+     "again.|b"
+    ],
+    [
+     "And|s",
+     "again.|s"
+    ],
+    [
+     "For|x",
+     "years.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "globe",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "The first of these big engines to get a full overhaul had flown about fourteen million kilometers each.",
+   "lines": [
+    [
+     "Before|s",
+     "the|s"
+    ],
+    [
+     "first|i",
+     "overhaul:|i"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "14|x",
+     "million|x"
+    ],
+    [
+     "km.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "That's around three hundred and fifty trips around the world. With the meter running.",
+   "lines": [
+    [
+     "About|s"
+    ],
+    [
+     "350|x",
+     "trips|x"
+    ],
+    [
+     "around|i"
+    ],
+    [
+     "the|b",
+     "world.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "And that's how the whole business flips. Look at the airline engine division in twenty twenty five.",
+   "lines": [
+    [
+     "Now|s",
+     "the|s"
+    ],
+    [
+     "business|i"
+    ],
+    [
+     "flips.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "New engines",
+       "value": 3.2,
+       "label_value": "£3.2B"
+      },
+      {
+       "label": "Services",
+       "value": 7.2,
+       "label_value": "£7.2B",
+       "hi": true
+      }
+     ],
+     "atw": 0
+    }
+   ],
+   "say": "New engines and equipment brought in about three billion pounds. Services brought in more than seven.",
+   "lines": [
+    [
+     "Engines:|i",
+     "£3.2B|b"
+    ],
+    [
+     "Services:|s"
+    ],
+    [
+     "£7.2B|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "So about sixty nine percent of the money comes after the sale.",
+   "lines": [
+    [
+     "69%|counter"
+    ],
+    [
+     "comes|s",
+     "after|i"
+    ],
+    [
+     "the|x",
+     "sale.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "But here's the part most people miss. It isn't just about more money.",
+   "lines": [
+    [
+     "But|s",
+     "it's|s"
+    ],
+    [
+     "not|i",
+     "just|i"
+    ],
+    [
+     "more|x",
+     "money.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "razor",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "chapter": "The twist",
+   "say": "You may know the razor trick. Sell the razor cheap, then make money on the blades.",
+   "lines": [
+    [
+     "Cheap|s",
+     "razor.|b"
+    ],
+    [
+     "Expensive|i"
+    ],
+    [
+     "blades.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "razor",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "With razors, the company wins when you use more blades.",
+   "lines": [
+    [
+     "They|s",
+     "win|i"
+    ],
+    [
+     "when|s",
+     "you|s"
+    ],
+    [
+     "use|s"
+    ],
+    [
+     "more.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Power by the Hour turns that upside down.",
+   "lines": [
+    [
+     "This|s",
+     "turns|s",
+     "it|s"
+    ],
+    [
+     "upside|x",
+     "down.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "wrench",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "The airline has already agreed to a price per hour. So every extra repair comes out of the engine maker's pocket.",
+   "lines": [
+    [
+     "Every|s",
+     "extra|i"
+    ],
+    [
+     "repair|b"
+    ],
+    [
+     "costs|s"
+    ],
+    [
+     "the|x",
+     "maker.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "engine",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "Suddenly, Rolls-Royce wants the same thing as the airline. An engine that never breaks.",
+   "lines": [
+    [
+     "Now|s",
+     "both|i",
+     "want|s"
+    ],
+    [
+     "an|s",
+     "engine|s"
+    ],
+    [
+     "that|s"
+    ],
+    [
+     "never|x",
+     "breaks.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "onecoin",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "The company says it clearly. It's only rewarded for engines that perform.",
+   "lines": [
+    [
+     "Only|s",
+     "rewarded|i"
+    ],
+    [
+     "for|s",
+     "engines|s"
+    ],
+    [
+     "that|x",
+     "perform.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "hourglass",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "And it works. Rolls-Royce says the program stretches the time between big overhauls by about twenty five percent.",
+   "lines": [
+    [
+     "Time|b",
+     "between|b"
+    ],
+    [
+     "overhauls:|i"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "25%|x"
+    ],
+    [
+     "longer.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "gears",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "Now it's trying to go further. The goal is to more than double how long its newest engines last between repairs.",
+   "lines": [
+    [
+     "The|s",
+     "goal:|i"
+    ],
+    [
+     "engines|s",
+     "that|s",
+     "last|s"
+    ],
+    [
+     "twice|x"
+    ],
+    [
+     "as|b",
+     "long.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Think about that. A company spending money so you need fewer repairs.",
+   "lines": [
+    [
+     "Spending|s",
+     "money|i"
+    ],
+    [
+     "so|s",
+     "you|s",
+     "need|s"
+    ],
+    [
+     "fewer|x",
+     "repairs.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "scale",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "That's what happens when you change who pays for the problem.",
+   "lines": [
+    [
+     "Just|s",
+     "change|s"
+    ],
+    [
+     "who|i",
+     "pays|i"
+    ],
+    [
+     "for|s"
+    ],
+    [
+     "the|x",
+     "problem.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "But to make this work, you need to spot a problem before it happens. How?",
+   "lines": [
+    [
+     "Spot|s",
+     "it|s"
+    ],
+    [
+     "before|i"
+    ],
+    [
+     "it|x",
+     "happens.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "stethoscope",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "chapter": "The engine doctor",
+   "say": "The engine talks. Sensors measure things like heat, pressure, and vibration.",
+   "lines": [
+    [
+     "Heat.|i"
+    ],
+    [
+     "Pressure.|b"
+    ],
+    [
+     "Vibration.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "satellite",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "Rolls-Royce studies data from every flight. It watches more than eight thousand aircraft.",
+   "lines": [
+    [
+     "Watching|i"
+    ],
+    [
+     "over|s"
+    ],
+    [
+     "8,000|x"
+    ],
+    [
+     "aircraft.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "clock",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "In Derby, in England, a team is on duty all day, all night, every day of the year.",
+   "lines": [
+    [
+     "Derby,|b",
+     "England.|s"
+    ],
+    [
+     "24|i",
+     "hours.|i"
+    ],
+    [
+     "365|x",
+     "days.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "toolbox",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "So parts and people can be ready before the plane even needs them.",
+   "lines": [
+    [
+     "Parts|b",
+     "and|s"
+    ],
+    [
+     "people,|i"
+    ],
+    [
+     "ready|x",
+     "early.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "A small fix today beats a grounded plane tomorrow.",
+   "lines": [
+    [
+     "Small|s",
+     "fix|s"
+    ],
+    [
+     "today|i"
+    ],
+    [
+     "beats|s"
+    ],
+    [
+     "a|s",
+     "grounded|b",
+     "plane|b"
+    ],
+    [
+     "tomorrow.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "piggy",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "And there's another quiet benefit. Airlines pay as they fly. But the big repairs come years later.",
+   "lines": [
+    [
+     "Pay|s",
+     "now.|i"
+    ],
+    [
+     "Repair|s"
+    ],
+    [
+     "years|x",
+     "later.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "moneybag",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "At the end of twenty twenty five, Rolls-Royce had about ten billion pounds from customers that it hadn't counted as sales yet.",
+   "lines": [
+    [
+     "Paid|s",
+     "ahead:|i"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "£10 billion|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Steady money. Happy customers. It sounds like the perfect business.",
+   "lines": [
+    [
+     "Steady|i",
+     "money.|s"
+    ],
+    [
+     "The|s",
+     "perfect|b"
+    ],
+    [
+     "business?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "Then, one spring, the sky went quiet.",
+   "lines": [
+    [
+     "Then|s"
+    ],
+    [
+     "the|s",
+     "sky|i"
+    ],
+    [
+     "went|x",
+     "quiet.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "parked",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": 4,
+     "atw": 1,
+     "color": "true"
+    }
+   ],
+   "chapter": "When the meter stopped",
+   "say": "In twenty twenty, the pandemic stopped travel around the world.",
+   "lines": [
+    [
+     "2020.|b"
+    ],
+    [
+     "Travel|i"
+    ],
+    [
+     "stops.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "2019",
+       "value": 15.3,
+       "label_value": "15.3M"
+      },
+      {
+       "label": "2020",
+       "value": 6.6,
+       "label_value": "6.6M",
+       "hi": true
+      }
+     ],
+     "atw": 0
+    }
+   ],
+   "say": "Rolls-Royce's big engines had flown more than fifteen million hours the year before. Now, it was under seven million.",
+   "lines": [
+    [
+     "From|s",
+     "15.3|b"
+    ],
+    [
+     "million|i",
+     "hours|i"
+    ],
+    [
+     "to|s"
+    ],
+    [
+     "6.6.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "taxi",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "That's a drop of fifty seven percent. And remember the deal. No flying, no meter.",
+   "lines": [
+    [
+     "Down|s"
+    ],
+    [
+     "57%|counter"
+    ],
+    [
+     "No|i",
+     "flying,|i"
+    ],
+    [
+     "no|x",
+     "meter.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "piggy",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "The company reported an underlying loss of about four billion pounds for the year.",
+   "lines": [
+    [
+     "A|s",
+     "loss|i"
+    ],
+    [
+     "of|s",
+     "about|s"
+    ],
+    [
+     "£4 billion|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Around seven thousand jobs were cut that same year.",
+   "lines": [
+    [
+     "About|s"
+    ],
+    [
+     "7,000|x"
+    ],
+    [
+     "jobs|i",
+     "cut.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "blade",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "And that wasn't the only risk. Before that, blades in one engine model wore out faster than expected.",
+   "lines": [
+    [
+     "Before|s",
+     "that:|s"
+    ],
+    [
+     "blades|i",
+     "wore|s",
+     "out|s"
+    ],
+    [
+     "too|x",
+     "fast.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "wrench",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "Planes were grounded. By late twenty nineteen, the expected bill had reached two point four billion pounds.",
+   "lines": [
+    [
+     "The|s",
+     "bill:|i"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "£2.4|x",
+     "billion.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "That's the price of taking someone else's risk. When it goes wrong, it's yours.",
+   "lines": [
+    [
+     "Take|s",
+     "the|s",
+     "risk,|i"
+    ],
+    [
+     "and|s",
+     "it's|s"
+    ],
+    [
+     "yours.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "plane",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "But then people started flying again. And the meter started running again.",
+   "lines": [
+    [
+     "Then|s",
+     "planes|s"
+    ],
+    [
+     "flew|i"
+    ],
+    [
+     "again.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "globe",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "By twenty twenty five, big engine hours were eleven percent above the old level.",
+   "lines": [
+    [
+     "2025:|b"
+    ],
+    [
+     "flying|s",
+     "hours|s"
+    ],
+    [
+     "11%|x"
+    ],
+    [
+     "above|i",
+     "2019.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "And the whole company brought in more than three billion pounds of free cash in one year.",
+   "lines": [
+    [
+     "Free|i",
+     "cash:|i"
+    ],
+    [
+     "over|s"
+    ],
+    [
+     "£3 billion|r"
+    ],
+    [
+     "in|b",
+     "a|b",
+     "year.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Same idea. Same meter. It just needed planes in the sky.",
+   "lines": [
+    [
+     "Same|s",
+     "meter.|i"
+    ],
+    [
+     "It|s",
+     "needed|s"
+    ],
+    [
+     "the|x",
+     "sky.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "lamp",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "chapter": "It's not just engines",
+   "say": "Once you see this idea, you find it in strange places. Like the lights at an airport.",
+   "lines": [
+    [
+     "Now|s",
+     "look|s",
+     "at|s"
+    ],
+    [
+     "airport|i"
+    ],
+    [
+     "lights.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "lamp",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "In one lounge at Amsterdam's main airport, the airport doesn't own the lights. The lighting company does.",
+   "lines": [
+    [
+     "The|s",
+     "airport|i"
+    ],
+    [
+     "doesn't|s"
+    ],
+    [
+     "own|b"
+    ],
+    [
+     "the|x",
+     "lights.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "hourglass",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "The airport simply pays for light. So the lighting company has a reason to make lamps that last.",
+   "lines": [
+    [
+     "It|s",
+     "pays|i"
+    ],
+    [
+     "for|b",
+     "light.|b"
+    ],
+    [
+     "So|s",
+     "lamps|s"
+    ],
+    [
+     "must|x",
+     "last.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "The new lights also use about half the electricity of the old ones.",
+   "lines": [
+    [
+     "And|s",
+     "they|s",
+     "use|s"
+    ],
+    [
+     "about|i"
+    ],
+    [
+     "half|x"
+    ],
+    [
+     "the|b",
+     "power.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "lamp",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "Nobody wants a light bulb. They want to see. And no airline dreams of owning an engine. It wants to fly.",
+   "lines": [
+    [
+     "You|s",
+     "don't|s",
+     "want|s"
+    ],
+    [
+     "a|s",
+     "bulb.|i"
+    ],
+    [
+     "You|s",
+     "want|s"
+    ],
+    [
+     "to|x",
+     "see.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "People don't buy the thing. They buy what the thing does.",
+   "lines": [
+    [
+     "Don't|s",
+     "sell|s"
+    ],
+    [
+     "the|i",
+     "thing.|i"
+    ],
+    [
+     "Sell|s",
+     "what|s"
+    ],
+    [
+     "it|x",
+     "does.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "key",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "chapter": "Your money lesson",
+   "say": "Here's how you can use this at home. Before you pay, ask one question.",
+   "lines": [
+    [
+     "Before|i"
+    ],
+    [
+     "you|s",
+     "pay,|s"
+    ],
+    [
+     "ask|x",
+     "this.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "When this breaks, who loses money?",
+   "lines": [
+    [
+     "When|s",
+     "it|s",
+     "breaks,|i"
+    ],
+    [
+     "who|s"
+    ],
+    [
+     "loses|x",
+     "money?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "umbrella",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "If the answer is only you, be careful. Look for a longer warranty, or a fixed price for the whole job.",
+   "lines": [
+    [
+     "Only|s",
+     "you?|i"
+    ],
+    [
+     "Look|s",
+     "for|s",
+     "a|s"
+    ],
+    [
+     "warranty|b"
+    ],
+    [
+     "or|s",
+     "a|s"
+    ],
+    [
+     "fixed|x",
+     "price.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "scale",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "And then do what the airlines do. Think in cost per use, not in price.",
+   "lines": [
+    [
+     "Think|s",
+     "in|s"
+    ],
+    [
+     "cost|b"
+    ],
+    [
+     "per|x",
+     "use,|x"
+    ],
+    [
+     "not|i",
+     "price.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "boots",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "Say you buy boots for a hundred and twenty dollars, and wear them two hundred times. That's sixty cents each time.",
+   "lines": [
+    [
+     "$120|b",
+     "boots,|s"
+    ],
+    [
+     "200|i",
+     "times:|i"
+    ],
+    [
+     "60¢|x"
+    ],
+    [
+     "per|s",
+     "wear.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "sandals",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "Cheap sandals for thirty dollars that fall apart after fifteen days cost two dollars each time.",
+   "lines": [
+    [
+     "$30|b",
+     "sandals,|s"
+    ],
+    [
+     "15|i",
+     "times:|i"
+    ],
+    [
+     "$2|x"
+    ],
+    [
+     "per|s",
+     "wear.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Boots",
+       "value": 0.6,
+       "label_value": "60¢"
+      },
+      {
+       "label": "Sandals",
+       "value": 2.0,
+       "label_value": "$2.00",
+       "hi": true
+      }
+     ],
+     "atw": 2
+    }
+   ],
+   "say": "The cheap pair was more than three times as expensive.",
+   "lines": [
+    [
+     "The|s",
+     "cheap|i",
+     "pair|s"
+    ],
+    [
+     "cost|s",
+     "over|s"
+    ],
+    [
+     "3|x",
+     "times|x"
+    ],
+    [
+     "as|b",
+     "much.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "It works the other way too. A bargain you never use is the most expensive thing in your house.",
+   "lines": [
+    [
+     "Never|i",
+     "used?|i"
+    ],
+    [
+     "That's|s"
+    ],
+    [
+     "expensive.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "engine",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "chapter": "Recap",
+   "say": "So, let's put it together. Rolls-Royce lost money on the engine, to win the hours.",
+   "lines": [
+    [
+     "Lose|s",
+     "on|s"
+    ],
+    [
+     "the|i",
+     "engine.|i"
+    ],
+    [
+     "Win|s"
+    ],
+    [
+     "the|x",
+     "hours.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "clock",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "The airline gets fewer surprises. The engine maker gets paid for every hour in the air.",
+   "lines": [
+    [
+     "Fewer|i",
+     "surprises.|s"
+    ],
+    [
+     "Paid|b",
+     "for|s"
+    ],
+    [
+     "every|x",
+     "hour.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "gears",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "And both of them want the same thing. A machine that keeps on running.",
+   "lines": [
+    [
+     "Both|s",
+     "want|s"
+    ],
+    [
+     "one|i",
+     "thing:|i"
+    ],
+    [
+     "it|s",
+     "keeps|s"
+    ],
+    [
+     "running.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "So what was the product you can't touch?",
+   "lines": [
+    [
+     "The|s",
+     "product|i"
+    ],
+    [
+     "you|s",
+     "can't|s"
+    ],
+    [
+     "touch?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "Time in the sky.",
+   "lines": [
+    [
+     "Time|i"
+    ],
+    [
+     "in|s"
+    ],
+    [
+     "the|x",
+     "sky.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [
+    {
+     "type": "follow",
+     "x": 960,
+     "y": 900,
+     "lag": 0.4,
+     "atw": 0
+    }
+   ],
+   "say": "Subscribe for a new money story every day.",
+   "lines": [
+    [
+     "Subscribe|s"
+    ],
+    [
+     "for|s",
+     "a|s",
+     "new|s"
+    ],
+    [
+     "money|i",
+     "story|i"
+    ],
+    [
+     "every|x",
+     "day.|x"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "Rolls-Royce Holdings annual reports 2018 and 2019: average loss per widebody engine sold £1.6 million (2017), £1.4 million (2018) and £1.2 million (2019)",
+  "Rolls-Royce Holdings 2025 full year results (26 February 2026): Civil Aerospace revenue £10.4 billion, of which services £7.2 billion and original equipment £3.2 billion; 20.0 million engine flying hours under long-term service agreements (17.0 million on large engines, 111% of 2019 levels); invoiced flying hour receipts £6.0 billion; long-term service agreement balance £10.4 billion; group free cash flow £3.3 billion; plan to more than double engine durability by the end of 2027",
+  "Rolls-Royce Holdings 2020 full year results (11 March 2021): large engine flying hours down 57% (15.3 million to 6.6 million); underlying loss before tax £4.0 billion; free cash outflow £4.2 billion; about 7,000 roles removed",
+  "Rolls-Royce press release (30 October 2012), 50th anniversary of Power-by-the-Hour: introduced in 1962 for the Viper engine on a business jet, fixed cost per flying hour",
+  "Rolls-Royce, TotalCare: fixed dollar rate per flying hour, \"we are only rewarded for engines that perform\"; about 25% longer between overhauls",
+  "Rolls-Royce, Trent XWB in focus (August 2020): 18,000 parts; first overhauled engines averaged 14 million kilometres, about 350 trips around the world",
+  "Aviation Week, \"Six Facts About the Trent XWB Engine\": fan nearly 10 feet across, a squash court of air every second, 68 high-pressure turbine blades of about 900 horsepower each",
+  "Rolls-Royce press release (21 June 2012), Rotherham casting facility: turbine blades work in gas up to 200 degrees above the melting point of their alloy",
+  "Rolls-Royce, Engine Health Monitoring (over 8,000 aircraft) and 15 years of the Airline Aircraft Availability Centre in Derby (24 hours a day, 365 days a year)",
+  "Reuters (29 July 2015): $580 million TotalCare contract with Vietnam Airlines for the engines of 14 Airbus A350 aircraft",
+  "CNBC / Reuters (7 November 2019): Trent 1000 problems estimated to cost £2.4 billion over 2017-2023, with aircraft grounded",
+  "Signify (Philips Lighting) and Schiphol Group: the airport pays for light while the lighting company keeps ownership of the fixtures; 50% less electricity",
+  "The per-hour, per-flight, per-plane and shoe examples are our own calculations; dollar amounts use the average exchange rates of the year"
+ ],
+ "id": "2027-01-02-long-rolls-royce-engines",
+ "format": "long",
+ "publish_date": "2027-01-02",
+ "label": "Ep. 039",
+ "thumbnail": {
+  "bg": "black",
+  "pos": "left",
+  "lines": [
+   [
+    "Sold|s",
+    "at|s"
+   ],
+   [
+    "a|i"
+   ],
+   [
+    "LOSS|r"
+   ]
+  ],
+  "els": [
+   {
+    "type": "img",
+    "img": "engine",
+    "x": 1400,
+    "y": 540,
+    "w": 804,
+    "rot": 4
+   },
+   {
+    "type": "circle",
+    "x": 1400,
+    "y": 540,
+    "w": 1006,
+    "h": 724
+   }
+  ]
+ }
+}
