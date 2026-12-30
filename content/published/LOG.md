@@ -33,3 +33,4 @@
 - 2026-12-28T21:47 · long · [How Red Bull Sells 14 Billion Cans It Doesn't Fill](https://youtu.be/MYc7jqAwJTA) · public
 - 2026-12-29T15:59 · short · [Why WD-40 Never Patented Its Secret Formula 🤫](https://youtu.be/H5ZKJ7XxZY4) · public
 - 2026-12-29T22:05 · long · [Ferrari Sold Fewer Cars and Made More Money](https://youtu.be/Vd1IfhUQ08E) · public
+- 2026-12-30T16:20 · short · [Play-Doh Was Made to Clean Dirty Walls 🧱](https://youtu.be/_TqEvq3Oak4) · public
