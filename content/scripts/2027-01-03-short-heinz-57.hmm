@@ -1,0 +1,74 @@
+id: 2027-01-03-short-heinz-57
+format: short
+publish_date: 2027-01-03
+label: Ep. 042
+title: The 57 on Heinz Ketchup Is Made Up 🍅
+tags: heinz 57, heinz 57 varieties, what does 57 mean on heinz, heinz ketchup, ketchup facts, heinz history, henry heinz, marketing tricks, number marketing, slogan history, hidden business stories, business explained, money facts, pricing psychology, shorts
+description:
+  What does the 57 on Heinz ketchup mean? It was never a real product count. Henry Heinz picked it after seeing a shoe ad for "21 styles" from a train in New York, at a time when his company already sold more than 60 products.
+
+  The slogan "57 Varieties" dates from the 1890s and is still on the bottle today. It shows how one odd, specific number can be easier to remember than a true but boring one.
+
+  #shorts #heinz #marketing #business #moneyfacts
+source: Smithsonian Magazine, "There Never Were 57 Varieties of Heinz Ketchup": more than 60 products at the time, train ride and "21 styles" shoe ad, 5 as his lucky number and 7 as his wife's
+source: CNN Business (February 2022), "Heinz made up its famous number 57": never a literal count, varieties now number in the hundreds, the number is still on the bottle
+source: Snopes, "57 Varieties": the slogan followed an elevated train ride in New York City in 1896 (the Heinz History Center dates it to 1892)
+image ketchup: plain glass bottle of red tomato ketchup without label, product photo | seed=14
+image tomatoes: three ripe red tomatoes, food product photo | seed=22
+image train: vintage dark green steam train locomotive, product photo | seed=31
+image shoes: pair of old fashioned brown leather shoes, product photo | seed=17
+image pickles: glass jar of green pickles without label, food product photo | seed=12
+image clover: single green four leaf clover, product photo | seed=9
+image coins: small pile of shiny gold coins, product photo | seed=21
+
+== paper top
+say: The fifty seven on a Heinz ketchup bottle is made up.
+show: The !!57!! / on a *Heinz* / ketchup bottle / is **made up.**
+@img ketchup atw=start y=1390 w=500
+
+== black center
+say: Heinz never counted to fifty seven. So where did it come from?
+show: They *never* / counted to / !!57.!!
+
+== white top
+say: In the eighteen nineties, Henry Heinz was riding a train in New York.
+show: The **1890s.** / *Henry Heinz* / rides a / !!train.!!
+@img train atw=6 y=1400 w=540
+
+== paper top
+say: He saw an ad for shoes. It promised twenty one styles.
+show: He sees a / **shoe ad:** / !!21!! / *styles.*
+@img shoes atw=3 y=1400 w=500
+
+== black center
+say: And that number stuck in his head.
+show: That *number* / !!stuck.!!
+
+== white top
+say: He wanted one too. But his company already sold more than sixty products.
+show: But he / *already* sold / over / !!60!! / **products.**
+@img pickles atw=2 y=1410 w=420
+
+== red center
+say: He picked fifty seven anyway. It just sounded better.
+show: He picked / !!57!! / *anyway.*
+
+== paper top
+say: One story says five was his lucky number, and seven was his wife's.
+show: **5:** his / *lucky number.* / **7:** / !!his wife's.!!
+@img clover atw=2 y=1400 w=440
+
+== white top
+say: More than a hundred and twenty years later, it's still on the bottle.
+show: Over / !!120 years!! / later, it's / *still there.*
+@img tomatoes atw=1 y=1400 w=500
+
+== black top
+say: The lesson? People forget "many". They remember a number.
+show: People *forget* / **"many."** / They remember / [a number.]
+@img coins atw=4 y=1400 w=460
+
+== paper center
+say: Follow for more money secrets.
+show: Follow for more / *money* / !!secrets.!!
+@follow

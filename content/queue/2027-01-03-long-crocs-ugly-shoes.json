@@ -1,0 +1,3148 @@
+{
+ "youtube": {
+  "title": "How Crocs Turned Ugly Shoes Into $4 Billion a Year",
+  "tags": [
+   "how crocs makes money",
+   "crocs",
+   "crocs business model",
+   "crocs comeback",
+   "crocs history",
+   "jibbitz",
+   "crocs charms",
+   "why are crocs so popular",
+   "crocs story",
+   "ugly shoes",
+   "heydude",
+   "business turnaround",
+   "brand collaborations",
+   "hidden business models",
+   "how companies make money",
+   "business explained",
+   "business case study",
+   "money explained",
+   "money lesson"
+  ],
+  "description": "How does Crocs make money? In 2025 the company behind the famous ugly foam clog sold about $4 billion of shoes and charms, and kept about 58 cents of every dollar after the cost of making them.\n\nYou'll learn how Crocs grew from one boat shoe to a stock market star, why it almost died in 2008, how doing less saved it, why tiny charms bring in roughly a quarter of a billion dollars a year, and the simple money lesson behind the comeback.\n\n#crocs #business #money #branding #businessexplained"
+ },
+ "images": {
+  "clog": {
+   "prompt": "bright green rubber garden clog shoe with round holes, plain, product photo",
+   "seed": 11
+  },
+  "clogs": {
+   "prompt": "pair of bright blue rubber garden clogs with round holes, plain, product photo",
+   "seed": 27
+  },
+  "pinkclog": {
+   "prompt": "pink rubber platform clog shoe with thick sole, plain, product photo",
+   "seed": 18
+  },
+  "sailboat": {
+   "prompt": "small white sailboat, product photo",
+   "seed": 23
+  },
+  "foam": {
+   "prompt": "stack of colorful foam blocks, product photo",
+   "seed": 16
+  },
+  "coins": {
+   "prompt": "small pile of shiny gold coins, product photo",
+   "seed": 21
+  },
+  "onecoin": {
+   "prompt": "single shiny gold coin, product photo",
+   "seed": 35
+  },
+  "cash": {
+   "prompt": "thick stack of green dollar bills with paper band, product photo",
+   "seed": 4
+  },
+  "moneybag": {
+   "prompt": "brown canvas money bag tied with rope, product photo",
+   "seed": 28
+  },
+  "piggy": {
+   "prompt": "pink ceramic piggy bank, product photo",
+   "seed": 8
+  },
+  "clock": {
+   "prompt": "round brass alarm clock with bells, product photo",
+   "seed": 30
+  },
+  "rocket": {
+   "prompt": "small red and white toy rocket, product photo",
+   "seed": 39
+  },
+  "balloon": {
+   "prompt": "single shiny red balloon with string, product photo",
+   "seed": 24
+  },
+  "shoepile": {
+   "prompt": "big messy pile of colorful rubber shoes, product photo",
+   "seed": 33
+  },
+  "flowers": {
+   "prompt": "small bunch of colorful silk flowers, product photo",
+   "seed": 26
+  },
+  "charms": {
+   "prompt": "small colorful rubber star, heart and flower charms, product photo",
+   "seed": 15
+  },
+  "pool": {
+   "prompt": "blue inflatable kids swimming pool, product photo",
+   "seed": 36
+  },
+  "globe": {
+   "prompt": "blue and green world globe on a stand, product photo",
+   "seed": 6
+  },
+  "boots": {
+   "prompt": "pair of black leather dress shoes, product photo",
+   "seed": 25
+  },
+  "loafers": {
+   "prompt": "pair of gray canvas slip-on shoes, plain, product photo",
+   "seed": 29
+  },
+  "scissors": {
+   "prompt": "large steel scissors with black handles, product photo",
+   "seed": 19
+  },
+  "chicken": {
+   "prompt": "pile of crispy fried chicken pieces, food product photo",
+   "seed": 13
+  },
+  "heels": {
+   "prompt": "elegant red high heel shoe, product photo",
+   "seed": 41
+  },
+  "couch": {
+   "prompt": "cozy gray sofa, product photo",
+   "seed": 38
+  },
+  "fries": {
+   "prompt": "portion of golden french fries in a plain red paper cup, food product photo",
+   "seed": 20
+  },
+  "scale": {
+   "prompt": "old brass balance scale, product photo",
+   "seed": 34
+  },
+  "key": {
+   "prompt": "single old brass key, product photo",
+   "seed": 7
+  },
+  "magnifier": {
+   "prompt": "magnifying glass with wooden handle, product photo",
+   "seed": 32
+  },
+  "tshirt": {
+   "prompt": "folded plain orange t-shirt, product photo",
+   "seed": 10
+  },
+  "factory": {
+   "prompt": "small red brick factory building with chimney, product photo",
+   "seed": 43
+  },
+  "store": {
+   "prompt": "empty shoe store interior with wooden shelves, no signs, photograph",
+   "seed": 44,
+   "cutout": false,
+   "wide": true
+  },
+  "marina": {
+   "prompt": "quiet marina with white boats at sunrise, no text, photograph",
+   "seed": 47,
+   "cutout": false,
+   "wide": true
+  },
+  "warehouse": {
+   "prompt": "huge warehouse with tall shelves full of plain brown boxes, no text, photograph",
+   "seed": 52,
+   "cutout": false,
+   "wide": true
+  }
+ },
+ "scenes": [
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "clog",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": "start"
+    }
+   ],
+   "chapter": "Intro",
+   "say": "This shoe was named one of the fifty worst inventions.",
+   "lines": [
+    [
+     "One|s",
+     "of|s",
+     "the|s"
+    ],
+    [
+     "50|x",
+     "worst|x"
+    ],
+    [
+     "inventions.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Yet in twenty twenty five, people bought about a hundred and twenty nine million pairs.",
+   "lines": [
+    [
+     "Yet|s",
+     "people|s",
+     "bought|i"
+    ],
+    [
+     "129|x",
+     "million|x"
+    ],
+    [
+     "pairs.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "clock",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "That's around four pairs every second. Day and night.",
+   "lines": [
+    [
+     "About|s"
+    ],
+    [
+     "4|x",
+     "pairs|x"
+    ],
+    [
+     "every|i",
+     "second.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "The company is Crocs. And that year, it brought in about four billion dollars.",
+   "lines": [
+    [
+     "Crocs.|b"
+    ],
+    [
+     "2025|i",
+     "sales:|i"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$4 billion|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "But this almost never happened. In two thousand eight, Crocs was close to the end.",
+   "lines": [
+    [
+     "But|s",
+     "in|s",
+     "2008,|i"
+    ],
+    [
+     "it|s",
+     "was|s"
+    ],
+    [
+     "almost|x",
+     "over.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "foam",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "So how does an ugly foam shoe come back from the dead?",
+   "lines": [
+    [
+     "How|s",
+     "does|s"
+    ],
+    [
+     "ugly|i",
+     "foam|i"
+    ],
+    [
+     "come|s",
+     "back|s",
+     "from|s"
+    ],
+    [
+     "the|x",
+     "dead?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "onecoin",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "Part of the answer is about the size of a coin. And it earns more than most people would ever guess.",
+   "lines": [
+    [
+     "The|s",
+     "answer|i"
+    ],
+    [
+     "is|s",
+     "the|s",
+     "size|s"
+    ],
+    [
+     "of|s",
+     "a|s"
+    ],
+    [
+     "coin.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "clogs",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "chapter": "From boat show to boom",
+   "say": "Let's go back to two thousand two. A few friends found a strange clog, made by a small company in Canada.",
+   "lines": [
+    [
+     "2002.|b"
+    ],
+    [
+     "A|s",
+     "strange|i",
+     "clog|s"
+    ],
+    [
+     "from|s"
+    ],
+    [
+     "Canada.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "foam",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "It was light. It was soft. And it was made from a special foam.",
+   "lines": [
+    [
+     "Light.|i"
+    ],
+    [
+     "Soft.|b"
+    ],
+    [
+     "And|s",
+     "made|s",
+     "of|s"
+    ],
+    [
+     "foam.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "sailboat",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "They saw a shoe for boats. It gripped a wet deck, and water ran out through the holes.",
+   "lines": [
+    [
+     "A|s",
+     "shoe|s"
+    ],
+    [
+     "for|s"
+    ],
+    [
+     "boats.|x"
+    ],
+    [
+     "Water|i",
+     "runs|i",
+     "out.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "marina",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": 4,
+     "atw": 2,
+     "color": "true"
+    }
+   ],
+   "say": "So they took it to a boat show in Florida.",
+   "lines": [
+    [
+     "First|s",
+     "stop:|s"
+    ],
+    [
+     "a|s",
+     "Florida|i"
+    ],
+    [
+     "boat|x",
+     "show.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "clog",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 0
+    }
+   ],
+   "say": "There was one model, in six colors. And they sold every pair they brought.",
+   "lines": [
+    [
+     "1|b",
+     "model.|b"
+    ],
+    [
+     "6|i",
+     "colors.|i"
+    ],
+    [
+     "Sold|x",
+     "out.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "In the first full year, Crocs sold seventy six thousand pairs. That made just over a million dollars.",
+   "lines": [
+    [
+     "First|i",
+     "full|i",
+     "year:|i"
+    ],
+    [
+     "76,000|x"
+    ],
+    [
+     "pairs.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Nice. But small. Then everything went a little crazy.",
+   "lines": [
+    [
+     "Nice,|i"
+    ],
+    [
+     "but|s",
+     "small.|s"
+    ],
+    [
+     "Then|s",
+     "it|s",
+     "got|s"
+    ],
+    [
+     "crazy.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "clogs",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "Nurses wore them. Cooks wore them. Kids wore them everywhere.",
+   "lines": [
+    [
+     "Nurses.|i"
+    ],
+    [
+     "Cooks.|b"
+    ],
+    [
+     "Kids.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "rocket",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "In two thousand six, Crocs joined the stock market. The sale raised about two hundred and eight million dollars.",
+   "lines": [
+    [
+     "2006:|b"
+    ],
+    [
+     "stock|i",
+     "market.|i"
+    ],
+    [
+     "About|s"
+    ],
+    [
+     "$208 million|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "moneybag",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "At the time, it was called the biggest stock market debut a shoe company had ever had.",
+   "lines": [
+    [
+     "The|s",
+     "biggest|i"
+    ],
+    [
+     "shoe|s",
+     "debut|b"
+    ],
+    [
+     "ever.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "2005",
+       "value": 109.0,
+       "label_value": "$109M"
+      },
+      {
+       "label": "2006",
+       "value": 355.0,
+       "label_value": "$355M"
+      },
+      {
+       "label": "2007",
+       "value": 847.0,
+       "label_value": "$847M",
+       "hi": true
+      }
+     ],
+     "atw": 0
+    }
+   ],
+   "say": "And sales exploded. A hundred and nine million dollars. Then three hundred and fifty five. Then eight hundred and forty seven.",
+   "lines": [
+    [
+     "Sales|i"
+    ],
+    [
+     "just|s"
+    ],
+    [
+     "exploded.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "That's almost eight times bigger, in two years.",
+   "lines": [
+    [
+     "Almost|s"
+    ],
+    [
+     "8|x",
+     "times|x"
+    ],
+    [
+     "bigger.|i"
+    ],
+    [
+     "In|b",
+     "two|b",
+     "years.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "rocket",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "One share of the company once cost about seventy four dollars.",
+   "lines": [
+    [
+     "One|i",
+     "share:|i"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$74.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "balloon",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "But when a rocket goes up that fast, you should ask one question. Where does it land?",
+   "lines": [
+    [
+     "Fast|s",
+     "up.|i"
+    ],
+    [
+     "But|s",
+     "where|s"
+    ],
+    [
+     "does|s",
+     "it|s"
+    ],
+    [
+     "land?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "It landed hard.",
+   "lines": [
+    [
+     "It|s",
+     "landed|i"
+    ],
+    [
+     "hard.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "clogs",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "chapter": "The crash",
+   "say": "Here's what went wrong. In two thousand six, Crocs had twenty five models.",
+   "lines": [
+    [
+     "2006:|b"
+    ],
+    [
+     "25|x"
+    ],
+    [
+     "models.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "2006",
+       "value": 25.0,
+       "label_value": "25"
+      },
+      {
+       "label": "2007",
+       "value": 250.0,
+       "label_value": "250+",
+       "hi": true
+      }
+     ],
+     "atw": 0
+    }
+   ],
+   "say": "One year later, the company had more than two hundred and fifty.",
+   "lines": [
+    [
+     "One|i",
+     "year|i",
+     "later:|i"
+    ],
+    [
+     "over|s"
+    ],
+    [
+     "250.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "tshirt",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "New shoes. New brands. Even a clothing line.",
+   "lines": [
+    [
+     "New|i",
+     "shoes.|i"
+    ],
+    [
+     "New|b",
+     "brands.|b"
+    ],
+    [
+     "Even|s"
+    ],
+    [
+     "clothes.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "warehouse",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 1,
+     "color": "true"
+    }
+   ],
+   "say": "And the warehouses filled up. About two hundred and fifty million dollars of stuff, waiting for buyers.",
+   "lines": [
+    [
+     "Unsold|i",
+     "stuff:|i"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$250 million|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Then came the financial crisis. And people stopped buying fun shoes.",
+   "lines": [
+    [
+     "Then|s",
+     "came|s"
+    ],
+    [
+     "the|i",
+     "crisis.|i"
+    ],
+    [
+     "Fun|s",
+     "shoes|s"
+    ],
+    [
+     "stopped.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "clog",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "There was another problem too. These shoes last a long time. If you have a pair, you don't need a second one.",
+   "lines": [
+    [
+     "They|s",
+     "last.|i"
+    ],
+    [
+     "So|s",
+     "who|s"
+    ],
+    [
+     "needs|s",
+     "a|s"
+    ],
+    [
+     "second|x",
+     "pair?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "shoepile",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "In two thousand eight, sales fell by about fifteen percent. That doesn't sound so terrible.",
+   "lines": [
+    [
+     "Sales:|i"
+    ],
+    [
+     "down|s"
+    ],
+    [
+     "15%|counter"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "piggy",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "But the profit was wiped out. Crocs went from making a hundred and sixty eight million to losing about a hundred and eighty five.",
+   "lines": [
+    [
+     "From|s",
+     "+$168M|b"
+    ],
+    [
+     "to|s",
+     "losing|i"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$185 million|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "factory",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "Around two thousand people lost their jobs.",
+   "lines": [
+    [
+     "About|s"
+    ],
+    [
+     "2,000|x"
+    ],
+    [
+     "jobs|i"
+    ],
+    [
+     "gone.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "And that seventy four dollar share? It fell to about one dollar.",
+   "lines": [
+    [
+     "From|s",
+     "$74|i"
+    ],
+    [
+     "to|s",
+     "about|s"
+    ],
+    [
+     "$1.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "Imagine putting in a thousand dollars at the very top. At the bottom, you'd have about fourteen left.",
+   "lines": [
+    [
+     "$1,000|b",
+     "in.|s"
+    ],
+    [
+     "About|s"
+    ],
+    [
+     "$14|x"
+    ],
+    [
+     "left.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Even the company's own auditor wasn't sure it would survive.",
+   "lines": [
+    [
+     "Would|s",
+     "it|s"
+    ],
+    [
+     "even|i"
+    ],
+    [
+     "survive?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "key",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "But somewhere inside this sinking company was a tiny treasure. And it started with a bored family.",
+   "lines": [
+    [
+     "But|s",
+     "inside|i"
+    ],
+    [
+     "was|s",
+     "a|s"
+    ],
+    [
+     "tiny|s"
+    ],
+    [
+     "treasure.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "pool",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "chapter": "The tiny treasure",
+   "say": "A few years earlier, in Colorado, a mom named Sheri Schmelzer was keeping her three kids busy.",
+   "lines": [
+    [
+     "Colorado.|i"
+    ],
+    [
+     "One|s",
+     "mom.|s"
+    ],
+    [
+     "Three|b"
+    ],
+    [
+     "busy|x",
+     "kids.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "flowers",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "She picked up a Croc, and pushed a silk flower into one of the holes.",
+   "lines": [
+    [
+     "She|s",
+     "put|s"
+    ],
+    [
+     "a|s",
+     "flower|i"
+    ],
+    [
+     "in|s"
+    ],
+    [
+     "a|x",
+     "hole.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Everyone else saw a hole. She saw a place to put something.",
+   "lines": [
+    [
+     "Others|s",
+     "saw|s"
+    ],
+    [
+     "a|i",
+     "hole.|i"
+    ],
+    [
+     "She|s",
+     "saw|s"
+    ],
+    [
+     "a|x",
+     "space.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "charms",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 0
+    }
+   ],
+   "say": "Soon the family was selling little charms that snap into the shoes. They called them Jibbitz.",
+   "lines": [
+    [
+     "Little|i",
+     "charms|i"
+    ],
+    [
+     "called|s"
+    ],
+    [
+     "Jibbitz.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "pool",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 7
+    }
+   ],
+   "say": "Then one of the founders of Crocs noticed her daughter's decorated shoes at the local pool.",
+   "lines": [
+    [
+     "A|s",
+     "Crocs|s",
+     "founder|i"
+    ],
+    [
+     "saw|s",
+     "them|s"
+    ],
+    [
+     "at|s",
+     "the|s"
+    ],
+    [
+     "pool.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "moneybag",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "In two thousand six, Crocs bought the business. Ten million dollars up front, and up to ten million more later.",
+   "lines": [
+    [
+     "Crocs|s",
+     "pays|i"
+    ],
+    [
+     "$10 million|r"
+    ],
+    [
+     "plus|s",
+     "up|s",
+     "to|s"
+    ],
+    [
+     "$10M|b",
+     "more.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "For plastic charms. It sounded silly. So what are they worth today?",
+   "lines": [
+    [
+     "For|s",
+     "little|i"
+    ],
+    [
+     "charms?|b"
+    ],
+    [
+     "Silly?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "charms",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 0
+    }
+   ],
+   "say": "In twenty twenty five, Jibbitz made up about eight percent of the sales. That's roughly two hundred and sixty million dollars.",
+   "lines": [
+    [
+     "Charms|i",
+     "today:|i"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$260 million|r"
+    ],
+    [
+     "a|b",
+     "year.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "So those charms now bring in ten million dollars about every two weeks.",
+   "lines": [
+    [
+     "$10|i",
+     "million|i"
+    ],
+    [
+     "every|s"
+    ],
+    [
+     "two|x",
+     "weeks.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "fries",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "It's the same trick as fries with a burger. The main thing brings you in. The small thing adds the profit.",
+   "lines": [
+    [
+     "Like|s"
+    ],
+    [
+     "fries|x"
+    ],
+    [
+     "with|s",
+     "a|s"
+    ],
+    [
+     "burger.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "charms",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "One charm costs around three to five dollars. It's tiny, it's easy to make, and nobody buys just one.",
+   "lines": [
+    [
+     "One|i",
+     "charm:|i"
+    ],
+    [
+     "$3|b",
+     "to|b",
+     "$5.|b"
+    ],
+    [
+     "Who|s",
+     "buys|s"
+    ],
+    [
+     "just|x",
+     "one?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "The boss of Crocs called the charms extremely high margin. In plain English, most of the price is profit before other costs.",
+   "lines": [
+    [
+     "\"Extremely|i"
+    ],
+    [
+     "high|i"
+    ],
+    [
+     "margin.\"|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "clogs",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "And about three out of four Crocs buyers also buy charms.",
+   "lines": [
+    [
+     "3|x",
+     "of|x",
+     "4|x"
+    ],
+    [
+     "buyers|i"
+    ],
+    [
+     "add|b",
+     "charms.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Better still, charms solve the old problem. Your shoes last for years. But your taste changes every month.",
+   "lines": [
+    [
+     "Shoes|s",
+     "last.|i"
+    ],
+    [
+     "But|s"
+    ],
+    [
+     "your|b",
+     "taste|b"
+    ],
+    [
+     "changes.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "So Crocs had its treasure. But it still didn't know how to win.",
+   "lines": [
+    [
+     "A|s",
+     "treasure.|i"
+    ],
+    [
+     "But|s"
+    ],
+    [
+     "no|s"
+    ],
+    [
+     "plan.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "boots",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "chapter": "Do less",
+   "say": "For years, the company kept trying to be a normal shoe brand.",
+   "lines": [
+    [
+     "It|s",
+     "tried|s"
+    ],
+    [
+     "to|s",
+     "be|s"
+    ],
+    [
+     "a|i",
+     "normal|i"
+    ],
+    [
+     "shoe|x",
+     "brand.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "boots",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "It even sold leather boots and dress shoes.",
+   "lines": [
+    [
+     "Even|s"
+    ],
+    [
+     "leather|i"
+    ],
+    [
+     "dress|x",
+     "shoes.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Think about that. The world's most famous ugly shoe, trying to look elegant.",
+   "lines": [
+    [
+     "Ugly,|i"
+    ],
+    [
+     "trying|s",
+     "to|s",
+     "be|s"
+    ],
+    [
+     "elegant.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "Then, at the end of twenty thirteen, a big investment firm agreed to put in two hundred million dollars.",
+   "lines": [
+    [
+     "2013:|b"
+    ],
+    [
+     "new|i",
+     "money.|i"
+    ],
+    [
+     "$200 million|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "scissors",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "And in twenty fourteen, the cutting began. Fewer products. Fewer stores. Fewer side projects.",
+   "lines": [
+    [
+     "2014:|b"
+    ],
+    [
+     "Fewer|i"
+    ],
+    [
+     "everything.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "store",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 1,
+     "color": "true"
+    }
+   ],
+   "say": "The plan was to close or hand over up to a hundred of its own stores.",
+   "lines": [
+    [
+     "Up|s",
+     "to|s"
+    ],
+    [
+     "100|x"
+    ],
+    [
+     "stores|i"
+    ],
+    [
+     "to|b",
+     "go.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "factory",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "Later, Crocs even closed its own factories. Other companies make the shoes now, in places like Vietnam and China.",
+   "lines": [
+    [
+     "Even|s",
+     "its|s"
+    ],
+    [
+     "own|i"
+    ],
+    [
+     "factories.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "And what was left? The thing people had been laughing at.",
+   "lines": [
+    [
+     "What|s",
+     "was|s",
+     "left?|i"
+    ],
+    [
+     "The|s"
+    ],
+    [
+     "ugly|x",
+     "clog.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "The way forward was the shoe they already had.",
+   "lines": [
+    [
+     "The|s",
+     "answer|i"
+    ],
+    [
+     "was|s"
+    ],
+    [
+     "already|x",
+     "there.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "clog",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "And here's the clever part. They stopped saying sorry for it.",
+   "lines": [
+    [
+     "They|s",
+     "stopped|i"
+    ],
+    [
+     "saying|s"
+    ],
+    [
+     "sorry.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "The boss, Andrew Rees, said it plainly. Our goal is not to make the haters love the brand.",
+   "lines": [
+    [
+     "The|s",
+     "goal|s",
+     "is|s"
+    ],
+    [
+     "not|i"
+    ],
+    [
+     "to|s",
+     "make|s"
+    ],
+    [
+     "haters|b"
+    ],
+    [
+     "love|x",
+     "it.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "scale",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "Why? Because when half the room loves something, and the other half hates it, everybody talks about it.",
+   "lines": [
+    [
+     "Love|i",
+     "it.|i"
+    ],
+    [
+     "Hate|b",
+     "it.|b"
+    ],
+    [
+     "Everyone|s"
+    ],
+    [
+     "talks.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "And talk is free advertising.",
+   "lines": [
+    [
+     "Talk|i",
+     "is|s"
+    ],
+    [
+     "free|b"
+    ],
+    [
+     "advertising.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "pinkclog",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "chapter": "Making ugly cool",
+   "say": "Now watch what happened next. In twenty eighteen, a luxury fashion house sold a Crocs shoe with a giant sole.",
+   "lines": [
+    [
+     "2018:|b"
+    ],
+    [
+     "a|s",
+     "luxury|i"
+    ],
+    [
+     "Croc.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "The price was eight hundred and fifty dollars.",
+   "lines": [
+    [
+     "The|s",
+     "price:|i"
+    ],
+    [
+     "$850|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "clock",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "It sold out within hours. Before it was even released.",
+   "lines": [
+    [
+     "Sold|i",
+     "out|i"
+    ],
+    [
+     "within|s"
+    ],
+    [
+     "hours.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "chicken",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "Then, in twenty twenty, came a clog that looked like a bucket of fried chicken.",
+   "lines": [
+    [
+     "Then|s",
+     "a|s"
+    ],
+    [
+     "fried|i",
+     "chicken|i"
+    ],
+    [
+     "clog.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "charms",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "It had charms that smelled like chicken. Really. And it was gone in about thirty minutes.",
+   "lines": [
+    [
+     "With|s"
+    ],
+    [
+     "chicken|i",
+     "smell.|i"
+    ],
+    [
+     "Gone|s",
+     "in|s"
+    ],
+    [
+     "30|x",
+     "minutes.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "These special pairs are a small part of the business. So why bother?",
+   "lines": [
+    [
+     "Special|i",
+     "pairs|i"
+    ],
+    [
+     "are|s",
+     "small.|s"
+    ],
+    [
+     "So|s"
+    ],
+    [
+     "why|x",
+     "bother?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "clogs",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 6
+    }
+   ],
+   "say": "Because each one is a story. The news covers it. Friends share it. And then people buy the normal clog.",
+   "lines": [
+    [
+     "Each|s",
+     "one|s",
+     "is|s"
+    ],
+    [
+     "a|i",
+     "story|i"
+    ],
+    [
+     "that|s",
+     "sells|s"
+    ],
+    [
+     "the|x",
+     "normal|x",
+     "clog.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "clog",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "It's the same shape every time. Only the color, the pattern, and the charms change.",
+   "lines": [
+    [
+     "Same|i",
+     "shape.|i"
+    ],
+    [
+     "New|s"
+    ],
+    [
+     "story.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "couch",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "Then the pandemic came. People stayed home, and comfort beat fashion.",
+   "lines": [
+    [
+     "At|s",
+     "home,|s"
+    ],
+    [
+     "comfort|i"
+    ],
+    [
+     "beats|s"
+    ],
+    [
+     "fashion.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "2020",
+       "value": 1.39,
+       "label_value": "$1.4B"
+      },
+      {
+       "label": "2021",
+       "value": 2.31,
+       "label_value": "$2.3B",
+       "hi": true
+      }
+     ],
+     "atw": 0
+    }
+   ],
+   "say": "In twenty twenty one, sales jumped by sixty seven percent. To more than two billion dollars.",
+   "lines": [
+    [
+     "2021:|b"
+    ],
+    [
+     "up|s"
+    ],
+    [
+     "67%|counter"
+    ],
+    [
+     "in|i",
+     "one|i",
+     "year.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "The joke was now a giant. So let's open it up, and look at the money.",
+   "lines": [
+    [
+     "The|s",
+     "joke|i"
+    ],
+    [
+     "was|s",
+     "now|s"
+    ],
+    [
+     "a|x",
+     "giant.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "magnifier",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "chapter": "Where the money comes from",
+   "say": "Take the Crocs brand in twenty twenty five. Divide the sales by the pairs sold.",
+   "lines": [
+    [
+     "Sales|i"
+    ],
+    [
+     "divided|s",
+     "by|s"
+    ],
+    [
+     "pairs.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "You get about twenty six dollars for each pair. And that includes the charms.",
+   "lines": [
+    [
+     "About|s"
+    ],
+    [
+     "$26|x"
+    ],
+    [
+     "per|i",
+     "pair.|i"
+    ],
+    [
+     "Charms|b",
+     "included.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "store",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 3,
+     "color": "true"
+    }
+   ],
+   "say": "That's lower than the price you see in a store. Many pairs go to other shops first, and they need their share.",
+   "lines": [
+    [
+     "Why|i",
+     "so|i",
+     "low?|i"
+    ],
+    [
+     "Other|s",
+     "shops|b"
+    ],
+    [
+     "take|s"
+    ],
+    [
+     "a|x",
+     "share.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "onecoin",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "Now look at the whole company. For every dollar of sales, making the products costs about forty two cents.",
+   "lines": [
+    [
+     "Every|s",
+     "dollar:|i"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "42¢|x"
+    ],
+    [
+     "to|b",
+     "make|b",
+     "it.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Making it",
+       "value": 42.0,
+       "label_value": "42¢"
+      },
+      {
+       "label": "What's left",
+       "value": 58.0,
+       "label_value": "58¢",
+       "hi": true
+      }
+     ],
+     "atw": 1
+    }
+   ],
+   "say": "That leaves about fifty eight cents. For staff, stores, ads, taxes, and profit.",
+   "lines": [
+    [
+     "That|s",
+     "leaves|i"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "58¢|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "foam",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "One big reason is simplicity. A foam clog needs far less stitching and fewer pieces than a leather shoe.",
+   "lines": [
+    [
+     "Less|i",
+     "stitching.|s"
+    ],
+    [
+     "Fewer|b"
+    ],
+    [
+     "pieces.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "globe",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "And the whole world buys it. Crocs sells in more than eighty five countries.",
+   "lines": [
+    [
+     "Sold|s",
+     "in|s"
+    ],
+    [
+     "over|s"
+    ],
+    [
+     "85|x"
+    ],
+    [
+     "countries.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Almost half of the brand's sales now come from outside North America.",
+   "lines": [
+    [
+     "Almost|s"
+    ],
+    [
+     "half|x"
+    ],
+    [
+     "comes|s",
+     "from|s"
+    ],
+    [
+     "far|i",
+     "away.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "It looks perfect. One simple shoe, one tiny charm, billions of dollars. But then Crocs got hungry again.",
+   "lines": [
+    [
+     "Perfect.|i"
+    ],
+    [
+     "But|s",
+     "then|s"
+    ],
+    [
+     "it|s",
+     "got|s"
+    ],
+    [
+     "hungry|x",
+     "again.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "loafers",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "chapter": "The same mistake?",
+   "say": "At the end of twenty twenty one, Crocs agreed to buy another casual shoe brand, called Hey Dude.",
+   "lines": [
+    [
+     "2021:|b"
+    ],
+    [
+     "it|s",
+     "buys|s"
+    ],
+    [
+     "Hey|i",
+     "Dude.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "The price was about two and a half billion dollars.",
+   "lines": [
+    [
+     "The|s",
+     "price:|i"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$2.5 billion|r"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "loafers",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "But by twenty twenty five, that brand was shrinking. Its sales fell by about thirteen percent in a year.",
+   "lines": [
+    [
+     "2025:|b"
+    ],
+    [
+     "Hey|i",
+     "Dude|i"
+    ],
+    [
+     "down|s"
+    ],
+    [
+     "13%|counter"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "balloon",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "So Crocs had to admit the brand was worth less than it thought. About seven hundred and thirty seven million dollars less.",
+   "lines": [
+    [
+     "Worth|s",
+     "less|i"
+    ],
+    [
+     "than|s",
+     "they|s",
+     "thought:|s"
+    ],
+    [
+     "$737 million|r"
+    ],
+    [
+     "less.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "And that pushed the whole company to a loss for the year. About eighty one million dollars.",
+   "lines": [
+    [
+     "The|s",
+     "year:|i"
+    ],
+    [
+     "a|s",
+     "loss|s",
+     "of|s"
+    ],
+    [
+     "$81|x",
+     "million.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "piggy",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "But be careful with that number. A write down like this isn't cash leaving the bank that year. The money was spent when they bought it.",
+   "lines": [
+    [
+     "It|s",
+     "wasn't|i"
+    ],
+    [
+     "new|b",
+     "cash|b"
+    ],
+    [
+     "going|s",
+     "out.|s"
+    ],
+    [
+     "It|s",
+     "was|s"
+    ],
+    [
+     "already|x",
+     "spent.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "clog",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "The clog kept selling. The trouble came from the extra thing. Just like in two thousand eight.",
+   "lines": [
+    [
+     "The|s",
+     "clog|i"
+    ],
+    [
+     "was|s",
+     "fine.|s"
+    ],
+    [
+     "The|s",
+     "extra|b"
+    ],
+    [
+     "wasn't.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "key",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "chapter": "Your money lesson",
+   "say": "So what can you take from an ugly shoe? Three simple things.",
+   "lines": [
+    [
+     "Your|i",
+     "turn.|i"
+    ],
+    [
+     "3|x"
+    ],
+    [
+     "lessons.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "scissors",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "One. When money is tight, don't add more. Look at what already works, and cut the rest.",
+   "lines": [
+    [
+     "One.|b"
+    ],
+    [
+     "Cut|i"
+    ],
+    [
+     "what|s"
+    ],
+    [
+     "doesn't|x",
+     "work.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "magnifier",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "Try it with your own budget. List everything you pay for each month, and circle what you really use.",
+   "lines": [
+    [
+     "List|s",
+     "every|i"
+    ],
+    [
+     "monthly|b",
+     "bill.|b"
+    ],
+    [
+     "Keep|s",
+     "what|s"
+    ],
+    [
+     "you|x",
+     "use.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "charms",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "Two. Watch the small extras. A four dollar charm feels like nothing. Ten of them cost forty dollars.",
+   "lines": [
+    [
+     "Two.|b"
+    ],
+    [
+     "Small|i",
+     "extras|i"
+    ],
+    [
+     "add|x",
+     "up.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "That can be more than the shoes, on a good sale day.",
+   "lines": [
+    [
+     "Extras|i",
+     "can|s"
+    ],
+    [
+     "cost|s",
+     "more|s"
+    ],
+    [
+     "than|s"
+    ],
+    [
+     "the|x",
+     "shoes.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "heels",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "And three. If you sell something, you don't need everyone to like it. You need some people to love it.",
+   "lines": [
+    [
+     "Three.|b"
+    ],
+    [
+     "Not|s",
+     "everyone.|i"
+    ],
+    [
+     "Just|s",
+     "people|s"
+    ],
+    [
+     "who|s"
+    ],
+    [
+     "love|x",
+     "it.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Being a little different is easier to remember than being a little better.",
+   "lines": [
+    [
+     "Different|i"
+    ],
+    [
+     "is|s",
+     "easier|s"
+    ],
+    [
+     "to|s"
+    ],
+    [
+     "remember.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "sailboat",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "chapter": "Recap",
+   "say": "Let's put it all together. A boat shoe became a craze.",
+   "lines": [
+    [
+     "A|s",
+     "boat|i",
+     "shoe|i"
+    ],
+    [
+     "became|s"
+    ],
+    [
+     "a|x",
+     "craze.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "shoepile",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "It grew too fast, made too much, and almost died.",
+   "lines": [
+    [
+     "Too|i",
+     "fast.|i"
+    ],
+    [
+     "Too|b",
+     "much.|b"
+    ],
+    [
+     "Almost|x",
+     "dead.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "charms",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "Then it did less, stopped hiding, and let tiny charms do the heavy lifting.",
+   "lines": [
+    [
+     "Then|s"
+    ],
+    [
+     "less|i",
+     "shoes,|s"
+    ],
+    [
+     "more|s"
+    ],
+    [
+     "charm.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Remember that list of the fifty worst inventions?",
+   "lines": [
+    [
+     "The|s"
+    ],
+    [
+     "50|i",
+     "worst|i"
+    ],
+    [
+     "inventions?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "Ugly was never the problem. Forgettable is.",
+   "lines": [
+    [
+     "Ugly|i",
+     "is|s",
+     "fine.|s"
+    ],
+    [
+     "Forgettable|x"
+    ],
+    [
+     "isn't.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [
+    {
+     "type": "follow",
+     "x": 960,
+     "y": 900,
+     "lag": 0.4,
+     "atw": 0
+    }
+   ],
+   "say": "Subscribe for a new money story every day.",
+   "lines": [
+    [
+     "Subscribe|s"
+    ],
+    [
+     "for|s",
+     "a|s",
+     "new|s"
+    ],
+    [
+     "money|i",
+     "story|i"
+    ],
+    [
+     "every|x",
+     "day.|x"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "Crocs, Inc. full year 2025 results (12 February 2026): revenue $4,041 million, cost of sales $1,684 million, gross margin 58.3%, Crocs Brand revenue $3,326 million, HEYDUDE revenue $715 million, HEYDUDE impairments of $430 million and $307 million, net loss $81 million",
+  "Crocs Q4 2025 earnings call: 129 million pairs sold (up 2%), Jibbitz 8% of sales, almost half of Crocs brand sales outside North America",
+  "Crocs 10-K for 2025: sold in more than 85 countries; about 45% of Crocs Brand production in Vietnam, other manufacturers in China, Indonesia, India and Mexico",
+  "Crocs 10-K for 2007: one model in six colors in 2002, 11 models in 2005, 25 in 2006, over 250 in 2007 (including acquired brands); revenue $847.4 million and net income $168.2 million in 2007, revenue $354.7 million in 2006",
+  "Crocs fiscal 2008 results: revenue $721.6 million; inventories $248.4 million at the end of 2007. The 2008 net loss was first reported as $183.6 million, later $185.1 million",
+  "NBC News (2009), \"Once-trendy Crocs could be on their last legs\": about 2,000 jobs cut, auditor's doubt about the company's ability to continue",
+  "Time (2009): share price from about $74 (2007) to $1.05 (2008); Time (2010), \"The 50 Worst Inventions\"",
+  "Reference for Business, Crocs, Inc. history: Foam Creations clog, November 2002 Fort Lauderdale boat show, 76,000 pairs and $1.2 million in the first full year, about $208 million IPO in February 2006",
+  "NBC News (2008) and Crocs press release (2006) on Jibbitz: started with silk flowers by Sheri Schmelzer and her children in Boulder; $10 million plus up to $10 million more",
+  "Sherwood News (2026): Jibbitz sales of about $260-270 million in 2025, charms at about $3 to $5 each, around three in four Crocs buyers purchase them",
+  "Crocs press release (21 July 2014): 75 to 100 stores to close or convert, 183 positions eliminated, fewer products, focus on core molded footwear; Bloomberg and CBS News (December 2013) on Blackstone's $200 million investment",
+  "CBS News (August 2018): last company-owned factories closing, production moved to third parties",
+  "Fox News and Dazed (February 2018): $850 Balenciaga platform Crocs sold out in pre-order within hours; Business Insider (July 2020): $59.99 KFC clogs sold out in about 30 minutes",
+  "Valens Research and Marketplace (2021): CEO Andrew Rees, \"Our goal is not to make the haters love the brand\"",
+  "Crocs 10-K for 2021: revenue $2,313 million, up 66.9%; Crocs announcement (December 2021) of the HEYDUDE purchase for about $2.5 billion",
+  "Per-pair, per-hour, two-week and share price examples are our own calculations from these figures"
+ ],
+ "id": "2027-01-03-long-crocs-ugly-shoes",
+ "format": "long",
+ "publish_date": "2027-01-03",
+ "label": "Ep. 041",
+ "thumbnail": {
+  "bg": "black",
+  "pos": "left",
+  "lines": [
+   [
+    "UGLY|s",
+    "=|s"
+   ],
+   [
+    "$4|i"
+   ],
+   [
+    "BILLION|r"
+   ]
+  ],
+  "els": [
+   {
+    "type": "img",
+    "img": "clog",
+    "x": 1400,
+    "y": 540,
+    "w": 804,
+    "rot": 4
+   },
+   {
+    "type": "circle",
+    "x": 1400,
+    "y": 540,
+    "w": 1006,
+    "h": 724
+   }
+  ]
+ }
+}
