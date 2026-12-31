@@ -35,3 +35,4 @@
 - 2026-12-29T22:05 · long · [Ferrari Sold Fewer Cars and Made More Money](https://youtu.be/Vd1IfhUQ08E) · public
 - 2026-12-30T16:20 · short · [Play-Doh Was Made to Clean Dirty Walls 🧱](https://youtu.be/_TqEvq3Oak4) · public
 - 2026-12-30T21:27 · long · [How Airlines Make Billions Without Flying You](https://youtu.be/N-yZkGTYD4A) · public
+- 2026-12-31T15:58 · short · [The New Year's Eve Ball Began as Marketing 🎆](https://youtu.be/_id7v6o-gC8) · public
