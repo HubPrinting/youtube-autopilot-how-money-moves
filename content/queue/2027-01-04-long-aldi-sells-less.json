@@ -1,0 +1,3429 @@
+{
+ "youtube": {
+  "title": "How Aldi Sells $29 Billion by Offering Less",
+  "tags": [
+   "how aldi makes money",
+   "aldi",
+   "aldi business model",
+   "why is aldi so cheap",
+   "aldi cart quarter",
+   "aldi history",
+   "albrecht brothers",
+   "aldi vs walmart",
+   "store brands",
+   "private label",
+   "trader joes aldi",
+   "grocery store secrets",
+   "supermarket business",
+   "cheap groceries",
+   "save money on groceries",
+   "hidden business models",
+   "how companies make money",
+   "business explained",
+   "money lesson"
+  ],
+  "description": "Why is Aldi so cheap? The German grocer sold about $29 billion of food and household goods in the US in 2024, with a tiny selection, no music, products left in their boxes and a quarter in every shopping cart.\n\nYou'll learn how two brothers turned their mother's shop into a global chain, why offering fewer choices lowers prices, how giant barcodes save money, what store brands really do, and how to use the same trick on your own budget.\n\n#aldi #business #money #groceries #businessexplained"
+ },
+ "images": {
+  "cart": {
+   "prompt": "empty metal shopping cart, product photo",
+   "seed": 11
+  },
+  "quarter": {
+   "prompt": "single shiny silver coin, product photo",
+   "seed": 35
+  },
+  "coins": {
+   "prompt": "small pile of shiny gold coins, product photo",
+   "seed": 21
+  },
+  "cash": {
+   "prompt": "thick stack of green dollar bills with paper band, product photo",
+   "seed": 4
+  },
+  "groceries": {
+   "prompt": "brown paper grocery bag full of fresh vegetables and bread, product photo",
+   "seed": 18
+  },
+  "bread": {
+   "prompt": "fresh loaf of bread, food product photo",
+   "seed": 23
+  },
+  "jam": {
+   "prompt": "glass jar of strawberry jam without label, food product photo",
+   "seed": 16
+  },
+  "jams": {
+   "prompt": "many glass jars of colorful jam in rows without labels, food product photo",
+   "seed": 27
+  },
+  "cookies": {
+   "prompt": "stack of chocolate sandwich cookies, food product photo",
+   "seed": 33
+  },
+  "crackers": {
+   "prompt": "pile of round golden crackers, food product photo",
+   "seed": 15
+  },
+  "milk": {
+   "prompt": "glass bottle of milk, food product photo",
+   "seed": 36
+  },
+  "apples": {
+   "prompt": "three shiny red apples, food product photo",
+   "seed": 6
+  },
+  "cheese": {
+   "prompt": "wedge of yellow cheese, food product photo",
+   "seed": 25
+  },
+  "pepper": {
+   "prompt": "wooden pepper grinder, product photo",
+   "seed": 29
+  },
+  "steak": {
+   "prompt": "raw steak on a wooden board, food product photo",
+   "seed": 19
+  },
+  "shop": {
+   "prompt": "small old brick corner shop building without signs, product photo",
+   "seed": 43
+  },
+  "pencil": {
+   "prompt": "short used yellow pencil, product photo",
+   "seed": 13
+  },
+  "scissors": {
+   "prompt": "large steel scissors with black handles, product photo",
+   "seed": 41
+  },
+  "chair": {
+   "prompt": "simple black office chair, product photo",
+   "seed": 38
+  },
+  "clock": {
+   "prompt": "round brass alarm clock with bells, product photo",
+   "seed": 30
+  },
+  "speaker": {
+   "prompt": "black wooden loudspeaker, product photo",
+   "seed": 20
+  },
+  "box": {
+   "prompt": "open plain brown cardboard box full of tomatoes, product photo",
+   "seed": 34
+  },
+  "key": {
+   "prompt": "single old brass key, product photo",
+   "seed": 7
+  },
+  "magnifier": {
+   "prompt": "magnifying glass with wooden handle, product photo",
+   "seed": 32
+  },
+  "globe": {
+   "prompt": "blue and green world globe on a stand, product photo",
+   "seed": 6
+  },
+  "piggy": {
+   "prompt": "pink ceramic piggy bank, product photo",
+   "seed": 8
+  },
+  "scale": {
+   "prompt": "old brass balance scale, product photo",
+   "seed": 34
+  },
+  "kayak": {
+   "prompt": "bright orange kayak, product photo",
+   "seed": 24
+  },
+  "tent": {
+   "prompt": "small green camping tent, product photo",
+   "seed": 26
+  },
+  "store": {
+   "prompt": "large supermarket building with empty parking lot, product photo",
+   "seed": 39
+  },
+  "aisle": {
+   "prompt": "long supermarket aisle with full shelves, no signs, no people, photograph",
+   "seed": 44,
+   "cutout": false,
+   "wide": true
+  },
+  "ruins": {
+   "prompt": "quiet old european town street with brick houses, no signs, no people, vintage photograph",
+   "seed": 47,
+   "cutout": false,
+   "wide": true
+  },
+  "warehouse": {
+   "prompt": "huge warehouse with tall shelves full of plain brown boxes, no text, photograph",
+   "seed": 52,
+   "cutout": false,
+   "wide": true
+  }
+ },
+ "scenes": [
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cart",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": "start"
+    }
+   ],
+   "chapter": "Intro",
+   "say": "This store makes you put in a quarter just to use a cart.",
+   "lines": [
+    [
+     "A|s",
+     "quarter|x"
+    ],
+    [
+     "just|i",
+     "to|i",
+     "use|i"
+    ],
+    [
+     "a|s",
+     "cart?|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "It plays no music. It leaves food in cardboard boxes. And it hardly gives you any choice.",
+   "lines": [
+    [
+     "No|i",
+     "music.|i"
+    ],
+    [
+     "Cardboard|b",
+     "boxes.|b"
+    ],
+    [
+     "Hardly|s",
+     "any|s"
+    ],
+    [
+     "choice.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "And in twenty twenty four, Americans spent about twenty nine billion dollars there.",
+   "lines": [
+    [
+     "Yet|s",
+     "Americans|i",
+     "spent|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$29 billion|r"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "groceries",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "The store is Aldi. And it does almost everything a supermarket is told not to do.",
+   "lines": [
+    [
+     "Aldi.|b"
+    ],
+    [
+     "It|s",
+     "breaks|s"
+    ],
+    [
+     "every|i"
+    ],
+    [
+     "store|x",
+     "rule.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "So how can a store that offers less end up selling so much more?",
+   "lines": [
+    [
+     "How|s",
+     "can|s"
+    ],
+    [
+     "less|i"
+    ],
+    [
+     "sell|s"
+    ],
+    [
+     "so|x",
+     "much|x",
+     "more?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "quarter",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "The answer is hiding in that quarter. But probably not in the way you think.",
+   "lines": [
+    [
+     "The|s",
+     "answer|i"
+    ],
+    [
+     "is|s",
+     "in|s"
+    ],
+    [
+     "that|s"
+    ],
+    [
+     "quarter.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "ruins",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "chapter": "Two brothers, one shop",
+   "say": "Our story starts in nineteen thirteen, in the German city of Essen.",
+   "lines": [
+    [
+     "1913.|b"
+    ],
+    [
+     "Essen,|i"
+    ],
+    [
+     "Germany.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "shop",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "A woman named Anna Albrecht opened a small food shop there.",
+   "lines": [
+    [
+     "Anna|i",
+     "Albrecht|i"
+    ],
+    [
+     "opens|s",
+     "a|s"
+    ],
+    [
+     "small|x",
+     "shop.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "bread",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "In nineteen forty six, right after the war, her sons Karl and Theo took it over.",
+   "lines": [
+    [
+     "1946.|b"
+    ],
+    [
+     "Her|s",
+     "sons|s"
+    ],
+    [
+     "Karl|i",
+     "and|i",
+     "Theo|i"
+    ],
+    [
+     "take|x",
+     "over.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "They had very little money. So they couldn't fill the shop with hundreds of products.",
+   "lines": [
+    [
+     "Very|s",
+     "little|s"
+    ],
+    [
+     "money.|i"
+    ],
+    [
+     "Very|s",
+     "few|s"
+    ],
+    [
+     "products.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "bread",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "They sold only the basics. Things that didn't spoil fast, and that everybody needed.",
+   "lines": [
+    [
+     "Only|s"
+    ],
+    [
+     "the|i",
+     "basics|i"
+    ],
+    [
+     "everybody|s"
+    ],
+    [
+     "needed.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "scissors",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "If something sold slowly, they took it off the shelf.",
+   "lines": [
+    [
+     "Sells|s",
+     "slowly?|i"
+    ],
+    [
+     "It's|s"
+    ],
+    [
+     "gone.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "At first, this was a problem they had to live with. Then they noticed something.",
+   "lines": [
+    [
+     "First,|s"
+    ],
+    [
+     "a|i",
+     "problem.|i"
+    ],
+    [
+     "Then,|s"
+    ],
+    [
+     "a|x",
+     "discovery.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "scale",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "The small choice wasn't hurting them. It was making them cheaper than everyone else.",
+   "lines": [
+    [
+     "Small|i",
+     "choice|i"
+    ],
+    [
+     "made|s",
+     "them|s"
+    ],
+    [
+     "cheaper.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "The weakness was the business model.",
+   "lines": [
+    [
+     "The|s",
+     "weakness|i"
+    ],
+    [
+     "was|s",
+     "the|s"
+    ],
+    [
+     "business|x",
+     "model.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "They had another smart idea. Back then, some rival shops gave customers rebate stamps.",
+   "lines": [
+    [
+     "Rival|i",
+     "shops|i"
+    ],
+    [
+     "gave|s",
+     "out|s"
+    ],
+    [
+     "stamps.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "clock",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "You collected the stamps, brought them back, and got up to three percent of your money.",
+   "lines": [
+    [
+     "Collect.|i"
+    ],
+    [
+     "Return.|b"
+    ],
+    [
+     "Get|s",
+     "up|s",
+     "to|s"
+    ],
+    [
+     "3%|c",
+     "back.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "scissors",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "The brothers skipped all that. They simply took the three percent off the price, right away.",
+   "lines": [
+    [
+     "The|s",
+     "brothers|i"
+    ],
+    [
+     "just|s",
+     "cut|s"
+    ],
+    [
+     "the|x",
+     "price.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "No stamps. No waiting. No work.",
+   "lines": [
+    [
+     "No|i",
+     "stamps.|i"
+    ],
+    [
+     "No|b",
+     "waiting.|b"
+    ],
+    [
+     "No|x",
+     "work.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "1950",
+       "value": 13.0,
+       "label_value": "13"
+      },
+      {
+       "label": "1955",
+       "value": 100.0,
+       "label_value": "100+",
+       "hi": true
+      }
+     ],
+     "atw": 0
+    }
+   ],
+   "say": "By nineteen fifty, they had thirteen stores. Five years later, more than a hundred.",
+   "lines": [
+    [
+     "From|s",
+     "13|b"
+    ],
+    [
+     "to|s",
+     "over|s"
+    ],
+    [
+     "100|x"
+    ],
+    [
+     "in|i",
+     "five|i",
+     "years.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "groceries",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "And their prices were often about twenty percent lower than the shops around them.",
+   "lines": [
+    [
+     "Prices|i"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "20%|counter"
+    ],
+    [
+     "lower.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "pencil",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "The brothers lived the same way. Theo was said to use his pencils down to the stub.",
+   "lines": [
+    [
+     "Theo|i",
+     "used|s"
+    ],
+    [
+     "pencils|s"
+    ],
+    [
+     "down|s",
+     "to|s"
+    ],
+    [
+     "the|x",
+     "stub.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Then a single product split the whole company in two.",
+   "lines": [
+    [
+     "Then|s",
+     "one|i",
+     "product|i"
+    ],
+    [
+     "split|s",
+     "them|s"
+    ],
+    [
+     "in|x",
+     "two.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "shop",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "Around nineteen sixty, the brothers had about three hundred stores in Germany.",
+   "lines": [
+    [
+     "1960:|b"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "300|x"
+    ],
+    [
+     "stores.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "scale",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "And the story goes that they argued about cigarettes. Should they sell them, or not?",
+   "lines": [
+    [
+     "They|s",
+     "argued|i"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "cigarettes.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "They couldn't agree. So they cut the map of Germany in half.",
+   "lines": [
+    [
+     "They|s",
+     "couldn't|s"
+    ],
+    [
+     "agree.|i"
+    ],
+    [
+     "So|s",
+     "they|s"
+    ],
+    [
+     "cut|x",
+     "the|x",
+     "map.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "globe",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "Theo took the north. Karl took the south. Two companies, with one family name.",
+   "lines": [
+    [
+     "Theo:|i",
+     "north.|s"
+    ],
+    [
+     "Karl:|i",
+     "south.|s"
+    ],
+    [
+     "One|x",
+     "name.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "key",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "That name is short for Albrecht Discount. Al. Di.",
+   "lines": [
+    [
+     "Albrecht|i"
+    ],
+    [
+     "Discount.|b"
+    ],
+    [
+     "Al-di.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "store",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "In nineteen seventy six, the southern company opened its first American store. It was in Iowa.",
+   "lines": [
+    [
+     "1976:|b"
+    ],
+    [
+     "first|s",
+     "US|i",
+     "store,|i"
+    ],
+    [
+     "Iowa.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cheese",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "Three years later, the northern company bought an American chain too. You might know it. Trader Joe's.",
+   "lines": [
+    [
+     "1979:|b"
+    ],
+    [
+     "the|s",
+     "other|i",
+     "Aldi|s"
+    ],
+    [
+     "buys|s"
+    ],
+    [
+     "Trader|x",
+     "Joe's.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "So two well-known American grocery chains trace back to one German family.",
+   "lines": [
+    [
+     "Two|i",
+     "famous|s",
+     "chains.|s"
+    ],
+    [
+     "One|s"
+    ],
+    [
+     "family.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "But that's not the clever part. The clever part is what you don't see on the shelf.",
+   "lines": [
+    [
+     "The|s",
+     "clever|i",
+     "part|i"
+    ],
+    [
+     "is|s",
+     "what|s"
+    ],
+    [
+     "you|s"
+    ],
+    [
+     "don't|x",
+     "see.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "aisle",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 1,
+     "color": "true"
+    }
+   ],
+   "chapter": "The power of less",
+   "say": "An average American supermarket carries about thirty three thousand different items.",
+   "lines": [
+    [
+     "Average|i",
+     "store:|i"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "33,000|x"
+    ],
+    [
+     "items.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Average store",
+       "value": 33.2,
+       "label_value": "33,000"
+      },
+      {
+       "label": "Aldi",
+       "value": 1.4,
+       "label_value": "1,400",
+       "hi": true
+      }
+     ],
+     "atw": 0
+    }
+   ],
+   "say": "And Aldi? One count put it at around fourteen hundred.",
+   "lines": [
+    [
+     "Aldi:|i"
+    ],
+    [
+     "around|s"
+    ],
+    [
+     "1,400.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "That's more than twenty times fewer things to choose from.",
+   "lines": [
+    [
+     "Over|s"
+    ],
+    [
+     "20|x",
+     "times|x"
+    ],
+    [
+     "fewer|i"
+    ],
+    [
+     "choices.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "jam",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "To see why that matters, let's build two pretend stores, and sell some jam.",
+   "lines": [
+    [
+     "Two|s",
+     "pretend|i"
+    ],
+    [
+     "stores.|s"
+    ],
+    [
+     "Let's|s",
+     "sell|s"
+    ],
+    [
+     "jam.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "jams",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "Store one has twenty four kinds of jam. It sells twelve hundred jars a week.",
+   "lines": [
+    [
+     "Store|b",
+     "one:|b"
+    ],
+    [
+     "24|x"
+    ],
+    [
+     "kinds|i",
+     "of|i",
+     "jam.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "jams",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "So on average, each kind sells only fifty jars.",
+   "lines": [
+    [
+     "Each|i",
+     "kind|i"
+    ],
+    [
+     "sells|s"
+    ],
+    [
+     "50|x",
+     "jars.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "jam",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "Store two has just one jam. It also sells twelve hundred jars.",
+   "lines": [
+    [
+     "Store|b",
+     "two:|b"
+    ],
+    [
+     "one|i",
+     "jam.|i"
+    ],
+    [
+     "1,200|x",
+     "jars.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Now imagine you make jam. Which store gets your best price?",
+   "lines": [
+    [
+     "You|s",
+     "make|i",
+     "jam.|s"
+    ],
+    [
+     "Who|s",
+     "gets|s"
+    ],
+    [
+     "your|s"
+    ],
+    [
+     "best|x",
+     "price?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "The one that orders twenty four times more of it.",
+   "lines": [
+    [
+     "The|s",
+     "one|s"
+    ],
+    [
+     "that|s",
+     "orders|i"
+    ],
+    [
+     "24|x",
+     "times|x",
+     "more.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "magnifier",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "This is how a smaller store can buy like a giant. It isn't big at everything. It's big at each thing.",
+   "lines": [
+    [
+     "Not|s",
+     "big|s",
+     "at|s"
+    ],
+    [
+     "everything.|i"
+    ],
+    [
+     "Big|s",
+     "at|s"
+    ],
+    [
+     "each|x",
+     "thing.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "store",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "And the savings keep going. Fewer items need less space. So the store can be smaller, and the rent is lower.",
+   "lines": [
+    [
+     "Fewer|i",
+     "items.|i"
+    ],
+    [
+     "Smaller|b",
+     "store.|b"
+    ],
+    [
+     "Less|x",
+     "rent.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "apples",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 0
+    }
+   ],
+   "say": "Food sells faster too, so less of it goes bad.",
+   "lines": [
+    [
+     "Sells|i",
+     "faster.|i"
+    ],
+    [
+     "Less|s"
+    ],
+    [
+     "waste.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Of course, there's a price for this. Sometimes the thing you want isn't there.",
+   "lines": [
+    [
+     "But|s",
+     "there's|s"
+    ],
+    [
+     "a|i",
+     "catch.|i"
+    ],
+    [
+     "Sometimes|s",
+     "it|s"
+    ],
+    [
+     "isn't|x",
+     "there.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "pepper",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "If you need white pepper, you may have to visit a second store.",
+   "lines": [
+    [
+     "Need|s"
+    ],
+    [
+     "white|i",
+     "pepper?|i"
+    ],
+    [
+     "Try|s"
+    ],
+    [
+     "another|x",
+     "store.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Aldi is fine with that. It doesn't need your whole shopping list. Just the biggest part of it.",
+   "lines": [
+    [
+     "It|s",
+     "doesn't|i",
+     "need|i"
+    ],
+    [
+     "your|s",
+     "whole|s",
+     "list.|s"
+    ],
+    [
+     "Just|s"
+    ],
+    [
+     "most|x",
+     "of|x",
+     "it.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "magnifier",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "chapter": "Look-alike brands",
+   "say": "Now walk down the aisle, and look closely at the packages.",
+   "lines": [
+    [
+     "Look|i",
+     "closely|i"
+    ],
+    [
+     "at|s",
+     "the|s"
+    ],
+    [
+     "packages.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cookies",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "You see a chocolate sandwich cookie. It looks very familiar. But it's not the brand you know.",
+   "lines": [
+    [
+     "Familiar|i",
+     "cookie.|s"
+    ],
+    [
+     "Different|s"
+    ],
+    [
+     "brand.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "crackers",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "The same goes for the round, golden crackers.",
+   "lines": [
+    [
+     "Same|s",
+     "with|s"
+    ],
+    [
+     "the|s",
+     "golden|i"
+    ],
+    [
+     "crackers.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "groceries",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "More than eighty percent of what Aldi sells is its own store brands. Aldi itself says about ninety.",
+   "lines": [
+    [
+     "Store|i",
+     "brands:|i"
+    ],
+    [
+     "over|s"
+    ],
+    [
+     "80%|counter"
+    ],
+    [
+     "of|b",
+     "products.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Why does that matter? Because a famous brand costs money before you even open the box.",
+   "lines": [
+    [
+     "A|s",
+     "famous|i",
+     "name|i"
+    ],
+    [
+     "costs|s",
+     "money|s"
+    ],
+    [
+     "before|s",
+     "you|s"
+    ],
+    [
+     "open|x",
+     "it.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "Somebody has to pay for the TV ads, the sponsorships, and the sales teams.",
+   "lines": [
+    [
+     "TV|i",
+     "ads.|i"
+    ],
+    [
+     "Sponsors.|b"
+    ],
+    [
+     "Sales|x",
+     "teams.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cookies",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "And that somebody is you. It's built into the price of the cookie.",
+   "lines": [
+    [
+     "Who|s",
+     "pays?|i"
+    ],
+    [
+     "You|x",
+     "do.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cookies",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "With a store brand, most of that disappears. You pay for the cookie, not for the commercial.",
+   "lines": [
+    [
+     "Pay|s",
+     "for|s"
+    ],
+    [
+     "the|s",
+     "cookie,|i"
+    ],
+    [
+     "not|s",
+     "the|s"
+    ],
+    [
+     "commercial.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "It also gives Aldi power. If one supplier gets too expensive, it can look for another. The name on the box stays the same.",
+   "lines": [
+    [
+     "New|i",
+     "supplier,|i"
+    ],
+    [
+     "same|s"
+    ],
+    [
+     "name|x",
+     "on|x",
+     "the|x",
+     "box.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "So far, we've talked about what Aldi buys. Now let's look at the seconds it saves.",
+   "lines": [
+    [
+     "Now,|s"
+    ],
+    [
+     "the|s",
+     "seconds|i"
+    ],
+    [
+     "it|s"
+    ],
+    [
+     "saves.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "milk",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "chapter": "Saving seconds",
+   "say": "Next time you're there, pick up a carton of milk, and find the barcode.",
+   "lines": [
+    [
+     "Pick|i",
+     "up|i"
+    ],
+    [
+     "the|s",
+     "milk.|s"
+    ],
+    [
+     "Find|s",
+     "the|s"
+    ],
+    [
+     "barcode.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "magnifier",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "On many products it's huge. And often, there's more than one.",
+   "lines": [
+    [
+     "It's|s"
+    ],
+    [
+     "huge.|x"
+    ],
+    [
+     "And|s",
+     "there's|s"
+    ],
+    [
+     "more|i",
+     "than|i",
+     "one.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "bread",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "That way, the cashier doesn't have to turn the package around to find it.",
+   "lines": [
+    [
+     "No|i",
+     "turning.|i"
+    ],
+    [
+     "No|b",
+     "searching.|b"
+    ],
+    [
+     "Just|x",
+     "scan.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "It saves maybe a second. That sounds silly, right?",
+   "lines": [
+    [
+     "It|s",
+     "saves|s"
+    ],
+    [
+     "maybe|s"
+    ],
+    [
+     "one|x",
+     "second.|x"
+    ],
+    [
+     "Silly?|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "clock",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "But one reported goal is more than a thousand items an hour at each checkout.",
+   "lines": [
+    [
+     "The|i",
+     "goal:|i"
+    ],
+    [
+     "over|s"
+    ],
+    [
+     "1,000|x"
+    ],
+    [
+     "items|b",
+     "an|b",
+     "hour.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "That's about one item every three and a half seconds.",
+   "lines": [
+    [
+     "One|i",
+     "item|i"
+    ],
+    [
+     "every|s"
+    ],
+    [
+     "3.5|x",
+     "seconds.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "chair",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "The cashiers also sit down. Aldi says its own tests found that sitting is faster.",
+   "lines": [
+    [
+     "Cashiers|s"
+    ],
+    [
+     "sit.|i"
+    ],
+    [
+     "It's|s"
+    ],
+    [
+     "faster.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cart",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "And they don't bag your food. It goes straight back into the cart, and you pack it yourself.",
+   "lines": [
+    [
+     "Nobody|i",
+     "bags|i"
+    ],
+    [
+     "for|s",
+     "you.|s"
+    ],
+    [
+     "You|s"
+    ],
+    [
+     "do|x",
+     "it.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "box",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Look at the shelves. Many products are still in the box they were shipped in.",
+   "lines": [
+    [
+     "Still|s",
+     "in|s"
+    ],
+    [
+     "the|i",
+     "box|i"
+    ],
+    [
+     "it|s"
+    ],
+    [
+     "shipped|x",
+     "in.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "warehouse",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 0,
+     "color": "true"
+    }
+   ],
+   "say": "So a worker can put out a whole box at once, instead of one can at a time.",
+   "lines": [
+    [
+     "One|i",
+     "box,|i"
+    ],
+    [
+     "not|s"
+    ],
+    [
+     "one|x",
+     "by|x",
+     "one.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "steak",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "There's no butcher and no deli counter. So there's no extra team to pay.",
+   "lines": [
+    [
+     "No|s",
+     "butcher.|i"
+    ],
+    [
+     "No|s",
+     "deli.|b"
+    ],
+    [
+     "No|x",
+     "extra|x",
+     "team.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "speaker",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "There's not even music. Speakers cost money, and so do the rights to play songs.",
+   "lines": [
+    [
+     "Music|i"
+    ],
+    [
+     "costs|s"
+    ],
+    [
+     "money|x",
+     "too.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Each of these saves almost nothing. Together, they are the whole company.",
+   "lines": [
+    [
+     "Each|i",
+     "one:|i"
+    ],
+    [
+     "almost|s",
+     "nothing.|s"
+    ],
+    [
+     "Together:|i"
+    ],
+    [
+     "everything.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Because here's a number that surprises most people.",
+   "lines": [
+    [
+     "Here's|s",
+     "a|s"
+    ],
+    [
+     "number|i"
+    ],
+    [
+     "that|s"
+    ],
+    [
+     "surprises.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "In twenty twenty five, food stores in America kept about two cents of profit from each dollar.",
+   "lines": [
+    [
+     "From|s",
+     "one|i",
+     "dollar,|i"
+    ],
+    [
+     "stores|s",
+     "keep|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "2|x",
+     "cents.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "quarter",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "Two cents. So if you find a way to save just one more penny, that's a very big deal.",
+   "lines": [
+    [
+     "So|s",
+     "one|i"
+    ],
+    [
+     "extra|s",
+     "penny|s"
+    ],
+    [
+     "is|s"
+    ],
+    [
+     "huge.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "And that brings us back to the quarter.",
+   "lines": [
+    [
+     "Back|i"
+    ],
+    [
+     "to|s",
+     "the|s"
+    ],
+    [
+     "quarter.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cart",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "chapter": "The quarter trick",
+   "say": "You push a coin into the lock, and the cart comes free. When you bring it back, your coin comes out.",
+   "lines": [
+    [
+     "Coin|i",
+     "in.|i"
+    ],
+    [
+     "Cart|s",
+     "back.|s"
+    ],
+    [
+     "Coin|x",
+     "out.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "So Aldi doesn't earn anything from it. You get the quarter back.",
+   "lines": [
+    [
+     "Aldi|s",
+     "earns|i"
+    ],
+    [
+     "from|s",
+     "this:|s"
+    ],
+    [
+     "nothing.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "store",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "So what's it for? Think about a normal parking lot at the end of the day.",
+   "lines": [
+    [
+     "Think|s",
+     "of|s"
+    ],
+    [
+     "a|i",
+     "normal|i"
+    ],
+    [
+     "parking|x",
+     "lot.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cart",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 0
+    }
+   ],
+   "say": "There are carts everywhere. Somebody has to collect them, hour after hour, in the rain.",
+   "lines": [
+    [
+     "Carts|i"
+    ],
+    [
+     "everywhere.|b"
+    ],
+    [
+     "Who|s"
+    ],
+    [
+     "collects|x",
+     "them?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "At Aldi, that job is mostly done by the customers.",
+   "lines": [
+    [
+     "At|s",
+     "Aldi,|i"
+    ],
+    [
+     "it's|s",
+     "done|s",
+     "by|s"
+    ],
+    [
+     "you.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "quarter",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "For twenty five cents. That they get back.",
+   "lines": [
+    [
+     "For|s"
+    ],
+    [
+     "25¢|x"
+    ],
+    [
+     "you|s"
+    ],
+    [
+     "get|i",
+     "back.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "And here's the strange part. Most people wouldn't cross a parking lot to earn a quarter.",
+   "lines": [
+    [
+     "You|s",
+     "wouldn't|i"
+    ],
+    [
+     "walk|s"
+    ],
+    [
+     "to|b",
+     "earn|b"
+    ],
+    [
+     "a|x",
+     "quarter.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "But they will cross it to get their own quarter back. Losing something feels worse than gaining it feels good.",
+   "lines": [
+    [
+     "But|s",
+     "to|s"
+    ],
+    [
+     "not|i",
+     "lose|i"
+    ],
+    [
+     "yours?|s"
+    ],
+    [
+     "You|x",
+     "walk.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "So the quarter was never a fee. It's a tiny job offer.",
+   "lines": [
+    [
+     "Not|s",
+     "a|s",
+     "fee.|i"
+    ],
+    [
+     "A|s",
+     "tiny|s"
+    ],
+    [
+     "job|x",
+     "offer.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "groceries",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "Every trick in this store works like that. You do a little work, and the price goes down.",
+   "lines": [
+    [
+     "You|s",
+     "do|i",
+     "a|i",
+     "little.|i"
+    ],
+    [
+     "The|s",
+     "price|s"
+    ],
+    [
+     "goes|x",
+     "down.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "But if everything is so strict, why do some people love this place so much?",
+   "lines": [
+    [
+     "So|s",
+     "strict.|i"
+    ],
+    [
+     "So|s",
+     "why|s"
+    ],
+    [
+     "the|s"
+    ],
+    [
+     "love?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "aisle",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 1,
+     "color": "true"
+    }
+   ],
+   "chapter": "The fun aisle",
+   "say": "Because right in the middle, there's an aisle where the rules stop.",
+   "lines": [
+    [
+     "One|s",
+     "aisle|i"
+    ],
+    [
+     "where|s",
+     "the|s"
+    ],
+    [
+     "rules|s"
+    ],
+    [
+     "stop.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "kayak",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "One week it might be a tent. Another week, a kayak. Then fancy cheese.",
+   "lines": [
+    [
+     "A|s",
+     "tent.|i"
+    ],
+    [
+     "A|s",
+     "kayak.|b"
+    ],
+    [
+     "Then|s"
+    ],
+    [
+     "cheese.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "tent",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "These things are there for a short time. When they're gone, they're gone.",
+   "lines": [
+    [
+     "When|s",
+     "it's|s"
+    ],
+    [
+     "gone,|i"
+    ],
+    [
+     "it's|s"
+    ],
+    [
+     "gone.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "So the boring part of the store saves you money. And the fun part gives you a reason to come back.",
+   "lines": [
+    [
+     "Boring|i",
+     "part:|s",
+     "savings.|s"
+    ],
+    [
+     "Fun|i",
+     "part:|s"
+    ],
+    [
+     "come|x",
+     "back.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "tent",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "It's also where you can lose your savings. You came for milk, and you left with a tent.",
+   "lines": [
+    [
+     "Came|s",
+     "for|s"
+    ],
+    [
+     "milk.|i"
+    ],
+    [
+     "Left|s",
+     "with|s"
+    ],
+    [
+     "a|x",
+     "tent.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "So be honest. Is Aldi really the cheapest store?",
+   "lines": [
+    [
+     "Be|i",
+     "honest.|i"
+    ],
+    [
+     "Is|s",
+     "it|s",
+     "really|s"
+    ],
+    [
+     "the|x",
+     "cheapest?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "scale",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "chapter": "Is it really cheaper?",
+   "say": "One food reporter compared prices for months. Aldi was equal to Walmart, or slightly cheaper.",
+   "lines": [
+    [
+     "One|i",
+     "test:|i"
+    ],
+    [
+     "equal|s",
+     "to|s",
+     "Walmart,|s"
+    ],
+    [
+     "or|s"
+    ],
+    [
+     "cheaper.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Walmart",
+       "value": 30.95,
+       "label_value": "$30.95"
+      },
+      {
+       "label": "Aldi",
+       "value": 33.15,
+       "label_value": "$33.15",
+       "hi": true
+      },
+      {
+       "label": "Albertsons",
+       "value": 35.58,
+       "label_value": "$35.58"
+      }
+     ],
+     "atw": 0
+    }
+   ],
+   "say": "But a different test in twenty twenty six looked at fifteen store brand basics. Aldi came third.",
+   "lines": [
+    [
+     "Another|i",
+     "test:|i"
+    ],
+    [
+     "15|s",
+     "basics.|s"
+    ],
+    [
+     "Aldi|s",
+     "came|s"
+    ],
+    [
+     "third.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Kroger was the cheapest in that one. So the answer depends on your list, and where you live.",
+   "lines": [
+    [
+     "It|s",
+     "depends|i"
+    ],
+    [
+     "on|s"
+    ],
+    [
+     "your|x",
+     "list.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "store",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Still, something interesting happens when a store like this opens near you.",
+   "lines": [
+    [
+     "But|s",
+     "when|s"
+    ],
+    [
+     "one|s",
+     "opens|i"
+    ],
+    [
+     "near|x",
+     "you…|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "scissors",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "Researchers looked at Lidl, a German rival with a similar model. Where it opened, other stores cut their markups by about seven percent.",
+   "lines": [
+    [
+     "Rival|i",
+     "stores|i"
+    ],
+    [
+     "cut|s"
+    ],
+    [
+     "markups|b"
+    ],
+    [
+     "about|s",
+     "7%|counter"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "So you may save money at a store you never even visit.",
+   "lines": [
+    [
+     "You|s",
+     "may|i",
+     "save|i"
+    ],
+    [
+     "without|s"
+    ],
+    [
+     "going|x",
+     "in.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "globe",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "In Britain, Aldi arrived in nineteen ninety. By twenty twenty two, it was the fourth biggest supermarket in the country.",
+   "lines": [
+    [
+     "Britain:|i"
+    ],
+    [
+     "from|s",
+     "zero|s"
+    ],
+    [
+     "to|s"
+    ],
+    [
+     "number|x",
+     "four.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "store",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "And in America, it planned to open more than a hundred and eighty stores in twenty twenty six alone.",
+   "lines": [
+    [
+     "US|i",
+     "plan|i",
+     "for|i",
+     "2026:|i"
+    ],
+    [
+     "over|s"
+    ],
+    [
+     "180|x"
+    ],
+    [
+     "new|b",
+     "stores.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "End of 2026 plan",
+       "value": 2800.0,
+       "label_value": "2,800"
+      },
+      {
+       "label": "End of 2028 goal",
+       "value": 3200.0,
+       "label_value": "3,200",
+       "hi": true
+      }
+     ],
+     "atw": 0
+    }
+   ],
+   "say": "The goal is three thousand two hundred American stores by the end of twenty twenty eight.",
+   "lines": [
+    [
+     "The|i",
+     "goal:|i"
+    ],
+    [
+     "3,200|x"
+    ],
+    [
+     "by|b",
+     "2028.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "key",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "chapter": "Your money lesson",
+   "say": "So how can you use this at home? Here are three ideas.",
+   "lines": [
+    [
+     "Your|i",
+     "turn.|i"
+    ],
+    [
+     "3|x"
+    ],
+    [
+     "ideas.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "crackers",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "One. Test the store brand. Pick five things you always buy, and try the cheaper version once.",
+   "lines": [
+    [
+     "One.|b"
+    ],
+    [
+     "Try|s",
+     "5|i"
+    ],
+    [
+     "store|x",
+     "brands.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "piggy",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "If that saves you four dollars a week, you keep about two hundred dollars a year.",
+   "lines": [
+    [
+     "$4|i",
+     "a|i",
+     "week|i"
+    ],
+    [
+     "is|s",
+     "about|s"
+    ],
+    [
+     "$200 a year|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cookies",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "And if you can't taste the difference, you were paying for the commercial.",
+   "lines": [
+    [
+     "Can't|i",
+     "taste|i"
+    ],
+    [
+     "the|s",
+     "difference?|s"
+    ],
+    [
+     "Switch.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "apples",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "Two. Choose less. Ten good dinners you repeat will waste less food than thirty you never finish.",
+   "lines": [
+    [
+     "Two.|b"
+    ],
+    [
+     "Choose|i",
+     "less.|i"
+    ],
+    [
+     "Waste|x",
+     "less.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "quarter",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "And three. Use the quarter trick on yourself. Put a little of your own money at risk.",
+   "lines": [
+    [
+     "Three.|b"
+    ],
+    [
+     "Quarter|i",
+     "trick|i"
+    ],
+    [
+     "yourself.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Give a friend twenty dollars. You only get it back when you finish what you promised.",
+   "lines": [
+    [
+     "Give|i",
+     "a|i",
+     "friend|i"
+    ],
+    [
+     "$20.|x"
+    ],
+    [
+     "Finish,|s"
+    ],
+    [
+     "get|b",
+     "it|b",
+     "back.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "shop",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "chapter": "Recap",
+   "say": "Two brothers had almost no money, so they sold almost nothing.",
+   "lines": [
+    [
+     "No|i",
+     "money,|i"
+    ],
+    [
+     "so|s",
+     "they|s",
+     "sold|s"
+    ],
+    [
+     "very|x",
+     "little.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "jam",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "Fewer items meant bigger orders, smaller stores, and less waste.",
+   "lines": [
+    [
+     "Fewer|i",
+     "items.|i"
+    ],
+    [
+     "Bigger|b",
+     "orders.|b"
+    ],
+    [
+     "Less|x",
+     "waste.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "clock",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Store brands removed the cost of fame. Big barcodes removed the seconds.",
+   "lines": [
+    [
+     "No|s",
+     "fame|i",
+     "cost.|s"
+    ],
+    [
+     "No|s"
+    ],
+    [
+     "lost|x",
+     "seconds.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "And a quarter turned every shopper into a helper.",
+   "lines": [
+    [
+     "And|s",
+     "a|s",
+     "quarter|i"
+    ],
+    [
+     "made|s",
+     "you|s"
+    ],
+    [
+     "a|x",
+     "helper.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "Aldi isn't cheap because it gives you less. It stopped paying for what you don't need.",
+   "lines": [
+    [
+     "It|s",
+     "stopped|i",
+     "paying|i"
+    ],
+    [
+     "for|s",
+     "what|s",
+     "you|s"
+    ],
+    [
+     "don't|x",
+     "need.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [
+    {
+     "type": "follow",
+     "x": 960,
+     "y": 900,
+     "lag": 0.4,
+     "atw": 0
+    }
+   ],
+   "say": "Subscribe for a new money story every day.",
+   "lines": [
+    [
+     "Subscribe|s"
+    ],
+    [
+     "for|s",
+     "a|s",
+     "new|s"
+    ],
+    [
+     "money|i",
+     "story|i"
+    ],
+    [
+     "every|x",
+     "day.|x"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "NPR / Planet Money (27 October 2026), \"How Aldi is pushing down grocery prices\": about $29 billion in US sales in 2024, more than 80% store brands, usually one item per category, no music, shipping cartons, prices matching or slightly below Walmart, 2023 analysis finding rivals cut markups by about 7% where Lidl opened",
+  "ALDI US newsroom (January 2026), \"ALDI US Doubles Down on Growth in 2026\": more than 180 new stores planned in 31 states, nearly 2,800 stores by the end of 2026, 3,200 by the end of 2028, 17 million new customers in 2025, 50th year in the US",
+  "CNBC (May 2019), \"How Aldi's founders turned a local grocery into a $38 billion fortune\": mother's store opened in 1913, more than 100 stores by 1955, prices about 20% below competitors, no advertising or decorations, slow sellers removed, split over cigarettes, first US store in Iowa in 1976, Trader Joe's bought in 1979, pencils used \"down to the stub\"",
+  "Wikipedia, \"Aldi\": 13 stores in 1950, about 300 stores in Germany in 1960, 3% rebate taken off before the sale, first UK store in 1990, fourth-largest British supermarket in September 2022, over 13,800 stores in 18 countries",
+  "FMI, The Food Industry Association, \"Supermarket Facts\": average of 33,248 items per supermarket and food retail net profit of 2.1% in 2025",
+  "CNN Business (May 2019), as cited by the Acton Institute and Store Brands: around 1,400 items in an Aldi store",
+  "Grocery Dive (2025): Aldi puts its store-brand share at about 90%",
+  "Mental Floss and The Takeout on Aldi's large barcodes and seated cashiers, including the company's own claim of checkouts up to 40% faster",
+  "Food Republic: goal of over 1,000 items an hour at checkout, no butcher or deli counter, coin-operated carts, products in shipping boxes, no plastic bags",
+  "FOX TV stations (July 2026) on a comparison of 15 store-brand staples: Walmart $30.95, Aldi $33.15, Albertsons $35.58, Kroger cheapest",
+  "The jam, cart, per-minute and household savings examples are our own simple calculations"
+ ],
+ "id": "2027-01-04-long-aldi-sells-less",
+ "format": "long",
+ "publish_date": "2027-01-04",
+ "label": "Ep. 043",
+ "thumbnail": {
+  "bg": "black",
+  "pos": "left",
+  "lines": [
+   [
+    "LESS|s",
+    "=|s"
+   ],
+   [
+    "$29|i"
+   ],
+   [
+    "BILLION|r"
+   ]
+  ],
+  "els": [
+   {
+    "type": "img",
+    "img": "cart",
+    "x": 1400,
+    "y": 540,
+    "w": 804,
+    "rot": 4
+   },
+   {
+    "type": "circle",
+    "x": 1400,
+    "y": 540,
+    "w": 1006,
+    "h": 724
+   }
+  ]
+ }
+}

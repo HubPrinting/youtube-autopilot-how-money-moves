@@ -1,0 +1,374 @@
+{
+ "youtube": {
+  "title": "Bubble Wrap Was Invented as Wallpaper 🫧",
+  "tags": [
+   "bubble wrap",
+   "bubble wrap history",
+   "who invented bubble wrap",
+   "bubble wrap wallpaper",
+   "sealed air",
+   "accidental inventions",
+   "failed products",
+   "invention stories",
+   "business stories",
+   "packaging business",
+   "business lessons",
+   "business explained",
+   "money facts",
+   "shorts"
+  ],
+  "description": "Bubble Wrap was invented in 1957 as textured wallpaper, and it flopped. Two engineers in New Jersey sealed two shower curtains together and trapped air bubbles between them.\n\nThey tried selling it as greenhouse insulation too. Then IBM needed to ship delicate computers, and the failed wallpaper became famous packaging. The lesson: sometimes the product is fine and the customer is wrong.\n\n#shorts #bubblewrap #business #inventions #moneyfacts"
+ },
+ "images": {
+  "bubbles": {
+   "prompt": "roll of clear plastic bubble wrap, product photo",
+   "seed": 14
+  },
+  "wallpaper": {
+   "prompt": "rolls of colorful floral patterned wallpaper, product photo",
+   "seed": 22
+  },
+  "curtain": {
+   "prompt": "blue shower curtain hanging on a metal rod with rings, product photo",
+   "seed": 31
+  },
+  "greenhouse": {
+   "prompt": "small glass greenhouse with green plants inside, product photo",
+   "seed": 17
+  },
+  "computer": {
+   "prompt": "large vintage 1950s metal computer cabinet with tape reels, product photo",
+   "seed": 12
+  },
+  "cash": {
+   "prompt": "thick stack of green dollar bills with paper band, product photo",
+   "seed": 4
+  },
+  "key": {
+   "prompt": "single old brass key, product photo",
+   "seed": 7
+  }
+ },
+ "scenes": [
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "bubbles",
+     "x": 540,
+     "y": 1390,
+     "w": 560,
+     "rot": -4,
+     "atw": "start"
+    }
+   ],
+   "say": "Bubble Wrap was invented to go on your wall.",
+   "lines": [
+    [
+     "Bubble|m",
+     "Wrap|m"
+    ],
+    [
+     "was|s",
+     "invented|i"
+    ],
+    [
+     "for|s",
+     "your|s"
+    ],
+    [
+     "wall.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "It failed. And then it failed again.",
+   "lines": [
+    [
+     "It|s",
+     "failed.|i"
+    ],
+    [
+     "Then|s",
+     "it|s"
+    ],
+    [
+     "failed|b"
+    ],
+    [
+     "again.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "curtain",
+     "x": 540,
+     "y": 1400,
+     "w": 500,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "In nineteen fifty seven, two engineers sealed two shower curtains together, and trapped air bubbles inside.",
+   "lines": [
+    [
+     "1957.|b"
+    ],
+    [
+     "Two|s",
+     "shower|i",
+     "curtains|i"
+    ],
+    [
+     "plus|s"
+    ],
+    [
+     "trapped|x",
+     "air.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "wallpaper",
+     "x": 540,
+     "y": 1420,
+     "w": 480,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "They tried to sell it as textured wallpaper. Almost nobody wanted it.",
+   "lines": [
+    [
+     "They|s",
+     "called|s",
+     "it|s"
+    ],
+    [
+     "textured|i"
+    ],
+    [
+     "wallpaper.|x"
+    ],
+    [
+     "Nobody|b",
+     "cared.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "greenhouse",
+     "x": 540,
+     "y": 1420,
+     "w": 500,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "So they tried greenhouse insulation. That didn't take off either.",
+   "lines": [
+    [
+     "Next|s",
+     "idea:|s"
+    ],
+    [
+     "greenhouse|i"
+    ],
+    [
+     "insulation.|x"
+    ],
+    [
+     "Nope.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "Then came the right customer, with a very fragile problem.",
+   "lines": [
+    [
+     "Then|s",
+     "came|s"
+    ],
+    [
+     "the|s",
+     "right|i"
+    ],
+    [
+     "customer.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "computer",
+     "x": 540,
+     "y": 1400,
+     "w": 540,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "IBM had new computers to ship. Big, and easy to damage.",
+   "lines": [
+    [
+     "IBM|m",
+     "had|s",
+     "to|s"
+    ],
+    [
+     "ship|s",
+     "delicate|i"
+    ],
+    [
+     "computers.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "The failed wallpaper was the perfect packaging.",
+   "lines": [
+    [
+     "Failed|i",
+     "wallpaper.|s"
+    ],
+    [
+     "Perfect|b"
+    ],
+    [
+     "packaging.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 540,
+     "y": 1430,
+     "w": 460,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "Today, the company they started, Sealed Air, makes over five billion dollars in sales a year.",
+   "lines": [
+    [
+     "Their|s",
+     "company|i"
+    ],
+    [
+     "now|s",
+     "sells|i"
+    ],
+    [
+     "over|s"
+    ],
+    [
+     "$5 billion|r"
+    ],
+    [
+     "a|b",
+     "year.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "key",
+     "x": 540,
+     "y": 1380,
+     "w": 440,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "The lesson? Sometimes the product is fine. You're just selling it to the wrong person.",
+   "lines": [
+    [
+     "Good|i",
+     "product.|i"
+    ],
+    [
+     "Wrong|s"
+    ],
+    [
+     "customer.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [
+    {
+     "type": "follow",
+     "x": 540,
+     "y": 1350,
+     "lag": 0.4,
+     "atw": 0
+    }
+   ],
+   "say": "Follow for more money secrets.",
+   "lines": [
+    [
+     "Follow|s",
+     "for|s",
+     "more|s"
+    ],
+    [
+     "money|i"
+    ],
+    [
+     "secrets.|x"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "Smithsonian Magazine, \"The Accidental Invention of Bubble Wrap\": textured wallpaper, two shower curtains, 1957, Alfred Fielding and Marc Chavannes",
+  "Wikipedia, \"Bubble Wrap (brand)\": Hawthorne, New Jersey, greenhouse insulation, Sealed Air founded in 1960, IBM 1401 computers as first packaging client",
+  "Mental Floss, \"Snappy Facts About Bubble Wrap\": wallpaper did not catch on, IBM shipped its 1401 computers in it, Bubble Wrap is about 2 percent of Sealed Air's sales",
+  "Sealed Air full year 2025 results: net sales of $5.36 billion"
+ ],
+ "id": "2027-01-04-short-bubble-wrap",
+ "format": "short",
+ "publish_date": "2027-01-04",
+ "label": "Ep. 044"
+}

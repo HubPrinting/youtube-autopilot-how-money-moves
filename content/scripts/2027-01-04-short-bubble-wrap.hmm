@@ -1,0 +1,75 @@
+id: 2027-01-04-short-bubble-wrap
+format: short
+publish_date: 2027-01-04
+label: Ep. 044
+title: Bubble Wrap Was Invented as Wallpaper 🫧
+tags: bubble wrap, bubble wrap history, who invented bubble wrap, bubble wrap wallpaper, sealed air, accidental inventions, failed products, invention stories, business stories, packaging business, business lessons, business explained, money facts, shorts
+description:
+  Bubble Wrap was invented in 1957 as textured wallpaper, and it flopped. Two engineers in New Jersey sealed two shower curtains together and trapped air bubbles between them.
+
+  They tried selling it as greenhouse insulation too. Then IBM needed to ship delicate computers, and the failed wallpaper became famous packaging. The lesson: sometimes the product is fine and the customer is wrong.
+
+  #shorts #bubblewrap #business #inventions #moneyfacts
+source: Smithsonian Magazine, "The Accidental Invention of Bubble Wrap": textured wallpaper, two shower curtains, 1957, Alfred Fielding and Marc Chavannes
+source: Wikipedia, "Bubble Wrap (brand)": Hawthorne, New Jersey, greenhouse insulation, Sealed Air founded in 1960, IBM 1401 computers as first packaging client
+source: Mental Floss, "Snappy Facts About Bubble Wrap": wallpaper did not catch on, IBM shipped its 1401 computers in it, Bubble Wrap is about 2 percent of Sealed Air's sales
+source: Sealed Air full year 2025 results: net sales of $5.36 billion
+image bubbles: roll of clear plastic bubble wrap, product photo | seed=14
+image wallpaper: rolls of colorful floral patterned wallpaper, product photo | seed=22
+image curtain: blue shower curtain hanging on a metal rod with rings, product photo | seed=31
+image greenhouse: small glass greenhouse with green plants inside, product photo | seed=17
+image computer: large vintage 1950s metal computer cabinet with tape reels, product photo | seed=12
+image cash: thick stack of green dollar bills with paper band, product photo | seed=4
+image key: single old brass key, product photo | seed=7
+
+== paper top
+say: Bubble Wrap was invented to go on your wall.
+show: ^Bubble Wrap^ / was *invented* / for your / !!wall.!!
+@img bubbles atw=start y=1390 w=560
+
+== black center
+say: It failed. And then it failed again.
+show: It *failed.* / Then it / **failed** / !!again.!!
+
+== white top
+say: In nineteen fifty seven, two engineers sealed two shower curtains together, and trapped air bubbles inside.
+show: **1957.** / Two *shower curtains* / plus / !!trapped air.!!
+@img curtain atw=1 y=1400 w=500
+
+== paper top
+say: They tried to sell it as textured wallpaper. Almost nobody wanted it.
+show: They called it / *textured* / !!wallpaper.!! / **Nobody cared.**
+@img wallpaper atw=4 y=1420 w=480
+
+== white top
+say: So they tried greenhouse insulation. That didn't take off either.
+show: Next idea: / *greenhouse* / !!insulation.!! / **Nope.**
+@img greenhouse atw=2 y=1420 w=500
+
+== black center
+say: Then came the right customer, with a very fragile problem.
+show: Then came / the *right* / !!customer.!!
+
+== paper top
+say: IBM had new computers to ship. Big, and easy to damage.
+show: ^IBM^ had to / ship *delicate* / !!computers.!!
+@img computer atw=5 y=1400 w=540
+
+== red center
+say: The failed wallpaper was the perfect packaging.
+show: *Failed* wallpaper. / **Perfect** / !!packaging.!!
+
+== white top
+say: Today, the company they started, Sealed Air, makes over five billion dollars in sales a year.
+show: Their *company* / now *sells* / over / [$5 billion] / **a year.**
+@img cash atw=5 y=1430 w=460
+
+== black top
+say: The lesson? Sometimes the product is fine. You're just selling it to the wrong person.
+show: *Good product.* / Wrong / !!customer.!!
+@img key atw=2 y=1380 w=440
+
+== paper center
+say: Follow for more money secrets.
+show: Follow for more / *money* / !!secrets.!!
+@follow

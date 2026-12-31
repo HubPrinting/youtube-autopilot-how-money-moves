@@ -1,0 +1,597 @@
+id: 2027-01-04-long-aldi-sells-less
+format: long
+publish_date: 2027-01-04
+label: Ep. 043
+title: How Aldi Sells $29 Billion by Offering Less
+tags: how aldi makes money, aldi, aldi business model, why is aldi so cheap, aldi cart quarter, aldi history, albrecht brothers, aldi vs walmart, store brands, private label, trader joes aldi, grocery store secrets, supermarket business, cheap groceries, save money on groceries, hidden business models, how companies make money, business explained, money lesson
+description:
+  Why is Aldi so cheap? The German grocer sold about $29 billion of food and household goods in the US in 2024, with a tiny selection, no music, products left in their boxes and a quarter in every shopping cart.
+
+  You'll learn how two brothers turned their mother's shop into a global chain, why offering fewer choices lowers prices, how giant barcodes save money, what store brands really do, and how to use the same trick on your own budget.
+
+  #aldi #business #money #groceries #businessexplained
+source: NPR / Planet Money (27 October 2026), "How Aldi is pushing down grocery prices": about $29 billion in US sales in 2024, more than 80% store brands, usually one item per category, no music, shipping cartons, prices matching or slightly below Walmart, 2023 analysis finding rivals cut markups by about 7% where Lidl opened
+source: ALDI US newsroom (January 2026), "ALDI US Doubles Down on Growth in 2026": more than 180 new stores planned in 31 states, nearly 2,800 stores by the end of 2026, 3,200 by the end of 2028, 17 million new customers in 2025, 50th year in the US
+source: CNBC (May 2019), "How Aldi's founders turned a local grocery into a $38 billion fortune": mother's store opened in 1913, more than 100 stores by 1955, prices about 20% below competitors, no advertising or decorations, slow sellers removed, split over cigarettes, first US store in Iowa in 1976, Trader Joe's bought in 1979, pencils used "down to the stub"
+source: Wikipedia, "Aldi": 13 stores in 1950, about 300 stores in Germany in 1960, 3% rebate taken off before the sale, first UK store in 1990, fourth-largest British supermarket in September 2022, over 13,800 stores in 18 countries
+source: FMI, The Food Industry Association, "Supermarket Facts": average of 33,248 items per supermarket and food retail net profit of 2.1% in 2025
+source: CNN Business (May 2019), as cited by the Acton Institute and Store Brands: around 1,400 items in an Aldi store
+source: Grocery Dive (2025): Aldi puts its store-brand share at about 90%
+source: Mental Floss and The Takeout on Aldi's large barcodes and seated cashiers, including the company's own claim of checkouts up to 40% faster
+source: Food Republic: goal of over 1,000 items an hour at checkout, no butcher or deli counter, coin-operated carts, products in shipping boxes, no plastic bags
+source: FOX TV stations (July 2026) on a comparison of 15 store-brand staples: Walmart $30.95, Aldi $33.15, Albertsons $35.58, Kroger cheapest
+source: The jam, cart, per-minute and household savings examples are our own simple calculations
+image cart: empty metal shopping cart, product photo | seed=11
+image quarter: single shiny silver coin, product photo | seed=35
+image coins: small pile of shiny gold coins, product photo | seed=21
+image cash: thick stack of green dollar bills with paper band, product photo | seed=4
+image groceries: brown paper grocery bag full of fresh vegetables and bread, product photo | seed=18
+image bread: fresh loaf of bread, food product photo | seed=23
+image jam: glass jar of strawberry jam without label, food product photo | seed=16
+image jams: many glass jars of colorful jam in rows without labels, food product photo | seed=27
+image cookies: stack of chocolate sandwich cookies, food product photo | seed=33
+image crackers: pile of round golden crackers, food product photo | seed=15
+image milk: glass bottle of milk, food product photo | seed=36
+image apples: three shiny red apples, food product photo | seed=6
+image cheese: wedge of yellow cheese, food product photo | seed=25
+image pepper: wooden pepper grinder, product photo | seed=29
+image steak: raw steak on a wooden board, food product photo | seed=19
+image shop: small old brick corner shop building without signs, product photo | seed=43
+image pencil: short used yellow pencil, product photo | seed=13
+image scissors: large steel scissors with black handles, product photo | seed=41
+image chair: simple black office chair, product photo | seed=38
+image clock: round brass alarm clock with bells, product photo | seed=30
+image speaker: black wooden loudspeaker, product photo | seed=20
+image box: open plain brown cardboard box full of tomatoes, product photo | seed=34
+image key: single old brass key, product photo | seed=7
+image magnifier: magnifying glass with wooden handle, product photo | seed=32
+image globe: blue and green world globe on a stand, product photo | seed=6
+image piggy: pink ceramic piggy bank, product photo | seed=8
+image scale: old brass balance scale, product photo | seed=34
+image kayak: bright orange kayak, product photo | seed=24
+image tent: small green camping tent, product photo | seed=26
+image store: large supermarket building with empty parking lot, product photo | seed=39
+image aisle: long supermarket aisle with full shelves, no signs, no people, photograph | seed=44 | photo | wide
+image ruins: quiet old european town street with brick houses, no signs, no people, vintage photograph | seed=47 | photo | wide
+image warehouse: huge warehouse with tall shelves full of plain brown boxes, no text, photograph | seed=52 | photo | wide
+thumbnail: black left | LESS = / *$29* / [BILLION] | @img cart | @circle
+
+== paper left
+chapter: Intro
+say: This store makes you put in a quarter just to use a cart.
+show: A !!quarter!! / *just to use* / a **cart?**
+@img cart atw=start
+
+== black center
+say: It plays no music. It leaves food in cardboard boxes. And it hardly gives you any choice.
+show: *No music.* / **Cardboard boxes.** / Hardly any / !!choice.!!
+
+== white left
+say: And in twenty twenty four, Americans spent about twenty nine billion dollars there.
+show: Yet *Americans* spent / about / [$29 billion]
+@img cash atw=3
+
+== paper left
+say: The store is Aldi. And it does almost everything a supermarket is told not to do.
+show: **Aldi.** / It breaks / *every* / !!store rule.!!
+@img groceries atw=0
+
+== white center
+say: So how can a store that offers less end up selling so much more?
+show: How can / *less* / sell / !!so much more?!!
+
+== black left
+say: The answer is hiding in that quarter. But probably not in the way you think.
+show: The *answer* / is in / that / !!quarter.!!
+@img quarter atw=5
+
+== paper left
+chapter: Two brothers, one shop
+say: Our story starts in nineteen thirteen, in the German city of Essen.
+show: **1913.** / *Essen,* / !!Germany.!!
+@photo ruins atw=1
+
+== white left
+say: A woman named Anna Albrecht opened a small food shop there.
+show: *Anna Albrecht* / opens a / !!small shop.!!
+@img shop atw=4
+
+== black left
+say: In nineteen forty six, right after the war, her sons Karl and Theo took it over.
+show: **1946.** / Her sons / *Karl and Theo* / !!take over.!!
+@img bread atw=1
+
+== paper center
+say: They had very little money. So they couldn't fill the shop with hundreds of products.
+show: Very little / *money.* / Very few / !!products.!!
+
+== white left
+say: They sold only the basics. Things that didn't spoil fast, and that everybody needed.
+show: Only / *the basics* / everybody / !!needed.!!
+@img bread atw=1
+
+== black left
+say: If something sold slowly, they took it off the shelf.
+show: Sells *slowly?* / It's / !!gone.!!
+@img scissors atw=2
+
+== paper center
+say: At first, this was a problem they had to live with. Then they noticed something.
+show: First, / *a problem.* / Then, / !!a discovery.!!
+
+== white left
+say: The small choice wasn't hurting them. It was making them cheaper than everyone else.
+show: *Small choice* / made them / !!cheaper.!!
+@img scale atw=0
+
+== red center
+say: The weakness was the business model.
+show: The *weakness* / was the / !!business model.!!
+
+== paper left
+say: They had another smart idea. Back then, some rival shops gave customers rebate stamps.
+show: *Rival shops* / gave out / !!stamps.!!
+@img coins atw=4
+
+== white left
+say: You collected the stamps, brought them back, and got up to three percent of your money.
+show: *Collect.* / **Return.** / Get up to / {3%} back.
+@img clock atw=0
+
+== black left
+say: The brothers skipped all that. They simply took the three percent off the price, right away.
+show: The *brothers* / just cut / !!the price.!!
+@img scissors atw=3
+
+== paper center
+say: No stamps. No waiting. No work.
+show: *No stamps.* / **No waiting.** / !!No work.!!
+
+== white left
+say: By nineteen fifty, they had thirteen stores. Five years later, more than a hundred.
+show: From **13** / to over / !!100!! / *in five years.*
+@bars 1950=13=13 1955=100=100+=hi atw=0
+
+== black left
+say: And their prices were often about twenty percent lower than the shops around them.
+show: *Prices* / about / #20%# / **lower.**
+@img groceries atw=0
+
+== paper left
+say: The brothers lived the same way. Theo was said to use his pencils down to the stub.
+show: *Theo* used / pencils / down to / !!the stub.!!
+@img pencil atw=2
+
+== white center
+say: Then a single product split the whole company in two.
+show: Then *one product* / split them / !!in two.!!
+
+== black left
+say: Around nineteen sixty, the brothers had about three hundred stores in Germany.
+show: **1960:** / about / !!300!! / *stores.*
+@img shop atw=2
+
+== paper left
+say: And the story goes that they argued about cigarettes. Should they sell them, or not?
+show: They *argued* / about / !!cigarettes.!!
+@img scale atw=1
+
+== white center
+say: They couldn't agree. So they cut the map of Germany in half.
+show: They couldn't / *agree.* / So they / !!cut the map.!!
+
+== black left
+say: Theo took the north. Karl took the south. Two companies, with one family name.
+show: *Theo:* north. / *Karl:* south. / !!One name.!!
+@img globe atw=1
+
+== paper left
+say: That name is short for Albrecht Discount. Al. Di.
+show: *Albrecht* / **Discount.** / !!Al-di.!!
+@img key atw=2
+
+== white left
+say: In nineteen seventy six, the southern company opened its first American store. It was in Iowa.
+show: **1976:** / first *US store,* / !!Iowa.!!
+@img store atw=1
+
+== black left
+say: Three years later, the northern company bought an American chain too. You might know it. Trader Joe's.
+show: **1979:** / the *other* Aldi / buys / !!Trader Joe's.!!
+@img cheese atw=4
+
+== paper center
+say: So two well-known American grocery chains trace back to one German family.
+show: *Two* famous chains. / One / !!family.!!
+
+== white center
+say: But that's not the clever part. The clever part is what you don't see on the shelf.
+show: The *clever part* / is what / you / !!don't see.!!
+
+== black left
+chapter: The power of less
+say: An average American supermarket carries about thirty three thousand different items.
+show: *Average store:* / about / !!33,000!! / **items.**
+@photo aisle atw=1 color=true
+
+== paper left
+say: And Aldi? One count put it at around fourteen hundred.
+show: *Aldi:* / around / !!1,400.!!
+@bars Average_store=33.2=33,000 Aldi=1.4=1,400=hi atw=0
+
+== white center
+say: That's more than twenty times fewer things to choose from.
+show: Over / !!20 times!! / *fewer* / **choices.**
+
+== black left
+say: To see why that matters, let's build two pretend stores, and sell some jam.
+show: Two *pretend* / stores. / Let's sell / !!jam.!!
+@img jam atw=5
+
+== paper left
+say: Store one has twenty four kinds of jam. It sells twelve hundred jars a week.
+show: **Store one:** / !!24!! / *kinds of jam.*
+@img jams atw=1
+
+== white left
+say: So on average, each kind sells only fifty jars.
+show: *Each kind* / sells / !!50 jars.!!
+@img jams atw=1
+
+== black left
+say: Store two has just one jam. It also sells twelve hundred jars.
+show: **Store two:** / *one jam.* / !!1,200 jars.!!
+@img jam atw=1
+
+== paper center
+say: Now imagine you make jam. Which store gets your best price?
+show: You *make* jam. / Who gets / your / !!best price?!!
+
+== red center
+say: The one that orders twenty four times more of it.
+show: The one / that *orders* / !!24 times more.!!
+
+== white left
+say: This is how a smaller store can buy like a giant. It isn't big at everything. It's big at each thing.
+show: Not big at / *everything.* / Big at / !!each thing.!!
+@img magnifier atw=3
+
+== black left
+say: And the savings keep going. Fewer items need less space. So the store can be smaller, and the rent is lower.
+show: *Fewer items.* / **Smaller store.** / !!Less rent.!!
+@img store atw=2
+
+== paper left
+say: Food sells faster too, so less of it goes bad.
+show: *Sells faster.* / Less / !!waste.!!
+@img apples atw=0
+
+== white center
+say: Of course, there's a price for this. Sometimes the thing you want isn't there.
+show: But there's / *a catch.* / Sometimes it / !!isn't there.!!
+
+== black left
+say: If you need white pepper, you may have to visit a second store.
+show: Need / *white pepper?* / Try / !!another store.!!
+@img pepper atw=1
+
+== paper center
+say: Aldi is fine with that. It doesn't need your whole shopping list. Just the biggest part of it.
+show: It *doesn't need* / your whole list. / Just / !!most of it.!!
+
+== white left
+chapter: Look-alike brands
+say: Now walk down the aisle, and look closely at the packages.
+show: *Look closely* / at the / !!packages.!!
+@img magnifier atw=0
+
+== black left
+say: You see a chocolate sandwich cookie. It looks very familiar. But it's not the brand you know.
+show: *Familiar* cookie. / Different / !!brand.!!
+@img cookies atw=1
+
+== paper left
+say: The same goes for the round, golden crackers.
+show: Same with / the *golden* / !!crackers.!!
+@img crackers atw=4
+
+== white left
+say: More than eighty percent of what Aldi sells is its own store brands. Aldi itself says about ninety.
+show: *Store brands:* / over / #80%# / **of products.**
+@img groceries atw=0
+
+== black center
+say: Why does that matter? Because a famous brand costs money before you even open the box.
+show: A *famous name* / costs money / before you / !!open it.!!
+
+== paper left
+say: Somebody has to pay for the TV ads, the sponsorships, and the sales teams.
+show: *TV ads.* / **Sponsors.** / !!Sales teams.!!
+@img cash atw=1
+
+== white left
+say: And that somebody is you. It's built into the price of the cookie.
+show: Who *pays?* / !!You do.!!
+@img cookies atw=1
+
+== black left
+say: With a store brand, most of that disappears. You pay for the cookie, not for the commercial.
+show: Pay for / the *cookie,* / not the / !!commercial.!!
+@img cookies atw=3
+
+== paper center
+say: It also gives Aldi power. If one supplier gets too expensive, it can look for another. The name on the box stays the same.
+show: *New supplier,* / same / !!name on the box.!!
+
+== white center
+say: So far, we've talked about what Aldi buys. Now let's look at the seconds it saves.
+show: Now, / the *seconds* / it / !!saves.!!
+
+== black left
+chapter: Saving seconds
+say: Next time you're there, pick up a carton of milk, and find the barcode.
+show: *Pick up* / the milk. / Find the / !!barcode.!!
+@img milk atw=3
+
+== paper left
+say: On many products it's huge. And often, there's more than one.
+show: It's / !!huge.!! / And there's / *more than one.*
+@img magnifier atw=1
+
+== white left
+say: That way, the cashier doesn't have to turn the package around to find it.
+show: *No turning.* / **No searching.** / !!Just scan.!!
+@img bread atw=0
+
+== black center
+say: It saves maybe a second. That sounds silly, right?
+show: It saves / maybe / !!one second.!! / *Silly?*
+
+== paper left
+say: But one reported goal is more than a thousand items an hour at each checkout.
+show: *The goal:* / over / !!1,000!! / **items an hour.**
+@img clock atw=1
+
+== red center
+say: That's about one item every three and a half seconds.
+show: *One item* / every / !!3.5 seconds.!!
+
+== white left
+say: The cashiers also sit down. Aldi says its own tests found that sitting is faster.
+show: Cashiers / *sit.* / It's / !!faster.!!
+@img chair atw=1
+
+== black left
+say: And they don't bag your food. It goes straight back into the cart, and you pack it yourself.
+show: *Nobody bags* / for you. / You / !!do it.!!
+@img cart atw=1
+
+== paper left
+say: Look at the shelves. Many products are still in the box they were shipped in.
+show: Still in / *the box* / it / !!shipped in.!!
+@img box atw=3
+
+== white left
+say: So a worker can put out a whole box at once, instead of one can at a time.
+show: *One box,* / not / !!one by one.!!
+@photo warehouse atw=0 color=true
+
+== black left
+say: There's no butcher and no deli counter. So there's no extra team to pay.
+show: No *butcher.* / No **deli.** / !!No extra team.!!
+@img steak atw=1
+
+== paper left
+say: There's not even music. Speakers cost money, and so do the rights to play songs.
+show: *Music* / costs / !!money too.!!
+@img speaker atw=0
+
+== white center
+say: Each of these saves almost nothing. Together, they are the whole company.
+show: *Each one:* / almost nothing. / *Together:* / !!everything.!!
+
+== black center
+say: Because here's a number that surprises most people.
+show: Here's a / *number* / that / !!surprises.!!
+
+== paper left
+say: In twenty twenty five, food stores in America kept about two cents of profit from each dollar.
+show: From *one dollar,* / stores keep / about / !!2 cents.!!
+@img coins atw=1
+
+== white left
+say: Two cents. So if you find a way to save just one more penny, that's a very big deal.
+show: So *one* / extra penny / is / !!huge.!!
+@img quarter atw=1
+
+== red center
+say: And that brings us back to the quarter.
+show: *Back* / to the / !!quarter.!!
+
+== white left
+chapter: The quarter trick
+say: You push a coin into the lock, and the cart comes free. When you bring it back, your coin comes out.
+show: *Coin in.* / Cart back. / !!Coin out.!!
+@img cart atw=2
+
+== black center
+say: So Aldi doesn't earn anything from it. You get the quarter back.
+show: Aldi *earns* / from this: / !!nothing.!!
+
+== paper left
+say: So what's it for? Think about a normal parking lot at the end of the day.
+show: Think of / *a normal* / !!parking lot.!!
+@img store atw=2
+
+== white left
+say: There are carts everywhere. Somebody has to collect them, hour after hour, in the rain.
+show: *Carts* / **everywhere.** / Who / !!collects them?!!
+@img cart atw=0
+
+== black center
+say: At Aldi, that job is mostly done by the customers.
+show: At *Aldi,* / it's done by / !!you.!!
+
+== paper left
+say: For twenty five cents. That they get back.
+show: For / !!25¢!! / you / *get back.*
+@img quarter atw=1
+
+== white center
+say: And here's the strange part. Most people wouldn't cross a parking lot to earn a quarter.
+show: You *wouldn't* / walk / **to earn** / !!a quarter.!!
+
+== black left
+say: But they will cross it to get their own quarter back. Losing something feels worse than gaining it feels good.
+show: But to / *not lose* / yours? / !!You walk.!!
+@img coins atw=2
+
+== red center
+say: So the quarter was never a fee. It's a tiny job offer.
+show: Not a *fee.* / A tiny / !!job offer.!!
+
+== paper left
+say: Every trick in this store works like that. You do a little work, and the price goes down.
+show: You *do a little.* / The price / !!goes down.!!
+@img groceries atw=1
+
+== white center
+say: But if everything is so strict, why do some people love this place so much?
+show: So *strict.* / So why / the / !!love?!!
+
+== black left
+chapter: The fun aisle
+say: Because right in the middle, there's an aisle where the rules stop.
+show: One *aisle* / where the / rules / !!stop.!!
+@photo aisle atw=1 color=true
+
+== paper left
+say: One week it might be a tent. Another week, a kayak. Then fancy cheese.
+show: A *tent.* / A **kayak.** / Then / !!cheese.!!
+@img kayak atw=3
+
+== white left
+say: These things are there for a short time. When they're gone, they're gone.
+show: When it's / *gone,* / it's / !!gone.!!
+@img tent atw=2
+
+== black center
+say: So the boring part of the store saves you money. And the fun part gives you a reason to come back.
+show: *Boring* part: savings. / *Fun* part: / !!come back.!!
+
+== paper left
+say: It's also where you can lose your savings. You came for milk, and you left with a tent.
+show: Came for / *milk.* / Left with / !!a tent.!!
+@img tent atw=4
+
+== white center
+say: So be honest. Is Aldi really the cheapest store?
+show: *Be honest.* / Is it really / !!the cheapest?!!
+
+== black left
+chapter: Is it really cheaper?
+say: One food reporter compared prices for months. Aldi was equal to Walmart, or slightly cheaper.
+show: *One test:* / equal to Walmart, / or / !!cheaper.!!
+@img scale atw=0
+
+== paper left
+say: But a different test in twenty twenty six looked at fifteen store brand basics. Aldi came third.
+show: *Another test:* / 15 basics. / Aldi came / !!third.!!
+@bars Walmart=30.95=$30.95 Aldi=33.15=$33.15=hi Albertsons=35.58=$35.58 atw=0
+
+== white center
+say: Kroger was the cheapest in that one. So the answer depends on your list, and where you live.
+show: It *depends* / on / !!your list.!!
+
+== black left
+say: Still, something interesting happens when a store like this opens near you.
+show: But when / one *opens* / !!near you…!!
+@img store atw=3
+
+== paper left
+say: Researchers looked at Lidl, a German rival with a similar model. Where it opened, other stores cut their markups by about seven percent.
+show: *Rival stores* / cut / **markups** / about #7%#
+@img scissors atw=2
+
+== red center
+say: So you may save money at a store you never even visit.
+show: You *may save* / without / !!going in.!!
+
+== white left
+say: In Britain, Aldi arrived in nineteen ninety. By twenty twenty two, it was the fourth biggest supermarket in the country.
+show: *Britain:* / from zero / to / !!number four.!!
+@img globe atw=0
+
+== black left
+say: And in America, it planned to open more than a hundred and eighty stores in twenty twenty six alone.
+show: *US plan for 2026:* / over / !!180!! / **new stores.**
+@img store atw=0
+
+== paper left
+say: The goal is three thousand two hundred American stores by the end of twenty twenty eight.
+show: *The goal:* / !!3,200!! / **by 2028.**
+@bars End_of_2026_plan=2800=2,800 End_of_2028_goal=3200=3,200=hi atw=0
+
+== white left
+chapter: Your money lesson
+say: So how can you use this at home? Here are three ideas.
+show: *Your turn.* / !!3!! / **ideas.**
+@img key atw=0
+
+== black left
+say: One. Test the store brand. Pick five things you always buy, and try the cheaper version once.
+show: **One.** / Try *5* / !!store brands.!!
+@img crackers atw=1
+
+== paper left
+say: If that saves you four dollars a week, you keep about two hundred dollars a year.
+show: *$4 a week* / is about / [$200 a year]
+@img piggy atw=0
+
+== white left
+say: And if you can't taste the difference, you were paying for the commercial.
+show: *Can't taste* / the difference? / !!Switch.!!
+@img cookies atw=0
+
+== black left
+say: Two. Choose less. Ten good dinners you repeat will waste less food than thirty you never finish.
+show: **Two.** / *Choose less.* / !!Waste less.!!
+@img apples atw=1
+
+== paper left
+say: And three. Use the quarter trick on yourself. Put a little of your own money at risk.
+show: **Three.** / *Quarter trick* / !!yourself.!!
+@img quarter atw=1
+
+== white center
+say: Give a friend twenty dollars. You only get it back when you finish what you promised.
+show: *Give a friend* / !!$20.!! / Finish, / **get it back.**
+
+== black left
+chapter: Recap
+say: Two brothers had almost no money, so they sold almost nothing.
+show: *No money,* / so they sold / !!very little.!!
+@img shop atw=1
+
+== paper left
+say: Fewer items meant bigger orders, smaller stores, and less waste.
+show: *Fewer items.* / **Bigger orders.** / !!Less waste.!!
+@img jam atw=0
+
+== white left
+say: Store brands removed the cost of fame. Big barcodes removed the seconds.
+show: No *fame* cost. / No / !!lost seconds.!!
+@img clock atw=3
+
+== black center
+say: And a quarter turned every shopper into a helper.
+show: And a *quarter* / made you / !!a helper.!!
+
+== red center
+say: Aldi isn't cheap because it gives you less. It stopped paying for what you don't need.
+show: It *stopped paying* / for what you / !!don't need.!!
+
+== paper center
+say: Subscribe for a new money story every day.
+show: Subscribe / for a new / *money story* / !!every day.!!
+@follow
