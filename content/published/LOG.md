@@ -38,3 +38,4 @@
 - 2026-12-31T15:58 · short · [The New Year's Eve Ball Began as Marketing 🎆](https://youtu.be/_id7v6o-gC8) · public
 - 2026-12-31T21:48 · long · [Why Gyms Make Money When You Don't Show Up](https://youtu.be/RKPdYgkZqWs) · public
 - 2027-01-01T15:57 · short · [Why Movies Avoided the Happy Birthday Song 🎂](https://youtu.be/YJ_5FAl3I7A) · public
+- 2027-01-01T21:26 · long · [How Dollar Stores Make Billions From Tiny Prices](https://youtu.be/lcipv6xYLl0) · public
