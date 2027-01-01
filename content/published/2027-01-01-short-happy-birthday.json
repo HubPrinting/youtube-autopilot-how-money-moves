@@ -1,0 +1,419 @@
+{
+  "youtube": {
+    "title": "Why Movies Avoided the Happy Birthday Song 🎂",
+    "tags": [
+      "happy birthday song",
+      "happy birthday copyright",
+      "happy birthday song history",
+      "who owns happy birthday",
+      "public domain",
+      "copyright explained",
+      "music royalties",
+      "how songs make money",
+      "song licensing",
+      "royalties explained",
+      "hidden business stories",
+      "business explained",
+      "money facts",
+      "money explained",
+      "shorts"
+    ],
+    "description": "Why did movies and restaurants avoid the Happy Birthday song? For decades, a music publisher charged license fees for it, and the song earned an estimated $2 million a year.\n\nThe tune goes back to an 1893 classroom song by two sisters. In 2015 a judge ruled that the old copyright covered only certain piano arrangements, not the song itself. The publisher then agreed to a $14 million settlement, and today everyone can sing it for free.\n\n#shorts #happybirthday #business #money #moneyfacts"
+  },
+  "images": {
+    "cake": {
+      "prompt": "birthday cake with pink frosting and lit candles, food product photo",
+      "seed": 12
+    },
+    "cupcake": {
+      "prompt": "single chocolate cupcake with one lit candle, food product photo",
+      "seed": 19
+    },
+    "piano": {
+      "prompt": "small brown upright piano, product photo",
+      "seed": 23
+    },
+    "desk": {
+      "prompt": "small wooden school desk with chair, product photo",
+      "seed": 9
+    },
+    "moneybag": {
+      "prompt": "brown canvas money bag tied with rope, product photo",
+      "seed": 28
+    },
+    "filmcam": {
+      "prompt": "vintage black film movie camera on a tripod, product photo",
+      "seed": 31
+    },
+    "gavel": {
+      "prompt": "wooden judge gavel, product photo",
+      "seed": 16
+    },
+    "balloons": {
+      "prompt": "bunch of colorful party balloons, product photo",
+      "seed": 27
+    }
+  },
+  "scenes": [
+    {
+      "bg": "paper",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "cake",
+          "x": 540,
+          "y": 1390,
+          "w": 520,
+          "rot": 4,
+          "atw": "start"
+        }
+      ],
+      "say": "Happy Birthday used to cost money to sing in a movie.",
+      "lines": [
+        [
+          "Happy|m",
+          "Birthday|m"
+        ],
+        [
+          "used|s",
+          "to|s",
+          "cost|i"
+        ],
+        [
+          "money|x"
+        ],
+        [
+          "in|b",
+          "a|b",
+          "movie.|b"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "center",
+      "els": [],
+      "say": "One song. An estimated two million dollars a year.",
+      "lines": [
+        [
+          "One|s",
+          "song.|i"
+        ],
+        [
+          "About|s"
+        ],
+        [
+          "$2|x",
+          "million|x"
+        ],
+        [
+          "a|b",
+          "year.|b"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "desk",
+          "x": 540,
+          "y": 1400,
+          "w": 460,
+          "rot": 4,
+          "atw": 2
+        }
+      ],
+      "say": "It began in eighteen ninety three, as a classroom song by two sisters.",
+      "lines": [
+        [
+          "1893:|b"
+        ],
+        [
+          "a|s",
+          "classroom|x"
+        ],
+        [
+          "song|i"
+        ],
+        [
+          "by|s",
+          "two|b",
+          "sisters.|b"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "piano",
+          "x": 540,
+          "y": 1390,
+          "w": 500,
+          "rot": -4,
+          "atw": 3
+        }
+      ],
+      "say": "The words changed. The tune stayed.",
+      "lines": [
+        [
+          "New|s",
+          "words.|i"
+        ],
+        [
+          "Same|b"
+        ],
+        [
+          "tune.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "moneybag",
+          "x": 540,
+          "y": 1400,
+          "w": 460,
+          "rot": 4,
+          "atw": 6
+        }
+      ],
+      "say": "In nineteen eighty eight, the rights holder sold for twenty five million dollars.",
+      "lines": [
+        [
+          "1988:|b"
+        ],
+        [
+          "the|s",
+          "rights|i",
+          "holder|i"
+        ],
+        [
+          "is|s",
+          "sold|s",
+          "for|s"
+        ],
+        [
+          "$25 million|r"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "cupcake",
+          "x": 540,
+          "y": 1410,
+          "w": 420,
+          "rot": -4,
+          "atw": 5
+        }
+      ],
+      "say": "Restaurants made up their own songs to avoid the fee.",
+      "lines": [
+        [
+          "Restaurants|s"
+        ],
+        [
+          "made|s",
+          "up|s"
+        ],
+        [
+          "their|i",
+          "own|i",
+          "songs|s"
+        ],
+        [
+          "to|s",
+          "avoid|s"
+        ],
+        [
+          "the|x",
+          "fee.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "filmcam",
+          "x": 540,
+          "y": 1400,
+          "w": 460,
+          "rot": -4,
+          "atw": 1
+        }
+      ],
+      "say": "Then a filmmaker was told to pay fifteen hundred dollars. She sued.",
+      "lines": [
+        [
+          "A|s",
+          "filmmaker|b"
+        ],
+        [
+          "was|s",
+          "told|s",
+          "to|s",
+          "pay|s"
+        ],
+        [
+          "$1,500|r"
+        ],
+        [
+          "She|i",
+          "sued.|i"
+        ]
+      ]
+    },
+    {
+      "bg": "black",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "gavel",
+          "x": 540,
+          "y": 1400,
+          "w": 460,
+          "rot": -4,
+          "atw": 1
+        }
+      ],
+      "say": "The judge said the copyright covered some piano versions, not the song.",
+      "lines": [
+        [
+          "The|s",
+          "judge:|i"
+        ],
+        [
+          "it|s",
+          "covered|s"
+        ],
+        [
+          "piano|b",
+          "versions,|b"
+        ],
+        [
+          "not|x",
+          "the|x",
+          "song.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "red",
+      "pos": "center",
+      "els": [],
+      "say": "The company settled for fourteen million dollars.",
+      "lines": [
+        [
+          "The|s",
+          "company|s"
+        ],
+        [
+          "settled|i",
+          "for|s"
+        ],
+        [
+          "$14|x",
+          "million.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "white",
+      "pos": "top",
+      "els": [
+        {
+          "type": "img",
+          "img": "balloons",
+          "x": 540,
+          "y": 1400,
+          "w": 460,
+          "rot": 4,
+          "atw": 2
+        }
+      ],
+      "say": "Now it's free. The real money wasn't in singing. It was in owning the rights.",
+      "lines": [
+        [
+          "Now|s",
+          "it's|s",
+          "free.|i"
+        ],
+        [
+          "The|s",
+          "money|s",
+          "was|s"
+        ],
+        [
+          "in|s",
+          "owning|s"
+        ],
+        [
+          "the|x",
+          "rights.|x"
+        ]
+      ]
+    },
+    {
+      "bg": "paper",
+      "pos": "center",
+      "els": [
+        {
+          "type": "follow",
+          "x": 540,
+          "y": 1350,
+          "lag": 0.4,
+          "atw": 0
+        }
+      ],
+      "say": "Follow for more money secrets.",
+      "lines": [
+        [
+          "Follow|s",
+          "for|s",
+          "more|s"
+        ],
+        [
+          "money|i"
+        ],
+        [
+          "secrets.|x"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    "Fortune, \"The twisted tale behind the world's most popular song\" (23 September 2015): up to $2 million a year in licensing; $1,500 asked from filmmaker Jennifer Nelson; the rights holder Birchtree was bought in 1988 for $25 million; restaurants used their own birthday songs to avoid royalties",
+    "US Copyright Office, Copyright Lore (April 2010): melody first copyrighted in 1893 as \"Good Morning to All\" by Mildred and Patty Hill; new copyright in 1935",
+    "NPR and ABA Journal (September 2015): Judge George H. King ruled that the 1935 copyright covered only specific piano arrangements",
+    "Rolling Stone and Fortune (February 2016): $14 million settlement for people who had paid license fees"
+  ],
+  "id": "2027-01-01-short-happy-birthday",
+  "format": "short",
+  "publish_date": "2027-01-01",
+  "label": "Ep. 038",
+  "published": {
+    "video_id": "YJ_5FAl3I7A",
+    "url": "https://youtu.be/YJ_5FAl3I7A",
+    "privacy": "public",
+    "at": "2027-01-01T15:57:10+00:00"
+  }
+}
