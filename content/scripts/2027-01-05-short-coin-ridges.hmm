@@ -1,0 +1,80 @@
+id: 2027-01-05-short-coin-ridges
+format: short
+publish_date: 2027-01-05
+label: Ep. 046
+title: Why Coins Have Ridges (Blame Thieves) 🪙
+tags: why coins have ridges, coin ridges, reeded edge, coin clipping, quarter ridges, dime ridges, isaac newton royal mint, silver quarters, coin facts, history of money, us coins, money history, money facts, business explained, shorts
+description:
+  Why do coins have ridges? When coins were made of real silver and gold, people shaved metal off the edges and spent the coins at full value. It was called clipping.
+
+  Ridges made the cheating easy to spot, because a shaved edge looked smooth. US dimes and quarters lost their silver after the Coinage Act of 1965, but the ridges stayed. A quarter has 119 of them.
+
+  #shorts #coins #moneyhistory #moneyfacts #quarters
+source: Mental Floss, "Why Do Coins Have Ridges?": coin clipping, US Mint specifications of 118 reeds on dimes and 119 on quarters, silver removed from dimes and quarters after the Coinage Act of 1965, ridges kept, pennies and nickels smooth because their metals were cheap
+source: Wikipedia, "Reeding": ridges discourage clipping, Isaac Newton used them as warden of the Royal Mint in the 1690s, help for visually impaired people
+source: Wikipedia, "Coinage Act of 1965": silver removed from circulating dimes and quarters
+image quarter: single shiny silver coin with ridged edge, macro product photo | seed=35
+image silver: pile of old worn silver coins, product photo | seed=26
+image file: old metal hand file tool with wooden handle, product photo | seed=18
+image bars: stack of shiny silver bars, product photo | seed=44
+image magnifier: magnifying glass with wooden handle, product photo | seed=32
+image apple: single shiny red apple, food product photo | seed=6
+image penny: single shiny copper coin, product photo | seed=21
+
+== paper top
+say: Your coins have ridges because of thieves.
+show: ^Your coins^ / have *ridges* / because of / !!thieves.!!
+@img quarter atw=start y=1390 w=560
+
+== black center
+say: And their trick was so simple, almost anyone could do it.
+show: Their *trick* / was / **so** / !!simple.!!
+
+== white top
+say: Long ago, coins were made of real silver and gold.
+show: *Long ago,* / coins were / **real** / !!silver.!!
+@img silver atw=4 y=1400 w=560
+
+== paper top
+say: So people shaved a little off the edge, then spent the coin at full value.
+show: *Shave* a little. / Spend it at / !!full value.!!
+@img file atw=0 y=1390 w=580
+
+== black top
+say: Do that to hundreds of coins, and you had free silver.
+show: *Hundreds* / of coins / = / [free silver]
+@img bars atw=4 y=1400 w=520
+
+== red center
+say: It was called clipping.
+show: It was / *called* / !!clipping.!!
+
+== white top
+say: So mints added ridges. If the edge was smooth, somebody had cheated.
+show: *Ridges* added. / **Smooth** edge? / !!Cheater.!!
+@img magnifier atw=2 y=1390 w=540
+
+== paper top
+say: Even Isaac Newton used them, when he worked at England's mint.
+show: Even / *Isaac Newton* / !!used them.!!
+@img apple atw=1 y=1390 w=480
+
+== black top
+say: Today, American dimes and quarters have no silver at all. But the ridges stayed.
+show: *No silver* / today. / But the ridges / !!stayed.!!
+@img quarter atw=5 y=1400 w=480
+
+== white top
+say: A quarter has a hundred and nineteen of them.
+show: A *quarter* / has / #119# / **ridges.**
+@img quarter atw=1 y=1410 w=500
+
+== paper top
+say: And the penny? Smooth. It was never worth shaving.
+show: The *penny?* / **Smooth.** / Never / !!worth it.!!
+@img penny atw=1 y=1400 w=480
+
+== black center
+say: Follow for more money secrets.
+show: Follow for more / *money* / !!secrets.!!
+@follow

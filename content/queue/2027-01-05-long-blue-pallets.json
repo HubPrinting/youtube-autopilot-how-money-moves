@@ -1,0 +1,3234 @@
+{
+ "youtube": {
+  "title": "How Renting Wooden Pallets Became a $7 Billion Business",
+  "tags": [
+   "blue pallets",
+   "chep pallets",
+   "how chep makes money",
+   "brambles",
+   "wooden pallets",
+   "pallet business",
+   "why are pallets blue",
+   "pallet rental",
+   "pallet pooling",
+   "rental business model",
+   "hidden business models",
+   "supply chain explained",
+   "logistics explained",
+   "how companies make money",
+   "business explained",
+   "ikea mug pallet",
+   "money lesson",
+   "everyday economics"
+  ],
+  "description": "Why are some wooden pallets blue, and why are they never for sale? They belong to CHEP, part of an Australian company called Brambles. It shares about 352 million pallets, crates and containers around the world and had about $7 billion in sales in its 2026 financial year.\n\nYou'll learn how leftovers from the Second World War became a global rental business, how one piece of wood can earn money again and again, what happened when 14 million pallets went missing, and why a pallet even changed the shape of an IKEA mug.\n\n#pallets #business #supplychain #money #businessexplained"
+ },
+ "images": {
+  "bluepallet": {
+   "prompt": "empty wooden pallet painted bright blue, product photo",
+   "seed": 14
+  },
+  "redpallet": {
+   "prompt": "empty wooden pallet painted bright red, product photo",
+   "seed": 17
+  },
+  "pallet": {
+   "prompt": "empty plain wooden pallet, product photo",
+   "seed": 22
+  },
+  "stack": {
+   "prompt": "tall stack of blue painted wooden pallets, product photo",
+   "seed": 31
+  },
+  "loaded": {
+   "prompt": "wooden pallet stacked with plain cardboard boxes, no text, product photo",
+   "seed": 37
+  },
+  "cereal": {
+   "prompt": "bowl of corn flakes cereal with milk, food product photo",
+   "seed": 12
+  },
+  "soap": {
+   "prompt": "stack of colorful soap bars, product photo",
+   "seed": 28
+  },
+  "tomatoes": {
+   "prompt": "wooden crate full of fresh red tomatoes, food product photo",
+   "seed": 34
+  },
+  "cans": {
+   "prompt": "pile of plain shiny metal food cans without labels, product photo",
+   "seed": 19
+  },
+  "forklift": {
+   "prompt": "yellow forklift truck, product photo",
+   "seed": 42
+  },
+  "crane": {
+   "prompt": "yellow construction crane, product photo",
+   "seed": 24
+  },
+  "ship": {
+   "prompt": "grey cargo ship model, product photo",
+   "seed": 30
+  },
+  "truck": {
+   "prompt": "white delivery truck without text, product photo",
+   "seed": 27
+  },
+  "steak": {
+   "prompt": "raw steak on a wooden board, food product photo",
+   "seed": 19
+  },
+  "globe": {
+   "prompt": "blue and green world globe on a stand, product photo",
+   "seed": 6
+  },
+  "cash": {
+   "prompt": "thick stack of green dollar bills with paper band, product photo",
+   "seed": 4
+  },
+  "coins": {
+   "prompt": "small pile of shiny gold coins, product photo",
+   "seed": 21
+  },
+  "quarter": {
+   "prompt": "single shiny silver coin, product photo",
+   "seed": 35
+  },
+  "piggy": {
+   "prompt": "pink ceramic piggy bank, product photo",
+   "seed": 8
+  },
+  "mug": {
+   "prompt": "simple yellow ceramic coffee mug, product photo",
+   "seed": 23
+  },
+  "mugs": {
+   "prompt": "many yellow ceramic mugs stacked in rows, product photo",
+   "seed": 29
+  },
+  "hammer": {
+   "prompt": "hammer with wooden handle, product photo",
+   "seed": 16
+  },
+  "nails": {
+   "prompt": "small pile of steel nails, product photo",
+   "seed": 33
+  },
+  "drill": {
+   "prompt": "cordless power drill, product photo",
+   "seed": 25
+  },
+  "table": {
+   "prompt": "simple white folding table, product photo",
+   "seed": 39
+  },
+  "key": {
+   "prompt": "single old brass key, product photo",
+   "seed": 7
+  },
+  "magnifier": {
+   "prompt": "magnifying glass with wooden handle, product photo",
+   "seed": 32
+  },
+  "padlock": {
+   "prompt": "heavy steel padlock, product photo",
+   "seed": 41
+  },
+  "tree": {
+   "prompt": "single green pine tree, product photo",
+   "seed": 20
+  },
+  "mulch": {
+   "prompt": "small pile of brown wood chips, product photo",
+   "seed": 15
+  },
+  "clock": {
+   "prompt": "round brass alarm clock with bells, product photo",
+   "seed": 30
+  },
+  "paint": {
+   "prompt": "open can of bright blue paint with brush, product photo",
+   "seed": 11
+  },
+  "warehouse": {
+   "prompt": "huge warehouse with tall shelves full of plain brown boxes, no text, photograph",
+   "seed": 52,
+   "cutout": false,
+   "wide": true
+  },
+  "harbor": {
+   "prompt": "old empty harbor dock with wooden crates, 1940s vintage photograph, no people",
+   "seed": 47,
+   "cutout": false,
+   "wide": true
+  },
+  "boxcar": {
+   "prompt": "old wooden railway boxcar with open door, vintage photograph, no people",
+   "seed": 36,
+   "cutout": false,
+   "wide": true
+  }
+ },
+ "scenes": [
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "bluepallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": "start"
+    }
+   ],
+   "chapter": "Intro",
+   "say": "This piece of wood is not for sale. Ever.",
+   "lines": [
+    [
+     "This|s",
+     "wood|i"
+    ],
+    [
+     "is|s"
+    ],
+    [
+     "not|x",
+     "for|x",
+     "sale.|x"
+    ],
+    [
+     "Ever.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "A recycler in Spain tried to sell some. The court's sentence was six months in prison.",
+   "lines": [
+    [
+     "One|s",
+     "recycler|i"
+    ],
+    [
+     "tried|s",
+     "to|s",
+     "sell|s",
+     "some.|s"
+    ],
+    [
+     "The|b",
+     "sentence:|b"
+    ],
+    [
+     "6|x",
+     "months.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "stack",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "It's just a wooden pallet, painted blue. You've probably walked past hundreds of them.",
+   "lines": [
+    [
+     "Just|s",
+     "a|s"
+    ],
+    [
+     "wooden|i",
+     "pallet,|i"
+    ],
+    [
+     "painted|s"
+    ],
+    [
+     "blue.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "But the company that owns them had about seven billion dollars in sales last year.",
+   "lines": [
+    [
+     "The|i",
+     "owner|i"
+    ],
+    [
+     "sold|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "$7 billion|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "So how do you make seven billion dollars from something you refuse to sell?",
+   "lines": [
+    [
+     "How|i",
+     "do|s",
+     "you|s"
+    ],
+    [
+     "earn|s",
+     "billions|s"
+    ],
+    [
+     "if|s",
+     "you|s"
+    ],
+    [
+     "never|x",
+     "sell?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "pallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "The answer starts with a war, a butcher, and a pile of wood that nobody wanted.",
+   "lines": [
+    [
+     "A|s",
+     "war.|i"
+    ],
+    [
+     "A|s",
+     "butcher.|b"
+    ],
+    [
+     "And|s",
+     "unwanted|s"
+    ],
+    [
+     "wood.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cereal",
+     "x": 1400,
+     "y": 330,
+     "w": 460,
+     "rot": 4,
+     "atw": 1
+    },
+    {
+     "type": "img",
+     "img": "tomatoes",
+     "x": 1400,
+     "y": 760,
+     "w": 460,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "chapter": "The thing under everything",
+   "say": "First, look around you. Your cereal. Your soap. Your tomatoes.",
+   "lines": [
+    [
+     "Your|s",
+     "cereal.|i"
+    ],
+    [
+     "Your|s",
+     "soap.|b"
+    ],
+    [
+     "Your|s"
+    ],
+    [
+     "tomatoes.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "loaded",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "Most of it probably sat on a pallet before it got to you.",
+   "lines": [
+    [
+     "It|s",
+     "probably|i"
+    ],
+    [
+     "sat|s",
+     "on|s"
+    ],
+    [
+     "a|x",
+     "pallet.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "warehouse",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": -4,
+     "atw": 1,
+     "color": "true"
+    }
+   ],
+   "say": "One estimate says about eighty percent of American trade travels on pallets.",
+   "lines": [
+    [
+     "About|s"
+    ],
+    [
+     "80%|counter"
+    ],
+    [
+     "of|i",
+     "US|i",
+     "trade|i"
+    ],
+    [
+     "rides|b",
+     "on|b",
+     "pallets.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "stack",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "And there are around two billion of them, in the United States alone.",
+   "lines": [
+    [
+     "Around|s"
+    ],
+    [
+     "2|x",
+     "billion|x"
+    ],
+    [
+     "in|i",
+     "the|i",
+     "US|i"
+    ],
+    [
+     "alone.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "To see why, you have to picture life without them.",
+   "lines": [
+    [
+     "Picture|i"
+    ],
+    [
+     "life|s"
+    ],
+    [
+     "without|x",
+     "them.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "boxcar",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "In nineteen thirty one, a railway magazine described a train car full of canned food.",
+   "lines": [
+    [
+     "1931.|b"
+    ],
+    [
+     "A|s",
+     "train|i",
+     "car|i"
+    ],
+    [
+     "full|s",
+     "of|s"
+    ],
+    [
+     "cans.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cans",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "It held thirteen thousand cases. Workers had to lift them out, one by one.",
+   "lines": [
+    [
+     "13,000|x"
+    ],
+    [
+     "cases.|i"
+    ],
+    [
+     "One|b",
+     "by|b",
+     "one.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "clock",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "That took three whole days.",
+   "lines": [
+    [
+     "It|s",
+     "took|i"
+    ],
+    [
+     "three|x",
+     "days.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "loaded",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "Then the same load was stacked on pallets, or something very similar. The new time?",
+   "lines": [
+    [
+     "Same|i",
+     "load.|i"
+    ],
+    [
+     "On|b",
+     "pallets.|b"
+    ],
+    [
+     "New|x",
+     "time?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "Four hours.",
+   "lines": [
+    [
+     "Four|x"
+    ],
+    [
+     "hours.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "forklift",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 0
+    }
+   ],
+   "say": "With a pallet, a forklift can move a whole stack in one go.",
+   "lines": [
+    [
+     "One|i",
+     "forklift.|i"
+    ],
+    [
+     "One|s"
+    ],
+    [
+     "whole|x",
+     "stack.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "So the pallet was a great idea. But it had one big problem.",
+   "lines": [
+    [
+     "A|s",
+     "great|i",
+     "idea.|i"
+    ],
+    [
+     "With|s",
+     "one|s"
+    ],
+    [
+     "big|x",
+     "problem.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "pallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 0
+    }
+   ],
+   "say": "After the trip, it's empty. It's heavy. And it's in the wrong city.",
+   "lines": [
+    [
+     "Empty.|i"
+    ],
+    [
+     "Heavy.|b"
+    ],
+    [
+     "And|s",
+     "in|s",
+     "the|s"
+    ],
+    [
+     "wrong|x",
+     "city.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "Remember that problem. Somebody is about to get very rich by solving it.",
+   "lines": [
+    [
+     "Remember|i",
+     "that.|s"
+    ],
+    [
+     "Somebody|s",
+     "will|s"
+    ],
+    [
+     "get|x",
+     "rich.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "ship",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "chapter": "Left behind by the war",
+   "say": "During the Second World War, the American military moved supplies across the Pacific.",
+   "lines": [
+    [
+     "World|i",
+     "War|i",
+     "Two.|i"
+    ],
+    [
+     "Supplies|s",
+     "cross|s"
+    ],
+    [
+     "the|s"
+    ],
+    [
+     "Pacific.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "stack",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "It used tens of millions of pallets to do it.",
+   "lines": [
+    [
+     "Tens|i",
+     "of|i"
+    ],
+    [
+     "millions|x"
+    ],
+    [
+     "of|b",
+     "pallets.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "photo",
+     "img": "harbor",
+     "x": 1400,
+     "y": 540,
+     "w": 735,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "When the war ended, a lot of equipment stayed behind in Australia's ports.",
+   "lines": [
+    [
+     "The|i",
+     "war|i",
+     "ends.|s"
+    ],
+    [
+     "The|s",
+     "gear|s"
+    ],
+    [
+     "stays.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "crane",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "About a thousand machines, like forklifts and cranes. And about sixty thousand pallets.",
+   "lines": [
+    [
+     "1,000|b"
+    ],
+    [
+     "machines.|i"
+    ],
+    [
+     "60,000|x"
+    ],
+    [
+     "pallets.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "key",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "Australia's government took it all, and let companies share it.",
+   "lines": [
+    [
+     "The|s",
+     "government|i"
+    ],
+    [
+     "took|s",
+     "it.|s"
+    ],
+    [
+     "Companies|s"
+    ],
+    [
+     "shared|x",
+     "it.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "It was called the Commonwealth Handling Equipment Pool. Or, for short, Chep.",
+   "lines": [
+    [
+     "Commonwealth|i",
+     "Handling|i"
+    ],
+    [
+     "Equipment|b",
+     "Pool.|b"
+    ],
+    [
+     "In|s",
+     "short:|s"
+    ],
+    [
+     "CHEP.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "In nineteen fifty eight, a company named Brambles bought it.",
+   "lines": [
+    [
+     "1958:|b"
+    ],
+    [
+     "Brambles|i"
+    ],
+    [
+     "buys|x",
+     "it.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "steak",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "Brambles had started in eighteen seventy five, when a teenager opened a small butcher's business.",
+   "lines": [
+    [
+     "Started|i",
+     "in|s"
+    ],
+    [
+     "1875|b"
+    ],
+    [
+     "by|s",
+     "a|s",
+     "teenage|s"
+    ],
+    [
+     "butcher.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "forklift",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "By now, it moved heavy things for a living. So it wanted the cranes, and the forklifts.",
+   "lines": [
+    [
+     "It|s",
+     "wanted|i"
+    ],
+    [
+     "the|s",
+     "cranes|b"
+    ],
+    [
+     "and|s",
+     "the|s"
+    ],
+    [
+     "forklifts.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "The pallets? They weren't the reason for the deal.",
+   "lines": [
+    [
+     "The|i",
+     "pallets?|i"
+    ],
+    [
+     "Not|s"
+    ],
+    [
+     "the|x",
+     "reason.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "They bought a seven billion dollar idea, and hardly noticed.",
+   "lines": [
+    [
+     "They|s",
+     "bought|i"
+    ],
+    [
+     "a|s",
+     "giant|s",
+     "idea.|s"
+    ],
+    [
+     "And|s"
+    ],
+    [
+     "hardly|x",
+     "noticed.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "key",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "chapter": "The man who saw it",
+   "say": "Then in nineteen sixty five, a manager named Oliver Richter joined the company.",
+   "lines": [
+    [
+     "1965:|b"
+    ],
+    [
+     "Oliver|i",
+     "Richter|i"
+    ],
+    [
+     "joins.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "magnifier",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "He looked at those boring pieces of wood, and saw something different.",
+   "lines": [
+    [
+     "Boring|i",
+     "wood?|i"
+    ],
+    [
+     "He|s",
+     "saw|s"
+    ],
+    [
+     "more.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "crane",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "A crane does one job in one place. A pallet can go anywhere, for almost any company.",
+   "lines": [
+    [
+     "A|s",
+     "crane:|i",
+     "one|s",
+     "place.|s"
+    ],
+    [
+     "A|s",
+     "pallet:|i"
+    ],
+    [
+     "anywhere.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "globe",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "So he pushed the idea beyond Australia. In nineteen seventy five, it landed in Britain.",
+   "lines": [
+    [
+     "1975:|b"
+    ],
+    [
+     "the|s",
+     "idea|s"
+    ],
+    [
+     "lands|i",
+     "in|i"
+    ],
+    [
+     "Britain.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "stack",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "Within eighteen months, it had a hundred and sixty five customers, sharing half a million pallets.",
+   "lines": [
+    [
+     "18|i",
+     "months:|i"
+    ],
+    [
+     "165|b",
+     "customers,|s"
+    ],
+    [
+     "500,000|x"
+    ],
+    [
+     "pallets.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Within two years, it broke even. That means it had stopped losing money.",
+   "lines": [
+    [
+     "Two|i",
+     "years:|i"
+    ],
+    [
+     "it|s"
+    ],
+    [
+     "breaks|x",
+     "even.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "And in nineteen ninety, it spent a hundred million dollars to start in America.",
+   "lines": [
+    [
+     "1990:|b"
+    ],
+    [
+     "$100 million|r"
+    ],
+    [
+     "to|s",
+     "start|s",
+     "in|s"
+    ],
+    [
+     "America.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "pallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "The same country that had left those pallets behind.",
+   "lines": [
+    [
+     "The|s",
+     "same|i",
+     "country|i"
+    ],
+    [
+     "that|s"
+    ],
+    [
+     "left|x",
+     "them|x",
+     "behind.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "Now here's the part I love. Let's follow one blue pallet, and count the money.",
+   "lines": [
+    [
+     "Follow|i"
+    ],
+    [
+     "one|s",
+     "pallet.|s"
+    ],
+    [
+     "Count|s"
+    ],
+    [
+     "the|x",
+     "money.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "cereal",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "chapter": "One pallet, many paydays",
+   "say": "Imagine you make cereal. You need pallets to send it to the stores.",
+   "lines": [
+    [
+     "You|i",
+     "make|i"
+    ],
+    [
+     "cereal.|s"
+    ],
+    [
+     "You|s",
+     "need|s"
+    ],
+    [
+     "pallets.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "truck",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "You could buy them. But then they end up at a store, hundreds of miles away.",
+   "lines": [
+    [
+     "Buy|i",
+     "them?|i"
+    ],
+    [
+     "They|s",
+     "end|s",
+     "up|s"
+    ],
+    [
+     "far|x",
+     "away.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "So you pay to bring them back, or you lose them.",
+   "lines": [
+    [
+     "Pay|i",
+     "to|s",
+     "get|s"
+    ],
+    [
+     "them|s",
+     "back.|s"
+    ],
+    [
+     "Or|s"
+    ],
+    [
+     "lose|x",
+     "them.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "bluepallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "Or, you rent blue ones. They arrive ready to use. You load them, and you send them off.",
+   "lines": [
+    [
+     "Or|s",
+     "rent|i",
+     "blue.|i"
+    ],
+    [
+     "Load.|b"
+    ],
+    [
+     "Send.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "And when they're empty? That's not your problem any more.",
+   "lines": [
+    [
+     "Empty?|i"
+    ],
+    [
+     "Not|s"
+    ],
+    [
+     "your|x",
+     "problem.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "truck",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "The pallet goes back to one of more than seven hundred and fifty service centers.",
+   "lines": [
+    [
+     "Back|i",
+     "to|i"
+    ],
+    [
+     "one|s",
+     "of|s"
+    ],
+    [
+     "750+|x"
+    ],
+    [
+     "service|b",
+     "centers.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "hammer",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "There, it gets checked. If a board is broken, it gets repaired.",
+   "lines": [
+    [
+     "Checked.|i"
+    ],
+    [
+     "And|s",
+     "if|s",
+     "broken,|s"
+    ],
+    [
+     "repaired.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "soap",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 0
+    }
+   ],
+   "say": "Then it goes out again. To a soap company. Then a tomato farm. Then somebody else.",
+   "lines": [
+    [
+     "Soap.|i"
+    ],
+    [
+     "Tomatoes.|b"
+    ],
+    [
+     "Then|s"
+    ],
+    [
+     "somebody|x",
+     "else.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "So let's do some simple math. These are not the company's real numbers.",
+   "lines": [
+    [
+     "Some|s"
+    ],
+    [
+     "simple|i"
+    ],
+    [
+     "math.|x"
+    ],
+    [
+     "(our|s",
+     "example)|s"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "pallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 0
+    }
+   ],
+   "say": "Say a pallet costs twenty dollars. And each trip brings in five.",
+   "lines": [
+    [
+     "Cost:|i",
+     "$20.|b"
+    ],
+    [
+     "Each|s",
+     "trip:|s"
+    ],
+    [
+     "$5.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "After four trips, you have your twenty dollars back.",
+   "lines": [
+    [
+     "Four|i",
+     "trips.|i"
+    ],
+    [
+     "$20|b"
+    ],
+    [
+     "is|x",
+     "back.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "clock",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "But the pallet isn't finished. They're expected to last for about ten years.",
+   "lines": [
+    [
+     "It's|s",
+     "not|i",
+     "done.|i"
+    ],
+    [
+     "It|s",
+     "lasts|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "10|x",
+     "years.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Cost",
+       "value": 20.0,
+       "label_value": "$20"
+      },
+      {
+       "label": "Ten years of rent",
+       "value": 150.0,
+       "label_value": "$150",
+       "hi": true
+      }
+     ],
+     "atw": 2
+    }
+   ],
+   "say": "With three trips a year, that's thirty trips. A hundred and fifty dollars, from one piece of wood.",
+   "lines": [
+    [
+     "30|i",
+     "trips|i"
+    ],
+    [
+     "x|s",
+     "$5|s",
+     "=|s"
+    ],
+    [
+     "$150|x"
+    ],
+    [
+     "from|b",
+     "one|b",
+     "pallet.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "Sell it, and you get paid once. Rent it, and you get paid thirty times.",
+   "lines": [
+    [
+     "Sell:|i",
+     "paid|s",
+     "once.|s"
+    ],
+    [
+     "Rent:|i",
+     "paid|s"
+    ],
+    [
+     "30|x",
+     "times.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "nails",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "Of course, trucks, repairs and workers eat up a lot of that. It's not free money.",
+   "lines": [
+    [
+     "Trucks.|i"
+    ],
+    [
+     "Repairs.|b"
+    ],
+    [
+     "Workers.|b"
+    ],
+    [
+     "Not|x",
+     "free|x",
+     "money.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "quarter",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "But in its twenty twenty six financial year, about twenty one cents of every dollar was left as operating profit.",
+   "lines": [
+    [
+     "From|s",
+     "each|i",
+     "dollar,|i"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "21|x",
+     "cents|x"
+    ],
+    [
+     "operating|b",
+     "profit.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "hammer",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "And when a pallet is too broken to fix? Its boards can repair other pallets.",
+   "lines": [
+    [
+     "Too|i",
+     "broken?|i"
+    ],
+    [
+     "Its|s",
+     "boards|s"
+    ],
+    [
+     "fix|s"
+    ],
+    [
+     "other|x",
+     "pallets.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "mulch",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Some of the leftover wood has even been sold as garden mulch.",
+   "lines": [
+    [
+     "Leftover|i",
+     "wood?|i"
+    ],
+    [
+     "Sold|s",
+     "as|s"
+    ],
+    [
+     "mulch.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "It sounds like the perfect business. And then, millions of pallets disappeared.",
+   "lines": [
+    [
+     "Perfect.|i"
+    ],
+    [
+     "Until|s",
+     "millions|s"
+    ],
+    [
+     "disappeared.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "stack",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "chapter": "14 million missing",
+   "say": "Think about the weak spot. This company's most valuable things are left outside, behind other people's stores.",
+   "lines": [
+    [
+     "Its|i",
+     "treasure|i"
+    ],
+    [
+     "sits|s",
+     "outside|s"
+    ],
+    [
+     "somebody|s",
+     "else's|s"
+    ],
+    [
+     "store.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "pallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 0
+    }
+   ],
+   "say": "And a pallet is useful. You can burn it, build with it, or make a garden table.",
+   "lines": [
+    [
+     "Burn|i",
+     "it.|i"
+    ],
+    [
+     "Build|b",
+     "with|b",
+     "it.|b"
+    ],
+    [
+     "Make|s"
+    ],
+    [
+     "a|x",
+     "table.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "center",
+   "els": [],
+   "say": "In two thousand and two, the company admitted that it had a problem.",
+   "lines": [
+    [
+     "2002.|b"
+    ],
+    [
+     "The|s",
+     "company|s"
+    ],
+    [
+     "admits|i"
+    ],
+    [
+     "a|x",
+     "problem.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "It had lost track of millions of pallets. By the next year, the count was more than fourteen million.",
+   "lines": [
+    [
+     "Missing:|i"
+    ],
+    [
+     "more|s",
+     "than|s"
+    ],
+    [
+     "14|x",
+     "million|x"
+    ],
+    [
+     "pallets.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "magnifier",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "Imagine telling your boss you lost one laptop. Now try fourteen million pallets.",
+   "lines": [
+    [
+     "Lose|s",
+     "one|i",
+     "laptop?|i"
+    ],
+    [
+     "Try|s"
+    ],
+    [
+     "14|x",
+     "million|x"
+    ],
+    [
+     "pallets.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "bluepallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "So it started a huge search. About four and a half million were found.",
+   "lines": [
+    [
+     "The|i",
+     "search:|i"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "4.5|x",
+     "million|x"
+    ],
+    [
+     "found.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "nails",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "And about four million were too damaged to use.",
+   "lines": [
+    [
+     "About|s"
+    ],
+    [
+     "4|x",
+     "million|x"
+    ],
+    [
+     "too|i",
+     "damaged.|i"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "coins",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "At one point, the shares fell by almost ten percent in London.",
+   "lines": [
+    [
+     "The|i",
+     "shares|i"
+    ],
+    [
+     "fell|s",
+     "almost|s"
+    ],
+    [
+     "10%|counter"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "say": "The lesson was painful. If you rent things out, your real job is getting them back.",
+   "lines": [
+    [
+     "Your|i",
+     "real|i",
+     "job?|i"
+    ],
+    [
+     "Getting|s",
+     "them|s"
+    ],
+    [
+     "back.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "paint",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "That's why the blue paint matters so much. It works like a giant name tag.",
+   "lines": [
+    [
+     "Blue|i",
+     "paint|i"
+    ],
+    [
+     "is|s",
+     "a|s",
+     "giant|s"
+    ],
+    [
+     "name|x",
+     "tag.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "redpallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "Even from across a parking lot, you know whose it is. One rival uses red.",
+   "lines": [
+    [
+     "Blue?|i",
+     "Theirs.|s"
+    ],
+    [
+     "Red?|b"
+    ],
+    [
+     "A|x",
+     "rival's.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "padlock",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "Each one also carries a message. It says it's the property of Chep.",
+   "lines": [
+    [
+     "The|i",
+     "message:|i"
+    ],
+    [
+     "property|s",
+     "of|s"
+    ],
+    [
+     "CHEP.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "magnifier",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "Things still go missing. But the company says it cut its unpaid losses by about half, in four years.",
+   "lines": [
+    [
+     "Unpaid|i",
+     "losses|i"
+    ],
+    [
+     "cut|s",
+     "by|s"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "half.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "But pallets didn't only change how things move. They changed the things themselves.",
+   "lines": [
+    [
+     "Pallets|s",
+     "changed|i"
+    ],
+    [
+     "more|s",
+     "than|s"
+    ],
+    [
+     "trucks.|s",
+     "They|s",
+     "changed|s"
+    ],
+    [
+     "products.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "mug",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "chapter": "The mug that changed shape",
+   "say": "Take a simple coffee mug from IKEA. It was called Bang.",
+   "lines": [
+    [
+     "A|s",
+     "simple|i"
+    ],
+    [
+     "mug.|x"
+    ],
+    [
+     "From|b",
+     "IKEA.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "mugs",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "At first, eight hundred and sixty four of them fit on one pallet.",
+   "lines": [
+    [
+     "At|i",
+     "first:|i"
+    ],
+    [
+     "864|x"
+    ],
+    [
+     "per|b",
+     "pallet.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "mug",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "So the mug was redesigned, more than once. Not to hold more coffee. To stack better.",
+   "lines": [
+    [
+     "Redesigned.|i"
+    ],
+    [
+     "Not|s",
+     "for|s",
+     "coffee.|s"
+    ],
+    [
+     "To|s"
+    ],
+    [
+     "stack|x",
+     "better.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "bars",
+     "x": 1400,
+     "y": 540,
+     "h": 420,
+     "items": [
+      {
+       "label": "Before",
+       "value": 864.0,
+       "label_value": "864"
+      },
+      {
+       "label": "After",
+       "value": 2204.0,
+       "label_value": "2,204",
+       "hi": true
+      }
+     ],
+     "atw": 0
+    }
+   ],
+   "say": "After that, more than two thousand two hundred fit in the same space.",
+   "lines": [
+    [
+     "After:|i"
+    ],
+    [
+     "2,204|x"
+    ],
+    [
+     "per|b",
+     "pallet.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "Shipping costs fell by sixty percent.",
+   "lines": [
+    [
+     "Shipping|i",
+     "costs|i"
+    ],
+    [
+     "fell|s",
+     "by|s"
+    ],
+    [
+     "60%.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "pallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "So maybe the cup in your kitchen has its shape because of a wooden square you've never seen.",
+   "lines": [
+    [
+     "Your|i",
+     "cup?|i"
+    ],
+    [
+     "Shaped|s",
+     "by|s"
+    ],
+    [
+     "a|x",
+     "pallet.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "So if this business is so good, why doesn't everybody just copy it?",
+   "lines": [
+    [
+     "If|s",
+     "it's|s"
+    ],
+    [
+     "so|i",
+     "good,|i"
+    ],
+    [
+     "why|s",
+     "not|s"
+    ],
+    [
+     "copy|x",
+     "it?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "nails",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "chapter": "Why it's hard to copy",
+   "say": "It's only wood and nails. You could build a pallet this weekend.",
+   "lines": [
+    [
+     "Only|s",
+     "wood|i"
+    ],
+    [
+     "and|s",
+     "nails.|b"
+    ],
+    [
+     "You|s",
+     "could|s"
+    ],
+    [
+     "build|x",
+     "one.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "stack",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "But you can't build three hundred and fifty two million pallets, crates and containers. That's what they have now.",
+   "lines": [
+    [
+     "But|s",
+     "not|s"
+    ],
+    [
+     "352|x",
+     "million|x"
+    ],
+    [
+     "pallets,|i",
+     "crates|i"
+    ],
+    [
+     "and|b",
+     "containers.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "globe",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "They're spread over about sixty countries.",
+   "lines": [
+    [
+     "Across|i"
+    ],
+    [
+     "about|s"
+    ],
+    [
+     "60|x"
+    ],
+    [
+     "countries.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "truck",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "And size makes it cheaper. With more customers, an empty pallet is never far from its next job.",
+   "lines": [
+    [
+     "More|i",
+     "customers,|i"
+    ],
+    [
+     "shorter|s",
+     "trips|s"
+    ],
+    [
+     "to|s",
+     "the|s"
+    ],
+    [
+     "next|x",
+     "job.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "truck",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "A small rival has longer drives, and more empty trucks.",
+   "lines": [
+    [
+     "Small|i",
+     "rival?|i"
+    ],
+    [
+     "Longer|s",
+     "drives.|s"
+    ],
+    [
+     "Empty|x",
+     "trucks.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "So the pallet isn't really the product. Anybody can make a pallet.",
+   "lines": [
+    [
+     "The|s",
+     "pallet|i"
+    ],
+    [
+     "isn't|s"
+    ],
+    [
+     "the|x",
+     "product.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "The product is never having to think about pallets again.",
+   "lines": [
+    [
+     "The|s",
+     "product|i",
+     "is|s"
+    ],
+    [
+     "never|s",
+     "thinking|s"
+    ],
+    [
+     "about|x",
+     "it|x",
+     "again.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "tree",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "And sharing saves wood too. One pallet used thirty times replaces a lot of pallets used once.",
+   "lines": [
+    [
+     "Shared|i",
+     "wood|s"
+    ],
+    [
+     "means|s"
+    ],
+    [
+     "fewer|x",
+     "trees.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "center",
+   "els": [],
+   "chapter": "Your money lesson",
+   "say": "So what can you take from this? You don't need millions of pallets. Three ideas.",
+   "lines": [
+    [
+     "Your|i",
+     "turn.|i"
+    ],
+    [
+     "3|x"
+    ],
+    [
+     "ideas.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "drill",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "One. Before you buy something, ask how many times you'll use it.",
+   "lines": [
+    [
+     "One.|b"
+    ],
+    [
+     "How|i",
+     "many|i",
+     "times|i"
+    ],
+    [
+     "will|s",
+     "you|s"
+    ],
+    [
+     "use|x",
+     "it?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "drill",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "A hundred dollar drill, used twice, costs you fifty dollars each time. Borrowing it could be much cheaper.",
+   "lines": [
+    [
+     "$100|i",
+     "drill,|i"
+    ],
+    [
+     "used|s",
+     "twice|s",
+     "=|s"
+    ],
+    [
+     "$50|x"
+    ],
+    [
+     "each|b",
+     "time.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "key",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Two. Look at what you already own, and see if it can be paid for more than once.",
+   "lines": [
+    [
+     "Two.|b"
+    ],
+    [
+     "Can|s",
+     "it|s",
+     "earn|i"
+    ],
+    [
+     "more|x",
+     "than|x",
+     "once?|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "table",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 0
+    }
+   ],
+   "say": "Say you buy a folding table for sixty dollars, and rent it out for parties at fifteen.",
+   "lines": [
+    [
+     "Table:|i",
+     "$60.|b"
+    ],
+    [
+     "Rent|s",
+     "it|s"
+    ],
+    [
+     "for|s"
+    ],
+    [
+     "$15.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "piggy",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "After four parties, it has paid for itself. Every party after that is extra, minus your time and repairs.",
+   "lines": [
+    [
+     "Four|i",
+     "parties:|i"
+    ],
+    [
+     "paid|s",
+     "off.|s"
+    ],
+    [
+     "Then|s"
+    ],
+    [
+     "it's|x",
+     "extra.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "pallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "And three. Look for boring problems. Nobody dreams about empty pallets.",
+   "lines": [
+    [
+     "Three.|b"
+    ],
+    [
+     "Look|s",
+     "for|s"
+    ],
+    [
+     "boring|i"
+    ],
+    [
+     "problems.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "That's exactly why there was so much room.",
+   "lines": [
+    [
+     "That's|s",
+     "why|i"
+    ],
+    [
+     "there|s",
+     "was|s"
+    ],
+    [
+     "so|x",
+     "much|x",
+     "room.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "pallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "chapter": "Recap",
+   "say": "So, let's put it together. An army left some wood behind.",
+   "lines": [
+    [
+     "An|s",
+     "army|i"
+    ],
+    [
+     "left|s"
+    ],
+    [
+     "some|x",
+     "wood.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "forklift",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "A company bought it almost by accident, because it wanted the forklifts.",
+   "lines": [
+    [
+     "Bought|i"
+    ],
+    [
+     "for|s",
+     "the|s"
+    ],
+    [
+     "forklifts.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "bluepallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "One manager saw that the boring part was the best part.",
+   "lines": [
+    [
+     "The|s",
+     "boring|i",
+     "part|i"
+    ],
+    [
+     "was|s",
+     "the|s"
+    ],
+    [
+     "best|x",
+     "part.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "hammer",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 1
+    }
+   ],
+   "say": "They didn't sell the wood. They rented it, fixed it, and rented it again.",
+   "lines": [
+    [
+     "Rent.|i"
+    ],
+    [
+     "Fix.|b"
+    ],
+    [
+     "Rent|x",
+     "again.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "And they learned that owning something means nothing, if you can't find it.",
+   "lines": [
+    [
+     "Owning|i",
+     "it|i"
+    ],
+    [
+     "means|s",
+     "nothing|s"
+    ],
+    [
+     "if|s",
+     "you|s"
+    ],
+    [
+     "can't|x",
+     "find|x",
+     "it.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "left",
+   "els": [
+    {
+     "type": "img",
+     "img": "bluepallet",
+     "x": 1400,
+     "y": 540,
+     "w": 700,
+     "rot": 4,
+     "atw": 0
+    }
+   ],
+   "say": "So next time you see a blue pallet behind a store, leave it there.",
+   "lines": [
+    [
+     "Blue|i",
+     "pallet?|i"
+    ],
+    [
+     "Leave|s",
+     "it|s"
+    ],
+    [
+     "there.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "It's still at work.",
+   "lines": [
+    [
+     "It's|s",
+     "still|i"
+    ],
+    [
+     "at|x",
+     "work.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [
+    {
+     "type": "follow",
+     "x": 960,
+     "y": 900,
+     "lag": 0.4,
+     "atw": 0
+    }
+   ],
+   "say": "Subscribe for a new money story every day.",
+   "lines": [
+    [
+     "Subscribe|s",
+     "for|s"
+    ],
+    [
+     "a|s",
+     "new|s",
+     "money|i",
+     "story|i"
+    ],
+    [
+     "every|x",
+     "day.|x"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "Brambles Annual Report 2026: about 352 million pallets, crates and containers, about 60 countries, 750+ service centres, about 12,000 employees, sales revenue of US$7,042.9 million, Underlying Profit of US$1,494.4 million",
+  "Brambles Annual Report 2025: expected useful life of pallets of 10 years, uncompensated losses down about 50% against the 2021 financial year",
+  "Brambles, \"Our History\": butchery started by Walter Bramble in 1875, about 60,000 pallets and 1,000 machines left by the US military, CHEP bought in 1958 for its cranes and forklifts, UK launch in 1975 with 165 customers and 500,000 pallets within 18 months, US launch in 1990 for US$100 million",
+  "Brambles, \"Oliver Richter: The Pallet Pool Pioneer\": joined in 1965 and saw the potential of pallets",
+  "Brambles, \"Understanding CHEP\" investor briefing (January 2009): purchase price of about $16 to $21 per wooden pallet, inspection and repair, old lumber reused or sold for garden mulch, about 9 to 10% of the pool deemed irrecoverable in a year, CHEP keeps ownership",
+  "Slate (August 2012), \"The Single Most Important Object in the Global Economy\": about 2 billion pallets in the US, about 80% of US commerce on pallets, 1931 boxcar example of three days against four hours, tens of millions of pallets in the war, IKEA mug from 864 to 2,204 per pallet and 60% lower shipping costs, PECO pallets are red",
+  "Post & Parcel (September 2003), \"Brambles profits slump 29% over 14m lost pallets\": more than 14 million pallets mislaid, about 4.5 million found, about 4 million damaged beyond repair, cost of about £28 million at that point, shares down nearly 10% at one point",
+  "Pallet Enterprise (July 2009), cost analysis of rental and white wood pallets: average issue fee of $5 and daily hire of 3.5 cents, other fees possible",
+  "Warehouse & Logistics News (June 2008): CHEP rents and never sells its pallets, pallets marked \"Property of CHEP\", six-month prison sentence in Spain for a recycler who tried to sell them",
+  "The $20 pallet, party table and drill examples are our own simple calculations"
+ ],
+ "id": "2027-01-05-long-blue-pallets",
+ "format": "long",
+ "publish_date": "2027-01-05",
+ "label": "Ep. 045",
+ "thumbnail": {
+  "bg": "black",
+  "pos": "left",
+  "lines": [
+   [
+    "NOT|s"
+   ],
+   [
+    "for|i"
+   ],
+   [
+    "SALE|r"
+   ]
+  ],
+  "els": [
+   {
+    "type": "img",
+    "img": "bluepallet",
+    "x": 1400,
+    "y": 540,
+    "w": 804,
+    "rot": 4
+   },
+   {
+    "type": "circle",
+    "x": 1400,
+    "y": 540,
+    "w": 1006,
+    "h": 724
+   }
+  ]
+ }
+}

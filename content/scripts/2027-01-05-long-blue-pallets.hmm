@@ -1,0 +1,563 @@
+id: 2027-01-05-long-blue-pallets
+format: long
+publish_date: 2027-01-05
+label: Ep. 045
+title: How Renting Wooden Pallets Became a $7 Billion Business
+tags: blue pallets, chep pallets, how chep makes money, brambles, wooden pallets, pallet business, why are pallets blue, pallet rental, pallet pooling, rental business model, hidden business models, supply chain explained, logistics explained, how companies make money, business explained, ikea mug pallet, money lesson, everyday economics
+description:
+  Why are some wooden pallets blue, and why are they never for sale? They belong to CHEP, part of an Australian company called Brambles. It shares about 352 million pallets, crates and containers around the world and had about $7 billion in sales in its 2026 financial year.
+
+  You'll learn how leftovers from the Second World War became a global rental business, how one piece of wood can earn money again and again, what happened when 14 million pallets went missing, and why a pallet even changed the shape of an IKEA mug.
+
+  #pallets #business #supplychain #money #businessexplained
+source: Brambles Annual Report 2026: about 352 million pallets, crates and containers, about 60 countries, 750+ service centres, about 12,000 employees, sales revenue of US$7,042.9 million, Underlying Profit of US$1,494.4 million
+source: Brambles Annual Report 2025: expected useful life of pallets of 10 years, uncompensated losses down about 50% against the 2021 financial year
+source: Brambles, "Our History": butchery started by Walter Bramble in 1875, about 60,000 pallets and 1,000 machines left by the US military, CHEP bought in 1958 for its cranes and forklifts, UK launch in 1975 with 165 customers and 500,000 pallets within 18 months, US launch in 1990 for US$100 million
+source: Brambles, "Oliver Richter: The Pallet Pool Pioneer": joined in 1965 and saw the potential of pallets
+source: Brambles, "Understanding CHEP" investor briefing (January 2009): purchase price of about $16 to $21 per wooden pallet, inspection and repair, old lumber reused or sold for garden mulch, about 9 to 10% of the pool deemed irrecoverable in a year, CHEP keeps ownership
+source: Slate (August 2012), "The Single Most Important Object in the Global Economy": about 2 billion pallets in the US, about 80% of US commerce on pallets, 1931 boxcar example of three days against four hours, tens of millions of pallets in the war, IKEA mug from 864 to 2,204 per pallet and 60% lower shipping costs, PECO pallets are red
+source: Post & Parcel (September 2003), "Brambles profits slump 29% over 14m lost pallets": more than 14 million pallets mislaid, about 4.5 million found, about 4 million damaged beyond repair, cost of about £28 million at that point, shares down nearly 10% at one point
+source: Pallet Enterprise (July 2009), cost analysis of rental and white wood pallets: average issue fee of $5 and daily hire of 3.5 cents, other fees possible
+source: Warehouse & Logistics News (June 2008): CHEP rents and never sells its pallets, pallets marked "Property of CHEP", six-month prison sentence in Spain for a recycler who tried to sell them
+source: The $20 pallet, party table and drill examples are our own simple calculations
+image bluepallet: empty wooden pallet painted bright blue, product photo | seed=14
+image redpallet: empty wooden pallet painted bright red, product photo | seed=17
+image pallet: empty plain wooden pallet, product photo | seed=22
+image stack: tall stack of blue painted wooden pallets, product photo | seed=31
+image loaded: wooden pallet stacked with plain cardboard boxes, no text, product photo | seed=37
+image cereal: bowl of corn flakes cereal with milk, food product photo | seed=12
+image soap: stack of colorful soap bars, product photo | seed=28
+image tomatoes: wooden crate full of fresh red tomatoes, food product photo | seed=34
+image cans: pile of plain shiny metal food cans without labels, product photo | seed=19
+image forklift: yellow forklift truck, product photo | seed=42
+image crane: yellow construction crane, product photo | seed=24
+image ship: grey cargo ship model, product photo | seed=30
+image truck: white delivery truck without text, product photo | seed=27
+image steak: raw steak on a wooden board, food product photo | seed=19
+image globe: blue and green world globe on a stand, product photo | seed=6
+image cash: thick stack of green dollar bills with paper band, product photo | seed=4
+image coins: small pile of shiny gold coins, product photo | seed=21
+image quarter: single shiny silver coin, product photo | seed=35
+image piggy: pink ceramic piggy bank, product photo | seed=8
+image mug: simple yellow ceramic coffee mug, product photo | seed=23
+image mugs: many yellow ceramic mugs stacked in rows, product photo | seed=29
+image hammer: hammer with wooden handle, product photo | seed=16
+image nails: small pile of steel nails, product photo | seed=33
+image drill: cordless power drill, product photo | seed=25
+image table: simple white folding table, product photo | seed=39
+image key: single old brass key, product photo | seed=7
+image magnifier: magnifying glass with wooden handle, product photo | seed=32
+image padlock: heavy steel padlock, product photo | seed=41
+image tree: single green pine tree, product photo | seed=20
+image mulch: small pile of brown wood chips, product photo | seed=15
+image clock: round brass alarm clock with bells, product photo | seed=30
+image paint: open can of bright blue paint with brush, product photo | seed=11
+image warehouse: huge warehouse with tall shelves full of plain brown boxes, no text, photograph | seed=52 | photo | wide
+image harbor: old empty harbor dock with wooden crates, 1940s vintage photograph, no people | seed=47 | photo | wide
+image boxcar: old wooden railway boxcar with open door, vintage photograph, no people | seed=36 | photo | wide
+thumbnail: black left | NOT / *for* / [SALE] | @img bluepallet | @circle
+
+== paper left
+chapter: Intro
+say: This piece of wood is not for sale. Ever.
+show: This *wood* / is / !!not for sale.!! / **Ever.**
+@img bluepallet atw=start
+
+== black center
+say: A recycler in Spain tried to sell some. The court's sentence was six months in prison.
+show: One *recycler* / tried to sell some. / **The sentence:** / !!6 months.!!
+
+== white left
+say: It's just a wooden pallet, painted blue. You've probably walked past hundreds of them.
+show: Just a / *wooden pallet,* / painted / !!blue.!!
+@img stack atw=2
+
+== paper left
+say: But the company that owns them had about seven billion dollars in sales last year.
+show: *The owner* / sold / about / [$7 billion]
+@img cash atw=3
+
+== white center
+say: So how do you make seven billion dollars from something you refuse to sell?
+show: *How* do you / earn billions / if you / !!never sell?!!
+
+== black left
+say: The answer starts with a war, a butcher, and a pile of wood that nobody wanted.
+show: A *war.* / A **butcher.** / And unwanted / !!wood.!!
+@img pallet atw=5
+
+== paper left
+chapter: The thing under everything
+say: First, look around you. Your cereal. Your soap. Your tomatoes.
+show: Your *cereal.* / Your **soap.** / Your / !!tomatoes.!!
+@img cereal atw=1 x=1400 y=330 w=460
+@img tomatoes atw=5 x=1400 y=760 w=460
+
+== white left
+say: Most of it probably sat on a pallet before it got to you.
+show: It *probably* / sat on / !!a pallet.!!
+@img loaded atw=4
+
+== black left
+say: One estimate says about eighty percent of American trade travels on pallets.
+show: About / #80%# / *of US trade* / **rides on pallets.**
+@photo warehouse atw=1 color=true
+
+== paper left
+say: And there are around two billion of them, in the United States alone.
+show: Around / !!2 billion!! / *in the US* / **alone.**
+@img stack atw=1
+
+== white center
+say: To see why, you have to picture life without them.
+show: *Picture* / life / !!without them.!!
+
+== black left
+say: In nineteen thirty one, a railway magazine described a train car full of canned food.
+show: **1931.** / A *train car* / full of / !!cans.!!
+@photo boxcar atw=1
+
+== paper left
+say: It held thirteen thousand cases. Workers had to lift them out, one by one.
+show: !!13,000!! / *cases.* / **One by one.**
+@img cans atw=1
+
+== white left
+say: That took three whole days.
+show: It *took* / !!three days.!!
+@img clock atw=2
+
+== black left
+say: Then the same load was stacked on pallets, or something very similar. The new time?
+show: *Same load.* / **On pallets.** / !!New time?!!
+@img loaded atw=3
+
+== red center
+say: Four hours.
+show: !!Four!! / *hours.*
+
+== paper left
+say: With a pallet, a forklift can move a whole stack in one go.
+show: *One forklift.* / One / !!whole stack.!!
+@img forklift atw=0
+
+== white center
+say: So the pallet was a great idea. But it had one big problem.
+show: A *great idea.* / With one / !!big problem.!!
+
+== black left
+say: After the trip, it's empty. It's heavy. And it's in the wrong city.
+show: *Empty.* / **Heavy.** / And in the / !!wrong city.!!
+@img pallet atw=0
+
+== paper center
+say: Remember that problem. Somebody is about to get very rich by solving it.
+show: *Remember* that. / Somebody will / !!get rich.!!
+
+== white left
+chapter: Left behind by the war
+say: During the Second World War, the American military moved supplies across the Pacific.
+show: *World War Two.* / Supplies cross / the / !!Pacific.!!
+@img ship atw=3
+
+== black left
+say: It used tens of millions of pallets to do it.
+show: *Tens of* / !!millions!! / **of pallets.**
+@img stack atw=2
+
+== paper left
+say: When the war ended, a lot of equipment stayed behind in Australia's ports.
+show: *The war* ends. / The gear / !!stays.!!
+@photo harbor atw=1
+
+== white left
+say: About a thousand machines, like forklifts and cranes. And about sixty thousand pallets.
+show: **1,000** / *machines.* / !!60,000!! / **pallets.**
+@img crane atw=1
+
+== black left
+say: Australia's government took it all, and let companies share it.
+show: The *government* / took it. / Companies / !!shared it.!!
+@img key atw=1
+
+== paper center
+say: It was called the Commonwealth Handling Equipment Pool. Or, for short, Chep.
+show: *Commonwealth Handling* / **Equipment Pool.** / In short: / !!CHEP.!!
+
+== white left
+say: In nineteen fifty eight, a company named Brambles bought it.
+show: **1958:** / *Brambles* / !!buys it.!!
+@img cash atw=2
+
+== black left
+say: Brambles had started in eighteen seventy five, when a teenager opened a small butcher's business.
+show: *Started* in / **1875** / by a teenage / !!butcher.!!
+@img steak atw=5
+
+== paper left
+say: By now, it moved heavy things for a living. So it wanted the cranes, and the forklifts.
+show: It *wanted* / the **cranes** / and the / !!forklifts.!!
+@img forklift atw=4
+
+== red center
+say: The pallets? They weren't the reason for the deal.
+show: *The pallets?* / Not / !!the reason.!!
+
+== white center
+say: They bought a seven billion dollar idea, and hardly noticed.
+show: They *bought* / a giant idea. / And / !!hardly noticed.!!
+
+== black left
+chapter: The man who saw it
+say: Then in nineteen sixty five, a manager named Oliver Richter joined the company.
+show: **1965:** / *Oliver Richter* / !!joins.!!
+@img key atw=1
+
+== paper left
+say: He looked at those boring pieces of wood, and saw something different.
+show: *Boring wood?* / He saw / !!more.!!
+@img magnifier atw=0
+
+== white left
+say: A crane does one job in one place. A pallet can go anywhere, for almost any company.
+show: A *crane:* one place. / A *pallet:* / !!anywhere.!!
+@img crane atw=1
+
+== black left
+say: So he pushed the idea beyond Australia. In nineteen seventy five, it landed in Britain.
+show: **1975:** / the idea / *lands in* / !!Britain.!!
+@img globe atw=3
+
+== paper left
+say: Within eighteen months, it had a hundred and sixty five customers, sharing half a million pallets.
+show: *18 months:* / **165** customers, / !!500,000!! / pallets.
+@img stack atw=4
+
+== white left
+say: Within two years, it broke even. That means it had stopped losing money.
+show: *Two years:* / it / !!breaks even.!!
+@img coins atw=3
+
+== black left
+say: And in nineteen ninety, it spent a hundred million dollars to start in America.
+show: **1990:** / [$100 million] / to start in / *America.*
+@img cash atw=1
+
+== paper left
+say: The same country that had left those pallets behind.
+show: The *same country* / that / !!left them behind.!!
+@img pallet atw=4
+
+== white center
+say: Now here's the part I love. Let's follow one blue pallet, and count the money.
+show: *Follow* / one pallet. / Count / !!the money.!!
+
+== black left
+chapter: One pallet, many paydays
+say: Imagine you make cereal. You need pallets to send it to the stores.
+show: *You make* / cereal. / You need / !!pallets.!!
+@img cereal atw=1
+
+== paper left
+say: You could buy them. But then they end up at a store, hundreds of miles away.
+show: *Buy them?* / They end up / !!far away.!!
+@img truck atw=3
+
+== white left
+say: So you pay to bring them back, or you lose them.
+show: *Pay* to get / them back. / Or / !!lose them.!!
+@img coins atw=0
+
+== black left
+say: Or, you rent blue ones. They arrive ready to use. You load them, and you send them off.
+show: Or *rent blue.* / **Load.** / !!Send.!!
+@img bluepallet atw=2
+
+== paper center
+say: And when they're empty? That's not your problem any more.
+show: *Empty?* / Not / !!your problem.!!
+
+== white left
+say: The pallet goes back to one of more than seven hundred and fifty service centers.
+show: *Back to* / one of / !!750+!! / **service centers.**
+@img truck atw=0
+
+== black left
+say: There, it gets checked. If a board is broken, it gets repaired.
+show: *Checked.* / And if broken, / !!repaired.!!
+@img hammer atw=4
+
+== paper left
+say: Then it goes out again. To a soap company. Then a tomato farm. Then somebody else.
+show: *Soap.* / **Tomatoes.** / Then / !!somebody else.!!
+@img soap atw=0
+
+== white center
+say: So let's do some simple math. These are not the company's real numbers.
+show: Some / *simple* / !!math.!! / (our example)
+
+== black left
+say: Say a pallet costs twenty dollars. And each trip brings in five.
+show: *Cost:* **$20.** / Each trip: / !!$5.!!
+@img pallet atw=0
+
+== paper left
+say: After four trips, you have your twenty dollars back.
+show: *Four trips.* / **$20** / !!is back.!!
+@img coins atw=2
+
+== white left
+say: But the pallet isn't finished. They're expected to last for about ten years.
+show: It's *not done.* / It lasts / about / !!10 years.!!
+@img clock atw=5
+
+== black left
+say: With three trips a year, that's thirty trips. A hundred and fifty dollars, from one piece of wood.
+show: *30 trips* / x $5 = / !!$150!! / **from one pallet.**
+@bars Cost=20=$20 Ten_years_of_rent=150=$150=hi atw=2
+
+== red center
+say: Sell it, and you get paid once. Rent it, and you get paid thirty times.
+show: *Sell:* paid once. / *Rent:* paid / !!30 times.!!
+
+== paper left
+say: Of course, trucks, repairs and workers eat up a lot of that. It's not free money.
+show: *Trucks.* / **Repairs.** / **Workers.** / !!Not free money.!!
+@img nails atw=1
+
+== white left
+say: But in its twenty twenty six financial year, about twenty one cents of every dollar was left as operating profit.
+show: From *each dollar,* / about / !!21 cents!! / **operating profit.**
+@img quarter atw=3
+
+== black left
+say: And when a pallet is too broken to fix? Its boards can repair other pallets.
+show: *Too broken?* / Its boards / fix / !!other pallets.!!
+@img hammer atw=2
+
+== paper left
+say: Some of the leftover wood has even been sold as garden mulch.
+show: *Leftover wood?* / Sold as / !!mulch.!!
+@img mulch atw=3
+
+== white center
+say: It sounds like the perfect business. And then, millions of pallets disappeared.
+show: *Perfect.* / Until millions / !!disappeared.!!
+
+== black left
+chapter: 14 million missing
+say: Think about the weak spot. This company's most valuable things are left outside, behind other people's stores.
+show: *Its treasure* / sits outside / somebody else's / !!store.!!
+@img stack atw=0
+
+== paper left
+say: And a pallet is useful. You can burn it, build with it, or make a garden table.
+show: *Burn it.* / **Build with it.** / Make / !!a table.!!
+@img pallet atw=0
+
+== white center
+say: In two thousand and two, the company admitted that it had a problem.
+show: **2002.** / The company / *admits* / !!a problem.!!
+
+== red center
+say: It had lost track of millions of pallets. By the next year, the count was more than fourteen million.
+show: *Missing:* / more than / !!14 million!! / **pallets.**
+
+== black left
+say: Imagine telling your boss you lost one laptop. Now try fourteen million pallets.
+show: Lose *one laptop?* / Try / !!14 million!! / **pallets.**
+@img magnifier atw=4
+
+== paper left
+say: So it started a huge search. About four and a half million were found.
+show: *The search:* / about / !!4.5 million!! / **found.**
+@img bluepallet atw=3
+
+== white left
+say: And about four million were too damaged to use.
+show: About / !!4 million!! / *too damaged.*
+@img nails atw=3
+
+== black left
+say: At one point, the shares fell by almost ten percent in London.
+show: *The shares* / fell almost / #10%#
+@img coins atw=0
+
+== paper center
+say: The lesson was painful. If you rent things out, your real job is getting them back.
+show: *Your real job?* / Getting them / !!back.!!
+
+== white left
+say: That's why the blue paint matters so much. It works like a giant name tag.
+show: *Blue paint* / is a giant / !!name tag.!!
+@img paint atw=0
+
+== black left
+say: Even from across a parking lot, you know whose it is. One rival uses red.
+show: *Blue?* Theirs. / **Red?** / !!A rival's.!!
+@img redpallet atw=2
+
+== paper left
+say: Each one also carries a message. It says it's the property of Chep.
+show: *The message:* / property of / !!CHEP.!!
+@img padlock atw=0
+
+== white left
+say: Things still go missing. But the company says it cut its unpaid losses by about half, in four years.
+show: *Unpaid losses* / cut by / about / !!half.!!
+@img magnifier atw=0
+
+== black center
+say: But pallets didn't only change how things move. They changed the things themselves.
+show: Pallets *changed* / more than / trucks. They changed / !!products.!!
+
+== paper left
+chapter: The mug that changed shape
+say: Take a simple coffee mug from IKEA. It was called Bang.
+show: A *simple* / !!mug.!! / **From IKEA.**
+@img mug atw=2
+
+== white left
+say: At first, eight hundred and sixty four of them fit on one pallet.
+show: *At first:* / !!864!! / **per pallet.**
+@img mugs atw=2
+
+== black left
+say: So the mug was redesigned, more than once. Not to hold more coffee. To stack better.
+show: *Redesigned.* / Not for coffee. / To / !!stack better.!!
+@img mug atw=0
+
+== paper left
+say: After that, more than two thousand two hundred fit in the same space.
+show: *After:* / !!2,204!! / **per pallet.**
+@bars Before=864=864 After=2204=2,204=hi atw=0
+
+== red center
+say: Shipping costs fell by sixty percent.
+show: *Shipping costs* / fell by / !!60%.!!
+
+== white left
+say: So maybe the cup in your kitchen has its shape because of a wooden square you've never seen.
+show: *Your cup?* / Shaped by / !!a pallet.!!
+@img pallet atw=4
+
+== black center
+say: So if this business is so good, why doesn't everybody just copy it?
+show: If it's / *so good,* / why not / !!copy it?!!
+
+== paper left
+chapter: Why it's hard to copy
+say: It's only wood and nails. You could build a pallet this weekend.
+show: Only *wood* / and **nails.** / You could / !!build one.!!
+@img nails atw=3
+
+== white left
+say: But you can't build three hundred and fifty two million pallets, crates and containers. That's what they have now.
+show: But not / !!352 million!! / *pallets, crates* / **and containers.**
+@img stack atw=2
+
+== black left
+say: They're spread over about sixty countries.
+show: *Across* / about / !!60!! / **countries.**
+@img globe atw=0
+
+== paper left
+say: And size makes it cheaper. With more customers, an empty pallet is never far from its next job.
+show: *More customers,* / shorter trips / to the / !!next job.!!
+@img truck atw=2
+
+== white left
+say: A small rival has longer drives, and more empty trucks.
+show: *Small rival?* / Longer drives. / !!Empty trucks.!!
+@img truck atw=2
+
+== black center
+say: So the pallet isn't really the product. Anybody can make a pallet.
+show: The *pallet* / isn't / !!the product.!!
+
+== red center
+say: The product is never having to think about pallets again.
+show: The *product* is / never thinking / !!about it again.!!
+
+== white left
+say: And sharing saves wood too. One pallet used thirty times replaces a lot of pallets used once.
+show: *Shared* wood / means / !!fewer trees.!!
+@img tree atw=3
+
+== paper center
+chapter: Your money lesson
+say: So what can you take from this? You don't need millions of pallets. Three ideas.
+show: *Your turn.* / !!3!! / **ideas.**
+
+== black left
+say: One. Before you buy something, ask how many times you'll use it.
+show: **One.** / *How many times* / will you / !!use it?!!
+@img drill atw=1
+
+== white left
+say: A hundred dollar drill, used twice, costs you fifty dollars each time. Borrowing it could be much cheaper.
+show: *$100 drill,* / used twice = / !!$50!! / **each time.**
+@img drill atw=0
+
+== paper left
+say: Two. Look at what you already own, and see if it can be paid for more than once.
+show: **Two.** / Can it *earn* / !!more than once?!!
+@img key atw=3
+
+== black left
+say: Say you buy a folding table for sixty dollars, and rent it out for parties at fifteen.
+show: *Table:* **$60.** / Rent it / for / !!$15.!!
+@img table atw=0
+
+== white left
+say: After four parties, it has paid for itself. Every party after that is extra, minus your time and repairs.
+show: *Four parties:* / paid off. / Then / !!it's extra.!!
+@img piggy atw=1
+
+== paper left
+say: And three. Look for boring problems. Nobody dreams about empty pallets.
+show: **Three.** / Look for / *boring* / !!problems.!!
+@img pallet atw=3
+
+== red center
+say: That's exactly why there was so much room.
+show: That's *why* / there was / !!so much room.!!
+
+== white left
+chapter: Recap
+say: So, let's put it together. An army left some wood behind.
+show: An *army* / left / !!some wood.!!
+@img pallet atw=3
+
+== black left
+say: A company bought it almost by accident, because it wanted the forklifts.
+show: *Bought* / for the / !!forklifts.!!
+@img forklift atw=3
+
+== paper left
+say: One manager saw that the boring part was the best part.
+show: The *boring part* / was the / !!best part.!!
+@img bluepallet atw=1
+
+== white left
+say: They didn't sell the wood. They rented it, fixed it, and rented it again.
+show: *Rent.* / **Fix.** / !!Rent again.!!
+@img hammer atw=1
+
+== black center
+say: And they learned that owning something means nothing, if you can't find it.
+show: *Owning it* / means nothing / if you / !!can't find it.!!
+
+== paper left
+say: So next time you see a blue pallet behind a store, leave it there.
+show: *Blue pallet?* / Leave it / !!there.!!
+@img bluepallet atw=0
+
+== red center
+say: It's still at work.
+show: It's *still* / !!at work.!!
+
+== black center
+say: Subscribe for a new money story every day.
+show: Subscribe for / a new *money story* / !!every day.!!
+@follow

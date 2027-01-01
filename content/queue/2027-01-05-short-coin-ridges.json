@@ -1,0 +1,412 @@
+{
+ "youtube": {
+  "title": "Why Coins Have Ridges (Blame Thieves) 🪙",
+  "tags": [
+   "why coins have ridges",
+   "coin ridges",
+   "reeded edge",
+   "coin clipping",
+   "quarter ridges",
+   "dime ridges",
+   "isaac newton royal mint",
+   "silver quarters",
+   "coin facts",
+   "history of money",
+   "us coins",
+   "money history",
+   "money facts",
+   "business explained",
+   "shorts"
+  ],
+  "description": "Why do coins have ridges? When coins were made of real silver and gold, people shaved metal off the edges and spent the coins at full value. It was called clipping.\n\nRidges made the cheating easy to spot, because a shaved edge looked smooth. US dimes and quarters lost their silver after the Coinage Act of 1965, but the ridges stayed. A quarter has 119 of them.\n\n#shorts #coins #moneyhistory #moneyfacts #quarters"
+ },
+ "images": {
+  "quarter": {
+   "prompt": "single shiny silver coin with ridged edge, macro product photo",
+   "seed": 35
+  },
+  "silver": {
+   "prompt": "pile of old worn silver coins, product photo",
+   "seed": 26
+  },
+  "file": {
+   "prompt": "old metal hand file tool with wooden handle, product photo",
+   "seed": 18
+  },
+  "bars": {
+   "prompt": "stack of shiny silver bars, product photo",
+   "seed": 44
+  },
+  "magnifier": {
+   "prompt": "magnifying glass with wooden handle, product photo",
+   "seed": 32
+  },
+  "apple": {
+   "prompt": "single shiny red apple, food product photo",
+   "seed": 6
+  },
+  "penny": {
+   "prompt": "single shiny copper coin, product photo",
+   "seed": 21
+  }
+ },
+ "scenes": [
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "quarter",
+     "x": 540,
+     "y": 1390,
+     "w": 560,
+     "rot": -4,
+     "atw": "start"
+    }
+   ],
+   "say": "Your coins have ridges because of thieves.",
+   "lines": [
+    [
+     "Your|m",
+     "coins|m"
+    ],
+    [
+     "have|s",
+     "ridges|i"
+    ],
+    [
+     "because|s",
+     "of|s"
+    ],
+    [
+     "thieves.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "And their trick was so simple, almost anyone could do it.",
+   "lines": [
+    [
+     "Their|s",
+     "trick|i"
+    ],
+    [
+     "was|s"
+    ],
+    [
+     "so|b"
+    ],
+    [
+     "simple.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "silver",
+     "x": 540,
+     "y": 1400,
+     "w": 560,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "Long ago, coins were made of real silver and gold.",
+   "lines": [
+    [
+     "Long|i",
+     "ago,|i"
+    ],
+    [
+     "coins|s",
+     "were|s"
+    ],
+    [
+     "real|b"
+    ],
+    [
+     "silver.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "file",
+     "x": 540,
+     "y": 1390,
+     "w": 580,
+     "rot": 4,
+     "atw": 0
+    }
+   ],
+   "say": "So people shaved a little off the edge, then spent the coin at full value.",
+   "lines": [
+    [
+     "Shave|i",
+     "a|s",
+     "little.|s"
+    ],
+    [
+     "Spend|s",
+     "it|s",
+     "at|s"
+    ],
+    [
+     "full|x",
+     "value.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "bars",
+     "x": 540,
+     "y": 1400,
+     "w": 520,
+     "rot": 4,
+     "atw": 4
+    }
+   ],
+   "say": "Do that to hundreds of coins, and you had free silver.",
+   "lines": [
+    [
+     "Hundreds|i"
+    ],
+    [
+     "of|s",
+     "coins|s"
+    ],
+    [
+     "=|s"
+    ],
+    [
+     "free silver|r"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "It was called clipping.",
+   "lines": [
+    [
+     "It|s",
+     "was|s"
+    ],
+    [
+     "called|i"
+    ],
+    [
+     "clipping.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "magnifier",
+     "x": 540,
+     "y": 1390,
+     "w": 540,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "So mints added ridges. If the edge was smooth, somebody had cheated.",
+   "lines": [
+    [
+     "Ridges|i",
+     "added.|s"
+    ],
+    [
+     "Smooth|b",
+     "edge?|s"
+    ],
+    [
+     "Cheater.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "apple",
+     "x": 540,
+     "y": 1390,
+     "w": 480,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "Even Isaac Newton used them, when he worked at England's mint.",
+   "lines": [
+    [
+     "Even|s"
+    ],
+    [
+     "Isaac|i",
+     "Newton|i"
+    ],
+    [
+     "used|x",
+     "them.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "quarter",
+     "x": 540,
+     "y": 1400,
+     "w": 480,
+     "rot": -4,
+     "atw": 5
+    }
+   ],
+   "say": "Today, American dimes and quarters have no silver at all. But the ridges stayed.",
+   "lines": [
+    [
+     "No|i",
+     "silver|i"
+    ],
+    [
+     "today.|s"
+    ],
+    [
+     "But|s",
+     "the|s",
+     "ridges|s"
+    ],
+    [
+     "stayed.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "quarter",
+     "x": 540,
+     "y": 1410,
+     "w": 500,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "A quarter has a hundred and nineteen of them.",
+   "lines": [
+    [
+     "A|s",
+     "quarter|i"
+    ],
+    [
+     "has|s"
+    ],
+    [
+     "119|counter"
+    ],
+    [
+     "ridges.|b"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "penny",
+     "x": 540,
+     "y": 1400,
+     "w": 480,
+     "rot": -4,
+     "atw": 1
+    }
+   ],
+   "say": "And the penny? Smooth. It was never worth shaving.",
+   "lines": [
+    [
+     "The|s",
+     "penny?|i"
+    ],
+    [
+     "Smooth.|b"
+    ],
+    [
+     "Never|s"
+    ],
+    [
+     "worth|x",
+     "it.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [
+    {
+     "type": "follow",
+     "x": 540,
+     "y": 1350,
+     "lag": 0.4,
+     "atw": 0
+    }
+   ],
+   "say": "Follow for more money secrets.",
+   "lines": [
+    [
+     "Follow|s",
+     "for|s",
+     "more|s"
+    ],
+    [
+     "money|i"
+    ],
+    [
+     "secrets.|x"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "Mental Floss, \"Why Do Coins Have Ridges?\": coin clipping, US Mint specifications of 118 reeds on dimes and 119 on quarters, silver removed from dimes and quarters after the Coinage Act of 1965, ridges kept, pennies and nickels smooth because their metals were cheap",
+  "Wikipedia, \"Reeding\": ridges discourage clipping, Isaac Newton used them as warden of the Royal Mint in the 1690s, help for visually impaired people",
+  "Wikipedia, \"Coinage Act of 1965\": silver removed from circulating dimes and quarters"
+ ],
+ "id": "2027-01-05-short-coin-ridges",
+ "format": "short",
+ "publish_date": "2027-01-05",
+ "label": "Ep. 046"
+}
