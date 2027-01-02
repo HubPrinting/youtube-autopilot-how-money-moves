@@ -1,0 +1,78 @@
+id: 2027-01-06-short-sticky-notes
+format: short
+publish_date: 2027-01-06
+label: Ep. 048
+title: Post-it Notes Began as a Failed Glue 🟨
+tags: post-it notes, post it note history, sticky notes, 3m, spencer silver, art fry, accidental inventions, failed inventions, free samples marketing, boise blitz, how 3m makes money, product launch story, business explained, money facts, shorts
+description:
+  Post-it Notes began with a glue that was too weak. In 1968, a 3M scientist wanted a super strong adhesive and got one that barely stuck. He spent about five years looking for a use.
+
+  The first store tests in 1977 were disappointing. Then 3M gave away free samples in Boise, Idaho, and about 90 percent of the people who tried the notes said they would buy them. They launched across the US in 1980.
+
+  #shorts #postit #inventions #businessexplained #moneyfacts
+source: MNopedia, Minnesota Historical Society, "Post-it Notes": Spencer Silver's adhesive in 1968, about five years looking for a use, Art Fry's hymnal bookmarks in 1973, mixed 1977 market tests and production nearly stopped, free samples in Boise in 1978 with about 90 percent saying they would buy, US stores in 1980
+source: Wikipedia, "Post-it note": the goal was a super-strong adhesive, sold as "Press 'n Peel" in four test cities in 1977 with disappointing results, US launch in 1980
+image notes: small stack of blank bright yellow square sticky notes, product photo | seed=14
+image glue: small glass jar of white glue with a brush, product photo | seed=23
+image book: old thick hymn book with plain dark red leather cover, no text, product photo | seed=31
+image shelf: simple empty wooden wall shelf, product photo | seed=18
+image gift: small gift box with yellow ribbon, product photo | seed=9
+image cash: thick stack of green dollar bills with paper band, product photo | seed=4
+
+== paper top
+say: This famous product started as a failed glue.
+show: This *famous* / product was / a / !!failed glue.!!
+@img notes atw=start y=1400 w=540
+
+== black center
+say: And it almost died twice.
+show: And it / *almost* died / !!twice.!!
+
+== white top
+say: In nineteen sixty eight, a scientist at 3M wanted a super strong glue.
+show: **1968.** / 3M wants a / *super strong* / !!glue.!!
+@img glue atw=5 y=1400 w=500
+
+== paper top
+say: He got the opposite. It peeled right off.
+show: He *got* / the opposite. / It / !!peeled off.!!
+@img notes atw=4 y=1400 w=520
+
+== black top
+say: For about five years, he couldn't find a use for it.
+show: *Five years.* / And / !!no use!! / for it.
+@img shelf atw=3 y=1390 w=560
+
+== white top
+say: Then a coworker's paper bookmarks kept falling out of his songbook.
+show: A *coworker's* / **bookmarks** / kept / !!falling out.!!
+@img book atw=2 y=1400 w=520
+
+== paper top
+say: Weak glue was perfect. It could hold, then peel off.
+show: **Weak glue?** / *Hold.* / Peel. / !!Perfect.!!
+@img notes atw=2 y=1400 w=500
+
+== red center
+say: But in the first store tests, sales were disappointing.
+show: *First* / store tests? / !!Disappointing.!!
+
+== black top
+say: So 3M tried one more city, Boise, Idaho, and gave the notes away for free.
+show: *One more city.* / This time, / [for free.]
+@img gift atw=5 y=1390 w=500
+
+== white top
+say: About ninety percent of the people who tried them said they'd buy them.
+show: About / #90%# / *said they'd* / !!buy them.!!
+@img cash atw=3 y=1410 w=480
+
+== paper top
+say: Some products can't be explained. They have to be tried.
+show: *Don't* explain it. / Let people / !!try it.!!
+@img notes atw=3 y=1400 w=500
+
+== black center
+say: Follow for more money secrets.
+show: Follow for more / *money* / !!secrets.!!
+@follow

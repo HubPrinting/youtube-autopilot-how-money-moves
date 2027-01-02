@@ -1,0 +1,583 @@
+id: 2027-01-06-long-eyewear-giant
+format: long
+publish_date: 2027-01-06
+label: Ep. 047
+title: One Company Is Behind Ray-Ban, Oakley and Prada Glasses
+tags: essilorluxottica, luxottica, why are glasses so expensive, ray-ban, oakley, lenscrafters, sunglass hut, eyewear industry, how luxottica makes money, designer glasses, glasses markup, leonardo del vecchio, vertical integration, hidden business models, how companies make money, business explained, brand licensing, money lesson
+description:
+  Why are glasses so expensive? Ray-Ban, Oakley and Persol all belong to one company, EssilorLuxottica. It also makes glasses for fashion names like Prada and Chanel, owns stores like LensCrafters and Sunglass Hut, and runs a large US vision plan. In 2025 it had about 28.5 billion euros in sales.
+
+  You'll learn how a boy from an orphanage built an eyewear empire, how Ray-Ban went from gas stations to luxury, what happened when Oakley said no, what a pair may really cost to make, and how to shop smarter for your next glasses.
+
+  #glasses #rayban #business #money #businessexplained
+source: EssilorLuxottica, Q4 and full year 2025 results (February 2026): revenue of EUR 28,491 million, Direct to Consumer EUR 14,891 million, Professional Solutions EUR 13,600 million, adjusted operating profit of EUR 4,459 million (15.7% of revenue), more than 7 million AI glasses sold
+source: TIME / Bloomberg (June 2022), "Leonardo Del Vecchio, Ray-Ban owner, dies": orphanage at seven, apprentice at 14, Luxottica founded in 1961 with a dozen workers on free land from the town, own designs in the late 1960s, Ray-Ban bought for $640 million in 1999, merger with Essilor in 2018
+source: CBS News, 60 Minutes, "Sticker shock: Why are glasses so expensive?" (2012): Ray-Bans once $29 at drugstores and gas stations and later $150 or more, sales stopped for about a year, top-selling sunglass brand, EyeMed, Andrea Guerra quote
+source: Los Angeles Times column by David Lazarus, via Valley News (March 2019): E. Dean Butler's figures of $4 to $8 for good frames, $15 for designer quality and $1.25 per lens, "a complete rip-off" on an $800 price, US Shoe bought for $1.4 billion in 1995, Sunglass Hut in 2001, Oakley's shares losing more than a third, no comment from the company
+source: Freakonomics Radio, "Why Do Your Eyeglasses Cost $1,000?": licence royalties of 5% to 15%, about a quarter of prescription glasses and more than half of lenses by one analyst's estimate, Warby Parker from $95, company declined to speak
+source: Orange County Business Journal (2007), "Onetime Rival Oakley Selling for $2.1B to Luxottica": Oakley sales cut at Sunglass Hut in 2001, lawsuit over alleged knockoffs, settlement later that year, $2.1 billion deal
+source: Wikipedia, "Luxottica": Giorgio Armani licence in 1988, Persol and LensCrafters in 1995, Oakley for US$2.1 billion in 2007, list of owned and licensed brands, EyeMed second-largest US vision benefits company as of 2014
+source: US Federal Trade Commission, "Understanding Your Prescription Rights" and the Eyeglass Rule: US patients must get their glasses prescription after the exam without asking, at no extra charge, and can buy anywhere
+image aviator: gold metal aviator sunglasses with green lenses, no logo, product photo | seed=14
+image black: classic thick black frame sunglasses, no logo, product photo | seed=22
+image sport: sporty wraparound sunglasses with orange lenses, no logo, product photo | seed=31
+image glasses: simple round eyeglasses with thin metal frame, product photo | seed=17
+image tortoise: brown tortoiseshell eyeglasses, product photo | seed=27
+image pile: big pile of many colorful sunglasses, product photo | seed=36
+image lens: single round clear glass lens, product photo | seed=12
+image case: open brown leather glasses case, product photo | seed=25
+image cash: thick stack of green dollar bills with paper band, product photo | seed=4
+image coins: small pile of shiny gold coins, product photo | seed=21
+image quarter: single shiny silver coin, product photo | seed=35
+image piggy: pink ceramic piggy bank, product photo | seed=8
+image globe: blue and green world globe on a stand, product photo | seed=6
+image key: single old brass key, product photo | seed=7
+image padlock: heavy steel padlock, product photo | seed=41
+image chain: short heavy steel chain, product photo | seed=19
+image pliers: old metal pliers with red handles, product photo | seed=16
+image handbag: elegant black leather handbag, no logo, product photo | seed=28
+image perfume: elegant glass perfume bottle without label, product photo | seed=24
+image shoes: pair of brown leather shoes, product photo | seed=30
+image store: small toy shop building with striped awning, no text, product photo | seed=38
+image pump: old red gas pump without text, product photo | seed=42
+image umbrella: open blue umbrella, product photo | seed=11
+image magnifier: magnifying glass with wooden handle, product photo | seed=32
+image crown: shiny gold crown, product photo | seed=45
+image jacket: black leather jacket on a hanger, product photo | seed=13
+image puzzle: four colorful jigsaw puzzle pieces joined together, product photo | seed=9
+image factory: small toy factory building with chimney, product photo | seed=40
+image notebook: blue notebook with a pencil, product photo | seed=18
+image village: small italian mountain village in the Alps, 1960s vintage photograph, no people | seed=47 | photo | wide
+image workshop: old workshop bench with metal hand tools, 1960s vintage photograph, no people | seed=52 | photo | wide
+image shop: bright modern eyewear store interior with shelves of glasses, no text, no people, photograph | seed=36 | photo | wide
+thumbnail: black left | ONE / *owner* / [ALL OF IT] | @img pile | @circle
+
+== paper left
+chapter: Intro
+say: Ray-Ban. Oakley. Persol. Three famous brands of sunglasses, and one single owner.
+show: **Ray-Ban.** / **Oakley.** / **Persol.** / !!One owner.!!
+@img aviator atw=start
+
+== black center
+say: And when Oakley tried to fight that company, it lost a third of its value.
+show: *Oakley* / fought back. / And lost / !!a third.!!
+
+== white left
+say: Maybe you prefer Prada glasses? Or Chanel? The same company makes those too.
+show: *Prada?* / **Chanel?** / !!Same company.!!
+@img black atw=0
+
+== paper left
+say: It owns many of the stores that sell them. It even runs a plan that helps people pay.
+show: It owns / *stores.* / And a plan / that helps you / !!pay.!!
+@img store atw=2
+
+== red center
+say: In twenty twenty five, it had about twenty eight billion euros in sales.
+show: *2025 sales:* / about / !!€28 billion!!
+
+== black left
+say: Yet many people have never heard its name. It's called Essilor Luxottica.
+show: *Never heard* / its name? / **Essilor** / **Luxottica.**
+@img magnifier atw=0
+
+== white center
+say: So how did one company get behind so many glasses? It began with a boy in an orphanage.
+show: *How?* / It began with / a boy in an / !!orphanage.!!
+
+== paper left
+chapter: The boy from the orphanage
+say: Leonardo Del Vecchio was born in Milan, in nineteen thirty five. His father had died before he was born.
+show: *Leonardo* / *Del Vecchio.* / Milan, / !!1935.!!
+@img globe atw=3
+
+== black left
+say: His mother couldn't look after him. So at seven, he went to live in an orphanage.
+show: *At seven,* / he went to / !!an orphanage.!!
+@img key atw=1
+
+== white left
+say: At fourteen, he was already working, as an apprentice in a tool factory.
+show: *At fourteen,* / already / !!working.!!
+@img pliers atw=3
+
+== paper left
+say: Then he heard about a small town in the Alps, called Agordo.
+show: A *small town* / in the Alps: / !!Agordo.!!
+@photo village atw=1
+
+== black left
+say: The town needed jobs, so it offered land to businesses. For free.
+show: *The town* / offered land. / !!For free.!!
+@img factory atw=3
+
+== white left
+say: In nineteen sixty one, he opened a workshop there, with about a dozen workers.
+show: **1961.** / A *workshop.* / About / !!12 workers.!!
+@photo workshop atw=2
+
+== paper left
+say: They made frames for eyeglasses. But those glasses were sold under other people's names.
+show: They *made frames* / for / !!other names.!!
+@img glasses atw=1
+
+== black center
+say: And he noticed something. The person who makes the product doesn't keep most of the money.
+show: The *maker* / doesn't keep / most of / !!the money.!!
+
+== white left
+say: So by the end of the sixties, he was selling his own designs.
+show: *Late sixties:* / his / !!own designs.!!
+@img tortoise atw=3
+
+== paper left
+say: And from then on, he had one big habit. If something stood between him and the customer, he bought it.
+show: *One habit.* / Something / in the way? / !!Buy it.!!
+@img cash atw=5
+
+== red center
+say: First, though, he had to make people want glasses.
+show: First, make people / *want* / !!glasses.!!
+
+== white left
+chapter: Renting a famous name
+say: For a long time, glasses were a medical thing. You wore them because you had to.
+show: *Glasses* were / medical. / You / !!had to.!!
+@img glasses atw=0
+
+== black left
+say: Del Vecchio saw something else. To him, they could be fashion, right in the middle of your face.
+show: He *saw* / something else: / !!fashion.!!
+@img tortoise atw=4
+
+== paper left
+say: In nineteen eighty eight, he made a deal with the designer Giorgio Armani.
+show: **1988:** / a deal with / *Giorgio* / !!Armani.!!
+@img jacket atw=4
+
+== white left
+say: The idea is called a license. You rent a famous name, and put it on your product.
+show: A *license:* / you rent / a / !!famous name.!!
+@img crown atw=4
+
+== black left
+say: So when you buy designer glasses, the fashion house usually didn't make them.
+show: *Designer* glasses? / The fashion house / !!didn't make them.!!
+@img handbag atw=2
+
+== paper left
+say: An eyewear company did. And the fashion house gets a cut.
+show: *An eyewear* / company did. / The brand / !!gets a cut.!!
+@img coins atw=5
+
+== white center
+say: How big is that cut? One analyst says it's usually five to fifteen percent of sales.
+show: *The cut:* / usually / !!5 to 15%!! / of sales
+
+== black left
+say: Think about why both sides love this.
+show: Why do / *both sides* / !!love this?!!
+@img puzzle atw=2
+
+== paper left
+say: The fashion brand earns money without owning a glasses factory.
+show: *The brand:* / money, / with / !!no factory.!!
+@img perfume atw=1
+
+== white left
+say: And the factory gets a name that people already dream about.
+show: *The factory:* / a name / people / !!dream about.!!
+@img factory atw=1
+
+== black left
+say: Today, the list of names includes Prada, Chanel, Versace, Burberry, Ralph Lauren, and many more.
+show: **Prada. Chanel.** / **Versace. Burberry.** / *And many* / !!more.!!
+@img pile atw=4
+
+== paper center
+say: But renting names has a weakness. One day, the owner can take the name back.
+show: *Rented* names / can be / !!taken back.!!
+
+== red center
+say: So he also went shopping for names he could keep.
+show: So he / *went shopping* / for names to / !!keep.!!
+
+== white left
+chapter: The $29 Ray-Bans
+say: You know Ray-Ban today as a cool and pricey brand. In the nineties, it was in trouble.
+show: **Ray-Ban.** / Cool *today.* / In the nineties? / !!In trouble.!!
+@img aviator atw=0
+
+== black left
+say: You could find a pair at drugstores and gas stations, for twenty nine dollars.
+show: *At gas stations,* / for / !!$29.!!
+@img pump atw=0
+
+== paper left
+say: In nineteen ninety nine, Luxottica bought the brand, for a reported six hundred and forty million dollars.
+show: **1999:** / *bought* for / [$640 million]
+@img cash atw=3
+
+== white center
+say: And then it did something strange. It stopped selling them.
+show: Then, / *something strange.* / It / !!stopped selling.!!
+
+== black left
+say: For about a year, it pulled the sunglasses off the market, and worked on making them better.
+show: *For a year,* / off the market. / To make them / !!better.!!
+@img case atw=2
+
+== paper left
+say: It also gave up on those cheap places. No more gas stations.
+show: No more / *cheap places.* / No more / !!gas stations.!!
+@img pump atw=4
+@xmark atw=4
+
+== white left
+say: When Ray-Ban came back, it came back as a premium brand.
+show: It *came back* / as a / !!premium brand.!!
+@img crown atw=4
+
+== black left
+say: By twenty twelve, a pair cost a hundred and fifty dollars, or more.
+show: *By 2012:* / !!$150!! / or more.
+@bars Before=29=$29 By_2012=150=$150=hi atw=2
+
+== paper left
+say: And it was the best selling sunglasses brand in the world.
+show: The / *best selling* / sunglasses brand / !!in the world.!!
+@img globe atw=5
+
+== red center
+say: The price was about five times higher. And people wanted them more.
+show: *About* / !!5 times!! / higher. And people / **wanted them more.**
+
+== white left
+say: A low price can tell people that something isn't special. A high price can do the opposite.
+show: *Low price:* / not special. / *High price:* / !!special.!!
+@img coins atw=0
+
+== black center
+say: But a great brand still needs a shelf. So who owns the shelf?
+show: A *brand* / needs a shelf. / Who owns / !!the shelf?!!
+
+== paper left
+chapter: Buying the shelf
+say: In nineteen ninety five, the company wanted LensCrafters, a giant chain of glasses stores in America.
+show: **1995.** / It *wanted* / !!LensCrafters.!!
+@photo shop atw=2 color=true
+
+== white left
+say: There was one problem. LensCrafters belonged to a bigger company, called U.S. Shoe.
+show: *One problem.* / It belonged to / !!U.S. Shoe.!!
+@img shoes atw=5
+
+== black left
+say: So Luxottica bought the whole shoe company, for one point four billion dollars.
+show: So it *bought* / the whole / **shoe company.** / [$1.4 billion]
+@img shoes atw=3
+
+== paper left
+say: Imagine buying a whole shoe business, because you want the glasses shop inside it.
+show: *Buy the shoes,* / get the / !!glasses shop.!!
+@img tortoise atw=5
+
+== white left
+say: In two thousand and one, it added Sunglass Hut, the biggest chain for sunglasses.
+show: **2001:** / it added / *Sunglass* / !!Hut.!!
+@img umbrella atw=3
+
+== black left
+say: Later came Pearle Vision, and the glasses counters inside Target stores.
+show: Then *Pearle Vision.* / And counters / inside / !!Target.!!
+@img store atw=1
+
+== paper center
+say: Now look at what it had. It made the glasses, and it owned the stores.
+show: It *made* / the glasses. / It *owned* / !!the stores.!!
+
+== white left
+say: There's a name for this. It's called vertical integration.
+show: *It's called* / **vertical** / !!integration.!!
+@img chain atw=1
+
+== black left
+say: It just means owning many steps, from the factory to the cash register.
+show: *Many steps,* / one owner. / Factory to / !!cash register.!!
+@img factory atw=4
+
+== paper left
+say: At every step, somebody usually adds a profit. Here, more of those profits go to one place.
+show: *Every step* / adds profit. / Here, it goes to / !!one place.!!
+@img piggy atw=6
+
+== red center
+say: And one famous brand was about to find out how powerful that was.
+show: *One brand* / was about to / !!find out.!!
+
+== white left
+chapter: When Oakley said no
+say: Around two thousand, Oakley was a hot independent brand. Athletes loved it.
+show: **Oakley.** / *Hot.* / And / !!independent.!!
+@img sport atw=0
+
+== black left
+say: And its biggest customer was Sunglass Hut.
+show: Its *biggest* / customer? / !!Sunglass Hut.!!
+@img store atw=2
+
+== paper center
+say: You can see the problem. Its biggest customer now belonged to its biggest rival.
+show: Its *customer* / now belonged to / its / !!rival.!!
+
+== white left
+say: The new owner asked for lower prices. Oakley refused.
+show: *Lower prices,* / please. / Oakley: / !!No.!!
+@img padlock atw=4
+
+== black left
+say: So the stores cut their orders. Oakley's glasses began to disappear from the shelves.
+show: *Orders* cut. / Oakley / !!disappears.!!
+@img sport atw=2
+@xmark atw=3
+
+== red center
+say: Oakley's shares quickly lost more than a third of their value.
+show: *Oakley's shares* / lost / more than / !!a third.!!
+
+== paper left
+say: Oakley even sued, and said that those stores were selling copies of its designs.
+show: *Oakley sued.* / It said / the stores sold / !!copies.!!
+@img black atw=1
+
+== white left
+say: The two companies did make peace, and started doing business again.
+show: The two / *made peace.* / Business / !!again.!!
+@img puzzle atw=2
+
+== black left
+say: Then, in two thousand and seven, came the final move.
+show: **2007.** / *The final* / !!move.!!
+@img key atw=1
+
+== paper left
+say: Luxottica bought Oakley. The price was about two billion dollars.
+show: It *bought* / **Oakley.** / About / [$2 billion]
+@img cash atw=3
+
+== white center
+say: The lesson is simple, and a little scary. Whoever owns the shelf has the power.
+show: *Own* the shelf, / own / !!the power.!!
+
+== black left
+chapter: Lenses, and who pays
+say: There was still one piece missing. Luxottica made frames. It didn't make most of the lenses.
+show: *One piece* / was missing: / !!the lenses.!!
+@img lens atw=5
+
+== paper left
+say: The giant of lenses was a French company, named Essilor.
+show: *The giant* / of lenses: / !!Essilor.!!
+@img lens atw=3
+
+== white left
+say: In twenty eighteen, the two became one. Frames and lenses, together.
+show: **2018.** / *Two become one.* / Frames and / !!lenses.!!
+@img glasses atw=5
+
+== black center
+say: One analyst thinks the group now has about a quarter of the world's prescription glasses.
+show: *One estimate:* / about / !!a quarter!! / *of prescription* / glasses
+
+== paper center
+say: And more than half of the lenses.
+show: And / *more than* / !!half!! / of the **lenses.**
+
+== white left
+say: It also owns EyeMed, one of the biggest vision plans in America.
+show: It also owns / *EyeMed,* / a big / !!vision plan.!!
+@img umbrella atw=3
+
+== black left
+say: So picture one trip to the mall. You walk into a store that it owns.
+show: *Picture* this. / A store / !!it owns.!!
+@photo shop atw=3 color=true
+
+== paper left
+say: You pick a frame that it made, with lenses that it made.
+show: A *frame* / it made. / *Lenses* / !!it made.!!
+@img tortoise atw=1
+
+== white left
+say: And part of the bill may be covered by a plan that it also owns.
+show: *Part of the bill?* / Covered by / !!its own plan.!!
+@img coins atw=1
+
+== red center
+say: It can look like lots of choices. Sometimes, it's one company four times.
+show: *Lots of choices?* / One company, / !!four times.!!
+
+== black center
+say: So here's the question everyone asks. What does a pair of glasses really cost to make?
+show: What do / *glasses* / really / !!cost to make?!!
+
+== paper left
+chapter: What a pair really costs
+say: In twenty nineteen, a newspaper asked Dean Butler. He's the man who started LensCrafters.
+show: *Ask the man* / who started / !!LensCrafters.!!
+@img magnifier atw=0
+
+== white left
+say: He no longer worked there, and he had just visited factories in China.
+show: He had *just* / visited / !!the factories.!!
+@img factory atw=4
+
+== black left
+say: He said you can get good frames for four to eight dollars.
+show: *Good frames:* / !!$4 to $8.!!
+@img glasses atw=0
+
+== paper left
+say: For fifteen dollars, you can get designer quality.
+show: For / !!$15:!! / *designer* / **quality.**
+@img tortoise atw=2
+
+== white left
+say: And the lenses? A dollar and twenty five cents each.
+show: *The lenses?* / !!$1.25!! / **each.**
+@img lens atw=0
+
+== black left
+say: So add it up. One good frame and two lenses, for less than eighteen dollars.
+show: *One frame,* / two lenses: / under / !!$18.!!
+@img quarter atw=4
+
+== paper left
+say: Then he heard that some pairs sell for eight hundred dollars. He called it a complete rip-off.
+show: *Selling for* / !!$800?!! / "A complete / rip-off."
+@bars To_make=17.5=$17.50 In_a_store=800=$800=hi atw=2
+
+== white center
+say: But let's be fair. That's one man's view, and the factory cost isn't the whole cost.
+show: *Let's* / be fair. / It's not the / !!whole cost.!!
+
+== black left
+say: A store pays rent, and workers. It keeps hundreds of frames that may never sell.
+show: *Rent.* / **Workers.** / Frames that / !!never sell.!!
+@img store atw=0
+
+== paper left
+say: And across the whole company, about sixteen cents of each euro was left as operating profit.
+show: *From each euro,* / about / !!16 cents!! / **operating profit.**
+@img quarter atw=3
+
+== white left
+say: That's a healthy profit. But it's a lot smaller than that eight hundred dollar story sounds.
+show: *Healthy,* yes. / But / !!smaller!! / than it sounds.
+@img piggy atw=0
+
+== black center
+say: A former boss of Luxottica once explained the price like this.
+show: A *former boss* / explained / !!the price.!!
+
+== red center
+say: Everything is worth what people are ready to pay.
+show: "Worth what / *people are* / ready / !!to pay."!!
+
+== paper left
+say: And the company isn't finished. Now it wants your glasses to be a computer.
+show: *Next:* / glasses that are / a / !!computer.!!
+@img black atw=1
+
+== white left
+say: In twenty twenty five, it sold more than seven million pairs of smart glasses.
+show: *2025:* / !!7 million+!! / **smart glasses.**
+@img black atw=1
+
+== black left
+say: And remember the boy who made frames for other people's brands?
+show: *Remember* / the boy who / !!made frames?!!
+@img pliers atw=3
+
+== paper left
+say: Today, more than half of his company's sales come from selling directly to people like you.
+show: *More than* / !!half!! / of sales: / **direct to you.**
+@img cash atw=2
+
+== white center
+chapter: Your money lesson
+say: So what can you do with all this? Here are three things.
+show: *Your turn.* / !!3!! / **things.**
+
+== black left
+say: One. Before you compare brands, check who owns them.
+show: **One.** / Check / *who* / !!owns them.!!
+@img magnifier atw=1
+
+== paper left
+say: Two names on a shelf aren't always two competitors. That's true for glasses, and for a lot more.
+show: *Two names* / aren't always / !!two rivals.!!
+@img pile atw=1
+
+== white left
+say: Two. Keep the exam and the shopping separate.
+show: **Two.** / *Exam* and shopping: / !!separate.!!
+@img notebook atw=1
+
+== black left
+say: In the United States, after your exam, they must give you your glasses prescription. You don't have to ask.
+show: *In the US,* / the prescription / is / !!yours.!!
+@img notebook atw=3
+
+== paper left
+say: And you can take it anywhere. Another store. A warehouse club. Or an online shop.
+show: *Take it* / !!anywhere.!! / Compare / **prices.**
+@img key atw=2
+
+== white left
+say: One online rival, Warby Parker, became famous with glasses that start at ninety five dollars.
+show: *One rival* / starts at / !!$95.!!
+@img glasses atw=2
+
+== black left
+say: Three. Ask which part you're paying for. The thing, or the name on it.
+show: **Three.** / The *thing?* / Or / !!the name?!!
+@img handbag atw=4
+
+== paper center
+say: Paying for a name you love is fine. Just do it on purpose.
+show: *Love the name?* / Fine. Just do it / !!on purpose.!!
+
+== white left
+chapter: Recap
+say: So, let's put it together. A boy from an orphanage made frames for other people.
+show: *A boy* / made frames / for / !!other people.!!
+@img pliers atw=2
+
+== black left
+say: He rented famous names. Then he bought some of his own.
+show: *Rent* names. / Then / !!buy names.!!
+@img aviator atw=3
+
+== paper left
+say: He bought the stores. And when a rival said no, his company bought the rival too.
+show: *Buy* the stores. / Then / !!the rival.!!
+@img sport atw=4
+
+== white left
+say: Then came the lenses. And step by step, one company was behind a big part of what you see.
+show: *Then the lenses.* / Step by step, / !!one company.!!
+@img lens atw=1
+
+== black center
+say: So next time you try on sunglasses, look at the brand. Then ask who's behind it.
+show: *Look at* / the brand. / Then ask / !!who's behind it.!!
+
+== red center
+say: Now you can see it clearly.
+show: Now you can / *see it* / !!clearly.!!
+
+== black center
+say: Subscribe for a new money story every day.
+show: Subscribe for / a new *money story* / !!every day.!!
+@follow

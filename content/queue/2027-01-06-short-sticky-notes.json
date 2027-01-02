@@ -1,0 +1,411 @@
+{
+ "youtube": {
+  "title": "Post-it Notes Began as a Failed Glue 🟨",
+  "tags": [
+   "post-it notes",
+   "post it note history",
+   "sticky notes",
+   "3m",
+   "spencer silver",
+   "art fry",
+   "accidental inventions",
+   "failed inventions",
+   "free samples marketing",
+   "boise blitz",
+   "how 3m makes money",
+   "product launch story",
+   "business explained",
+   "money facts",
+   "shorts"
+  ],
+  "description": "Post-it Notes began with a glue that was too weak. In 1968, a 3M scientist wanted a super strong adhesive and got one that barely stuck. He spent about five years looking for a use.\n\nThe first store tests in 1977 were disappointing. Then 3M gave away free samples in Boise, Idaho, and about 90 percent of the people who tried the notes said they would buy them. They launched across the US in 1980.\n\n#shorts #postit #inventions #businessexplained #moneyfacts"
+ },
+ "images": {
+  "notes": {
+   "prompt": "small stack of blank bright yellow square sticky notes, product photo",
+   "seed": 14
+  },
+  "glue": {
+   "prompt": "small glass jar of white glue with a brush, product photo",
+   "seed": 23
+  },
+  "book": {
+   "prompt": "old thick hymn book with plain dark red leather cover, no text, product photo",
+   "seed": 31
+  },
+  "shelf": {
+   "prompt": "simple empty wooden wall shelf, product photo",
+   "seed": 18
+  },
+  "gift": {
+   "prompt": "small gift box with yellow ribbon, product photo",
+   "seed": 9
+  },
+  "cash": {
+   "prompt": "thick stack of green dollar bills with paper band, product photo",
+   "seed": 4
+  }
+ },
+ "scenes": [
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "notes",
+     "x": 540,
+     "y": 1400,
+     "w": 540,
+     "rot": -4,
+     "atw": "start"
+    }
+   ],
+   "say": "This famous product started as a failed glue.",
+   "lines": [
+    [
+     "This|s",
+     "famous|i"
+    ],
+    [
+     "product|s",
+     "was|s"
+    ],
+    [
+     "a|s"
+    ],
+    [
+     "failed|x",
+     "glue.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [],
+   "say": "And it almost died twice.",
+   "lines": [
+    [
+     "And|s",
+     "it|s"
+    ],
+    [
+     "almost|i",
+     "died|s"
+    ],
+    [
+     "twice.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "glue",
+     "x": 540,
+     "y": 1400,
+     "w": 500,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "In nineteen sixty eight, a scientist at 3M wanted a super strong glue.",
+   "lines": [
+    [
+     "1968.|b"
+    ],
+    [
+     "3M|s",
+     "wants|s",
+     "a|s"
+    ],
+    [
+     "super|i",
+     "strong|i"
+    ],
+    [
+     "glue.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "notes",
+     "x": 540,
+     "y": 1400,
+     "w": 520,
+     "rot": -4,
+     "atw": 4
+    }
+   ],
+   "say": "He got the opposite. It peeled right off.",
+   "lines": [
+    [
+     "He|s",
+     "got|i"
+    ],
+    [
+     "the|s",
+     "opposite.|s"
+    ],
+    [
+     "It|s"
+    ],
+    [
+     "peeled|x",
+     "off.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "shelf",
+     "x": 540,
+     "y": 1390,
+     "w": 560,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "For about five years, he couldn't find a use for it.",
+   "lines": [
+    [
+     "Five|i",
+     "years.|i"
+    ],
+    [
+     "And|s"
+    ],
+    [
+     "no|x",
+     "use|x"
+    ],
+    [
+     "for|s",
+     "it.|s"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "book",
+     "x": 540,
+     "y": 1400,
+     "w": 520,
+     "rot": 4,
+     "atw": 2
+    }
+   ],
+   "say": "Then a coworker's paper bookmarks kept falling out of his songbook.",
+   "lines": [
+    [
+     "A|s",
+     "coworker's|i"
+    ],
+    [
+     "bookmarks|b"
+    ],
+    [
+     "kept|s"
+    ],
+    [
+     "falling|x",
+     "out.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "notes",
+     "x": 540,
+     "y": 1400,
+     "w": 500,
+     "rot": -4,
+     "atw": 2
+    }
+   ],
+   "say": "Weak glue was perfect. It could hold, then peel off.",
+   "lines": [
+    [
+     "Weak|b",
+     "glue?|b"
+    ],
+    [
+     "Hold.|i"
+    ],
+    [
+     "Peel.|s"
+    ],
+    [
+     "Perfect.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "red",
+   "pos": "center",
+   "els": [],
+   "say": "But in the first store tests, sales were disappointing.",
+   "lines": [
+    [
+     "First|i"
+    ],
+    [
+     "store|s",
+     "tests?|s"
+    ],
+    [
+     "Disappointing.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "gift",
+     "x": 540,
+     "y": 1390,
+     "w": 500,
+     "rot": 4,
+     "atw": 5
+    }
+   ],
+   "say": "So 3M tried one more city, Boise, Idaho, and gave the notes away for free.",
+   "lines": [
+    [
+     "One|i",
+     "more|i",
+     "city.|i"
+    ],
+    [
+     "This|s",
+     "time,|s"
+    ],
+    [
+     "for free.|r"
+    ]
+   ]
+  },
+  {
+   "bg": "white",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "cash",
+     "x": 540,
+     "y": 1410,
+     "w": 480,
+     "rot": 4,
+     "atw": 3
+    }
+   ],
+   "say": "About ninety percent of the people who tried them said they'd buy them.",
+   "lines": [
+    [
+     "About|s"
+    ],
+    [
+     "90%|counter"
+    ],
+    [
+     "said|i",
+     "they'd|i"
+    ],
+    [
+     "buy|x",
+     "them.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "paper",
+   "pos": "top",
+   "els": [
+    {
+     "type": "img",
+     "img": "notes",
+     "x": 540,
+     "y": 1400,
+     "w": 500,
+     "rot": -4,
+     "atw": 3
+    }
+   ],
+   "say": "Some products can't be explained. They have to be tried.",
+   "lines": [
+    [
+     "Don't|i",
+     "explain|s",
+     "it.|s"
+    ],
+    [
+     "Let|s",
+     "people|s"
+    ],
+    [
+     "try|x",
+     "it.|x"
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "pos": "center",
+   "els": [
+    {
+     "type": "follow",
+     "x": 540,
+     "y": 1350,
+     "lag": 0.4,
+     "atw": 0
+    }
+   ],
+   "say": "Follow for more money secrets.",
+   "lines": [
+    [
+     "Follow|s",
+     "for|s",
+     "more|s"
+    ],
+    [
+     "money|i"
+    ],
+    [
+     "secrets.|x"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "MNopedia, Minnesota Historical Society, \"Post-it Notes\": Spencer Silver's adhesive in 1968, about five years looking for a use, Art Fry's hymnal bookmarks in 1973, mixed 1977 market tests and production nearly stopped, free samples in Boise in 1978 with about 90 percent saying they would buy, US stores in 1980",
+  "Wikipedia, \"Post-it note\": the goal was a super-strong adhesive, sold as \"Press 'n Peel\" in four test cities in 1977 with disappointing results, US launch in 1980"
+ ],
+ "id": "2027-01-06-short-sticky-notes",
+ "format": "short",
+ "publish_date": "2027-01-06",
+ "label": "Ep. 048"
+}
